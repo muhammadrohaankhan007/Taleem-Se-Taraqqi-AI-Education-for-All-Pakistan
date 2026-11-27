@@ -8,12 +8,14 @@ import confetti from 'canvas-confetti';
 import { Volume2, Award, ArrowRight, CheckCircle2 } from 'lucide-react';
 
 interface Props {
+  language: Language;
   language?: Language;
   profile: UserProfile;
   onFinish: () => void;
 }
 
 export const PlacementQuizScreen: React.FC<Props> = ({
+  language,
   profile,
   onFinish,
 }) => {
@@ -23,10 +25,16 @@ export const PlacementQuizScreen: React.FC<Props> = ({
   const [selectedOption, setSelectedOption] = useState<number | null>(null);
   const [isCompleted, setIsCompleted] = useState(false);
 
+  const isUrdu = language === 'ur';
+  const isSindhi = language === 'sd';
+
   const q = DIAGNOSTIC_QUESTIONS[currentIndex];
 
   const playQuestionAudio = () => {
     let text = q.questionEn;
+    if (language === 'ur') text = q.questionUr;
+    if (language === 'sd') text = q.questionSd;
+    tts.speak(text, language);
     if (lang === 'ur') text = q.questionUr;
     if (lang === 'sd') text = q.questionSd;
     tts.speak(text, lang);
@@ -35,14 +43,20 @@ export const PlacementQuizScreen: React.FC<Props> = ({
   useEffect(() => {
     if (!isCompleted) {
       let text = q.questionEn;
+      if (language === 'ur') text = q.questionUr;
+      if (language === 'sd') text = q.questionSd;
+      tts.speak(text, language);
       if (lang === 'ur') text = q.questionUr;
       if (lang === 'sd') text = q.questionSd;
       tts.speak(text, lang);
     }
+  }, [currentIndex, isCompleted, language, q.questionEn, q.questionUr, q.questionSd]);
   }, [currentIndex, isCompleted, lang, q.questionEn, q.questionUr, q.questionSd]);
 
   const handleSelectOption = (index: number) => {
     setSelectedOption(index);
+    const options = language === 'sd' ? q.optionsSd : language === 'ur' ? q.optionsUr : q.optionsEn;
+    tts.speak(options[index], language);
     const options = lang === 'sd' ? q.optionsSd : lang === 'ur' ? q.optionsUr : q.optionsEn;
     tts.speak(options[index], lang);
   };
@@ -110,6 +124,7 @@ export const PlacementQuizScreen: React.FC<Props> = ({
       : isUrdu
       ? `شاباش! جائزہ مکمل ہو گیا۔ آپ کا اسکور ${finalScore} ہے اور سطح مقرر کر دی گئی ہے۔`
       : `Well done! Placement assessment complete. Your assigned score is ${finalScore}.`;
+    tts.speak(completionVoice, language);
     tts.speak(completionVoice, lang);
   };
 
@@ -178,15 +193,19 @@ export const PlacementQuizScreen: React.FC<Props> = ({
   }
 
   const options =
+    language === 'sd'
     lang === 'sd'
       ? q.optionsSd
+      : language === 'ur'
       : lang === 'ur'
       ? q.optionsUr
       : q.optionsEn;
 
   const questionText =
+    language === 'sd'
     lang === 'sd'
       ? q.questionSd
+      : language === 'ur'
       : lang === 'ur'
       ? q.questionUr
       : q.questionEn;

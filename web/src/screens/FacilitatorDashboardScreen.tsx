@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 
 interface Props {
+  language: Language;
   language?: Language;
   onClose: () => void;
 }
@@ -86,11 +87,15 @@ const INITIAL_COHORT: CohortStudent[] = [
   },
 ];
 
+export const FacilitatorDashboardScreen: React.FC<Props> = ({ language, onClose }) => {
 export const FacilitatorDashboardScreen: React.FC<Props> = ({ onClose }) => {
   const { isUrdu, isSindhi } = useLanguage();
   const [selectedVillage, setSelectedVillage] = useState(VILLAGES[0]);
   const [cohort, setCohort] = useState<CohortStudent[]>(INITIAL_COHORT);
   const [isSyncing, setIsSyncing] = useState(false);
+
+  const isUrdu = language === 'ur';
+  const isSindhi = language === 'sd';
 
   const handleSimulateSync = () => {
     setIsSyncing(true);

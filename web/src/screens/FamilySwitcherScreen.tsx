@@ -12,12 +12,14 @@ import { tts } from '../services/tts';
 import { Users, UserPlus, Star, X } from 'lucide-react';
 
 interface Props {
+  language: Language;
   language?: Language;
   onSelectProfile: (profile: UserProfile) => void;
   onTakeAssessment: (profile: UserProfile) => void;
 }
 
 export const FamilySwitcherScreen: React.FC<Props> = ({
+  language,
   onSelectProfile,
   onTakeAssessment,
 }) => {
@@ -34,7 +36,11 @@ export const FamilySwitcherScreen: React.FC<Props> = ({
   const [newRole] = useState('Child');
   const [newPin] = useState<string[]>(['🌟', '🌙', '🦁', '🍎']);
 
+  const isUrdu = language === 'ur';
+  const isSindhi = language === 'sd';
+
   const handleCardClick = (profile: UserProfile) => {
+    tts.speak(profile.name, language);
     tts.speak(profile.name, lang);
     setSelectedProfileForPin(profile);
     setEnteredPin([]);
@@ -103,6 +109,7 @@ export const FamilySwitcherScreen: React.FC<Props> = ({
       setProfiles(getStoredProfiles());
       setIsAddModalOpen(false);
       setNewName('');
+      tts.speak(created.name, language);
       tts.speak(created.name, lang);
     }
   };

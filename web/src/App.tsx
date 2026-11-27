@@ -18,6 +18,7 @@ import { SpeechNoticeBadge } from './components/SpeechNoticeBadge';
 const AppContent: React.FC = () => {
   const { lang, t } = useLanguage();
   const [activeProfile, setCurrentProfile] = useState<UserProfile>(() => getActiveProfile());
+  const [currentScreen, setCurrentScreen] = useState<'welcome' | 'family' | 'quiz' | 'home' | 'facilitator'>('welcome');
   const [currentScreen, setCurrentScreenState] = useState<'welcome' | 'family' | 'quiz' | 'home' | 'facilitator'>(() => {
     try {
       const saved = localStorage.getItem('tst_current_screen');
@@ -71,6 +72,7 @@ const AppContent: React.FC = () => {
       <main className="flex-1 pb-16">
         {currentScreen === 'welcome' && (
           <WelcomeLanguageScreen
+            onProceed={() => setCurrentScreen('family')}
             onProceed={() => setCurrentScreen('home')}
           />
         )}

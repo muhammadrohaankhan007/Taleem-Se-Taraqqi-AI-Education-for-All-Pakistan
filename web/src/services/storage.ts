@@ -124,6 +124,7 @@ export function getStoredProfiles(): UserProfile[] {
 }
 
 export function saveStoredProfiles(profiles: UserProfile[]): void {
+  localStorage.setItem(PROFILES_KEY, JSON.stringify(profiles));
   try {
     localStorage.setItem(PROFILES_KEY, JSON.stringify(profiles));
   } catch {}
@@ -131,6 +132,11 @@ export function saveStoredProfiles(profiles: UserProfile[]): void {
 
 export function getActiveProfile(): UserProfile {
   const profiles = getStoredProfiles();
+  const activeId = localStorage.getItem(ACTIVE_PROFILE_KEY);
+  if (activeId) {
+    const found = profiles.find(p => p.id === activeId);
+    if (found) return found;
+  }
   try {
     const activeId = localStorage.getItem(ACTIVE_PROFILE_KEY);
     if (activeId) {
@@ -142,6 +148,7 @@ export function getActiveProfile(): UserProfile {
 }
 
 export function setActiveProfile(id: string): void {
+  localStorage.setItem(ACTIVE_PROFILE_KEY, id);
   try {
     localStorage.setItem(ACTIVE_PROFILE_KEY, id);
   } catch {}
@@ -157,6 +164,7 @@ export function addStoredProfile(profile: UserProfile): boolean {
 
 export function updateStoredProfile(updated: UserProfile): void {
   const profiles = getStoredProfiles();
+  const index = profiles.findIndex(p => p.id === updated.id);
   const index = profiles.findIndex((p) => p.id === updated.id);
   if (index >= 0) {
     profiles[index] = updated;
