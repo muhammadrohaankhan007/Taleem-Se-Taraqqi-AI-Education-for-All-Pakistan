@@ -1,0 +1,538 @@
+{
+  "id": "lasbela",
+  "province_id": "balochistan",
+  "name": {
+    "en": "Lasbela",
+    "ur": "لسبیلہ",
+    "sd": "لسٻيلو"
+  },
+  "tier": "tier_a",
+  "review_status": "ai_draft",
+  "retrieved_on": "2026-11-27",
+  "facts": [
+    {
+      "id": "balochistan.lasbela.demographics.population",
+      "category": "demographics",
+      "label": {
+        "en": "Population (Census 2023)",
+        "ur": "آبادی (مردم شماری 2023)",
+        "sd": "آبادي (مردم شماري 2023)"
+      },
+      "value": 680977,
+      "unit": "persons",
+      "original_value": 680977,
+      "original_unit": "persons",
+      "season": "n/a",
+      "year": "2023",
+      "source_id": "pbs-census-2023-balochistan",
+      "source_ref": "Table 1, page 6",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.lasbela.demographics.area",
+      "category": "demographics",
+      "label": {
+        "en": "Land Area (sq km)",
+        "ur": "کل رقبہ (مربع کلومیٹر)",
+        "sd": "ڪل ايراضي (چورس ڪلوميٽر)"
+      },
+      "value": 15153,
+      "unit": "sq km",
+      "original_value": 15153,
+      "original_unit": "sq km",
+      "season": "n/a",
+      "year": "2023",
+      "source_id": "pbs-census-2023-balochistan",
+      "source_ref": "Table 1, page 6",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.lasbela.demographics.urban_pct",
+      "category": "demographics",
+      "label": {
+        "en": "Urban Share (%)",
+        "ur": "شہری آبادی کا تناسب (%)",
+        "sd": "شهري آبادي جو سيڪڙو (%)"
+      },
+      "value": 48.55,
+      "unit": "%",
+      "original_value": 48.55,
+      "original_unit": "%",
+      "season": "n/a",
+      "year": "2023",
+      "source_id": "pbs-census-2023-balochistan",
+      "source_ref": "Table 1, page 6",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.lasbela.crops.wheat.area",
+      "category": "crops",
+      "label": {
+        "en": "Wheat area",
+        "ur": "گندم کا رقبہ",
+        "sd": "ڪڻڪ جي ايراضي"
+      },
+      "value": 62468.1,
+      "unit": "acres",
+      "original_value": 25.28,
+      "original_unit": "000 hectares",
+      "season": "rabi",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 1, page 22",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.lasbela.crops.wheat.production",
+      "category": "crops",
+      "label": {
+        "en": "Wheat production",
+        "ur": "گندم کی پیداوار",
+        "sd": "ڪڻڪ جي پيداوار"
+      },
+      "value": 67750.0,
+      "unit": "tonnes",
+      "original_value": 67.75,
+      "original_unit": "000 tonnes",
+      "season": "rabi",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 1, page 22",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.lasbela.crops.maize.area",
+      "category": "crops",
+      "label": {
+        "en": "Maize area",
+        "ur": "مکئی کا رقبہ",
+        "sd": "مڪئي جي ايراضي"
+      },
+      "value": 2051.0,
+      "unit": "acres",
+      "original_value": 0.83,
+      "original_unit": "000 hectares",
+      "season": "kharif",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 3, page 28",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.lasbela.crops.maize.production",
+      "category": "crops",
+      "label": {
+        "en": "Maize production",
+        "ur": "مکئی کی پیداوار",
+        "sd": "مڪئي جي پيداوار"
+      },
+      "value": 1030.0,
+      "unit": "tonnes",
+      "original_value": 1.03,
+      "original_unit": "000 tonnes",
+      "season": "kharif",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 3, page 28",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.lasbela.crops.sugarcane.area",
+      "category": "crops",
+      "label": {
+        "en": "Sugarcane area",
+        "ur": "گنا کا رقبہ",
+        "sd": "ڪمند جي ايراضي"
+      },
+      "value": 74.1,
+      "unit": "acres",
+      "original_value": 0.03,
+      "original_unit": "000 hectares",
+      "season": "kharif",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 7, page 40",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.lasbela.crops.sugarcane.production",
+      "category": "crops",
+      "label": {
+        "en": "Sugarcane production",
+        "ur": "گنا کی پیداوار",
+        "sd": "ڪمند جي پيداوار"
+      },
+      "value": 1290.0,
+      "unit": "tonnes",
+      "original_value": 1.29,
+      "original_unit": "000 tonnes",
+      "season": "kharif",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 7, page 40",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.lasbela.crops.cotton.area",
+      "category": "crops",
+      "label": {
+        "en": "Cotton area",
+        "ur": "کپاس کا رقبہ",
+        "sd": "ڪپهه جي ايراضي"
+      },
+      "value": 128593.4,
+      "unit": "acres",
+      "original_value": 52.04,
+      "original_unit": "000 hectares",
+      "season": "kharif",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 8, page 43",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.lasbela.crops.cotton.production",
+      "category": "crops",
+      "label": {
+        "en": "Cotton production",
+        "ur": "کپاس کی پیداوار",
+        "sd": "ڪپهه جي پيداوار"
+      },
+      "value": 149490.0,
+      "unit": "bales",
+      "original_value": 149.49,
+      "original_unit": "000 bales",
+      "season": "kharif",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 8, page 43",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.lasbela.fruits_vegetables.citrus.area",
+      "category": "fruits_vegetables",
+      "label": {
+        "en": "Citrus area",
+        "ur": "کینو / ترشاوہ پھل کا رقبہ",
+        "sd": "ڪينو / ليمون جي ايراضي"
+      },
+      "value": 506.6,
+      "unit": "acres",
+      "original_value": 205.0,
+      "original_unit": "hectares",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 38, page 123",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.lasbela.fruits_vegetables.citrus.production",
+      "category": "fruits_vegetables",
+      "label": {
+        "en": "Citrus production",
+        "ur": "کینو / ترشاوہ پھل کی پیداوار",
+        "sd": "ڪينو / ليمون جي پيداوار"
+      },
+      "value": 1246.0,
+      "unit": "tonnes",
+      "original_value": 1246.0,
+      "original_unit": "tonnes",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 38, page 123",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.lasbela.fruits_vegetables.mango.area",
+      "category": "fruits_vegetables",
+      "label": {
+        "en": "Mango area",
+        "ur": "آم کا رقبہ",
+        "sd": "انب جي ايراضي"
+      },
+      "value": 96.4,
+      "unit": "acres",
+      "original_value": 39.0,
+      "original_unit": "hectares",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 39, page 126",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.lasbela.fruits_vegetables.mango.production",
+      "category": "fruits_vegetables",
+      "label": {
+        "en": "Mango production",
+        "ur": "آم کی پیداوار",
+        "sd": "انب جي پيداوار"
+      },
+      "value": 560.0,
+      "unit": "tonnes",
+      "original_value": 560.0,
+      "original_unit": "tonnes",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 39, page 126",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.lasbela.fruits_vegetables.banana.area",
+      "category": "fruits_vegetables",
+      "label": {
+        "en": "Banana area",
+        "ur": "کیلا کا رقبہ",
+        "sd": "ڪيلو جي ايراضي"
+      },
+      "value": 2347.5,
+      "unit": "acres",
+      "original_value": 950.0,
+      "original_unit": "hectares",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 40, page 129",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.lasbela.fruits_vegetables.banana.production",
+      "category": "fruits_vegetables",
+      "label": {
+        "en": "Banana production",
+        "ur": "کیلا کی پیداوار",
+        "sd": "ڪيلو جي پيداوار"
+      },
+      "value": 56713.0,
+      "unit": "tonnes",
+      "original_value": 56713.0,
+      "original_unit": "tonnes",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 40, page 129",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.lasbela.livestock.cattle",
+      "category": "livestock",
+      "label": {
+        "en": "Cattle population",
+        "ur": "گائے بیل کی تعداد",
+        "sd": "ڳئون ۽ ڍڳن جو انگ"
+      },
+      "value": 196137,
+      "unit": "head",
+      "original_value": 196137,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-balochistan",
+      "source_ref": "Table 7.1, page 147",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.lasbela.livestock.buffaloes",
+      "category": "livestock",
+      "label": {
+        "en": "Buffalo population",
+        "ur": "بھینسوں کی تعداد",
+        "sd": "مينهن جو انگ"
+      },
+      "value": 9907,
+      "unit": "head",
+      "original_value": 9907,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-balochistan",
+      "source_ref": "Table 7.1, page 147",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.lasbela.livestock.sheep",
+      "category": "livestock",
+      "label": {
+        "en": "Sheep population",
+        "ur": "بھیڑوں کی تعداد",
+        "sd": "رڍن جو انگ"
+      },
+      "value": 377413,
+      "unit": "head",
+      "original_value": 377413,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-balochistan",
+      "source_ref": "Table 7.1, page 147",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.lasbela.livestock.goats",
+      "category": "livestock",
+      "label": {
+        "en": "Goat population",
+        "ur": "بکریوں کی تعداد",
+        "sd": "ٻڪرين جو انگ"
+      },
+      "value": 890757,
+      "unit": "head",
+      "original_value": 890757,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-balochistan",
+      "source_ref": "Table 7.1, page 147",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.lasbela.livestock.camels",
+      "category": "livestock",
+      "label": {
+        "en": "Camel population",
+        "ur": "اونٹوں کی تعداد",
+        "sd": "اٺن جو انگ"
+      },
+      "value": 44942,
+      "unit": "head",
+      "original_value": 44942,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-balochistan",
+      "source_ref": "Table 7.1, page 147",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    }
+  ],
+  "derived": {
+    "top_crops_by_area": [
+      {
+        "crop_key": "cotton",
+        "label": {
+          "en": "Cotton",
+          "ur": "کپاس",
+          "sd": "ڪپهه"
+        },
+        "area_acres": 128593.4,
+        "production_value": 149490.0,
+        "production_unit": "bales",
+        "season": "kharif",
+        "year": "2024-25",
+        "source_id": "mnfsr-cap-2024-25",
+        "confidence": "derived",
+        "notes": "Derived by sorting official MNFSR CAP 2024-25 crop area facts descending."
+      },
+      {
+        "crop_key": "wheat",
+        "label": {
+          "en": "Wheat",
+          "ur": "گندم",
+          "sd": "ڪڻڪ"
+        },
+        "area_acres": 62468.1,
+        "production_value": 67750.0,
+        "production_unit": "tonnes",
+        "season": "rabi",
+        "year": "2024-25",
+        "source_id": "mnfsr-cap-2024-25",
+        "confidence": "derived",
+        "notes": "Derived by sorting official MNFSR CAP 2024-25 crop area facts descending."
+      },
+      {
+        "crop_key": "banana",
+        "label": {
+          "en": "Banana",
+          "ur": "کیلا",
+          "sd": "ڪيلو"
+        },
+        "area_acres": 2347.5,
+        "production_value": 56713.0,
+        "production_unit": "tonnes",
+        "season": "annual",
+        "year": "2024-25",
+        "source_id": "mnfsr-cap-2024-25",
+        "confidence": "derived",
+        "notes": "Derived by sorting official MNFSR CAP 2024-25 crop area facts descending."
+      },
+      {
+        "crop_key": "maize",
+        "label": {
+          "en": "Maize",
+          "ur": "مکئی",
+          "sd": "مڪئي"
+        },
+        "area_acres": 2051.0,
+        "production_value": 1030.0,
+        "production_unit": "tonnes",
+        "season": "kharif",
+        "year": "2024-25",
+        "source_id": "mnfsr-cap-2024-25",
+        "confidence": "derived",
+        "notes": "Derived by sorting official MNFSR CAP 2024-25 crop area facts descending."
+      },
+      {
+        "crop_key": "citrus",
+        "label": {
+          "en": "Citrus",
+          "ur": "کینو / ترشاوہ پھل",
+          "sd": "ڪينو / ليمون"
+        },
+        "area_acres": 506.6,
+        "production_value": 1246.0,
+        "production_unit": "tonnes",
+        "season": "annual",
+        "year": "2024-25",
+        "source_id": "mnfsr-cap-2024-25",
+        "confidence": "derived",
+        "notes": "Derived by sorting official MNFSR CAP 2024-25 crop area facts descending."
+      }
+    ]
+  }
+}

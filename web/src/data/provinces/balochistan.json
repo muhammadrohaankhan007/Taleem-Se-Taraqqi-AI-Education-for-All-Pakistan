@@ -1,0 +1,133 @@
+{
+  "id": "balochistan",
+  "name": {
+    "en": "Balochistan",
+    "ur": "بلوچستان",
+    "sd": "بلوچستان"
+  },
+  "review_status": "ai_draft",
+  "retrieved_on": "2026-11-27",
+  "district_count": 34,
+  "facts": [
+    {
+      "id": "balochistan.demographics.population",
+      "category": "demographics",
+      "label": {
+        "en": "Population (Census 2023)",
+        "ur": "آبادی (مردم شماری 2023)",
+        "sd": "آبادي (مردم شماري 2023)"
+      },
+      "value": 14894402,
+      "unit": "persons",
+      "original_value": 14894402,
+      "original_unit": "persons",
+      "season": "n/a",
+      "year": "2023",
+      "source_id": "pbs-census-2023-balochistan",
+      "source_ref": "Derived sum of 34 districts in Table 1",
+      "retrieved_on": "2026-11-27",
+      "confidence": "derived",
+      "notes": "Sum of official PBS Census 2023 Table 1 district populations."
+    },
+    {
+      "id": "balochistan.livestock.cattle",
+      "category": "livestock",
+      "label": {
+        "en": "Cattle population",
+        "ur": "گائے بیل کی تعداد",
+        "sd": "ڳئون ۽ ڍڳن جو انگ"
+      },
+      "value": 4074676,
+      "unit": "head",
+      "original_value": 4074676,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-country",
+      "source_ref": "Table 7.1, page 115",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.livestock.buffaloes",
+      "category": "livestock",
+      "label": {
+        "en": "Buffalo population",
+        "ur": "بھینسوں کی تعداد",
+        "sd": "مينهن جو انگ"
+      },
+      "value": 663633,
+      "unit": "head",
+      "original_value": 663633,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-country",
+      "source_ref": "Table 7.1, page 115",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.livestock.sheep",
+      "category": "livestock",
+      "label": {
+        "en": "Sheep population",
+        "ur": "بھیڑوں کی تعداد",
+        "sd": "رڍن جو انگ"
+      },
+      "value": 18814156,
+      "unit": "head",
+      "original_value": 18814156,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-country",
+      "source_ref": "Table 7.1, page 115",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.livestock.goats",
+      "category": "livestock",
+      "label": {
+        "en": "Goat population",
+        "ur": "بکریوں کی تعداد",
+        "sd": "ٻڪرين جو انگ"
+      },
+      "value": 22886533,
+      "unit": "head",
+      "original_value": 22886533,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-country",
+      "source_ref": "Table 7.1, page 115",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "balochistan.livestock.camels",
+      "category": "livestock",
+      "label": {
+        "en": "Camel population",
+        "ur": "اونٹوں کی تعداد",
+        "sd": "اٺن جو انگ"
+      },
+      "value": 771714,
+      "unit": "head",
+      "original_value": 771714,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-country",
+      "source_ref": "Table 7.1, page 115",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    }
+  ]
+}

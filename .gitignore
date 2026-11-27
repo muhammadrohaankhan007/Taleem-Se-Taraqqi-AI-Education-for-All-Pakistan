@@ -7,3 +7,6 @@ mobile/build/
 ~$*
 
 data-pipeline/raw/*.pdf
+
+data-pipeline/raw/**/*.pdf
+data-pipeline/out/

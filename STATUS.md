@@ -2,22 +2,23 @@
 
 *Last Updated: 2026-11-27 · Branch: `feat/react-web-prototype` · Workspace: `D:\dev\taleem-se-taraqqi`*
 
-> **Note:** Parked folders (`mobile/`, `backend/`, `admin-web/`, `docker-compose.yml`) are untouched per ADR-011 and Phase 2 Rule 8.
+> **Boundary Guarantee:** Parked folders (`mobile/`, `backend/`, `admin-web/`, `docker-compose.yml`) are 100% untouched.
 
 ## Phase Progress
 
-- [x] **Phase A: Foundation** *(COMPLETE — verified with oxlint, build, Vitest 6/6, Playwright 3-language E2E & 12 screenshots)*
-  - [x] Routing (`react-router-dom`) with public landing + auth-guarded onboarding/app routes
-  - [x] Typed `i18next` + `react-i18next` across 11 namespaces (`en`, `ur`, `sd`), bundled `@fontsource` fonts (Noto Naskh Arabic default + optional Nastaliq toggle + Inter), RTL/LTR switching, zero-hardcoded-strings test
-  - [x] Editorial journal-style Landing page (`/`) driven by `web/src/content/site.json`
-  - [x] Firebase Google Auth (`Continue with Google`) + honest `DEMO` local fallback + Family Learning Account (up to 6 profiles) + child consent screen + Settings (sign out, export JSON, delete data)
-  - [x] Area selection (Province -> District -> Local Livelihoods) backed by official PBS Census 2023 Punjab (36) & Sindh (30) district list
-  - [x] Vitest unit tests (6/6) + Playwright E2E in `en`, `ur`, `sd` + 12 screenshots in `reports/screenshots/`
-- [ ] **Phase B: District data (Tier A: Multan, Rahim Yar Khan, Larkana, Thatta, Karachi)**
-- [ ] **Phase C: Learning engine + core subjects (Languages L0-L1, Math L1-L3)**
+- [x] **Phase A: Foundation** *(COMPLETE — commit `f550e69`)*
+  - Real `react-router-dom` routing with public landing + auth-guarded routes.
+  - Typed `i18next` across 11 namespaces (`en`, `ur`, `sd`), bundled `@fontsource` fonts (Noto Naskh Arabic default + optional Nastaliq toggle + Inter), RTL/LTR switching, zero-hardcoded-strings Vitest check.
+  - Editorial journal-style Landing page (`/`) driven by `web/src/content/site.json`.
+  - Firebase Google Auth + honest `DEMO` local fallback + Family Learning Account (up to 6 profiles) + child consent screen + Settings (sign out, JSON export, delete data).
+- [x] **Phase B: All-Pakistan Official Data Extraction & District Hub** *(COMPLETE)*
+  - Downloaded 11 official Pakistani government PDFs into `data-pipeline/raw/` with SHA-256 checksums in `data-pipeline/raw/manifest.json`.
+  - Extracted **136 official Census 2023 districts** (Punjab 36, Sindh 30, KP 35, Balochistan 34, ICT 1) + honest `gb` & `ajk` territory entries (`tier_c`).
+  - Extracted **2,411 official district facts** (`1,328` MNFSR CAP 2024–25 crop/fruit facts across 113 districts + `675` PBS Ag Census 2024–25 Table 7.1 livestock facts across 135 districts + `408` PBS Census 2023 demographics facts across 136 districts) + **30 provincial aggregate facts**.
+  - Coverage tiers: **112 `tier_a`** (Census + Crops + Livestock), **24 `tier_b`** (Census + partial Crops/Livestock), **0 `tier_c`** among PBS Census districts (`gb` and `ajk` territories remain `tier_c` with honest `Data pending` UI).
+  - Fixed Phase A mislabeled-census-metrics bug in `en.json` and rebuilt real `DistrictHubScreen.tsx` with Sections A–F (Demographics, Crops & Derived Top Crops, Livestock, Markets Pending, Provincial Context Fallback, Freshness Bar & Report Wrong Data).
+  - Data quality report committed at [data-pipeline/reports/data_quality.md](data-pipeline/reports/data_quality.md) (**0 integrity errors**).
+- [ ] **Phase C: Learning engine + core subjects (Languages L0–L1, Math L1–L3)**
 - [ ] **Phase D: Science, agriculture, health, enterprise + tested simulators**
 - [ ] **Phase E: Dashboards (learner/parent/facilitator), Ustad grounded tutor, dead-control crawler**
 - [ ] **Phase F: Release build, Netlify deploy notes, demo script**
-
-## Data Quality Report
-- Pending Phase B: `data-pipeline/reports/data_quality.md` (not yet generated).

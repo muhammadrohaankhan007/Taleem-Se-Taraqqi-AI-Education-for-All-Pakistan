@@ -3,100 +3,229 @@
   "retrieved_on": "2026-11-27",
   "sources": {
     "pbs-census-2023-punjab": {
-      "file": "table_1_punjab_districts.pdf",
-      "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_1_punjab_districts.pdf",
+      "source_id": "pbs-census-2023-punjab",
       "title": "Pakistan Bureau of Statistics — 7th Population & Housing Census 2023, Table 1 (Punjab Districts)",
-      "year": "2023"
+      "year": "2023",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_1_punjab_districts.pdf",
+      "filename": "table_1_punjab_districts.pdf",
+      "local_path": "pbs-census-2023-punjab/table_1_punjab_districts.pdf",
+      "sha256": "a6d71fcdff9e766bf679b0f084600c2d255028b7be659b048c29351d1731650d",
+      "bytes": 571387,
+      "retrieved_on": "2026-11-27",
+      "http_status": 200
     },
     "pbs-census-2023-sindh": {
-      "file": "table_1_sindh_districts.pdf",
-      "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_1_sindh_districts.pdf",
+      "source_id": "pbs-census-2023-sindh",
       "title": "Pakistan Bureau of Statistics — 7th Population & Housing Census 2023, Table 1 (Sindh Districts)",
-      "year": "2023"
+      "year": "2023",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_1_sindh_districts.pdf",
+      "filename": "table_1_sindh_districts.pdf",
+      "local_path": "pbs-census-2023-sindh/table_1_sindh_districts.pdf",
+      "sha256": "765b0627293a312e6a68ba9a602e55c3af57e459b5fd9fc8a04fcabff4b63f58",
+      "bytes": 517605,
+      "retrieved_on": "2026-11-27",
+      "http_status": 200
+    },
+    "pbs-census-2023-kp": {
+      "source_id": "pbs-census-2023-kp",
+      "title": "Pakistan Bureau of Statistics — 7th Population & Housing Census 2023, Table 1 (Khyber Pakhtunkhwa Districts)",
+      "year": "2023",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_1_kp_districts.pdf",
+      "filename": "table_1_kp_districts.pdf",
+      "local_path": "pbs-census-2023-kp/table_1_kp_districts.pdf",
+      "sha256": "6005edb53117b1f319471ea15646b58ee3b99e0b0e18070766928cdbf79404a5",
+      "bytes": 562894,
+      "retrieved_on": "2026-11-27",
+      "http_status": 200
+    },
+    "pbs-census-2023-balochistan": {
+      "source_id": "pbs-census-2023-balochistan",
+      "title": "Pakistan Bureau of Statistics — 7th Population & Housing Census 2023, Table 1 (Balochistan Districts)",
+      "year": "2023",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_1_balochistan_districts.pdf",
+      "filename": "table_1_balochistan_districts.pdf",
+      "local_path": "pbs-census-2023-balochistan/table_1_balochistan_districts.pdf",
+      "sha256": "e119ee4fab9ab5371101fcbc7613b2914eddef959184c67f3471ce18f3d1a269",
+      "bytes": 592795,
+      "retrieved_on": "2026-11-27",
+      "http_status": 200
+    },
+    "pbs-census-2023-ict": {
+      "source_id": "pbs-census-2023-ict",
+      "title": "Pakistan Bureau of Statistics — 7th Population & Housing Census 2023, Table 1 (Islamabad Capital Territory)",
+      "year": "2023",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_1_islamabad.pdf",
+      "filename": "table_1_islamabad.pdf",
+      "local_path": "pbs-census-2023-ict/table_1_islamabad.pdf",
+      "sha256": "8deb2282dd70fc564a863c26c7a0adbd7651379aade08dbcc7f8279426423da3",
+      "bytes": 17456,
+      "retrieved_on": "2026-11-27",
+      "http_status": 200
+    },
+    "mnfsr-cap-2024-25": {
+      "source_id": "mnfsr-cap-2024-25",
+      "title": "Ministry of National Food Security & Research (MNFSR) — Crops Area & Production (District Wise) 2024-25",
+      "year": "2024-25",
+      "url": "https://mnfsr.gov.pk/SiteImage/Publication/CAP%202024-25.pdf",
+      "filename": "CAP_2024-25.pdf",
+      "local_path": "mnfsr-cap-2024-25/CAP_2024-25.pdf",
+      "sha256": "22c73861c13b8762823b6d006d326e3ca195fbde824391c90abe5432d42064db",
+      "bytes": 3874049,
+      "retrieved_on": "2026-11-27",
+      "http_status": 200
+    },
+    "pbs-ag-census-2024-country": {
+      "source_id": "pbs-ag-census-2024-country",
+      "title": "Pakistan Bureau of Statistics — 7th Integrated Agricultural Census 2024-25 (Country Report, June 2026)",
+      "year": "2024-25",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/IAC-Country-Report-02-06-2026-2.pdf",
+      "filename": "IAC-Country-Report-2026.pdf",
+      "local_path": "pbs-ag-census-2024-country/IAC-Country-Report-2026.pdf",
+      "sha256": "4cf1c3a23cb11acde4bb7bc20d05435d193500bee384576e17742e3cc686c902",
+      "bytes": 6344155,
+      "retrieved_on": "2026-11-27",
+      "http_status": 200
+    },
+    "pbs-ag-census-2024-punjab": {
+      "source_id": "pbs-ag-census-2024-punjab",
+      "title": "Pakistan Bureau of Statistics — 7th Integrated Agricultural Census 2024-25 (Punjab Report, May 2026)",
+      "year": "2024-25",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/IAC-Punjab-Report-25-05-2026-1-1.pdf",
+      "filename": "IAC-Punjab-Report-2026.pdf",
+      "local_path": "pbs-ag-census-2024-punjab/IAC-Punjab-Report-2026.pdf",
+      "sha256": "de8fba7e391648be2904ce8a78ab935e147ce1f80293db74bb727771a51aaa09",
+      "bytes": 20808891,
+      "retrieved_on": "2026-11-27",
+      "http_status": 200
+    },
+    "pbs-ag-census-2024-sindh": {
+      "source_id": "pbs-ag-census-2024-sindh",
+      "title": "Pakistan Bureau of Statistics — 7th Integrated Agricultural Census 2024-25 (Sindh Report, May 2026)",
+      "year": "2024-25",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/IAC-Sindh-Report-25-05-2026-1-1.pdf",
+      "filename": "IAC-Sindh-Report-2026.pdf",
+      "local_path": "pbs-ag-census-2024-sindh/IAC-Sindh-Report-2026.pdf",
+      "sha256": "5d12865af695e084b01c0c3cd4220e6cff59b10c243ab0877443e7f63d5f2120",
+      "bytes": 5495778,
+      "retrieved_on": "2026-11-27",
+      "http_status": 200
+    },
+    "pbs-ag-census-2024-kp": {
+      "source_id": "pbs-ag-census-2024-kp",
+      "title": "Pakistan Bureau of Statistics — 7th Integrated Agricultural Census 2024-25 (KP Report, August 2026)",
+      "year": "2024-25",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/KP-Report-31-08-2026-Final.pdf",
+      "filename": "IAC-KP-Report-2026.pdf",
+      "local_path": "pbs-ag-census-2024-kp/IAC-KP-Report-2026.pdf",
+      "sha256": "cfbd5d716c597c17e61fa3dc1ae638932ecb9391cebb7ac106eb8e1f25da6795",
+      "bytes": 5758605,
+      "retrieved_on": "2026-11-27",
+      "http_status": 200
+    },
+    "pbs-ag-census-2024-balochistan": {
+      "source_id": "pbs-ag-census-2024-balochistan",
+      "title": "Pakistan Bureau of Statistics — 7th Integrated Agricultural Census 2024-25 (Balochistan Report, August 2026)",
+      "year": "2024-25",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/Balochistan-Report-31-08-2026-Final.pdf",
+      "filename": "IAC-Balochistan-Report-2026.pdf",
+      "local_path": "pbs-ag-census-2024-balochistan/IAC-Balochistan-Report-2026.pdf",
+      "sha256": "dafaed3737cfbdb2aa1a69f3efd4ba65e58db5fb417da48d34b207476d9c5fd8",
+      "bytes": 6679436,
+      "retrieved_on": "2026-11-27",
+      "http_status": 200
     }
   },
   "provinces": [
     {
       "id": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Punjab",
         "ur": "پنجاب",
         "sd": "پنجاب"
       },
-      "districtListComplete": true
+      "districtListComplete": true,
+      "districtCount": 36
     },
     {
       "id": "sindh",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Sindh",
         "ur": "سندھ",
         "sd": "سنڌ"
       },
-      "districtListComplete": true
+      "districtListComplete": true,
+      "districtCount": 30
     },
     {
       "id": "kp",
-      "tier": "C",
+      "tier": "tier_a",
       "name": {
         "en": "Khyber Pakhtunkhwa",
         "ur": "خیبر پختونخوا",
         "sd": "خيبر پختونخوا"
       },
-      "districtListComplete": false
+      "districtListComplete": true,
+      "districtCount": 35
     },
     {
       "id": "balochistan",
-      "tier": "C",
+      "tier": "tier_a",
       "name": {
         "en": "Balochistan",
         "ur": "بلوچستان",
         "sd": "بلوچستان"
       },
-      "districtListComplete": false
-    },
-    {
-      "id": "gb",
-      "tier": "C",
-      "name": {
-        "en": "Gilgit-Baltistan",
-        "ur": "گلگت بلتستان",
-        "sd": "گلگت بلتستان"
-      },
-      "districtListComplete": false
-    },
-    {
-      "id": "ajk",
-      "tier": "C",
-      "name": {
-        "en": "Azad Jammu & Kashmir",
-        "ur": "آزاد جموں و کشمیر",
-        "sd": "آزاد ڄمون ۽ ڪشمير"
-      },
-      "districtListComplete": false
+      "districtListComplete": true,
+      "districtCount": 34
     },
     {
       "id": "ict",
-      "tier": "C",
+      "tier": "tier_a",
       "name": {
         "en": "Islamabad Capital Territory",
         "ur": "اسلام آباد",
         "sd": "اسلام آباد"
       },
-      "districtListComplete": false
+      "districtListComplete": true,
+      "districtCount": 1
+    },
+    {
+      "id": "gb",
+      "tier": "tier_c",
+      "name": {
+        "en": "Gilgit-Baltistan",
+        "ur": "گلگت بلتستان",
+        "sd": "گلگت بلتستان"
+      },
+      "districtListComplete": false,
+      "districtCount": 0
+    },
+    {
+      "id": "ajk",
+      "tier": "tier_c",
+      "name": {
+        "en": "Azad Jammu & Kashmir",
+        "ur": "آزاد جموں و کشمیر",
+        "sd": "آزاد ڄمون ۽ ڪشمير"
+      },
+      "districtListComplete": false,
+      "districtCount": 0
     }
   ],
   "tierAPreviews": [
     {
       "id": "multan",
       "provinceId": "punjab",
-      "tier": "A",
+      "tier": "tier_a",
       "name": {
         "en": "Multan",
         "ur": "ملتان",
         "sd": "ملتان"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 5362305,
         "areaSqKm": 3720,
@@ -112,12 +241,14 @@
     {
       "id": "rahim-yar-khan",
       "provinceId": "punjab",
-      "tier": "A",
+      "tier": "tier_a",
       "name": {
         "en": "Rahim Yar Khan",
         "ur": "رحیم یار خان",
         "sd": "رحيم يار خان"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 5564703,
         "areaSqKm": 11880,
@@ -133,12 +264,14 @@
     {
       "id": "larkana",
       "provinceId": "sindh",
-      "tier": "A",
+      "tier": "tier_a",
       "name": {
         "en": "Larkana",
         "ur": "لاڑکانہ",
         "sd": "لاڙڪاڻو"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1784453,
         "areaSqKm": 1948,
@@ -154,12 +287,14 @@
     {
       "id": "thatta",
       "provinceId": "sindh",
-      "tier": "A",
+      "tier": "tier_a",
       "name": {
         "en": "Thatta",
         "ur": "ٹھٹھہ",
         "sd": "ٺٽو"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1083191,
         "areaSqKm": 8570,
@@ -173,24 +308,49 @@
       }
     },
     {
-      "id": "karachi-division",
-      "provinceId": "sindh",
-      "tier": "A",
+      "id": "peshawar",
+      "provinceId": "kp",
+      "tier": "tier_a",
       "name": {
-        "en": "Karachi (7 districts combined)",
-        "ur": "کراچی (7 اضلاع کا مجموعہ)",
-        "sd": "ڪراچي (7 ضلعن جو مجموعو)"
+        "en": "Peshawar",
+        "ur": "پشاور",
+        "sd": "پشاور"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
-        "population": 20382881,
-        "areaSqKm": 3527,
-        "urbanPct": 92.57,
-        "avgHouseholdSize": 5.8,
+        "population": 4758762,
+        "areaSqKm": 1518,
+        "urbanPct": 40.05,
+        "avgHouseholdSize": 6.8,
         "year": "2023",
-        "source_id": "pbs-census-2023-sindh",
-        "source_ref": "Derived sum of 7 Karachi districts in Table 1, pages 3–5",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 7",
         "retrieved_on": "2026-11-27",
-        "confidence": "derived"
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "quetta",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Quetta",
+        "ur": "کوئٹہ",
+        "sd": "ڪوئيٽا"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 2595492,
+        "areaSqKm": 3447,
+        "urbanPct": 60.32,
+        "avgHouseholdSize": 8.9,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 8",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
       }
     }
   ],
@@ -198,12 +358,14 @@
     {
       "id": "attock",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Attock",
         "ur": "اٹک",
         "sd": "اٽڪ"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 2170423,
         "areaSqKm": 6857,
@@ -219,12 +381,14 @@
     {
       "id": "bahawalnagar",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Bahawalnagar",
         "ur": "بہاولنگر",
         "sd": "بهاولنگر"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 3550342,
         "areaSqKm": 8878,
@@ -240,12 +404,14 @@
     {
       "id": "bahawalpur",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Bahawalpur",
         "ur": "بہاولپور",
         "sd": "بهاولپور"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 4284964,
         "areaSqKm": 24830,
@@ -261,12 +427,14 @@
     {
       "id": "bhakkar",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Bhakkar",
         "ur": "بھکر",
         "sd": "ڀڪر"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1957470,
         "areaSqKm": 8153,
@@ -282,12 +450,14 @@
     {
       "id": "chakwal",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Chakwal",
         "ur": "چکوال",
         "sd": "چڪوال"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1734854,
         "areaSqKm": 6525,
@@ -303,12 +473,14 @@
     {
       "id": "chiniot",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Chiniot",
         "ur": "چنیوٹ",
         "sd": "چنيوٽ"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1563024,
         "areaSqKm": 2643,
@@ -324,12 +496,14 @@
     {
       "id": "dera-ghazi-khan",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Dera Ghazi Khan",
         "ur": "ڈیرہ غازی خان",
         "sd": "ڊيره غازي خان"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 3393705,
         "areaSqKm": 11922,
@@ -345,12 +519,14 @@
     {
       "id": "faisalabad",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Faisalabad",
         "ur": "فیصل آباد",
         "sd": "فيصل آباد"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 9075819,
         "areaSqKm": 5857,
@@ -366,12 +542,14 @@
     {
       "id": "gujranwala",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Gujranwala",
         "ur": "گوجرانوالہ",
         "sd": "گوجرانوالا"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 5959750,
         "areaSqKm": 3622,
@@ -387,12 +565,14 @@
     {
       "id": "gujrat",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Gujrat",
         "ur": "گجرات",
         "sd": "گجرات"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 3219375,
         "areaSqKm": 3192,
@@ -408,12 +588,14 @@
     {
       "id": "hafizabad",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Hafizabad",
         "ur": "حافظ آباد",
         "sd": "حافظ آباد"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1319909,
         "areaSqKm": 2367,
@@ -429,12 +611,14 @@
     {
       "id": "jhang",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Jhang",
         "ur": "جھنگ",
         "sd": "جھنگ"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 3065639,
         "areaSqKm": 6166,
@@ -450,12 +634,14 @@
     {
       "id": "jhelum",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Jhelum",
         "ur": "جہلم",
         "sd": "جهلم"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1382308,
         "areaSqKm": 3587,
@@ -471,12 +657,14 @@
     {
       "id": "kasur",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Kasur",
         "ur": "قصور",
         "sd": "قصور"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 4084286,
         "areaSqKm": 3995,
@@ -492,12 +680,14 @@
     {
       "id": "khanewal",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Khanewal",
         "ur": "خانیوال",
         "sd": "خانيوال"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 3364077,
         "areaSqKm": 4349,
@@ -513,12 +703,14 @@
     {
       "id": "khushab",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Khushab",
         "ur": "خوشاب",
         "sd": "خوشاب"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1501089,
         "areaSqKm": 6511,
@@ -534,12 +726,14 @@
     {
       "id": "lahore",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Lahore",
         "ur": "لاہور",
         "sd": "لاهور"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 13004135,
         "areaSqKm": 1772,
@@ -555,12 +749,14 @@
     {
       "id": "layyah",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Layyah",
         "ur": "لیہ",
         "sd": "ليه"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 2102386,
         "areaSqKm": 6289,
@@ -576,12 +772,14 @@
     {
       "id": "lodhran",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Lodhran",
         "ur": "لودھراں",
         "sd": "لوڌران"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1928299,
         "areaSqKm": 2778,
@@ -597,12 +795,14 @@
     {
       "id": "mandi-bahauddin",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Mandi Bahauddin",
         "ur": "منڈی بہاؤالدین",
         "sd": "منڊي بهاءُالدين"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1829486,
         "areaSqKm": 2673,
@@ -618,12 +818,14 @@
     {
       "id": "mianwali",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Mianwali",
         "ur": "میانوالی",
         "sd": "ميانوالي"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1798268,
         "areaSqKm": 5840,
@@ -639,12 +841,14 @@
     {
       "id": "multan",
       "provinceId": "punjab",
-      "tier": "A",
+      "tier": "tier_a",
       "name": {
         "en": "Multan",
         "ur": "ملتان",
         "sd": "ملتان"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 5362305,
         "areaSqKm": 3720,
@@ -660,12 +864,14 @@
     {
       "id": "muzaffargarh",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_b",
       "name": {
         "en": "Muzaffargarh",
         "ur": "مظفرگڑھ",
         "sd": "مظفرڳڙهه"
       },
+      "hasCrops": false,
+      "hasLivestock": true,
       "census2023": {
         "population": 5015325,
         "areaSqKm": 8249,
@@ -681,12 +887,14 @@
     {
       "id": "nankana-sahib",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Nankana Sahib",
         "ur": "ننکانہ صاحب",
         "sd": "ننڪانه صاحب"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1634871,
         "areaSqKm": 2216,
@@ -702,12 +910,14 @@
     {
       "id": "narowal",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Narowal",
         "ur": "نارووال",
         "sd": "نارووال"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1950954,
         "areaSqKm": 2337,
@@ -723,12 +933,14 @@
     {
       "id": "okara",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Okara",
         "ur": "اوکاڑہ",
         "sd": "اوڪاڙا"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 3515490,
         "areaSqKm": 4377,
@@ -744,12 +956,14 @@
     {
       "id": "pakpattan",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Pakpattan",
         "ur": "پاکپتن",
         "sd": "پاڪپتن"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 2136170,
         "areaSqKm": 2724,
@@ -765,12 +979,14 @@
     {
       "id": "rahim-yar-khan",
       "provinceId": "punjab",
-      "tier": "A",
+      "tier": "tier_a",
       "name": {
         "en": "Rahim Yar Khan",
         "ur": "رحیم یار خان",
         "sd": "رحيم يار خان"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 5564703,
         "areaSqKm": 11880,
@@ -786,12 +1002,14 @@
     {
       "id": "rajanpur",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Rajanpur",
         "ur": "راجن پور",
         "sd": "راجن پور"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 2381049,
         "areaSqKm": 12318,
@@ -807,12 +1025,14 @@
     {
       "id": "rawalpindi",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Rawalpindi",
         "ur": "راولپنڈی",
         "sd": "راولپنڊي"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 6118911,
         "areaSqKm": 5285,
@@ -828,12 +1048,14 @@
     {
       "id": "sahiwal",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Sahiwal",
         "ur": "ساہیوال",
         "sd": "ساهيوال"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 2881811,
         "areaSqKm": 3201,
@@ -849,12 +1071,14 @@
     {
       "id": "sargodha",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Sargodha",
         "ur": "سرگودھا",
         "sd": "سرگوڌا"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 4334448,
         "areaSqKm": 5856,
@@ -870,12 +1094,14 @@
     {
       "id": "sheikhupura",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Sheikhupura",
         "ur": "شیخوپورہ",
         "sd": "شيخوپوره"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 4049418,
         "areaSqKm": 3744,
@@ -891,12 +1117,14 @@
     {
       "id": "sialkot",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Sialkot",
         "ur": "سیالکوٹ",
         "sd": "سيالڪوٽ"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 4499394,
         "areaSqKm": 3016,
@@ -912,12 +1140,14 @@
     {
       "id": "toba-tek-singh",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Toba Tek Singh",
         "ur": "ٹوبہ ٹیک سنگھ",
         "sd": "ٽوبه ٽيڪ سنگهه"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 2524044,
         "areaSqKm": 3252,
@@ -933,12 +1163,14 @@
     {
       "id": "vehari",
       "provinceId": "punjab",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Vehari",
         "ur": "وہاڑی",
         "sd": "وهاڙي"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 3430421,
         "areaSqKm": 4364,
@@ -954,12 +1186,14 @@
     {
       "id": "badin",
       "provinceId": "sindh",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Badin",
         "ur": "بدین",
         "sd": "بدين"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1947081,
         "areaSqKm": 6858,
@@ -975,12 +1209,14 @@
     {
       "id": "dadu",
       "provinceId": "sindh",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Dadu",
         "ur": "دادو",
         "sd": "دادو"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1742320,
         "areaSqKm": 7866,
@@ -996,12 +1232,14 @@
     {
       "id": "ghotki",
       "provinceId": "sindh",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Ghotki",
         "ur": "گھوٹکی",
         "sd": "گهوٽڪي"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1772609,
         "areaSqKm": 6083,
@@ -1017,12 +1255,14 @@
     {
       "id": "hyderabad",
       "provinceId": "sindh",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Hyderabad",
         "ur": "حیدرآباد",
         "sd": "حيدرآباد"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 2432540,
         "areaSqKm": 993,
@@ -1038,12 +1278,14 @@
     {
       "id": "jacobabad",
       "provinceId": "sindh",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Jacobabad",
         "ur": "جیکب آباد",
         "sd": "جيڪب آباد"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1174097,
         "areaSqKm": 2698,
@@ -1059,12 +1301,14 @@
     {
       "id": "jamshoro",
       "provinceId": "sindh",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Jamshoro",
         "ur": "جامشورو",
         "sd": "ڄامشورو"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1117308,
         "areaSqKm": 11204,
@@ -1080,12 +1324,14 @@
     {
       "id": "kambar-shahdad-kot",
       "provinceId": "sindh",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Kambar Shahdad Kot",
         "ur": "قمبر شہدادکوٹ",
         "sd": "قمبر شهدادڪوٽ"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1514869,
         "areaSqKm": 5475,
@@ -1101,12 +1347,14 @@
     {
       "id": "karachi-central",
       "provinceId": "sindh",
-      "tier": "A",
+      "tier": "tier_b",
       "name": {
         "en": "Karachi Central",
         "ur": "کراچی وسطی",
         "sd": "ڪراچي سينٽرل"
       },
+      "hasCrops": false,
+      "hasLivestock": true,
       "census2023": {
         "population": 3822325,
         "areaSqKm": 69,
@@ -1122,12 +1370,14 @@
     {
       "id": "karachi-east",
       "provinceId": "sindh",
-      "tier": "A",
+      "tier": "tier_a",
       "name": {
         "en": "Karachi East",
         "ur": "کراچی شرقی",
         "sd": "ڪراچي اوڀر"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 3921742,
         "areaSqKm": 139,
@@ -1143,12 +1393,14 @@
     {
       "id": "karachi-south",
       "provinceId": "sindh",
-      "tier": "A",
+      "tier": "tier_b",
       "name": {
         "en": "Karachi South",
         "ur": "کراچی جنوبی",
         "sd": "ڪراچي ڏکڻ"
       },
+      "hasCrops": false,
+      "hasLivestock": true,
       "census2023": {
         "population": 2329764,
         "areaSqKm": 122,
@@ -1164,12 +1416,14 @@
     {
       "id": "karachi-west",
       "provinceId": "sindh",
-      "tier": "A",
+      "tier": "tier_b",
       "name": {
         "en": "Karachi West",
         "ur": "کراچی غربی",
         "sd": "ڪراچي اولهه"
       },
+      "hasCrops": false,
+      "hasLivestock": true,
       "census2023": {
         "population": 2679380,
         "areaSqKm": 370,
@@ -1185,12 +1439,14 @@
     {
       "id": "kashmore",
       "provinceId": "sindh",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Kashmore",
         "ur": "کشمور",
         "sd": "ڪشمور"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1233957,
         "areaSqKm": 2580,
@@ -1206,12 +1462,14 @@
     {
       "id": "keamari",
       "provinceId": "sindh",
-      "tier": "A",
+      "tier": "tier_b",
       "name": {
         "en": "Keamari",
         "ur": "کیماڑی",
         "sd": "ڪياماڙي"
       },
+      "hasCrops": false,
+      "hasLivestock": true,
       "census2023": {
         "population": 2068451,
         "areaSqKm": 559,
@@ -1227,12 +1485,14 @@
     {
       "id": "khairpur",
       "provinceId": "sindh",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Khairpur",
         "ur": "خیرپور",
         "sd": "خيرپور"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 2597535,
         "areaSqKm": 15910,
@@ -1248,12 +1508,14 @@
     {
       "id": "korangi",
       "provinceId": "sindh",
-      "tier": "A",
+      "tier": "tier_b",
       "name": {
         "en": "Korangi",
         "ur": "کورنگی",
         "sd": "ڪورنگي"
       },
+      "hasCrops": false,
+      "hasLivestock": true,
       "census2023": {
         "population": 3128971,
         "areaSqKm": 108,
@@ -1269,12 +1531,14 @@
     {
       "id": "larkana",
       "provinceId": "sindh",
-      "tier": "A",
+      "tier": "tier_a",
       "name": {
         "en": "Larkana",
         "ur": "لاڑکانہ",
         "sd": "لاڙڪاڻو"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1784453,
         "areaSqKm": 1948,
@@ -1290,12 +1554,14 @@
     {
       "id": "malir",
       "provinceId": "sindh",
-      "tier": "A",
+      "tier": "tier_b",
       "name": {
         "en": "Malir",
         "ur": "ملیر",
         "sd": "ملير"
       },
+      "hasCrops": false,
+      "hasLivestock": true,
       "census2023": {
         "population": 2432248,
         "areaSqKm": 2160,
@@ -1311,12 +1577,14 @@
     {
       "id": "matiari",
       "provinceId": "sindh",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Matiari",
         "ur": "مٹیاری",
         "sd": "مٽياري"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 849383,
         "areaSqKm": 1417,
@@ -1332,12 +1600,14 @@
     {
       "id": "mirpur-khas",
       "provinceId": "sindh",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Mirpur Khas",
         "ur": "میرپور خاص",
         "sd": "ميرپور خاص"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1681386,
         "areaSqKm": 2925,
@@ -1353,12 +1623,14 @@
     {
       "id": "naushahro-feroze",
       "provinceId": "sindh",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Naushahro Feroze",
         "ur": "نوشہرو فیروز",
         "sd": "نوشهرو فيروز"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1777082,
         "areaSqKm": 2946,
@@ -1374,12 +1646,14 @@
     {
       "id": "sanghar",
       "provinceId": "sindh",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Sanghar",
         "ur": "سانگھڑ",
         "sd": "سانگهڙ"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 2308465,
         "areaSqKm": 10728,
@@ -1395,12 +1669,14 @@
     {
       "id": "shaheed-benazirabad",
       "provinceId": "sindh",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Shaheed Benazirabad",
         "ur": "شہید بینظیر آباد",
         "sd": "شهيد بينظير آباد"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1845102,
         "areaSqKm": 4502,
@@ -1416,12 +1692,14 @@
     {
       "id": "shikarpur",
       "provinceId": "sindh",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Shikarpur",
         "ur": "شکارپور",
         "sd": "شڪارپور"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1386330,
         "areaSqKm": 2512,
@@ -1437,12 +1715,14 @@
     {
       "id": "sujawal",
       "provinceId": "sindh",
-      "tier": "B",
+      "tier": "tier_b",
       "name": {
         "en": "Sujawal",
         "ur": "سجاول",
         "sd": "سجاول"
       },
+      "hasCrops": false,
+      "hasLivestock": true,
       "census2023": {
         "population": 839292,
         "areaSqKm": 8785,
@@ -1458,12 +1738,14 @@
     {
       "id": "sukkur",
       "provinceId": "sindh",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Sukkur",
         "ur": "سکھر",
         "sd": "سکر"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1639897,
         "areaSqKm": 5165,
@@ -1479,12 +1761,14 @@
     {
       "id": "tando-allahyar",
       "provinceId": "sindh",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Tando Allahyar",
         "ur": "ٹنڈو الہ یار",
         "sd": "ٽنڊو الهيار"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 922012,
         "areaSqKm": 1554,
@@ -1500,12 +1784,14 @@
     {
       "id": "tando-muhammad-khan",
       "provinceId": "sindh",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Tando Muhammad Khan",
         "ur": "ٹنڈو محمد خان",
         "sd": "ٽنڊو محمد خان"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 726119,
         "areaSqKm": 1423,
@@ -1521,12 +1807,14 @@
     {
       "id": "tharparkar",
       "provinceId": "sindh",
-      "tier": "B",
+      "tier": "tier_a",
       "name": {
         "en": "Tharparkar",
         "ur": "تھرپارکر",
         "sd": "ٿرپارڪر"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1778407,
         "areaSqKm": 19637,
@@ -1542,12 +1830,14 @@
     {
       "id": "thatta",
       "provinceId": "sindh",
-      "tier": "A",
+      "tier": "tier_a",
       "name": {
         "en": "Thatta",
         "ur": "ٹھٹھہ",
         "sd": "ٺٽو"
       },
+      "hasCrops": true,
+      "hasLivestock": true,
       "census2023": {
         "population": 1083191,
         "areaSqKm": 8570,
@@ -1563,12 +1853,14 @@
     {
       "id": "umer-kot",
       "provinceId": "sindh",
-      "tier": "B",
+      "tier": "tier_b",
       "name": {
         "en": "Umer Kot",
         "ur": "عمرکوٹ",
         "sd": "عمرڪوٽ"
       },
+      "hasCrops": false,
+      "hasLivestock": true,
       "census2023": {
         "population": 1159831,
         "areaSqKm": 5608,
@@ -1577,6 +1869,1616 @@
         "year": "2023",
         "source_id": "pbs-census-2023-sindh",
         "source_ref": "Table 1, page 8",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "abbottabad",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "Abbottabad",
+        "ur": "ایبٹ آباد",
+        "sd": "ايبٽ آباد"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 1419072,
+        "areaSqKm": 1967,
+        "urbanPct": 23.42,
+        "avgHouseholdSize": 5.9,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 1",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "bajaur",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "Bajaur",
+        "ur": "باجوڑ",
+        "sd": "باجوڙ"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 1287960,
+        "areaSqKm": 1290,
+        "urbanPct": 0.0,
+        "avgHouseholdSize": 7.0,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 1",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "bannu",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "Bannu",
+        "ur": "بنوں",
+        "sd": "بنون"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 1357890,
+        "areaSqKm": 1972,
+        "urbanPct": 3.56,
+        "avgHouseholdSize": 7.4,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 1",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "battagram",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "Batagram",
+        "ur": "بٹگرام",
+        "sd": "بٽگرام"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 554133,
+        "areaSqKm": 1301,
+        "urbanPct": 0.0,
+        "avgHouseholdSize": 6.4,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 2",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "buner",
+      "provinceId": "kp",
+      "tier": "tier_b",
+      "name": {
+        "en": "Buner",
+        "ur": "بونیر",
+        "sd": "بونير"
+      },
+      "hasCrops": false,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 1016869,
+        "areaSqKm": 1865,
+        "urbanPct": 0.0,
+        "avgHouseholdSize": 8.5,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 2",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "charsadda",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "Charsadda",
+        "ur": "چارسدہ",
+        "sd": "چارسده"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 1835504,
+        "areaSqKm": 996,
+        "urbanPct": 15.93,
+        "avgHouseholdSize": 6.9,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 2",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "dera-ismail-khan",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "Dera Ismail Khan",
+        "ur": "ڈیرہ اسماعیل خان",
+        "sd": "ڊيره اسماعيل خان"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 1829811,
+        "areaSqKm": 9334,
+        "urbanPct": 20.48,
+        "avgHouseholdSize": 6.7,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 2",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "hangu",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "Hangu",
+        "ur": "ہنگو",
+        "sd": "هنگو"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 528902,
+        "areaSqKm": 1097,
+        "urbanPct": 16.21,
+        "avgHouseholdSize": 8.6,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 3",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "haripur",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "Haripur",
+        "ur": "ہری پور",
+        "sd": "هري پور"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 1174783,
+        "areaSqKm": 1725,
+        "urbanPct": 12.58,
+        "avgHouseholdSize": 6.1,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 3",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "karak",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "Karak",
+        "ur": "کرک",
+        "sd": "ڪرڪ"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 815878,
+        "areaSqKm": 3371,
+        "urbanPct": 7.12,
+        "avgHouseholdSize": 8.4,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 3",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "khyber",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "Khyber",
+        "ur": "خیبر",
+        "sd": "خيبر"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 1146267,
+        "areaSqKm": 2576,
+        "urbanPct": 8.26,
+        "avgHouseholdSize": 6.8,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 3",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "kohat",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "Kohat",
+        "ur": "کوہاٹ",
+        "sd": "ڪوهاٽ"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 1234661,
+        "areaSqKm": 2991,
+        "urbanPct": 22.58,
+        "avgHouseholdSize": 7.2,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 3",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "kolai-palas-kohistan",
+      "provinceId": "kp",
+      "tier": "tier_b",
+      "name": {
+        "en": "Kolai Palas Kohistan",
+        "ur": "کولائی پالس کوہستان",
+        "sd": "ڪولائي پالس ڪوهستان"
+      },
+      "hasCrops": false,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 280162,
+        "areaSqKm": 1410,
+        "urbanPct": 0.0,
+        "avgHouseholdSize": 6.9,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 4",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "kurram",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "Kurram",
+        "ur": "کرم",
+        "sd": "ڪرم"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 785434,
+        "areaSqKm": 3380,
+        "urbanPct": 5.79,
+        "avgHouseholdSize": 8.3,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 4",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "lakki-marwat",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "Lakki Marwat",
+        "ur": "لکی مروت",
+        "sd": "لڪي مروت"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 1040856,
+        "areaSqKm": 3296,
+        "urbanPct": 9.9,
+        "avgHouseholdSize": 7.8,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 4",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "lower-chitral",
+      "provinceId": "kp",
+      "tier": "tier_b",
+      "name": {
+        "en": "Lower Chitral",
+        "ur": "لوئر چترال",
+        "sd": "لوئر چترال"
+      },
+      "hasCrops": false,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 320407,
+        "areaSqKm": 6458,
+        "urbanPct": 17.84,
+        "avgHouseholdSize": 6.9,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 4",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "lower-dir",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "Lower Dir",
+        "ur": "لوئر دیر",
+        "sd": "لوئر دير"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 1650183,
+        "areaSqKm": 1583,
+        "urbanPct": 2.9,
+        "avgHouseholdSize": 8.1,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 4",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "lower-kohistan",
+      "provinceId": "kp",
+      "tier": "tier_b",
+      "name": {
+        "en": "Lower Kohistan",
+        "ur": "لوئر کوہستان",
+        "sd": "لوئر ڪوهستان"
+      },
+      "hasCrops": false,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 340017,
+        "areaSqKm": 642,
+        "urbanPct": 0.0,
+        "avgHouseholdSize": 6.4,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 5",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "malakand",
+      "provinceId": "kp",
+      "tier": "tier_b",
+      "name": {
+        "en": "Malakand",
+        "ur": "مالاکنڈ",
+        "sd": "مالاڪنڊ"
+      },
+      "hasCrops": true,
+      "hasLivestock": false,
+      "census2023": {
+        "population": 826250,
+        "areaSqKm": 952,
+        "urbanPct": 8.9,
+        "avgHouseholdSize": 7.3,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 5",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "mansehra",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "Mansehra",
+        "ur": "مانسہرہ",
+        "sd": "مانسهره"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 1797177,
+        "areaSqKm": 4125,
+        "urbanPct": 8.62,
+        "avgHouseholdSize": 6.1,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 5",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "mardan",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "Mardan",
+        "ur": "مردان",
+        "sd": "مردان"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 2744898,
+        "areaSqKm": 1632,
+        "urbanPct": 16.52,
+        "avgHouseholdSize": 6.8,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 5",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "mohmand",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "Mohmand",
+        "ur": "مہمند",
+        "sd": "مهمند"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 553933,
+        "areaSqKm": 2296,
+        "urbanPct": 0.0,
+        "avgHouseholdSize": 8.6,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 5",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "north-waziristan",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "North Waziristan",
+        "ur": "شمالی وزیرستان",
+        "sd": "اتر وزيرستان"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 693332,
+        "areaSqKm": 4707,
+        "urbanPct": 0.6,
+        "avgHouseholdSize": 6.9,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 6",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "nowshera",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "Nowshera",
+        "ur": "نوشہرہ",
+        "sd": "نوشهره"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 1740705,
+        "areaSqKm": 1748,
+        "urbanPct": 19.64,
+        "avgHouseholdSize": 6.7,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 6",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "orakzai",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "Orakzai",
+        "ur": "اورکزئی",
+        "sd": "اورڪزئي"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 387561,
+        "areaSqKm": 1538,
+        "urbanPct": 0.0,
+        "avgHouseholdSize": 7.4,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 6",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "peshawar",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "Peshawar",
+        "ur": "پشاور",
+        "sd": "پشاور"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 4758762,
+        "areaSqKm": 1518,
+        "urbanPct": 40.05,
+        "avgHouseholdSize": 6.8,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 7",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "shangla",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "Shangla",
+        "ur": "شانگلہ",
+        "sd": "شانگلا"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 891252,
+        "areaSqKm": 1586,
+        "urbanPct": 0.0,
+        "avgHouseholdSize": 7.0,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 7",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "south-waziristan",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "South Waziristan",
+        "ur": "جنوبی وزیرستان",
+        "sd": "ڏکڻ وزيرستان"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 888675,
+        "areaSqKm": 6620,
+        "urbanPct": 0.0,
+        "avgHouseholdSize": 4.9,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 7",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "swabi",
+      "provinceId": "kp",
+      "tier": "tier_b",
+      "name": {
+        "en": "Swabi",
+        "ur": "صوابی",
+        "sd": "صوابي"
+      },
+      "hasCrops": false,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 1894600,
+        "areaSqKm": 1543,
+        "urbanPct": 17.93,
+        "avgHouseholdSize": 6.7,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 8",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "swat",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "Swat",
+        "ur": "سوات",
+        "sd": "سوات"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 2687384,
+        "areaSqKm": 5337,
+        "urbanPct": 29.56,
+        "avgHouseholdSize": 7.0,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 8",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "tank",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "Tank",
+        "ur": "ٹانک",
+        "sd": "ٽانڪ"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 470293,
+        "areaSqKm": 2900,
+        "urbanPct": 10.46,
+        "avgHouseholdSize": 6.6,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 8",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "torghar",
+      "provinceId": "kp",
+      "tier": "tier_b",
+      "name": {
+        "en": "Torghar",
+        "ur": "تورغر",
+        "sd": "تورغر"
+      },
+      "hasCrops": false,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 200445,
+        "areaSqKm": 454,
+        "urbanPct": 0.0,
+        "avgHouseholdSize": 6.8,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 9",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "upper-chitral",
+      "provinceId": "kp",
+      "tier": "tier_b",
+      "name": {
+        "en": "Upper Chitral",
+        "ur": "اپر چترال",
+        "sd": "اپر چترال"
+      },
+      "hasCrops": false,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 195528,
+        "areaSqKm": 8392,
+        "urbanPct": 0.0,
+        "avgHouseholdSize": 7.4,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 9",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "upper-dir",
+      "provinceId": "kp",
+      "tier": "tier_a",
+      "name": {
+        "en": "Upper Dir",
+        "ur": "اپر دیر",
+        "sd": "اپر دير"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 1083566,
+        "areaSqKm": 3699,
+        "urbanPct": 4.42,
+        "avgHouseholdSize": 7.2,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 9",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "upper-kohistan",
+      "provinceId": "kp",
+      "tier": "tier_b",
+      "name": {
+        "en": "Upper Kohistan",
+        "ur": "اپر کوہستان",
+        "sd": "اپر ڪوهستان"
+      },
+      "hasCrops": false,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 422947,
+        "areaSqKm": 5440,
+        "urbanPct": 0.0,
+        "avgHouseholdSize": 5.9,
+        "year": "2023",
+        "source_id": "pbs-census-2023-kp",
+        "source_ref": "Table 1, page 9",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "awaran",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Awaran",
+        "ur": "آواران",
+        "sd": "آواران"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 178958,
+        "areaSqKm": 29510,
+        "urbanPct": 26.17,
+        "avgHouseholdSize": 6.4,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 1",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "barkhan",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Barkhan",
+        "ur": "بارکھان",
+        "sd": "بارکان"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 210249,
+        "areaSqKm": 3514,
+        "urbanPct": 6.86,
+        "avgHouseholdSize": 9.1,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 1",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "chagai",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Chagai",
+        "ur": "چاغی",
+        "sd": "چاغي"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 269192,
+        "areaSqKm": 44748,
+        "urbanPct": 7.45,
+        "avgHouseholdSize": 7.0,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 1",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "chaman",
+      "provinceId": "balochistan",
+      "tier": "tier_b",
+      "name": {
+        "en": "Chaman",
+        "ur": "چمن",
+        "sd": "چمن"
+      },
+      "hasCrops": false,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 466218,
+        "areaSqKm": 1341,
+        "urbanPct": 27.91,
+        "avgHouseholdSize": 7.5,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 1",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "dera-bugti",
+      "provinceId": "balochistan",
+      "tier": "tier_b",
+      "name": {
+        "en": "Dera Bugti",
+        "ur": "ڈیرہ بگٹی",
+        "sd": "ڊيره بگٽي"
+      },
+      "hasCrops": false,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 355274,
+        "areaSqKm": 10160,
+        "urbanPct": 30.52,
+        "avgHouseholdSize": 5.7,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 1",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "duki",
+      "provinceId": "balochistan",
+      "tier": "tier_b",
+      "name": {
+        "en": "Duki",
+        "ur": "دکی",
+        "sd": "دڪي"
+      },
+      "hasCrops": false,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 205044,
+        "areaSqKm": 4233,
+        "urbanPct": 4.77,
+        "avgHouseholdSize": 4.7,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 2",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "gwadar",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Gwadar",
+        "ur": "گوادر",
+        "sd": "گوادر"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 305160,
+        "areaSqKm": 12637,
+        "urbanPct": 52.12,
+        "avgHouseholdSize": 6.0,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 2",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "harnai",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Harnai",
+        "ur": "ہرنائی",
+        "sd": "هرنائي"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 127571,
+        "areaSqKm": 2492,
+        "urbanPct": 26.21,
+        "avgHouseholdSize": 7.7,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 2",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "jafarabad",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Jaffarabad",
+        "ur": "جعفرآباد",
+        "sd": "جعفرآباد"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 594558,
+        "areaSqKm": 1643,
+        "urbanPct": 27.48,
+        "avgHouseholdSize": 7.2,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 3",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "jhal-magsi",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Jhal Magsi",
+        "ur": "جھل مگسی",
+        "sd": "جهل مگسي"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 203368,
+        "areaSqKm": 3615,
+        "urbanPct": 11.87,
+        "avgHouseholdSize": 6.5,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 3",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "kachhi",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Kachhi",
+        "ur": "کچھی",
+        "sd": "ڪڇي"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 442674,
+        "areaSqKm": 5682,
+        "urbanPct": 18.17,
+        "avgHouseholdSize": 8.8,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 3",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "kalat",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Kalat",
+        "ur": "قلات",
+        "sd": "قلات"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 271560,
+        "areaSqKm": 7654,
+        "urbanPct": 16.36,
+        "avgHouseholdSize": 8.2,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 3",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "kech",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Kech",
+        "ur": "کیچ (تربت)",
+        "sd": "ڪيچ (تربت)"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 1060931,
+        "areaSqKm": 22539,
+        "urbanPct": 36.44,
+        "avgHouseholdSize": 4.1,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 4",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "kharan",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Kharan",
+        "ur": "خاران",
+        "sd": "خاران"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 260352,
+        "areaSqKm": 14958,
+        "urbanPct": 31.04,
+        "avgHouseholdSize": 7.2,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 4",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "khuzdar",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Khuzdar",
+        "ur": "خضدار",
+        "sd": "خضدار"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 997214,
+        "areaSqKm": 35380,
+        "urbanPct": 36.54,
+        "avgHouseholdSize": 6.1,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 4",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "killa-abdullah",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Killa Abdullah",
+        "ur": "قلعہ عبداللہ",
+        "sd": "قلعو عبدالله"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 361971,
+        "areaSqKm": 3553,
+        "urbanPct": 9.78,
+        "avgHouseholdSize": 5.3,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 5",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "killa-saifullah",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Killa Saifullah",
+        "ur": "قلعہ سیف اللہ",
+        "sd": "قلعو سيف الله"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 380200,
+        "areaSqKm": 6831,
+        "urbanPct": 16.88,
+        "avgHouseholdSize": 5.4,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 5",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "kohlu",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Kohlu",
+        "ur": "کوہلو",
+        "sd": "ڪوهلو"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 260220,
+        "areaSqKm": 7610,
+        "urbanPct": 7.29,
+        "avgHouseholdSize": 6.8,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 5",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "lasbela",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Lasbela",
+        "ur": "لسبیلہ",
+        "sd": "لسٻيلو"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 680977,
+        "areaSqKm": 15153,
+        "urbanPct": 48.55,
+        "avgHouseholdSize": 5.8,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 6",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "loralai",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Loralai",
+        "ur": "لورالائی",
+        "sd": "لورالائي"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 272432,
+        "areaSqKm": 3785,
+        "urbanPct": 21.88,
+        "avgHouseholdSize": 7.1,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 6",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "mastung",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Mastung",
+        "ur": "مستونگ",
+        "sd": "مستونگ"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 313271,
+        "areaSqKm": 3308,
+        "urbanPct": 12.89,
+        "avgHouseholdSize": 7.1,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 6",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "musakhel",
+      "provinceId": "balochistan",
+      "tier": "tier_b",
+      "name": {
+        "en": "Musakhel",
+        "ur": "موسیٰ خیل",
+        "sd": "موسيٰ خيل"
+      },
+      "hasCrops": false,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 182275,
+        "areaSqKm": 5728,
+        "urbanPct": 8.67,
+        "avgHouseholdSize": 5.8,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 6",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "nasirabad",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Nasirabad",
+        "ur": "نصیرآباد",
+        "sd": "نصيرآباد"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 563315,
+        "areaSqKm": 3387,
+        "urbanPct": 18.99,
+        "avgHouseholdSize": 6.4,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 7",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "nushki",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Nushki",
+        "ur": "نوشکی",
+        "sd": "نوشڪي"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 207834,
+        "areaSqKm": 5797,
+        "urbanPct": 23.37,
+        "avgHouseholdSize": 6.6,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 7",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "panjgur",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Panjgur",
+        "ur": "پنجگور",
+        "sd": "پنجگور"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 509781,
+        "areaSqKm": 16891,
+        "urbanPct": 30.93,
+        "avgHouseholdSize": 4.3,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 7",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "pishin",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Pishin",
+        "ur": "پشین",
+        "sd": "پشين"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 835482,
+        "areaSqKm": 6218,
+        "urbanPct": 29.18,
+        "avgHouseholdSize": 5.6,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 8",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "quetta",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Quetta",
+        "ur": "کوئٹہ",
+        "sd": "ڪوئيٽا"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 2595492,
+        "areaSqKm": 3447,
+        "urbanPct": 60.32,
+        "avgHouseholdSize": 8.9,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 8",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "sherani",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Sherani",
+        "ur": "شیرانی",
+        "sd": "شيراني"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 191687,
+        "areaSqKm": 4310,
+        "urbanPct": 0.0,
+        "avgHouseholdSize": 5.3,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 8",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "sibi",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Sibi",
+        "ur": "سبی",
+        "sd": "سبي"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 224148,
+        "areaSqKm": 7121,
+        "urbanPct": 30.92,
+        "avgHouseholdSize": 7.1,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 8",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "sohbatpur",
+      "provinceId": "balochistan",
+      "tier": "tier_b",
+      "name": {
+        "en": "Sohbatpur",
+        "ur": "صحبت پور",
+        "sd": "صحبت پور"
+      },
+      "hasCrops": false,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 240106,
+        "areaSqKm": 802,
+        "urbanPct": 6.13,
+        "avgHouseholdSize": 7.1,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 9",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "surab",
+      "provinceId": "balochistan",
+      "tier": "tier_b",
+      "name": {
+        "en": "Surab",
+        "ur": "سوراب",
+        "sd": "سوراب"
+      },
+      "hasCrops": false,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 279038,
+        "areaSqKm": 762,
+        "urbanPct": 13.07,
+        "avgHouseholdSize": 5.4,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 9",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "washuk",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Washuk",
+        "ur": "واشک",
+        "sd": "واشڪ"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 302623,
+        "areaSqKm": 33093,
+        "urbanPct": 13.58,
+        "avgHouseholdSize": 6.1,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 9",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "zhob",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Zhob",
+        "ur": "ژوب",
+        "sd": "ژوب"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 355692,
+        "areaSqKm": 15987,
+        "urbanPct": 13.21,
+        "avgHouseholdSize": 7.4,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 9",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "ziarat",
+      "provinceId": "balochistan",
+      "tier": "tier_a",
+      "name": {
+        "en": "Ziarat",
+        "ur": "زیارت",
+        "sd": "زيارت"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 189535,
+        "areaSqKm": 3301,
+        "urbanPct": 26.06,
+        "avgHouseholdSize": 8.2,
+        "year": "2023",
+        "source_id": "pbs-census-2023-balochistan",
+        "source_ref": "Table 1, page 10",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "islamabad",
+      "provinceId": "ict",
+      "tier": "tier_a",
+      "name": {
+        "en": "Islamabad",
+        "ur": "اسلام آباد",
+        "sd": "اسلام آباد"
+      },
+      "hasCrops": true,
+      "hasLivestock": true,
+      "census2023": {
+        "population": 2363863,
+        "areaSqKm": 906,
+        "urbanPct": 46.91,
+        "avgHouseholdSize": 5.7,
+        "year": "2023",
+        "source_id": "pbs-census-2023-ict",
+        "source_ref": "Table 1, page 1",
         "retrieved_on": "2026-11-27",
         "confidence": "official"
       }

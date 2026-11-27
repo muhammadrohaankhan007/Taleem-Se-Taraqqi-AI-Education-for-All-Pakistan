@@ -12,8 +12,8 @@ import { AuthScreen } from './screens/AuthScreen';
 import { OnboardingScreen } from './screens/OnboardingScreen';
 import { HomeHubScreen } from './screens/HomeHubScreen';
 import { SettingsScreen } from './screens/SettingsScreen';
+import { DistrictHubScreen } from './screens/DistrictHubScreen';
 import {
-  DistrictHubScreen,
   LessonsHubScreen,
   BusinessHubScreen,
   HealthHubScreen,

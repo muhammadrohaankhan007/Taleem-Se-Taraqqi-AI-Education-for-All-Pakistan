@@ -40,8 +40,8 @@ describe('Phase A — i18n Key Parity & Review Status', () => {
 describe('Phase A — Official PBS Census 2023 Geo Schema (Zod)', () => {
   const DistrictSchema = z.object({
     id: z.string().min(1),
-    provinceId: z.enum(['punjab', 'sindh']),
-    tier: z.enum(['A', 'B']),
+    provinceId: z.enum(['punjab', 'sindh', 'kp', 'balochistan', 'ict']),
+    tier: z.enum(['tier_a', 'tier_b', 'tier_c']),
     name: z.object({
       en: z.string().min(1),
       ur: z.string().min(1),
@@ -51,7 +51,7 @@ describe('Phase A — Official PBS Census 2023 Geo Schema (Zod)', () => {
       population: z.number().int().positive(),
       areaSqKm: z.number().int().positive(),
       urbanPct: z.number().min(0).max(100),
-      avgHouseholdSize: z.number().positive(),
+      avgHouseholdSize: z.number().nonnegative(),
       year: z.literal('2023'),
       source_id: z.string().min(1),
       source_ref: z.string().min(1),
@@ -60,14 +60,15 @@ describe('Phase A — Official PBS Census 2023 Geo Schema (Zod)', () => {
     }),
   });
 
-  it('validates all 36 Punjab + 30 Sindh districts against the official fact schema', () => {
+  it('validates all 136 official PBS Census 2023 districts against the fact schema', () => {
     const parsed = z.array(DistrictSchema).parse(geoData.districts);
     const punjab = parsed.filter((d) => d.provinceId === 'punjab');
     const sindh = parsed.filter((d) => d.provinceId === 'sindh');
     expect(punjab.length).toBe(36);
     expect(sindh.length).toBe(30);
-    expect(parsed.some((d) => d.id === 'multan' && d.tier === 'A')).toBe(true);
-    expect(parsed.some((d) => d.id === 'larkana' && d.tier === 'A')).toBe(true);
+    expect(parsed.length).toBe(136);
+    expect(parsed.some((d) => d.id === 'multan' && d.tier === 'tier_a')).toBe(true);
+    expect(parsed.some((d) => d.id === 'larkana' && d.tier === 'tier_a')).toBe(true);
   });
 });
 

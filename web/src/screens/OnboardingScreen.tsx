@@ -471,7 +471,11 @@ export const OnboardingScreen: React.FC = () => {
                             <span>{d.name[lang]}</span>
                           </span>
                           <span className="text-[11px] font-semibold text-stone-500">
-                            {d.tier === 'A' ? 'Tier A' : 'Tier B'}
+                            {d.tier === 'tier_a'
+                              ? 'Tier A'
+                              : d.tier === 'tier_b'
+                              ? 'Tier B'
+                              : 'Tier C'}
                           </span>
                         </button>
                       );
@@ -485,14 +489,16 @@ export const OnboardingScreen: React.FC = () => {
                 <div
                   data-testid="district-tier-banner"
                   className={`p-3.5 rounded-xl border text-xs font-semibold ${
-                    selectedDistrict.tier === 'A'
+                    selectedDistrict.tier === 'tier_a'
                       ? 'bg-teal-50 border-teal-200 text-teal-900'
                       : 'bg-amber-50 border-amber-200 text-amber-900'
                   }`}
                 >
-                  {selectedDistrict.tier === 'A'
+                  {selectedDistrict.tier === 'tier_a'
                     ? t('onboarding:tierABadge')
-                    : t('onboarding:tierBBadge')}
+                    : selectedDistrict.tier === 'tier_b'
+                    ? t('onboarding:tierBBadge')
+                    : t('onboarding:tierCBadge')}
                 </div>
               )}
 
