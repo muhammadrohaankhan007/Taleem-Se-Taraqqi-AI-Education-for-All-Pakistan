@@ -5,3 +5,5 @@ mobile/build/
 .dart_tool/
 .env
 ~$*
+
+data-pipeline/raw/*.pdf

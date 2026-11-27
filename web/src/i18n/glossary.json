@@ -1,0 +1,20 @@
+{
+  "review_status": "ai_draft",
+  "terms": [
+    { "id": "acid", "en": "Acid", "ur": "تیزاب", "sd": "تيزاب" },
+    { "id": "base", "en": "Base / Alkali", "ur": "اساس / کھار", "sd": "اساس / کار" },
+    { "id": "mango", "en": "Mango", "ur": "آم", "sd": "انب" },
+    { "id": "wheat", "en": "Wheat", "ur": "گندم", "sd": "ڪڻڪ" },
+    { "id": "rice", "en": "Rice", "ur": "چاول / دھان", "sd": "چانور / ساريون" },
+    { "id": "cotton", "en": "Cotton", "ur": "کپاس", "sd": "ڪپهه" },
+    { "id": "sugarcane", "en": "Sugarcane", "ur": "گنا", "sd": "ڪمند" },
+    { "id": "tubewell", "en": "Tubewell", "ur": "ٹیوب ویل", "sd": "ٽيوب ويل" },
+    { "id": "profit", "en": "Profit", "ur": "منافع", "sd": "منافعو" },
+    { "id": "loss", "en": "Loss", "ur": "نقصان", "sd": "نقصان" },
+    { "id": "district", "en": "District", "ur": "ضلع", "sd": "ضلعو" },
+    { "id": "province", "en": "Province", "ur": "صوبہ", "sd": "صوبو" },
+    { "id": "livelihood", "en": "Livelihood", "ur": "ذریعہ معاش", "sd": "روزگار" },
+    { "id": "livestock", "en": "Livestock", "ur": "مویشی", "sd": "مال مويشي" },
+    { "id": "ph", "en": "Soil pH", "ur": "مٹی کی پی ایچ", "sd": "زمين جي پي ايڇ" }
+  ]
+}

@@ -1,0 +1,1585 @@
+{
+  "review_status": "ai_draft",
+  "retrieved_on": "2026-11-27",
+  "sources": {
+    "pbs-census-2023-punjab": {
+      "file": "table_1_punjab_districts.pdf",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_1_punjab_districts.pdf",
+      "title": "Pakistan Bureau of Statistics — 7th Population & Housing Census 2023, Table 1 (Punjab Districts)",
+      "year": "2023"
+    },
+    "pbs-census-2023-sindh": {
+      "file": "table_1_sindh_districts.pdf",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_1_sindh_districts.pdf",
+      "title": "Pakistan Bureau of Statistics — 7th Population & Housing Census 2023, Table 1 (Sindh Districts)",
+      "year": "2023"
+    }
+  },
+  "provinces": [
+    {
+      "id": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Punjab",
+        "ur": "پنجاب",
+        "sd": "پنجاب"
+      },
+      "districtListComplete": true
+    },
+    {
+      "id": "sindh",
+      "tier": "B",
+      "name": {
+        "en": "Sindh",
+        "ur": "سندھ",
+        "sd": "سنڌ"
+      },
+      "districtListComplete": true
+    },
+    {
+      "id": "kp",
+      "tier": "C",
+      "name": {
+        "en": "Khyber Pakhtunkhwa",
+        "ur": "خیبر پختونخوا",
+        "sd": "خيبر پختونخوا"
+      },
+      "districtListComplete": false
+    },
+    {
+      "id": "balochistan",
+      "tier": "C",
+      "name": {
+        "en": "Balochistan",
+        "ur": "بلوچستان",
+        "sd": "بلوچستان"
+      },
+      "districtListComplete": false
+    },
+    {
+      "id": "gb",
+      "tier": "C",
+      "name": {
+        "en": "Gilgit-Baltistan",
+        "ur": "گلگت بلتستان",
+        "sd": "گلگت بلتستان"
+      },
+      "districtListComplete": false
+    },
+    {
+      "id": "ajk",
+      "tier": "C",
+      "name": {
+        "en": "Azad Jammu & Kashmir",
+        "ur": "آزاد جموں و کشمیر",
+        "sd": "آزاد ڄمون ۽ ڪشمير"
+      },
+      "districtListComplete": false
+    },
+    {
+      "id": "ict",
+      "tier": "C",
+      "name": {
+        "en": "Islamabad Capital Territory",
+        "ur": "اسلام آباد",
+        "sd": "اسلام آباد"
+      },
+      "districtListComplete": false
+    }
+  ],
+  "tierAPreviews": [
+    {
+      "id": "multan",
+      "provinceId": "punjab",
+      "tier": "A",
+      "name": {
+        "en": "Multan",
+        "ur": "ملتان",
+        "sd": "ملتان"
+      },
+      "census2023": {
+        "population": 5362305,
+        "areaSqKm": 3720,
+        "urbanPct": 46.62,
+        "avgHouseholdSize": 6.0,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 6",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "rahim-yar-khan",
+      "provinceId": "punjab",
+      "tier": "A",
+      "name": {
+        "en": "Rahim Yar Khan",
+        "ur": "رحیم یار خان",
+        "sd": "رحيم يار خان"
+      },
+      "census2023": {
+        "population": 5564703,
+        "areaSqKm": 11880,
+        "urbanPct": 24.12,
+        "avgHouseholdSize": 6.7,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 7",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "larkana",
+      "provinceId": "sindh",
+      "tier": "A",
+      "name": {
+        "en": "Larkana",
+        "ur": "لاڑکانہ",
+        "sd": "لاڙڪاڻو"
+      },
+      "census2023": {
+        "population": 1784453,
+        "areaSqKm": 1948,
+        "urbanPct": 44.73,
+        "avgHouseholdSize": 5.5,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 5",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "thatta",
+      "provinceId": "sindh",
+      "tier": "A",
+      "name": {
+        "en": "Thatta",
+        "ur": "ٹھٹھہ",
+        "sd": "ٺٽو"
+      },
+      "census2023": {
+        "population": 1083191,
+        "areaSqKm": 8570,
+        "urbanPct": 17.88,
+        "avgHouseholdSize": 5.2,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 8",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "karachi-division",
+      "provinceId": "sindh",
+      "tier": "A",
+      "name": {
+        "en": "Karachi (7 districts combined)",
+        "ur": "کراچی (7 اضلاع کا مجموعہ)",
+        "sd": "ڪراچي (7 ضلعن جو مجموعو)"
+      },
+      "census2023": {
+        "population": 20382881,
+        "areaSqKm": 3527,
+        "urbanPct": 92.57,
+        "avgHouseholdSize": 5.8,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Derived sum of 7 Karachi districts in Table 1, pages 3–5",
+        "retrieved_on": "2026-11-27",
+        "confidence": "derived"
+      }
+    }
+  ],
+  "districts": [
+    {
+      "id": "attock",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Attock",
+        "ur": "اٹک",
+        "sd": "اٽڪ"
+      },
+      "census2023": {
+        "population": 2170423,
+        "areaSqKm": 6857,
+        "urbanPct": 28.75,
+        "avgHouseholdSize": 6.1,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 1",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "bahawalnagar",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Bahawalnagar",
+        "ur": "بہاولنگر",
+        "sd": "بهاولنگر"
+      },
+      "census2023": {
+        "population": 3550342,
+        "areaSqKm": 8878,
+        "urbanPct": 27.44,
+        "avgHouseholdSize": 6.3,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 1",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "bahawalpur",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Bahawalpur",
+        "ur": "بہاولپور",
+        "sd": "بهاولپور"
+      },
+      "census2023": {
+        "population": 4284964,
+        "areaSqKm": 24830,
+        "urbanPct": 37.79,
+        "avgHouseholdSize": 6.3,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 1",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "bhakkar",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Bhakkar",
+        "ur": "بھکر",
+        "sd": "ڀڪر"
+      },
+      "census2023": {
+        "population": 1957470,
+        "areaSqKm": 8153,
+        "urbanPct": 18.0,
+        "avgHouseholdSize": 6.2,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 2",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "chakwal",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Chakwal",
+        "ur": "چکوال",
+        "sd": "چڪوال"
+      },
+      "census2023": {
+        "population": 1734854,
+        "areaSqKm": 6525,
+        "urbanPct": 25.06,
+        "avgHouseholdSize": 6.0,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 2",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "chiniot",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Chiniot",
+        "ur": "چنیوٹ",
+        "sd": "چنيوٽ"
+      },
+      "census2023": {
+        "population": 1563024,
+        "areaSqKm": 2643,
+        "urbanPct": 31.46,
+        "avgHouseholdSize": 6.0,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 2",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "dera-ghazi-khan",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Dera Ghazi Khan",
+        "ur": "ڈیرہ غازی خان",
+        "sd": "ڊيره غازي خان"
+      },
+      "census2023": {
+        "population": 3393705,
+        "areaSqKm": 11922,
+        "urbanPct": 23.79,
+        "avgHouseholdSize": 7.4,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 2",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "faisalabad",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Faisalabad",
+        "ur": "فیصل آباد",
+        "sd": "فيصل آباد"
+      },
+      "census2023": {
+        "population": 9075819,
+        "areaSqKm": 5857,
+        "urbanPct": 48.4,
+        "avgHouseholdSize": 6.5,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 3",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "gujranwala",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Gujranwala",
+        "ur": "گوجرانوالہ",
+        "sd": "گوجرانوالا"
+      },
+      "census2023": {
+        "population": 5959750,
+        "areaSqKm": 3622,
+        "urbanPct": 60.3,
+        "avgHouseholdSize": 7.0,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 3",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "gujrat",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Gujrat",
+        "ur": "گجرات",
+        "sd": "گجرات"
+      },
+      "census2023": {
+        "population": 3219375,
+        "areaSqKm": 3192,
+        "urbanPct": 41.13,
+        "avgHouseholdSize": 6.5,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 3",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "hafizabad",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Hafizabad",
+        "ur": "حافظ آباد",
+        "sd": "حافظ آباد"
+      },
+      "census2023": {
+        "population": 1319909,
+        "areaSqKm": 2367,
+        "urbanPct": 38.21,
+        "avgHouseholdSize": 6.6,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 3",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "jhang",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Jhang",
+        "ur": "جھنگ",
+        "sd": "جھنگ"
+      },
+      "census2023": {
+        "population": 3065639,
+        "areaSqKm": 6166,
+        "urbanPct": 26.13,
+        "avgHouseholdSize": 6.2,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 3",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "jhelum",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Jhelum",
+        "ur": "جہلم",
+        "sd": "جهلم"
+      },
+      "census2023": {
+        "population": 1382308,
+        "areaSqKm": 3587,
+        "urbanPct": 39.16,
+        "avgHouseholdSize": 6.0,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 4",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "kasur",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Kasur",
+        "ur": "قصور",
+        "sd": "قصور"
+      },
+      "census2023": {
+        "population": 4084286,
+        "areaSqKm": 3995,
+        "urbanPct": 30.46,
+        "avgHouseholdSize": 6.3,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 4",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "khanewal",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Khanewal",
+        "ur": "خانیوال",
+        "sd": "خانيوال"
+      },
+      "census2023": {
+        "population": 3364077,
+        "areaSqKm": 4349,
+        "urbanPct": 21.31,
+        "avgHouseholdSize": 6.3,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 4",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "khushab",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Khushab",
+        "ur": "خوشاب",
+        "sd": "خوشاب"
+      },
+      "census2023": {
+        "population": 1501089,
+        "areaSqKm": 6511,
+        "urbanPct": 27.9,
+        "avgHouseholdSize": 6.0,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 4",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "lahore",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Lahore",
+        "ur": "لاہور",
+        "sd": "لاهور"
+      },
+      "census2023": {
+        "population": 13004135,
+        "areaSqKm": 1772,
+        "urbanPct": 100.0,
+        "avgHouseholdSize": 6.4,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 5",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "layyah",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Layyah",
+        "ur": "لیہ",
+        "sd": "ليه"
+      },
+      "census2023": {
+        "population": 2102386,
+        "areaSqKm": 6289,
+        "urbanPct": 18.37,
+        "avgHouseholdSize": 6.1,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 5",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "lodhran",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Lodhran",
+        "ur": "لودھراں",
+        "sd": "لوڌران"
+      },
+      "census2023": {
+        "population": 1928299,
+        "areaSqKm": 2778,
+        "urbanPct": 16.86,
+        "avgHouseholdSize": 5.9,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 5",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "mandi-bahauddin",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Mandi Bahauddin",
+        "ur": "منڈی بہاؤالدین",
+        "sd": "منڊي بهاءُالدين"
+      },
+      "census2023": {
+        "population": 1829486,
+        "areaSqKm": 2673,
+        "urbanPct": 18.92,
+        "avgHouseholdSize": 6.3,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 5",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "mianwali",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Mianwali",
+        "ur": "میانوالی",
+        "sd": "ميانوالي"
+      },
+      "census2023": {
+        "population": 1798268,
+        "areaSqKm": 5840,
+        "urbanPct": 20.21,
+        "avgHouseholdSize": 6.0,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 6",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "multan",
+      "provinceId": "punjab",
+      "tier": "A",
+      "name": {
+        "en": "Multan",
+        "ur": "ملتان",
+        "sd": "ملتان"
+      },
+      "census2023": {
+        "population": 5362305,
+        "areaSqKm": 3720,
+        "urbanPct": 46.62,
+        "avgHouseholdSize": 6.0,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 6",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "muzaffargarh",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Muzaffargarh",
+        "ur": "مظفرگڑھ",
+        "sd": "مظفرڳڙهه"
+      },
+      "census2023": {
+        "population": 5015325,
+        "areaSqKm": 8249,
+        "urbanPct": 18.88,
+        "avgHouseholdSize": 6.2,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 6",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "nankana-sahib",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Nankana Sahib",
+        "ur": "ننکانہ صاحب",
+        "sd": "ننڪانه صاحب"
+      },
+      "census2023": {
+        "population": 1634871,
+        "areaSqKm": 2216,
+        "urbanPct": 19.78,
+        "avgHouseholdSize": 6.6,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 6",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "narowal",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Narowal",
+        "ur": "نارووال",
+        "sd": "نارووال"
+      },
+      "census2023": {
+        "population": 1950954,
+        "areaSqKm": 2337,
+        "urbanPct": 17.89,
+        "avgHouseholdSize": 6.9,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 6",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "okara",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Okara",
+        "ur": "اوکاڑہ",
+        "sd": "اوڪاڙا"
+      },
+      "census2023": {
+        "population": 3515490,
+        "areaSqKm": 4377,
+        "urbanPct": 33.78,
+        "avgHouseholdSize": 6.3,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 7",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "pakpattan",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Pakpattan",
+        "ur": "پاکپتن",
+        "sd": "پاڪپتن"
+      },
+      "census2023": {
+        "population": 2136170,
+        "areaSqKm": 2724,
+        "urbanPct": 22.12,
+        "avgHouseholdSize": 6.1,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 7",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "rahim-yar-khan",
+      "provinceId": "punjab",
+      "tier": "A",
+      "name": {
+        "en": "Rahim Yar Khan",
+        "ur": "رحیم یار خان",
+        "sd": "رحيم يار خان"
+      },
+      "census2023": {
+        "population": 5564703,
+        "areaSqKm": 11880,
+        "urbanPct": 24.12,
+        "avgHouseholdSize": 6.7,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 7",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "rajanpur",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Rajanpur",
+        "ur": "راجن پور",
+        "sd": "راجن پور"
+      },
+      "census2023": {
+        "population": 2381049,
+        "areaSqKm": 12318,
+        "urbanPct": 26.51,
+        "avgHouseholdSize": 6.7,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 7",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "rawalpindi",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Rawalpindi",
+        "ur": "راولپنڈی",
+        "sd": "راولپنڊي"
+      },
+      "census2023": {
+        "population": 6118911,
+        "areaSqKm": 5285,
+        "urbanPct": 68.82,
+        "avgHouseholdSize": 6.1,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 7",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "sahiwal",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Sahiwal",
+        "ur": "ساہیوال",
+        "sd": "ساهيوال"
+      },
+      "census2023": {
+        "population": 2881811,
+        "areaSqKm": 3201,
+        "urbanPct": 26.29,
+        "avgHouseholdSize": 6.4,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 8",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "sargodha",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Sargodha",
+        "ur": "سرگودھا",
+        "sd": "سرگوڌا"
+      },
+      "census2023": {
+        "population": 4334448,
+        "areaSqKm": 5856,
+        "urbanPct": 37.13,
+        "avgHouseholdSize": 6.3,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 8",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "sheikhupura",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Sheikhupura",
+        "ur": "شیخوپورہ",
+        "sd": "شيخوپوره"
+      },
+      "census2023": {
+        "population": 4049418,
+        "areaSqKm": 3744,
+        "urbanPct": 38.3,
+        "avgHouseholdSize": 6.8,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 8",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "sialkot",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Sialkot",
+        "ur": "سیالکوٹ",
+        "sd": "سيالڪوٽ"
+      },
+      "census2023": {
+        "population": 4499394,
+        "areaSqKm": 3016,
+        "urbanPct": 32.94,
+        "avgHouseholdSize": 6.7,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 9",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "toba-tek-singh",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Toba Tek Singh",
+        "ur": "ٹوبہ ٹیک سنگھ",
+        "sd": "ٽوبه ٽيڪ سنگهه"
+      },
+      "census2023": {
+        "population": 2524044,
+        "areaSqKm": 3252,
+        "urbanPct": 22.33,
+        "avgHouseholdSize": 6.4,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 9",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "vehari",
+      "provinceId": "punjab",
+      "tier": "B",
+      "name": {
+        "en": "Vehari",
+        "ur": "وہاڑی",
+        "sd": "وهاڙي"
+      },
+      "census2023": {
+        "population": 3430421,
+        "areaSqKm": 4364,
+        "urbanPct": 22.82,
+        "avgHouseholdSize": 6.3,
+        "year": "2023",
+        "source_id": "pbs-census-2023-punjab",
+        "source_ref": "Table 1, page 9",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "badin",
+      "provinceId": "sindh",
+      "tier": "B",
+      "name": {
+        "en": "Badin",
+        "ur": "بدین",
+        "sd": "بدين"
+      },
+      "census2023": {
+        "population": 1947081,
+        "areaSqKm": 6858,
+        "urbanPct": 22.08,
+        "avgHouseholdSize": 4.8,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 1",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "dadu",
+      "provinceId": "sindh",
+      "tier": "B",
+      "name": {
+        "en": "Dadu",
+        "ur": "دادو",
+        "sd": "دادو"
+      },
+      "census2023": {
+        "population": 1742320,
+        "areaSqKm": 7866,
+        "urbanPct": 25.2,
+        "avgHouseholdSize": 5.1,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 1",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "ghotki",
+      "provinceId": "sindh",
+      "tier": "B",
+      "name": {
+        "en": "Ghotki",
+        "ur": "گھوٹکی",
+        "sd": "گهوٽڪي"
+      },
+      "census2023": {
+        "population": 1772609,
+        "areaSqKm": 6083,
+        "urbanPct": 21.4,
+        "avgHouseholdSize": 5.3,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 1",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "hyderabad",
+      "provinceId": "sindh",
+      "tier": "B",
+      "name": {
+        "en": "Hyderabad",
+        "ur": "حیدرآباد",
+        "sd": "حيدرآباد"
+      },
+      "census2023": {
+        "population": 2432540,
+        "areaSqKm": 993,
+        "urbanPct": 83.14,
+        "avgHouseholdSize": 5.4,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 1",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "jacobabad",
+      "provinceId": "sindh",
+      "tier": "B",
+      "name": {
+        "en": "Jacobabad",
+        "ur": "جیکب آباد",
+        "sd": "جيڪب آباد"
+      },
+      "census2023": {
+        "population": 1174097,
+        "areaSqKm": 2698,
+        "urbanPct": 30.83,
+        "avgHouseholdSize": 6.0,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 2",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "jamshoro",
+      "provinceId": "sindh",
+      "tier": "B",
+      "name": {
+        "en": "Jamshoro",
+        "ur": "جامشورو",
+        "sd": "ڄامشورو"
+      },
+      "census2023": {
+        "population": 1117308,
+        "areaSqKm": 11204,
+        "urbanPct": 46.7,
+        "avgHouseholdSize": 5.2,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 2",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "kambar-shahdad-kot",
+      "provinceId": "sindh",
+      "tier": "B",
+      "name": {
+        "en": "Kambar Shahdad Kot",
+        "ur": "قمبر شہدادکوٹ",
+        "sd": "قمبر شهدادڪوٽ"
+      },
+      "census2023": {
+        "population": 1514869,
+        "areaSqKm": 5475,
+        "urbanPct": 27.85,
+        "avgHouseholdSize": 5.6,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 2",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "karachi-central",
+      "provinceId": "sindh",
+      "tier": "A",
+      "name": {
+        "en": "Karachi Central",
+        "ur": "کراچی وسطی",
+        "sd": "ڪراچي سينٽرل"
+      },
+      "census2023": {
+        "population": 3822325,
+        "areaSqKm": 69,
+        "urbanPct": 100.0,
+        "avgHouseholdSize": 5.8,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 3",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "karachi-east",
+      "provinceId": "sindh",
+      "tier": "A",
+      "name": {
+        "en": "Karachi East",
+        "ur": "کراچی شرقی",
+        "sd": "ڪراچي اوڀر"
+      },
+      "census2023": {
+        "population": 3921742,
+        "areaSqKm": 139,
+        "urbanPct": 100.0,
+        "avgHouseholdSize": 5.9,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 3",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "karachi-south",
+      "provinceId": "sindh",
+      "tier": "A",
+      "name": {
+        "en": "Karachi South",
+        "ur": "کراچی جنوبی",
+        "sd": "ڪراچي ڏکڻ"
+      },
+      "census2023": {
+        "population": 2329764,
+        "areaSqKm": 122,
+        "urbanPct": 100.0,
+        "avgHouseholdSize": 5.4,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 3",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "karachi-west",
+      "provinceId": "sindh",
+      "tier": "A",
+      "name": {
+        "en": "Karachi West",
+        "ur": "کراچی غربی",
+        "sd": "ڪراچي اولهه"
+      },
+      "census2023": {
+        "population": 2679380,
+        "areaSqKm": 370,
+        "urbanPct": 90.71,
+        "avgHouseholdSize": 5.7,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 3",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "kashmore",
+      "provinceId": "sindh",
+      "tier": "B",
+      "name": {
+        "en": "Kashmore",
+        "ur": "کشمور",
+        "sd": "ڪشمور"
+      },
+      "census2023": {
+        "population": 1233957,
+        "areaSqKm": 2580,
+        "urbanPct": 22.03,
+        "avgHouseholdSize": 5.9,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 4",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "keamari",
+      "provinceId": "sindh",
+      "tier": "A",
+      "name": {
+        "en": "Keamari",
+        "ur": "کیماڑی",
+        "sd": "ڪياماڙي"
+      },
+      "census2023": {
+        "population": 2068451,
+        "areaSqKm": 559,
+        "urbanPct": 100.0,
+        "avgHouseholdSize": 6.4,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 4",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "khairpur",
+      "provinceId": "sindh",
+      "tier": "B",
+      "name": {
+        "en": "Khairpur",
+        "ur": "خیرپور",
+        "sd": "خيرپور"
+      },
+      "census2023": {
+        "population": 2597535,
+        "areaSqKm": 15910,
+        "urbanPct": 32.5,
+        "avgHouseholdSize": 5.7,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 4",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "korangi",
+      "provinceId": "sindh",
+      "tier": "A",
+      "name": {
+        "en": "Korangi",
+        "ur": "کورنگی",
+        "sd": "ڪورنگي"
+      },
+      "census2023": {
+        "population": 3128971,
+        "areaSqKm": 108,
+        "urbanPct": 100.0,
+        "avgHouseholdSize": 6.3,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 4",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "larkana",
+      "provinceId": "sindh",
+      "tier": "A",
+      "name": {
+        "en": "Larkana",
+        "ur": "لاڑکانہ",
+        "sd": "لاڙڪاڻو"
+      },
+      "census2023": {
+        "population": 1784453,
+        "areaSqKm": 1948,
+        "urbanPct": 44.73,
+        "avgHouseholdSize": 5.5,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 5",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "malir",
+      "provinceId": "sindh",
+      "tier": "A",
+      "name": {
+        "en": "Malir",
+        "ur": "ملیر",
+        "sd": "ملير"
+      },
+      "census2023": {
+        "population": 2432248,
+        "areaSqKm": 2160,
+        "urbanPct": 47.95,
+        "avgHouseholdSize": 5.7,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 5",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "matiari",
+      "provinceId": "sindh",
+      "tier": "B",
+      "name": {
+        "en": "Matiari",
+        "ur": "مٹیاری",
+        "sd": "مٽياري"
+      },
+      "census2023": {
+        "population": 849383,
+        "areaSqKm": 1417,
+        "urbanPct": 23.86,
+        "avgHouseholdSize": 5.3,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 5",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "mirpur-khas",
+      "provinceId": "sindh",
+      "tier": "B",
+      "name": {
+        "en": "Mirpur Khas",
+        "ur": "میرپور خاص",
+        "sd": "ميرپور خاص"
+      },
+      "census2023": {
+        "population": 1681386,
+        "areaSqKm": 2925,
+        "urbanPct": 29.27,
+        "avgHouseholdSize": 5.3,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 5",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "naushahro-feroze",
+      "provinceId": "sindh",
+      "tier": "B",
+      "name": {
+        "en": "Naushahro Feroze",
+        "ur": "نوشہرو فیروز",
+        "sd": "نوشهرو فيروز"
+      },
+      "census2023": {
+        "population": 1777082,
+        "areaSqKm": 2946,
+        "urbanPct": 28.54,
+        "avgHouseholdSize": 5.5,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 6",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "sanghar",
+      "provinceId": "sindh",
+      "tier": "B",
+      "name": {
+        "en": "Sanghar",
+        "ur": "سانگھڑ",
+        "sd": "سانگهڙ"
+      },
+      "census2023": {
+        "population": 2308465,
+        "areaSqKm": 10728,
+        "urbanPct": 27.32,
+        "avgHouseholdSize": 5.6,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 6",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "shaheed-benazirabad",
+      "provinceId": "sindh",
+      "tier": "B",
+      "name": {
+        "en": "Shaheed Benazirabad",
+        "ur": "شہید بینظیر آباد",
+        "sd": "شهيد بينظير آباد"
+      },
+      "census2023": {
+        "population": 1845102,
+        "areaSqKm": 4502,
+        "urbanPct": 32.42,
+        "avgHouseholdSize": 5.5,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 6",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "shikarpur",
+      "provinceId": "sindh",
+      "tier": "B",
+      "name": {
+        "en": "Shikarpur",
+        "ur": "شکارپور",
+        "sd": "شڪارپور"
+      },
+      "census2023": {
+        "population": 1386330,
+        "areaSqKm": 2512,
+        "urbanPct": 22.99,
+        "avgHouseholdSize": 6.4,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 6",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "sujawal",
+      "provinceId": "sindh",
+      "tier": "B",
+      "name": {
+        "en": "Sujawal",
+        "ur": "سجاول",
+        "sd": "سجاول"
+      },
+      "census2023": {
+        "population": 839292,
+        "areaSqKm": 8785,
+        "urbanPct": 10.59,
+        "avgHouseholdSize": 5.2,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 7",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "sukkur",
+      "provinceId": "sindh",
+      "tier": "B",
+      "name": {
+        "en": "Sukkur",
+        "ur": "سکھر",
+        "sd": "سکر"
+      },
+      "census2023": {
+        "population": 1639897,
+        "areaSqKm": 5165,
+        "urbanPct": 49.7,
+        "avgHouseholdSize": 6.1,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 7",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "tando-allahyar",
+      "provinceId": "sindh",
+      "tier": "B",
+      "name": {
+        "en": "Tando Allahyar",
+        "ur": "ٹنڈو الہ یار",
+        "sd": "ٽنڊو الهيار"
+      },
+      "census2023": {
+        "population": 922012,
+        "areaSqKm": 1554,
+        "urbanPct": 30.99,
+        "avgHouseholdSize": 5.1,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 7",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "tando-muhammad-khan",
+      "provinceId": "sindh",
+      "tier": "B",
+      "name": {
+        "en": "Tando Muhammad Khan",
+        "ur": "ٹنڈو محمد خان",
+        "sd": "ٽنڊو محمد خان"
+      },
+      "census2023": {
+        "population": 726119,
+        "areaSqKm": 1423,
+        "urbanPct": 22.33,
+        "avgHouseholdSize": 5.0,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 7",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "tharparkar",
+      "provinceId": "sindh",
+      "tier": "B",
+      "name": {
+        "en": "Tharparkar",
+        "ur": "تھرپارکر",
+        "sd": "ٿرپارڪر"
+      },
+      "census2023": {
+        "population": 1778407,
+        "areaSqKm": 19637,
+        "urbanPct": 8.12,
+        "avgHouseholdSize": 5.4,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 8",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "thatta",
+      "provinceId": "sindh",
+      "tier": "A",
+      "name": {
+        "en": "Thatta",
+        "ur": "ٹھٹھہ",
+        "sd": "ٺٽو"
+      },
+      "census2023": {
+        "population": 1083191,
+        "areaSqKm": 8570,
+        "urbanPct": 17.88,
+        "avgHouseholdSize": 5.2,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 8",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "umer-kot",
+      "provinceId": "sindh",
+      "tier": "B",
+      "name": {
+        "en": "Umer Kot",
+        "ur": "عمرکوٹ",
+        "sd": "عمرڪوٽ"
+      },
+      "census2023": {
+        "population": 1159831,
+        "areaSqKm": 5608,
+        "urbanPct": 22.32,
+        "avgHouseholdSize": 5.2,
+        "year": "2023",
+        "source_id": "pbs-census-2023-sindh",
+        "source_ref": "Table 1, page 8",
+        "retrieved_on": "2026-11-27",
+        "confidence": "official"
+      }
+    }
+  ]
+}

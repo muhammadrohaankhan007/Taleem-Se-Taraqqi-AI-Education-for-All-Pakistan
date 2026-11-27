@@ -1,13 +1,14 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import '@fontsource/inter'
-import '@fontsource/noto-nastaliq-urdu'
-import '@fontsource/noto-naskh-arabic'
-import './index.css'
-import App from './App.tsx'
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import '@fontsource/inter';
+import '@fontsource/noto-nastaliq-urdu';
+import '@fontsource/noto-naskh-arabic';
+import './i18n';
+import './index.css';
+import App from './App.tsx';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <App />
   </StrictMode>,
-)
+);

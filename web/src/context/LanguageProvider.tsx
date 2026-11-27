@@ -2,34 +2,79 @@ import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import type { Language } from '../types';
 import { getStoredLanguage, saveStoredLanguage, LANGUAGE_KEY } from '../services/storage';
 import { getTranslation, type TranslationKey } from '../data/translations';
+import type { FontStyle, DigitStyle } from '../services/accountStorage';
 import { tts } from '../services/tts';
+import i18n from '../i18n';
 import { LanguageContext, type LanguageContextType } from './LanguageContext';
 
-const FONT_CLASS: Record<Language, string> = {
-  en: 'font-sans',
-  ur: 'font-urdu',
-  sd: 'font-sindhi',
-};
-const ALL_FONT_CLASSES = Object.values(FONT_CLASS);
+const FONT_STYLE_KEY = 'tst_font_style_v2';
+const DIGIT_STYLE_KEY = 'tst_digit_style_v2';
+const ALL_FONT_CLASSES = ['font-sans', 'font-urdu', 'font-urdu-naskh', 'font-sindhi'];
+const URDU_DIGITS = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
+
 const isLanguage = (v: unknown): v is Language => v === 'en' || v === 'ur' || v === 'sd';
+
+function getStoredFontStyle(): FontStyle {
+  try {
+    return localStorage.getItem(FONT_STYLE_KEY) === 'nastaliq' ? 'nastaliq' : 'naskh';
+  } catch {
+    return 'naskh';
+  }
+}
+
+function getStoredDigitStyle(): DigitStyle {
+  try {
+    return localStorage.getItem(DIGIT_STYLE_KEY) === 'urdu' ? 'urdu' : 'western';
+  } catch {
+    return 'western';
+  }
+}
 
 export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [lang, setLangState] = useState<Language>(() => getStoredLanguage());
+  const [fontStyle, setFontStyleState] = useState<FontStyle>(() => getStoredFontStyle());
+  const [digitStyle, setDigitStyleState] = useState<DigitStyle>(() => getStoredDigitStyle());
 
   const setLang = useCallback((next: Language) => {
     if (!isLanguage(next)) return;
-    // Persist first so a reload right after the click never reverts the choice.
-    tts.stop(); // cut off speech from the previous language; callers may speak right after
+    tts.stop();
     saveStoredLanguage(next);
+    void i18n.changeLanguage(next);
     setLangState(next);
   }, []);
 
-  const dir: 'ltr' | 'rtl' = lang === 'en' ? 'ltr' : 'rtl';
-  const fontFamily = FONT_CLASS[lang];
+  const setFontStyle = useCallback((next: FontStyle) => {
+    try {
+      localStorage.setItem(FONT_STYLE_KEY, next);
+    } catch {
+      // ignore
+    }
+    setFontStyleState(next);
+  }, []);
 
-  // Reflect the active language on the document so the whole page (including modals,
-  // toasts and anything outside the React tree wrapper) switches direction and typeface.
+  const setDigitStyle = useCallback((next: DigitStyle) => {
+    try {
+      localStorage.setItem(DIGIT_STYLE_KEY, next);
+    } catch {
+      // ignore
+    }
+    setDigitStyleState(next);
+  }, []);
+
+  const dir: 'ltr' | 'rtl' = lang === 'en' ? 'ltr' : 'rtl';
+  const fontFamily =
+    lang === 'en'
+      ? 'font-sans'
+      : lang === 'sd'
+      ? 'font-sindhi'
+      : fontStyle === 'nastaliq'
+      ? 'font-urdu'
+      : 'font-urdu-naskh';
+
   useEffect(() => {
+    if (i18n.language !== lang) {
+      void i18n.changeLanguage(lang);
+    }
     const root = document.documentElement;
     root.lang = lang;
     root.dir = dir;
@@ -38,14 +83,28 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     document.body.classList.add(fontFamily);
   }, [lang, dir, fontFamily]);
 
-  // Keep several open tabs in sync.
   useEffect(() => {
     const onStorage = (e: StorageEvent) => {
-      if (e.key === LANGUAGE_KEY && isLanguage(e.newValue)) setLangState(e.newValue);
+      if (e.key === LANGUAGE_KEY && isLanguage(e.newValue)) {
+        void i18n.changeLanguage(e.newValue);
+        setLangState(e.newValue);
+      }
     };
     window.addEventListener('storage', onStorage);
     return () => window.removeEventListener('storage', onStorage);
   }, []);
+
+  const formatNumber = useCallback(
+    (value: number | string) => {
+      const str =
+        typeof value === 'number' ? value.toLocaleString('en-US') : String(value);
+      if (digitStyle === 'urdu' && lang !== 'en') {
+        return str.replace(/\d/g, (d) => URDU_DIGITS[Number(d)] ?? d);
+      }
+      return str;
+    },
+    [digitStyle, lang],
+  );
 
   const t = useCallback(
     (key: TranslationKey, forLang?: Language) => getTranslation(key, forLang ?? lang),
@@ -58,17 +117,22 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
       setLang,
       dir,
       fontFamily,
+      fontStyle,
+      setFontStyle,
+      digitStyle,
+      setDigitStyle,
+      formatNumber,
       isUrdu: lang === 'ur',
       isSindhi: lang === 'sd',
       isEnglish: lang === 'en',
       t,
     }),
-    [lang, setLang, dir, fontFamily, t],
+    [lang, setLang, dir, fontFamily, fontStyle, setFontStyle, digitStyle, setDigitStyle, formatNumber, t],
   );
 
   return (
     <LanguageContext.Provider value={value}>
-      <div className="min-h-screen bg-slate-50 bg-subtle-pattern text-slate-900" dir={dir} lang={lang}>
+      <div className={`min-h-screen bg-[#FAF8F4] text-slate-900 ${fontFamily}`} dir={dir} lang={lang}>
         {children}
       </div>
     </LanguageContext.Provider>

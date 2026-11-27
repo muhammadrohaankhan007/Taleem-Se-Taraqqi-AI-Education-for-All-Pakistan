@@ -1,0 +1,21 @@
+{
+  "retrieved_on": "2026-11-27",
+  "files": [
+    {
+      "source_id": "pbs-census-2023-punjab",
+      "file": "table_1_punjab_districts.pdf",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_1_punjab_districts.pdf",
+      "sha256": "a6d71fcdff9e766bf679b0f084600c2d255028b7be659b048c29351d1731650d",
+      "bytes": 571387,
+      "retrieved_on": "2026-11-27"
+    },
+    {
+      "source_id": "pbs-census-2023-sindh",
+      "file": "table_1_sindh_districts.pdf",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_1_sindh_districts.pdf",
+      "sha256": "765b0627293a312e6a68ba9a602e55c3af57e459b5fd9fc8a04fcabff4b63f58",
+      "bytes": 517605,
+      "retrieved_on": "2026-11-27"
+    }
+  ]
+}

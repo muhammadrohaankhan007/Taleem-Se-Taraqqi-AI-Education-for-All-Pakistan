@@ -1,0 +1,54 @@
+{
+  "review_status": "ai_draft",
+  "project": {
+    "name": {
+      "en": "Taleem Se Taraqqi",
+      "ur": "تعلیم سے ترقی",
+      "sd": "تعليم سي ترقي"
+    },
+    "team": "{{PLACEHOLDER: Team member names}}",
+    "institution": "{{PLACEHOLDER: Institution / University name}}",
+    "supervisor": "{{PLACEHOLDER: Project supervisor name}}",
+    "contact": "{{PLACEHOLDER: Official contact email}}"
+  },
+  "sdgAlignment": [
+    { "code": "SDG 2", "key": "sdg2" },
+    { "code": "SDG 3", "key": "sdg3" },
+    { "code": "SDG 4", "key": "sdg4" },
+    { "code": "SDG 5", "key": "sdg5" },
+    { "code": "SDG 8", "key": "sdg8" }
+  ],
+  "officialDataSources": [
+    {
+      "id": "pbs-census-2023",
+      "name": "Pakistan Bureau of Statistics — 7th Population & Housing Census 2023",
+      "url": "https://www.pbs.gov.pk/census/"
+    },
+    {
+      "id": "pbs-ag-census-2024-25",
+      "name": "Pakistan Bureau of Statistics — Agricultural Census 2024-25",
+      "url": "https://www.pbs.gov.pk/content/agriculture-census"
+    },
+    {
+      "id": "punjab-bos-pas",
+      "name": "Punjab Bureau of Statistics — Punjab Agricultural Statistics",
+      "url": "https://bos.punjab.gov.pk/"
+    },
+    {
+      "id": "sindh-bos",
+      "name": "Sindh Bureau of Statistics — Development & Agricultural Statistics",
+      "url": "https://sbos.sindh.gov.pk/"
+    },
+    {
+      "id": "smeda",
+      "name": "SMEDA — Pre-Feasibility Studies",
+      "url": "https://smeda.org/"
+    }
+  ],
+  "pilotPlan": {
+    "status": "planned",
+    "en": "Planned pilot: community learning circles in Karachi and rural Sindh (not yet started).",
+    "ur": "منصوبہ بند پائلٹ: کراچی اور دیہی سندھ کے کمیونٹی اسکولوں میں آزمائشی مرحلہ (ابھی شروع نہیں ہوا)۔",
+    "sd": "منصوبه بند پائلٽ: ڪراچي ۽ ڳوٺاڻي سنڌ جي ڪميونٽي اسڪولن ۾ آزمائشي مرحلو (اڃا شروع ناهي ٿيو)."
+  }
+}
