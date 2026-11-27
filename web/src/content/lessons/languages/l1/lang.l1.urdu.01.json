@@ -1,0 +1,687 @@
+{
+  "id": "lang.l1.urdu.01",
+  "subject": "languages",
+  "level": "L1",
+  "order": 1,
+  "prerequisites": [
+    "lang.l0.urdu.01"
+  ],
+  "skills": [
+    "urdu.words.joining"
+  ],
+  "title": {
+    "en": "Joining Urdu Letters into Everyday Words",
+    "ur": "اردو حروف جوڑ کر روزمرہ الفاظ بنانا",
+    "sd": "اردو اکر ملائي روزمره جا لفظ ٺاهڻ"
+  },
+  "objective": {
+    "en": "Join individual Urdu letters to read and build common household and market words.",
+    "ur": "الگ الگ اردو حروف کو جوڑ کر گھر اور بازار کے عام الفاظ پڑھنا اور بنانا۔",
+    "sd": "الڳ الڳ اردو اکر ملائي گهر ۽ بازار جا عام لفظ پڙهڻ ۽ ٺاهڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Joining Urdu Letters into Everyday Words",
+        "ur": "اردو حروف جوڑ کر روزمرہ الفاظ بنانا",
+        "sd": "اردو اکر ملائي روزمره جا لفظ ٺاهڻ"
+      },
+      "body": {
+        "en": "When Urdu letters join, their short forms connect smoothly: ک + ت + ا + ب = کتاب (book), پ + ا + ن + ی = پانی (water).",
+        "ur": "جب اردو حروف ملتے ہیں تو ان کی مختصر اشکال جڑ کر لفظ بناتی ہیں: ک + ت + ا + ب = کتاب، پ + ا + ن + ی = پانی۔",
+        "sd": "جڏهن اردو اکر ملن ٿا ته مڪمل لفظ بڻجن ٿا: ک + ت + ا + ب = کتاب، پ + ا + ن + ی = پانی."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Letter & Word Guide",
+        "ur": "حروف و الفاظ کی رہنمائی",
+        "sd": "اکرن ۽ لفظن جي رهنمائي"
+      },
+      "visual": "ک + ت + ا + ب = کتاب   |   پ + ا + ن + ی = پانی",
+      "caption": {
+        "en": "Join individual Urdu letters to read and build common household and market words.",
+        "ur": "الگ الگ اردو حروف کو جوڑ کر گھر اور بازار کے عام الفاظ پڑھنا اور بنانا۔",
+        "sd": "الڳ الڳ اردو اکر ملائي گهر ۽ بازار جا عام لفظ پڙهڻ ۽ ٺاهڻ."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Teacher Walkthrough",
+      "ur": "استاد کی حل شدہ مثال",
+      "sd": "استاد جو حل ٿيل مثال"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Step 1: Look at the shape/word.",
+          "ur": "مرحلہ ۱: شکل یا لفظ غور سے دیکھیں۔",
+          "sd": "مرحلو ۱: شڪل يا لفظ غور سان ڏسو."
+        },
+        "calculationOrNote": {
+          "en": "ک + ت + ا + ب = کتاب   |   پ + ا + ن + ی = پانی",
+          "ur": "ک + ت + ا + ب = کتاب   |   پ + ا + ن + ی = پانی",
+          "sd": "ک + ت + ا + ب = کتاب   |   پ + ا + ن + ی = پانی"
+        },
+        "result": {
+          "en": "Identify the key sound.",
+          "ur": "بنیادی آواز پہچانیں۔",
+          "sd": "بنيادي آواز سڃاڻو."
+        }
+      },
+      {
+        "prompt": {
+          "en": "Step 2: Apply to an everyday word.",
+          "ur": "مرحلہ ۲: روزمرہ لفظ میں پہچانیں۔",
+          "sd": "مرحلو ۲: روزمره لفظ ۾ سڃاڻو."
+        },
+        "calculationOrNote": {
+          "en": "Which word is formed by ک + ت + ا + ب?",
+          "ur": "ک + ت + ا + ب مل کر کون سا لفظ بنتا ہے؟",
+          "sd": "ک + ت + ا + ب ملي ڪهڙو لفظ ٺهي ٿو؟"
+        },
+        "result": {
+          "en": "کتاب",
+          "ur": "کتاب",
+          "sd": "کتاب"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "lang.l1.urdu.01.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which word is formed by ک + ت + ا + ب?",
+        "ur": "ک + ت + ا + ب مل کر کون سا لفظ بنتا ہے؟",
+        "sd": "ک + ت + ا + ب ملي ڪهڙو لفظ ٺهي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "کتاب",
+            "ur": "کتاب",
+            "sd": "کتاب"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "پانی",
+            "ur": "پانی",
+            "sd": "پانی"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "بازار",
+            "ur": "بازار",
+            "sd": "بازار"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "فصل",
+            "ur": "فصل",
+            "sd": "فصل"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "Look closely at the shape and dots/letters in the guide above.",
+          "ur": "اوپر دی گئی رہنمائی میں شکل اور حروف غور سے دیکھیں۔",
+          "sd": "مٿي ڏنل رهنمائيءَ ۾ شڪل ۽ اکر غور سان ڏسو."
+        },
+        {
+          "en": "ک + ت + ا + ب joins into کتاب (book).",
+          "ur": "ک + ت + ا + ب سے لفظ 'کتاب' بنتا ہے۔",
+          "sd": "ک + ت + ا + ب مان 'کتاب' ٺهي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! ک + ت + ا + ب joins into کتاب (book).",
+        "ur": "شاباش! ک + ت + ا + ب سے لفظ 'کتاب' بنتا ہے۔",
+        "sd": "شاباس! ک + ت + ا + ب مان 'کتاب' ٺهي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Try again: ک + ت + ا + ب joins into کتاب (book).",
+        "ur": "دوبارہ کوشش کریں: ک + ت + ا + ب سے لفظ 'کتاب' بنتا ہے۔",
+        "sd": "وري ڪوشش ڪريو: ک + ت + ا + ب مان 'کتاب' ٺهي ٿو."
+      }
+    },
+    {
+      "id": "lang.l1.urdu.01.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which word is formed by پ + ا + ن + ی?",
+        "ur": "پ + ا + ن + ی مل کر کون سا لفظ بنتا ہے؟",
+        "sd": "پ + ا + ن + ی ملي ڪهڙو لفظ ٺهي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "پانی",
+            "ur": "پانی",
+            "sd": "پانی"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "کتاب",
+            "ur": "کتاب",
+            "sd": "کتاب"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "گھر",
+            "ur": "گھر",
+            "sd": "گھر"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "سڑک",
+            "ur": "سڑک",
+            "sd": "سڑک"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "Look closely at the shape and dots/letters in the guide above.",
+          "ur": "اوپر دی گئی رہنمائی میں شکل اور حروف غور سے دیکھیں۔",
+          "sd": "مٿي ڏنل رهنمائيءَ ۾ شڪل ۽ اکر غور سان ڏسو."
+        },
+        {
+          "en": "پ + ا + ن + ی forms پانی (water).",
+          "ur": "پ + ا + ن + ی سے لفظ 'پانی' بنتا ہے۔",
+          "sd": "پ + ا + ن + ی مان 'پانی' ٺهي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! پ + ا + ن + ی forms پانی (water).",
+        "ur": "شاباش! پ + ا + ن + ی سے لفظ 'پانی' بنتا ہے۔",
+        "sd": "شاباس! پ + ا + ن + ی مان 'پانی' ٺهي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Try again: پ + ا + ن + ی forms پانی (water).",
+        "ur": "دوبارہ کوشش کریں: پ + ا + ن + ی سے لفظ 'پانی' بنتا ہے۔",
+        "sd": "وري ڪوشش ڪريو: پ + ا + ن + ی مان 'پانی' ٺهي ٿو."
+      }
+    },
+    {
+      "id": "lang.l1.urdu.01.p3",
+      "type": "matching",
+      "prompt": {
+        "en": "Match each prompt with its correct answer:",
+        "ur": "ہر سوال کو اس کے درست جواب سے ملائیں:",
+        "sd": "هر سوال کي صحيح جواب سان ملايو:"
+      },
+      "pairs": [
+        {
+          "id": "m1",
+          "left": {
+            "en": "What does the word 'بازار' mean?",
+            "ur": "لفظ 'بازار' کا کیا مطلب ہے؟",
+            "sd": "لفظ 'بازار' جي معنيٰ ڇا آهي؟"
+          },
+          "right": {
+            "en": "Market",
+            "ur": "Market",
+            "sd": "Market"
+          }
+        },
+        {
+          "id": "m2",
+          "left": {
+            "en": "Which letters form the word 'فصل' (crop)?",
+            "ur": "لفظ 'فصل' کن حروف سے مل کر بنا ہے؟",
+            "sd": "لفظ 'فصل' ڪهڙن اکرن مان ٺهيو آهي؟"
+          },
+          "right": {
+            "en": "ف + ص + ل",
+            "ur": "ف + ص + ل",
+            "sd": "ف + ص + ل"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "en": "Read each item aloud slowly.",
+          "ur": "ہر جملہ آہستہ آواز سے پڑھیں۔",
+          "sd": "هر جملو آهستي آواز سان پڙهو."
+        },
+        {
+          "en": "Bazaar means Market.",
+          "ur": "بازار کا مطلب خرید و فروخت کی جگہ ہے۔",
+          "sd": "بازار مان مراد مارڪيٽ آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! Both matches are right.",
+        "ur": "شاباش! دونوں جوڑے درست ہیں۔",
+        "sd": "شاباس! ٻئي جوڙا صحيح آهن."
+      },
+      "explanationWrong": {
+        "en": "Review: Bazaar means Market. | ف + ص + ل spells فصل.",
+        "ur": "جائزہ لیں: بازار کا مطلب خرید و فروخت کی جگہ ہے۔ | ف + ص + ل سے 'فصل' بنتا ہے۔",
+        "sd": "جائزو: بازار مان مراد مارڪيٽ آهي. | ف + ص + ل مان 'فصل' ٺهي ٿو."
+      }
+    },
+    {
+      "id": "lang.l1.urdu.01.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort these items into the matching category:",
+        "ur": "ان اشیاء کو درست خانے میں رکھیں:",
+        "sd": "هنن شين کي صحيح خاني ۾ رکو:"
+      },
+      "buckets": [
+        {
+          "id": "b1",
+          "label": {
+            "en": "Correct Answer for Q1",
+            "ur": "پہلے سوال کا درست جواب",
+            "sd": "پهرين سوال جو صحيح جواب"
+          }
+        },
+        {
+          "id": "b2",
+          "label": {
+            "en": "Correct Answer for Q5",
+            "ur": "آخری سوال کا درست جواب",
+            "sd": "آخري سوال جو صحيح جواب"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "کتاب",
+            "ur": "کتاب",
+            "sd": "کتاب"
+          },
+          "bucketId": "b1"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "اسکول",
+            "ur": "اسکول",
+            "sd": "اسکول"
+          },
+          "bucketId": "b2"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Recall Q1: Which word is formed by ک + ت + ا + ب?",
+          "ur": "پہلا سوال یاد کریں: ک + ت + ا + ب مل کر کون سا لفظ بنتا ہے؟",
+          "sd": "پهريون سوال ياد ڪريو: ک + ت + ا + ب ملي ڪهڙو لفظ ٺهي ٿو؟"
+        },
+        {
+          "en": "Recall Q5: Which word means 'School' in Urdu?",
+          "ur": "پانچواں سوال یاد کریں: اردو میں 'School' کے لیے کون سا لفظ استعمال ہوتا ہے؟",
+          "sd": "پنجون سوال ياد ڪريو: اردو ۾ 'School' لاءِ ڪهڙو لفظ لکجي ٿو؟"
+        }
+      ],
+      "explanationRight": {
+        "en": "Great sorting! You placed both answers accurately.",
+        "ur": "بہترین! آپ نے دونوں درست خانوں میں رکھے۔",
+        "sd": "تمام بهترين! ٻئي صحيح خاني ۾ رکيا."
+      },
+      "explanationWrong": {
+        "en": "Check which answer belongs to Q1 vs Q5.",
+        "ur": "دیکھیں کون سا جواب پہلے اور کون سا آخری سوال کا ہے۔",
+        "sd": "چيڪ ڪريو ڪهڙو جواب ڪهڙي سوال جو آهي."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "lang.l1.urdu.01.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which word is formed by ک + ت + ا + ب?",
+        "ur": "ک + ت + ا + ب مل کر کون سا لفظ بنتا ہے؟",
+        "sd": "ک + ت + ا + ب ملي ڪهڙو لفظ ٺهي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "کتاب",
+            "ur": "کتاب",
+            "sd": "کتاب"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "پانی",
+            "ur": "پانی",
+            "sd": "پانی"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "بازار",
+            "ur": "بازار",
+            "sd": "بازار"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "فصل",
+            "ur": "فصل",
+            "sd": "فصل"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "ک + ت + ا + ب joins into کتاب (book).",
+          "ur": "ک + ت + ا + ب سے لفظ 'کتاب' بنتا ہے۔",
+          "sd": "ک + ت + ا + ب مان 'کتاب' ٺهي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! ک + ت + ا + ب joins into کتاب (book).",
+        "ur": "شاباش! ک + ت + ا + ب سے لفظ 'کتاب' بنتا ہے۔",
+        "sd": "شاباس! ک + ت + ا + ب مان 'کتاب' ٺهي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Review: ک + ت + ا + ب joins into کتاب (book).",
+        "ur": "وضاحت: ک + ت + ا + ب سے لفظ 'کتاب' بنتا ہے۔",
+        "sd": "سمجهاڻي: ک + ت + ا + ب مان 'کتاب' ٺهي ٿو."
+      }
+    },
+    {
+      "id": "lang.l1.urdu.01.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which word is formed by پ + ا + ن + ی?",
+        "ur": "پ + ا + ن + ی مل کر کون سا لفظ بنتا ہے؟",
+        "sd": "پ + ا + ن + ی ملي ڪهڙو لفظ ٺهي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "پانی",
+            "ur": "پانی",
+            "sd": "پانی"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "کتاب",
+            "ur": "کتاب",
+            "sd": "کتاب"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "گھر",
+            "ur": "گھر",
+            "sd": "گھر"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "سڑک",
+            "ur": "سڑک",
+            "sd": "سڑک"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "پ + ا + ن + ی forms پانی (water).",
+          "ur": "پ + ا + ن + ی سے لفظ 'پانی' بنتا ہے۔",
+          "sd": "پ + ا + ن + ی مان 'پانی' ٺهي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! پ + ا + ن + ی forms پانی (water).",
+        "ur": "شاباش! پ + ا + ن + ی سے لفظ 'پانی' بنتا ہے۔",
+        "sd": "شاباس! پ + ا + ن + ی مان 'پانی' ٺهي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Review: پ + ا + ن + ی forms پانی (water).",
+        "ur": "وضاحت: پ + ا + ن + ی سے لفظ 'پانی' بنتا ہے۔",
+        "sd": "سمجهاڻي: پ + ا + ن + ی مان 'پانی' ٺهي ٿو."
+      }
+    },
+    {
+      "id": "lang.l1.urdu.01.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What does the word 'بازار' mean?",
+        "ur": "لفظ 'بازار' کا کیا مطلب ہے؟",
+        "sd": "لفظ 'بازار' جي معنيٰ ڇا آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "Market",
+            "ur": "Market",
+            "sd": "Market"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "School",
+            "ur": "School",
+            "sd": "School"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "River",
+            "ur": "River",
+            "sd": "River"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "Tree",
+            "ur": "Tree",
+            "sd": "Tree"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "Bazaar means Market.",
+          "ur": "بازار کا مطلب خرید و فروخت کی جگہ ہے۔",
+          "sd": "بازار مان مراد مارڪيٽ آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! Bazaar means Market.",
+        "ur": "شاباش! بازار کا مطلب خرید و فروخت کی جگہ ہے۔",
+        "sd": "شاباس! بازار مان مراد مارڪيٽ آهي."
+      },
+      "explanationWrong": {
+        "en": "Review: Bazaar means Market.",
+        "ur": "وضاحت: بازار کا مطلب خرید و فروخت کی جگہ ہے۔",
+        "sd": "سمجهاڻي: بازار مان مراد مارڪيٽ آهي."
+      }
+    },
+    {
+      "id": "lang.l1.urdu.01.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which letters form the word 'فصل' (crop)?",
+        "ur": "لفظ 'فصل' کن حروف سے مل کر بنا ہے؟",
+        "sd": "لفظ 'فصل' ڪهڙن اکرن مان ٺهيو آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "ف + ص + ل",
+            "ur": "ف + ص + ل",
+            "sd": "ف + ص + ل"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "ک + ت + ا + ب",
+            "ur": "ک + ت + ا + ب",
+            "sd": "ک + ت + ا + ب"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "ب + ا + ز + ا + ر",
+            "ur": "ب + ا + ز + ا + ر",
+            "sd": "ب + ا + ز + ا + ر"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "پ + ا + ن + ی",
+            "ur": "پ + ا + ن + ی",
+            "sd": "پ + ا + ن + ی"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "ف + ص + ل spells فصل.",
+          "ur": "ف + ص + ل سے 'فصل' بنتا ہے۔",
+          "sd": "ف + ص + ل مان 'فصل' ٺهي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! ف + ص + ل spells فصل.",
+        "ur": "شاباش! ف + ص + ل سے 'فصل' بنتا ہے۔",
+        "sd": "شاباس! ف + ص + ل مان 'فصل' ٺهي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Review: ف + ص + ل spells فصل.",
+        "ur": "وضاحت: ف + ص + ل سے 'فصل' بنتا ہے۔",
+        "sd": "سمجهاڻي: ف + ص + ل مان 'فصل' ٺهي ٿو."
+      }
+    },
+    {
+      "id": "lang.l1.urdu.01.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which word means 'School' in Urdu?",
+        "ur": "اردو میں 'School' کے لیے کون سا لفظ استعمال ہوتا ہے؟",
+        "sd": "اردو ۾ 'School' لاءِ ڪهڙو لفظ لکجي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "اسکول",
+            "ur": "اسکول",
+            "sd": "اسکول"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "پانی",
+            "ur": "پانی",
+            "sd": "پانی"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "بازار",
+            "ur": "بازار",
+            "sd": "بازار"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "انار",
+            "ur": "انار",
+            "sd": "انار"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "اسکول is School.",
+          "ur": "اسکول درست لفظ ہے۔",
+          "sd": "اسکول صحيح لفظ آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! اسکول is School.",
+        "ur": "شاباش! اسکول درست لفظ ہے۔",
+        "sd": "شاباس! اسکول صحيح لفظ آهي."
+      },
+      "explanationWrong": {
+        "en": "Review: اسکول is School.",
+        "ur": "وضاحت: اسکول درست لفظ ہے۔",
+        "sd": "سمجهاڻي: اسکول صحيح لفظ آهي."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Quick Phonics Review",
+      "ur": "صوتیات کی فوری دہرائی",
+      "sd": "آوازن جي فوري دهرائي"
+    },
+    "explanation": {
+      "en": "When Urdu letters join, their short forms connect smoothly: ک + ت + ا + ب = کتاب (book), پ + ا + ن + ی = پانی (water).",
+      "ur": "جب اردو حروف ملتے ہیں تو ان کی مختصر اشکال جڑ کر لفظ بناتی ہیں: ک + ت + ا + ب = کتاب، پ + ا + ن + ی = پانی۔",
+      "sd": "جڏهن اردو اکر ملن ٿا ته مڪمل لفظ بڻجن ٿا: ک + ت + ا + ب = کتاب، پ + ا + ن + ی = پانی."
+    },
+    "example": {
+      "en": "ک + ت + ا + ب joins into کتاب (book).",
+      "ur": "ک + ت + ا + ب سے لفظ 'کتاب' بنتا ہے۔",
+      "sd": "ک + ت + ا + ب مان 'کتاب' ٺهي ٿو."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "review_status": "ai_draft",
+  "sources": []
+}

@@ -1,0 +1,623 @@
+{
+  "id": "math.l3.percentages.04",
+  "subject": "math",
+  "level": "L3",
+  "order": 4,
+  "prerequisites": [
+    "math.l3.percentages.03"
+  ],
+  "skills": [
+    "math.percentages.discounts_commission"
+  ],
+  "title": {
+    "en": "Discounts, Mandi Commission & Price Drops (%)",
+    "ur": "رعایت، منڈی کمیشن اور قیمت میں کمی (٪)",
+    "sd": "رعايت، منڊي ڪميشن ۽ اگهه ۾ گهٽتائي (٪)"
+  },
+  "objective": {
+    "en": "Apply percentage decreases and commissions to real selling prices.",
+    "ur": "فروخت کی قیمت پر فیصد رعایت اور منڈی کمیشن کا حساب لگانا۔",
+    "sd": "وڪري جي قيمت تي سيڪڙو رعايت ۽ منڊي ڪميشن جو حساب ڪرڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Discounts, Mandi Commission & Price Drops (%)",
+        "ur": "رعایت، منڈی کمیشن اور قیمت میں کمی (٪)",
+        "sd": "رعايت، منڊي ڪميشن ۽ اگهه ۾ گهٽتائي (٪)"
+      },
+      "body": {
+        "en": "Final Price after Discount = Original Price − Discount Amount. Knowing mandi commission % protects your farm revenue.",
+        "ur": "رعایت کے بعد قیمت = اصل قیمت منفی رعایت۔ منڈی کمیشن کا حساب کسان کی آمدنی محفوظ رکھتا ہے۔",
+        "sd": "رعايت کان پوءِ قيمت = اصل قيمت ڪٽ رعايت."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Visual Guide",
+        "ur": "تصویری رہنمائی",
+        "sd": "تصويري رهنمائي"
+      },
+      "visual": "PKR 1,000 − 10% (PKR 100) = PKR 900",
+      "caption": {
+        "en": "Calculate the percentage amount first, then subtract.",
+        "ur": "پہلے فیصد رقم نکالیں، پھر اصل قیمت سے منفی کریں۔",
+        "sd": "پهرين سيڪڙو رقم ڪڍو، پوءِ اصل مان ڪٽيو."
+      }
+    },
+    {
+      "type": "district_fact",
+      "heading": {
+        "en": "In Your District",
+        "ur": "آپ کے ضلع میں",
+        "sd": "اوهان جي ضلعي ۾"
+      },
+      "factCategory": "crops",
+      "intro": {
+        "en": "See how real numbers from your district connect to this math skill:",
+        "ur": "دیکھیں آپ کے ضلع کے حقیقی اعداد اس ریاضی کی مہارت سے کیسے جڑتے ہیں:",
+        "sd": "ڏسو ته اوهان جي ضلعي جا حقيقي انگ هن حسابي مهارت سان ڪيئن جڙن ٿا:"
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: 5% Commission on PKR 20,000",
+      "ur": "مثال: ۲۰,۰۰۰ پر ۵٪ کمیشن",
+      "sd": "مثال: ۲۰,۰۰۰ تي ۵٪ ڪميشن"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Find 10% first",
+          "ur": "پہلے ۱۰٪ نکالیں",
+          "sd": "پهرين ۱۰٪ ڪڍو"
+        },
+        "calculationOrNote": {
+          "en": "20,000 ÷ 10 = 2,000",
+          "ur": "۲۰,۰۰۰ ÷ ۱۰ = ۲,۰۰۰",
+          "sd": "2,000"
+        },
+        "result": {
+          "en": "PKR 2,000",
+          "ur": "۲,۰۰۰ روپے",
+          "sd": "PKR 2,000"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Halve for 5%",
+          "ur": "۵٪ کے لیے آدھا کریں",
+          "sd": "۵٪ لاءِ اڌ ڪريو"
+        },
+        "calculationOrNote": {
+          "en": "2,000 ÷ 2 = 1,000",
+          "ur": "۲,۰۰۰ ÷ ۲ = ۱,۰۰۰",
+          "sd": "1,000"
+        },
+        "result": {
+          "en": "PKR 1,000 commission",
+          "ur": "۱,۰۰۰ کمیشن",
+          "sd": "PKR 1,000"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "math.l3.percentages.04.item.1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "A PKR 2,000 item has a 10% discount. New price?",
+        "ur": "۲,۰۰۰ روپے کی چیز پر ۱۰٪ رعایت ہے۔ نئی قیمت؟",
+        "sd": "۲,۰۰۰ جي شيءِ تي ۱۰٪ رعايت آهي. نئين قيمت؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "1700",
+            "ur": "1700",
+            "sd": "1700"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "1800",
+            "ur": "1800",
+            "sd": "1800"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "1900",
+            "ur": "1900",
+            "sd": "1900"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "200",
+            "ur": "200",
+            "sd": "200"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 10% of 2000 is 200; 2000 − 200 = 1800.",
+        "ur": "شاباش! ۲۰۰۰ - ۲۰۰ = ۱۸۰۰ روپے۔",
+        "sd": "شاباس! ۲۰۰۰ - ۲۰۰ = ۱۸۰۰ رپيا."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 10% of 2000 is 200; 2000 − 200 = 1800.",
+        "ur": "دوبارہ دیکھیں۔ ۲۰۰۰ - ۲۰۰ = ۱۸۰۰ روپے۔",
+        "sd": "وري ڏسو. ۲۰۰۰ - ۲۰۰ = ۱۸۰۰ رپيا."
+      }
+    },
+    {
+      "id": "math.l3.percentages.04.item.2",
+      "type": "numeric",
+      "prompt": {
+        "en": "A mandi agent charges 5% on PKR 10,000 sales. Fee?",
+        "ur": "۱۰,۰۰۰ فروخت پر ۵٪ کمیشن کتنا بنے گا؟",
+        "sd": "۱۰,۰۰۰ وڪري تي ۵٪ ڪميشن ڪيترو ٿيندو؟"
+      },
+      "answer": 500,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 5% of 10,000 = 500.",
+        "ur": "بہترین! ۱۰,۰۰۰ کا ۵ فیصد ۵۰۰ روپے ہے۔",
+        "sd": "تمام بهترين! ۱۰,۰۰۰ جو ۵ سيڪڙو ۵۰۰ رپيا آهي."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 5% of 10,000 = 500.",
+        "ur": "طریقہ دیکھیں: ۱۰,۰۰۰ کا ۵ فیصد ۵۰۰ روپے ہے۔",
+        "sd": "طريقو ڏسو: ۱۰,۰۰۰ جو ۵ سيڪڙو ۵۰۰ رپيا آهي."
+      }
+    },
+    {
+      "id": "math.l3.percentages.04.item.3",
+      "type": "ordering",
+      "prompt": {
+        "en": "Arrange these values from smallest to largest:",
+        "ur": "ان اعداد کو سب سے چھوٹے سے بڑے کی ترتیب میں رکھیں:",
+        "sd": "هنن انگن کي ننڍي کان وڏي ترتيب ۾ رکو:"
+      },
+      "items": [
+        {
+          "id": "n2",
+          "label": {
+            "en": "1800",
+            "ur": "1800",
+            "sd": "1800"
+          }
+        },
+        {
+          "id": "n3",
+          "label": {
+            "en": "3600",
+            "ur": "3600",
+            "sd": "3600"
+          }
+        },
+        {
+          "id": "n1",
+          "label": {
+            "en": "500",
+            "ur": "500",
+            "sd": "500"
+          }
+        }
+      ],
+      "correctOrder": [
+        "n1",
+        "n2",
+        "n3"
+      ],
+      "hints": [
+        {
+          "en": "Start by finding the smallest number.",
+          "ur": "سب سے پہلے سب سے چھوٹا عدد تلاش کریں۔",
+          "sd": "سڀ کان اڳ ننڍو انگ ڳوليو."
+        },
+        {
+          "en": "500 is smaller than 1800, which is smaller than 3600.",
+          "ur": "500 عدد 1800 سے چھوٹا ہے اور 1800 عدد 3600 سے چھوٹا ہے۔",
+          "sd": "500 انگ 1800 کان ننڍو آهي ۽ 1800 انگ 3600 کان ننڍو آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct ascending order: 500 < 1800 < 3600.",
+        "ur": "درست ترتیب: 500 < 1800 < 3600۔",
+        "sd": "صحيح ترتيب: 500 < 1800 < 3600."
+      },
+      "explanationWrong": {
+        "en": "Smallest to largest is 500, then 1800, then 3600.",
+        "ur": "چھوٹے سے بڑے کی درست ترتیب 500، 1800، 3600 ہے۔",
+        "sd": "ننڍي کان وڏي ترتيب 500، 1800، 3600 آهي."
+      }
+    },
+    {
+      "id": "math.l3.percentages.04.item.4",
+      "type": "matching",
+      "prompt": {
+        "en": "Match each question with its correct answer:",
+        "ur": "ہر سوال کو اس کے درست جواب سے ملائیں:",
+        "sd": "هر سوال کي ان جي صحيح جواب سان ملايو:"
+      },
+      "pairs": [
+        {
+          "id": "m1",
+          "left": {
+            "en": "Crop price drops 10% from PKR 4,000/maund. New price?",
+            "ur": "۴,۰۰۰ فی من قیمت میں ۱۰٪ کمی۔ نئی قیمت؟",
+            "sd": "۴,۰۰۰ في مڻ اگهه ۾ ۱۰٪ گهٽتائي. نئون اگهه؟"
+          },
+          "right": {
+            "en": "3600",
+            "ur": "3600",
+            "sd": "3600"
+          }
+        },
+        {
+          "id": "m2",
+          "left": {
+            "en": "25% discount on a PKR 800 bag. Discount amount?",
+            "ur": "۸۰۰ روپے کے تھیلے پر ۲۵٪ رعایت کتنے روپے؟",
+            "sd": "۸۰۰ جي ٿيلهي تي ۲۵٪ رعايت ڪيترا رپيا؟"
+          },
+          "right": {
+            "en": "200",
+            "ur": "200",
+            "sd": "200"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "en": "Solve the first expression, then match it.",
+          "ur": "پہلی عبارت حل کریں اور جواب سے ملائیں۔",
+          "sd": "پهريون سوال حل ڪري جواب سان ملايو."
+        },
+        {
+          "en": "10% of 4000 is 400; 4000 − 400 = 3600.",
+          "ur": "۴۰۰۰ - ۴۰۰ = ۳۶۰۰ روپے۔",
+          "sd": "۴۰۰۰ - ۴۰۰ = ۳۶۰۰ رپيا."
+        }
+      ],
+      "explanationRight": {
+        "en": "Great matching! Both pairs are accurate.",
+        "ur": "شاباش! دونوں جوڑے بالکل درست ہیں۔",
+        "sd": "شاباس! ٻئي جوڙا بلڪل صحيح آهن."
+      },
+      "explanationWrong": {
+        "en": "Review: 10% of 4000 is 400; 4000 − 400 = 3600. | 25% of 800 = 800 ÷ 4 = 200.",
+        "ur": "جائزہ لیں: ۴۰۰۰ - ۴۰۰ = ۳۶۰۰ روپے۔ | ۸۰۰ کا چوتھائی ۲۰۰ روپے ہے۔",
+        "sd": "جائزو وٺو: ۴۰۰۰ - ۴۰۰ = ۳۶۰۰ رپيا. | ۸۰۰ جو چوٿون حصو ۲۰۰ رپيا آهي."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "math.l3.percentages.04.item.101",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "A PKR 2,000 item has a 10% discount. New price?",
+        "ur": "۲,۰۰۰ روپے کی چیز پر ۱۰٪ رعایت ہے۔ نئی قیمت؟",
+        "sd": "۲,۰۰۰ جي شيءِ تي ۱۰٪ رعايت آهي. نئين قيمت؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "1700",
+            "ur": "1700",
+            "sd": "1700"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "1800",
+            "ur": "1800",
+            "sd": "1800"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "1900",
+            "ur": "1900",
+            "sd": "1900"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "200",
+            "ur": "200",
+            "sd": "200"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 10% of 2000 is 200; 2000 − 200 = 1800.",
+        "ur": "شاباش! ۲۰۰۰ - ۲۰۰ = ۱۸۰۰ روپے۔",
+        "sd": "شاباس! ۲۰۰۰ - ۲۰۰ = ۱۸۰۰ رپيا."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 10% of 2000 is 200; 2000 − 200 = 1800.",
+        "ur": "دوبارہ دیکھیں۔ ۲۰۰۰ - ۲۰۰ = ۱۸۰۰ روپے۔",
+        "sd": "وري ڏسو. ۲۰۰۰ - ۲۰۰ = ۱۸۰۰ رپيا."
+      }
+    },
+    {
+      "id": "math.l3.percentages.04.item.102",
+      "type": "numeric",
+      "prompt": {
+        "en": "A mandi agent charges 5% on PKR 10,000 sales. Fee?",
+        "ur": "۱۰,۰۰۰ فروخت پر ۵٪ کمیشن کتنا بنے گا؟",
+        "sd": "۱۰,۰۰۰ وڪري تي ۵٪ ڪميشن ڪيترو ٿيندو؟"
+      },
+      "answer": 500,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 5% of 10,000 = 500.",
+        "ur": "بہترین! ۱۰,۰۰۰ کا ۵ فیصد ۵۰۰ روپے ہے۔",
+        "sd": "تمام بهترين! ۱۰,۰۰۰ جو ۵ سيڪڙو ۵۰۰ رپيا آهي."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 5% of 10,000 = 500.",
+        "ur": "طریقہ دیکھیں: ۱۰,۰۰۰ کا ۵ فیصد ۵۰۰ روپے ہے۔",
+        "sd": "طريقو ڏسو: ۱۰,۰۰۰ جو ۵ سيڪڙو ۵۰۰ رپيا آهي."
+      }
+    },
+    {
+      "id": "math.l3.percentages.04.item.103",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Crop price drops 10% from PKR 4,000/maund. New price?",
+        "ur": "۴,۰۰۰ فی من قیمت میں ۱۰٪ کمی۔ نئی قیمت؟",
+        "sd": "۴,۰۰۰ في مڻ اگهه ۾ ۱۰٪ گهٽتائي. نئون اگهه؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "3400",
+            "ur": "3400",
+            "sd": "3400"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "3600",
+            "ur": "3600",
+            "sd": "3600"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "3800",
+            "ur": "3800",
+            "sd": "3800"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "3900",
+            "ur": "3900",
+            "sd": "3900"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 10% of 4000 is 400; 4000 − 400 = 3600.",
+        "ur": "شاباش! ۴۰۰۰ - ۴۰۰ = ۳۶۰۰ روپے۔",
+        "sd": "شاباس! ۴۰۰۰ - ۴۰۰ = ۳۶۰۰ رپيا."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 10% of 4000 is 400; 4000 − 400 = 3600.",
+        "ur": "دوبارہ دیکھیں۔ ۴۰۰۰ - ۴۰۰ = ۳۶۰۰ روپے۔",
+        "sd": "وري ڏسو. ۴۰۰۰ - ۴۰۰ = ۳۶۰۰ رپيا."
+      }
+    },
+    {
+      "id": "math.l3.percentages.04.item.104",
+      "type": "numeric",
+      "prompt": {
+        "en": "25% discount on a PKR 800 bag. Discount amount?",
+        "ur": "۸۰۰ روپے کے تھیلے پر ۲۵٪ رعایت کتنے روپے؟",
+        "sd": "۸۰۰ جي ٿيلهي تي ۲۵٪ رعايت ڪيترا رپيا؟"
+      },
+      "answer": 200,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 25% of 800 = 800 ÷ 4 = 200.",
+        "ur": "بہترین! ۸۰۰ کا چوتھائی ۲۰۰ روپے ہے۔",
+        "sd": "تمام بهترين! ۸۰۰ جو چوٿون حصو ۲۰۰ رپيا آهي."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 25% of 800 = 800 ÷ 4 = 200.",
+        "ur": "طریقہ دیکھیں: ۸۰۰ کا چوتھائی ۲۰۰ روپے ہے۔",
+        "sd": "طريقو ڏسو: ۸۰۰ جو چوٿون حصو ۲۰۰ رپيا آهي."
+      }
+    },
+    {
+      "id": "math.l3.percentages.04.item.105",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "10% profit on PKR 5,000 cost. Selling price?",
+        "ur": "۵,۰۰۰ لاگت پر ۱۰٪ منافع۔ فروخت کی قیمت؟",
+        "sd": "۵,۰۰۰ لاڳت تي ۱۰٪ منافعو. وڪري جي قيمت؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "5100",
+            "ur": "5100",
+            "sd": "5100"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "5250",
+            "ur": "5250",
+            "sd": "5250"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "5500",
+            "ur": "5500",
+            "sd": "5500"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "6000",
+            "ur": "6000",
+            "sd": "6000"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 5000 + 500 = 5500.",
+        "ur": "شاباش! ۵۰۰۰ + ۵۰۰ = ۵۵۰۰ روپے۔",
+        "sd": "شاباس! ۵۰۰۰ + ۵۰۰ = ۵۵۰۰ رپيا."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 5000 + 500 = 5500.",
+        "ur": "دوبارہ دیکھیں۔ ۵۰۰۰ + ۵۰۰ = ۵۵۰۰ روپے۔",
+        "sd": "وري ڏسو. ۵۰۰۰ + ۵۰۰ = ۵۵۰۰ رپيا."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review This Step Simply",
+      "ur": "آئیے اس تصور کو سادہ انداز میں دہرائیں",
+      "sd": "اچو ته هن تصور کي سادي طريقي سان دهرايون"
+    },
+    "explanation": {
+      "en": "Final Price after Discount = Original Price − Discount Amount. Knowing mandi commission % protects your farm revenue.",
+      "ur": "رعایت کے بعد قیمت = اصل قیمت منفی رعایت۔ منڈی کمیشن کا حساب کسان کی آمدنی محفوظ رکھتا ہے۔",
+      "sd": "رعايت کان پوءِ قيمت = اصل قيمت ڪٽ رعايت."
+    },
+    "example": {
+      "en": "10% of 2000 is 200; 2000 − 200 = 1800.",
+      "ur": "۲۰۰۰ - ۲۰۰ = ۱۸۰۰ روپے۔",
+      "sd": "۲۰۰۰ - ۲۰۰ = ۱۸۰۰ رپيا."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "crops"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "mnfsr-cap-2024-25"
+  ]
+}

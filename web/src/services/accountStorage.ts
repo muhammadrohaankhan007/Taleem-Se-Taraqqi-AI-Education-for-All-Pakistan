@@ -1,4 +1,6 @@
 import type { Language } from '../types';
+import type { LessonLevel, LessonSubject } from '../schemas/lessonSchema';
+import type { MasteryRecord, SpacedReviewItem } from './spacedReview';
 
 export type LearnerRole = 'child' | 'adult' | 'elder';
 export type FontStyle = 'naskh' | 'nastaliq';
@@ -17,6 +19,11 @@ export interface FamilyLearnerProfile {
   livelihoods: string[];
   onboardingComplete: boolean;
   stars: number;
+  subjectLevels?: Partial<Record<LessonSubject, LessonLevel>>;
+  lessonMastery?: Record<string, MasteryRecord>;
+  reviewQueue?: SpacedReviewItem[];
+  gentleStreakDays?: number;
+  lastStudiedDate?: string;
   createdAt: string;
 }
 

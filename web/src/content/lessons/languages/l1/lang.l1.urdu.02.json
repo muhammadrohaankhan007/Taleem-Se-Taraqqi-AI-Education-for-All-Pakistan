@@ -1,0 +1,679 @@
+{
+  "id": "lang.l1.urdu.02",
+  "subject": "languages",
+  "level": "L1",
+  "order": 2,
+  "prerequisites": [
+    "lang.l1.urdu.01"
+  ],
+  "skills": [
+    "urdu.sentences.short"
+  ],
+  "title": {
+    "en": "Reading Short Urdu Sentences & Everyday Signs",
+    "ur": "مختصر اردو جملے اور روزمرہ تختیاں پڑھنا",
+    "sd": "مختصر اردو جملا ۽ روزمره جا بورڊ پڙهڻ"
+  },
+  "objective": {
+    "en": "Read short everyday Urdu sentences and identify key information on signs.",
+    "ur": "روزمرہ کے مختصر اردو جملے پڑھنا اور ضروری ہدایات سمجھنا۔",
+    "sd": "روزمره جا مختصر اردو جملا پڙهڻ ۽ ضروري هدايتون سمجهڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Reading Short Urdu Sentences & Everyday Signs",
+        "ur": "مختصر اردو جملے اور روزمرہ تختیاں پڑھنا",
+        "sd": "مختصر اردو جملا ۽ روزمره جا بورڊ پڙهڻ"
+      },
+      "body": {
+        "en": "In Urdu sentences, the action word (verb) usually comes at the end: 'صاف پانی پینا صحت کے لیے اچھا ہے۔'",
+        "ur": "اردو جملے میں فعل (کام) عموماً آخر میں آتا ہے: 'صاف پانی پینا صحت کے لیے اچھا ہے۔'",
+        "sd": "اردو جملي ۾ فعل عام طور آخر ۾ ايندو آهي."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Letter & Word Guide",
+        "ur": "حروف و الفاظ کی رہنمائی",
+        "sd": "اکرن ۽ لفظن جي رهنمائي"
+      },
+      "visual": "فاعل + مفعول + فعل  →  زینب کتاب پڑھتی ہے۔",
+      "caption": {
+        "en": "Read short everyday Urdu sentences and identify key information on signs.",
+        "ur": "روزمرہ کے مختصر اردو جملے پڑھنا اور ضروری ہدایات سمجھنا۔",
+        "sd": "روزمره جا مختصر اردو جملا پڙهڻ ۽ ضروري هدايتون سمجهڻ."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Teacher Walkthrough",
+      "ur": "استاد کی حل شدہ مثال",
+      "sd": "استاد جو حل ٿيل مثال"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Step 1: Look at the shape/word.",
+          "ur": "مرحلہ ۱: شکل یا لفظ غور سے دیکھیں۔",
+          "sd": "مرحلو ۱: شڪل يا لفظ غور سان ڏسو."
+        },
+        "calculationOrNote": {
+          "en": "فاعل + مفعول + فعل  →  زینب کتاب پڑھتی ہے۔",
+          "ur": "فاعل + مفعول + فعل  →  زینب کتاب پڑھتی ہے۔",
+          "sd": "فاعل + مفعول + فعل  →  زینب کتاب پڑھتی ہے۔"
+        },
+        "result": {
+          "en": "Identify the key sound.",
+          "ur": "بنیادی آواز پہچانیں۔",
+          "sd": "بنيادي آواز سڃاڻو."
+        }
+      },
+      {
+        "prompt": {
+          "en": "Step 2: Apply to an everyday word.",
+          "ur": "مرحلہ ۲: روزمرہ لفظ میں پہچانیں۔",
+          "sd": "مرحلو ۲: روزمره لفظ ۾ سڃاڻو."
+        },
+        "calculationOrNote": {
+          "en": "In 'زینب کتاب پڑھتی ہے', who is reading?",
+          "ur": "'زینب کتاب پڑھتی ہے' میں کون پڑھ رہا ہے؟",
+          "sd": "'زینب کتاب پڑھتی ہے' ۾ ڪير پڙهي رهيو آهي؟"
+        },
+        "result": {
+          "en": "Zainab (زینب)",
+          "ur": "Zainab (زینب)",
+          "sd": "Zainab (زینب)"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "lang.l1.urdu.02.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "In 'زینب کتاب پڑھتی ہے', who is reading?",
+        "ur": "'زینب کتاب پڑھتی ہے' میں کون پڑھ رہا ہے؟",
+        "sd": "'زینب کتاب پڑھتی ہے' ۾ ڪير پڙهي رهيو آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "Zainab (زینب)",
+            "ur": "Zainab (زینب)",
+            "sd": "Zainab (زینب)"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "Book (کتاب)",
+            "ur": "Book (کتاب)",
+            "sd": "Book (کتاب)"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "Market (بازار)",
+            "ur": "Market (بازار)",
+            "sd": "Market (بازار)"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "Water (پانی)",
+            "ur": "Water (پانی)",
+            "sd": "Water (پانی)"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "Look closely at the shape and dots/letters in the guide above.",
+          "ur": "اوپر دی گئی رہنمائی میں شکل اور حروف غور سے دیکھیں۔",
+          "sd": "مٿي ڏنل رهنمائيءَ ۾ شڪل ۽ اکر غور سان ڏسو."
+        },
+        {
+          "en": "Zainab is the subject doing the reading.",
+          "ur": "اس جملے میں زینب فاعل ہے۔",
+          "sd": "هن جملي ۾ زينب پڙهندڙ آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! Zainab is the subject doing the reading.",
+        "ur": "شاباش! اس جملے میں زینب فاعل ہے۔",
+        "sd": "شاباس! هن جملي ۾ زينب پڙهندڙ آهي."
+      },
+      "explanationWrong": {
+        "en": "Try again: Zainab is the subject doing the reading.",
+        "ur": "دوبارہ کوشش کریں: اس جملے میں زینب فاعل ہے۔",
+        "sd": "وري ڪوشش ڪريو: هن جملي ۾ زينب پڙهندڙ آهي."
+      }
+    },
+    {
+      "id": "lang.l1.urdu.02.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What does the sign 'بچوں کی پہنچ سے دور رکھیں' warn?",
+        "ur": "ہدایت 'بچوں کی پہنچ سے دور رکھیں' کا کیا مطلب ہے؟",
+        "sd": "هدايت 'بچوں کی پہنچ سے دور رکھیں' جي معنيٰ ڇا آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "Keep out of reach of children",
+            "ur": "Keep out of reach of children",
+            "sd": "Keep out of reach of children"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "Open daily",
+            "ur": "Open daily",
+            "sd": "Open daily"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "Free water",
+            "ur": "Free water",
+            "sd": "Free water"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "Bus stop",
+            "ur": "Bus stop",
+            "sd": "Bus stop"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "Look closely at the shape and dots/letters in the guide above.",
+          "ur": "اوپر دی گئی رہنمائی میں شکل اور حروف غور سے دیکھیں۔",
+          "sd": "مٿي ڏنل رهنمائيءَ ۾ شڪل ۽ اکر غور سان ڏسو."
+        },
+        {
+          "en": "This safety label warns to keep medicines/chemicals away from children.",
+          "ur": "یہ حفاظتی ہدایت دوائیں اور کیمیکل بچوں سے دور رکھنے کا کہتی ہے۔",
+          "sd": "هي هدايت دوائن کي ٻارن کان پري رکڻ جو چوي ٿي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! This safety label warns to keep medicines/chemicals away from children.",
+        "ur": "شاباش! یہ حفاظتی ہدایت دوائیں اور کیمیکل بچوں سے دور رکھنے کا کہتی ہے۔",
+        "sd": "شاباس! هي هدايت دوائن کي ٻارن کان پري رکڻ جو چوي ٿي."
+      },
+      "explanationWrong": {
+        "en": "Try again: This safety label warns to keep medicines/chemicals away from children.",
+        "ur": "دوبارہ کوشش کریں: یہ حفاظتی ہدایت دوائیں اور کیمیکل بچوں سے دور رکھنے کا کہتی ہے۔",
+        "sd": "وري ڪوشش ڪريو: هي هدايت دوائن کي ٻارن کان پري رکڻ جو چوي ٿي."
+      }
+    },
+    {
+      "id": "lang.l1.urdu.02.p3",
+      "type": "matching",
+      "prompt": {
+        "en": "Match each prompt with its correct answer:",
+        "ur": "ہر سوال کو اس کے درست جواب سے ملائیں:",
+        "sd": "هر سوال کي صحيح جواب سان ملايو:"
+      },
+      "pairs": [
+        {
+          "id": "m1",
+          "left": {
+            "en": "Complete the sentence: 'صاف ____ پئیں۔'",
+            "ur": "جملہ مکمل کریں: 'صاف ____ پئیں۔'",
+            "sd": "جملو پورو ڪريو: 'صاف ____ پئیں۔'"
+          },
+          "right": {
+            "en": "پانی",
+            "ur": "پانی",
+            "sd": "پانی"
+          }
+        },
+        {
+          "id": "m2",
+          "left": {
+            "en": "What does 'بنیادی مرکزِ صحت' refer to?",
+            "ur": "'بنیادی مرکزِ صحت' سے کیا مراد ہے؟",
+            "sd": "'بنیادی مرکزِ صحت' مان ڇا مراد آهي؟"
+          },
+          "right": {
+            "en": "Basic Health Unit (Clinic)",
+            "ur": "Basic Health Unit (Clinic)",
+            "sd": "Basic Health Unit (Clinic)"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "en": "Read each item aloud slowly.",
+          "ur": "ہر جملہ آہستہ آواز سے پڑھیں۔",
+          "sd": "هر جملو آهستي آواز سان پڙهو."
+        },
+        {
+          "en": "We drink clean water (صاف پانی).",
+          "ur": "ہم صاف پانی پیتے ہیں۔",
+          "sd": "اسان صاف پاڻي پيئون ٿا."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! Both matches are right.",
+        "ur": "شاباش! دونوں جوڑے درست ہیں۔",
+        "sd": "شاباس! ٻئي جوڙا صحيح آهن."
+      },
+      "explanationWrong": {
+        "en": "Review: We drink clean water (صاف پانی). | BHU is the local public health clinic.",
+        "ur": "جائزہ لیں: ہم صاف پانی پیتے ہیں۔ | یہ علاقے کا سرکاری طبی کلینک ہوتا ہے۔",
+        "sd": "جائزو: اسان صاف پاڻي پيئون ٿا. | هي علائقي جي سرڪاري اسپتال آهي."
+      }
+    },
+    {
+      "id": "lang.l1.urdu.02.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort these items into the matching category:",
+        "ur": "ان اشیاء کو درست خانے میں رکھیں:",
+        "sd": "هنن شين کي صحيح خاني ۾ رکو:"
+      },
+      "buckets": [
+        {
+          "id": "b1",
+          "label": {
+            "en": "Correct Answer for Q1",
+            "ur": "پہلے سوال کا درست جواب",
+            "sd": "پهرين سوال جو صحيح جواب"
+          }
+        },
+        {
+          "id": "b2",
+          "label": {
+            "en": "Correct Answer for Q5",
+            "ur": "آخری سوال کا درست جواب",
+            "sd": "آخري سوال جو صحيح جواب"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Zainab (زینب)",
+            "ur": "Zainab (زینب)",
+            "sd": "Zainab (زینب)"
+          },
+          "bucketId": "b1"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "At the end",
+            "ur": "At the end",
+            "sd": "At the end"
+          },
+          "bucketId": "b2"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Recall Q1: In 'زینب کتاب پڑھتی ہے', who is reading?",
+          "ur": "پہلا سوال یاد کریں: 'زینب کتاب پڑھتی ہے' میں کون پڑھ رہا ہے؟",
+          "sd": "پهريون سوال ياد ڪريو: 'زینب کتاب پڑھتی ہے' ۾ ڪير پڙهي رهيو آهي؟"
+        },
+        {
+          "en": "Recall Q5: Where does the verb usually sit in an Urdu sentence?",
+          "ur": "پانچواں سوال یاد کریں: اردو جملے میں فعل عموماً کہاں آتا ہے؟",
+          "sd": "پنجون سوال ياد ڪريو: اردو جملي ۾ فعل عام طور ڪٿي ايندو آهي؟"
+        }
+      ],
+      "explanationRight": {
+        "en": "Great sorting! You placed both answers accurately.",
+        "ur": "بہترین! آپ نے دونوں درست خانوں میں رکھے۔",
+        "sd": "تمام بهترين! ٻئي صحيح خاني ۾ رکيا."
+      },
+      "explanationWrong": {
+        "en": "Check which answer belongs to Q1 vs Q5.",
+        "ur": "دیکھیں کون سا جواب پہلے اور کون سا آخری سوال کا ہے۔",
+        "sd": "چيڪ ڪريو ڪهڙو جواب ڪهڙي سوال جو آهي."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "lang.l1.urdu.02.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "In 'زینب کتاب پڑھتی ہے', who is reading?",
+        "ur": "'زینب کتاب پڑھتی ہے' میں کون پڑھ رہا ہے؟",
+        "sd": "'زینب کتاب پڑھتی ہے' ۾ ڪير پڙهي رهيو آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "Zainab (زینب)",
+            "ur": "Zainab (زینب)",
+            "sd": "Zainab (زینب)"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "Book (کتاب)",
+            "ur": "Book (کتاب)",
+            "sd": "Book (کتاب)"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "Market (بازار)",
+            "ur": "Market (بازار)",
+            "sd": "Market (بازار)"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "Water (پانی)",
+            "ur": "Water (پانی)",
+            "sd": "Water (پانی)"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "Zainab is the subject doing the reading.",
+          "ur": "اس جملے میں زینب فاعل ہے۔",
+          "sd": "هن جملي ۾ زينب پڙهندڙ آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! Zainab is the subject doing the reading.",
+        "ur": "شاباش! اس جملے میں زینب فاعل ہے۔",
+        "sd": "شاباس! هن جملي ۾ زينب پڙهندڙ آهي."
+      },
+      "explanationWrong": {
+        "en": "Review: Zainab is the subject doing the reading.",
+        "ur": "وضاحت: اس جملے میں زینب فاعل ہے۔",
+        "sd": "سمجهاڻي: هن جملي ۾ زينب پڙهندڙ آهي."
+      }
+    },
+    {
+      "id": "lang.l1.urdu.02.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What does the sign 'بچوں کی پہنچ سے دور رکھیں' warn?",
+        "ur": "ہدایت 'بچوں کی پہنچ سے دور رکھیں' کا کیا مطلب ہے؟",
+        "sd": "هدايت 'بچوں کی پہنچ سے دور رکھیں' جي معنيٰ ڇا آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "Keep out of reach of children",
+            "ur": "Keep out of reach of children",
+            "sd": "Keep out of reach of children"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "Open daily",
+            "ur": "Open daily",
+            "sd": "Open daily"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "Free water",
+            "ur": "Free water",
+            "sd": "Free water"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "Bus stop",
+            "ur": "Bus stop",
+            "sd": "Bus stop"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "This safety label warns to keep medicines/chemicals away from children.",
+          "ur": "یہ حفاظتی ہدایت دوائیں اور کیمیکل بچوں سے دور رکھنے کا کہتی ہے۔",
+          "sd": "هي هدايت دوائن کي ٻارن کان پري رکڻ جو چوي ٿي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! This safety label warns to keep medicines/chemicals away from children.",
+        "ur": "شاباش! یہ حفاظتی ہدایت دوائیں اور کیمیکل بچوں سے دور رکھنے کا کہتی ہے۔",
+        "sd": "شاباس! هي هدايت دوائن کي ٻارن کان پري رکڻ جو چوي ٿي."
+      },
+      "explanationWrong": {
+        "en": "Review: This safety label warns to keep medicines/chemicals away from children.",
+        "ur": "وضاحت: یہ حفاظتی ہدایت دوائیں اور کیمیکل بچوں سے دور رکھنے کا کہتی ہے۔",
+        "sd": "سمجهاڻي: هي هدايت دوائن کي ٻارن کان پري رکڻ جو چوي ٿي."
+      }
+    },
+    {
+      "id": "lang.l1.urdu.02.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Complete the sentence: 'صاف ____ پئیں۔'",
+        "ur": "جملہ مکمل کریں: 'صاف ____ پئیں۔'",
+        "sd": "جملو پورو ڪريو: 'صاف ____ پئیں۔'"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "پانی",
+            "ur": "پانی",
+            "sd": "پانی"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "پتھر",
+            "ur": "پتھر",
+            "sd": "پتھر"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "کتاب",
+            "ur": "کتاب",
+            "sd": "کتاب"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "جوتا",
+            "ur": "جوتا",
+            "sd": "جوتا"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "We drink clean water (صاف پانی).",
+          "ur": "ہم صاف پانی پیتے ہیں۔",
+          "sd": "اسان صاف پاڻي پيئون ٿا."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! We drink clean water (صاف پانی).",
+        "ur": "شاباش! ہم صاف پانی پیتے ہیں۔",
+        "sd": "شاباس! اسان صاف پاڻي پيئون ٿا."
+      },
+      "explanationWrong": {
+        "en": "Review: We drink clean water (صاف پانی).",
+        "ur": "وضاحت: ہم صاف پانی پیتے ہیں۔",
+        "sd": "سمجهاڻي: اسان صاف پاڻي پيئون ٿا."
+      }
+    },
+    {
+      "id": "lang.l1.urdu.02.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What does 'بنیادی مرکزِ صحت' refer to?",
+        "ur": "'بنیادی مرکزِ صحت' سے کیا مراد ہے؟",
+        "sd": "'بنیادی مرکزِ صحت' مان ڇا مراد آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "Basic Health Unit (Clinic)",
+            "ur": "Basic Health Unit (Clinic)",
+            "sd": "Basic Health Unit (Clinic)"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "Grain Market",
+            "ur": "Grain Market",
+            "sd": "Grain Market"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "Railway Station",
+            "ur": "Railway Station",
+            "sd": "Railway Station"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "Post Office",
+            "ur": "Post Office",
+            "sd": "Post Office"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "BHU is the local public health clinic.",
+          "ur": "یہ علاقے کا سرکاری طبی کلینک ہوتا ہے۔",
+          "sd": "هي علائقي جي سرڪاري اسپتال آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! BHU is the local public health clinic.",
+        "ur": "شاباش! یہ علاقے کا سرکاری طبی کلینک ہوتا ہے۔",
+        "sd": "شاباس! هي علائقي جي سرڪاري اسپتال آهي."
+      },
+      "explanationWrong": {
+        "en": "Review: BHU is the local public health clinic.",
+        "ur": "وضاحت: یہ علاقے کا سرکاری طبی کلینک ہوتا ہے۔",
+        "sd": "سمجهاڻي: هي علائقي جي سرڪاري اسپتال آهي."
+      }
+    },
+    {
+      "id": "lang.l1.urdu.02.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Where does the verb usually sit in an Urdu sentence?",
+        "ur": "اردو جملے میں فعل عموماً کہاں آتا ہے؟",
+        "sd": "اردو جملي ۾ فعل عام طور ڪٿي ايندو آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "At the end",
+            "ur": "At the end",
+            "sd": "At the end"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "At the very start",
+            "ur": "At the very start",
+            "sd": "At the very start"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "Never used",
+            "ur": "Never used",
+            "sd": "Never used"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "Urdu follows Subject–Object–Verb order.",
+          "ur": "اردو جملے میں فعل آخر میں آتا ہے۔",
+          "sd": "اردو جملي ۾ فعل آخر ۾ اچي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! Urdu follows Subject–Object–Verb order.",
+        "ur": "شاباش! اردو جملے میں فعل آخر میں آتا ہے۔",
+        "sd": "شاباس! اردو جملي ۾ فعل آخر ۾ اچي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Review: Urdu follows Subject–Object–Verb order.",
+        "ur": "وضاحت: اردو جملے میں فعل آخر میں آتا ہے۔",
+        "sd": "سمجهاڻي: اردو جملي ۾ فعل آخر ۾ اچي ٿو."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Quick Phonics Review",
+      "ur": "صوتیات کی فوری دہرائی",
+      "sd": "آوازن جي فوري دهرائي"
+    },
+    "explanation": {
+      "en": "In Urdu sentences, the action word (verb) usually comes at the end: 'صاف پانی پینا صحت کے لیے اچھا ہے۔'",
+      "ur": "اردو جملے میں فعل (کام) عموماً آخر میں آتا ہے: 'صاف پانی پینا صحت کے لیے اچھا ہے۔'",
+      "sd": "اردو جملي ۾ فعل عام طور آخر ۾ ايندو آهي."
+    },
+    "example": {
+      "en": "Zainab is the subject doing the reading.",
+      "ur": "اس جملے میں زینب فاعل ہے۔",
+      "sd": "هن جملي ۾ زينب پڙهندڙ آهي."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "review_status": "ai_draft",
+  "sources": []
+}

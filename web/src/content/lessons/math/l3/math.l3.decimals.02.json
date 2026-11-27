@@ -1,0 +1,607 @@
+{
+  "id": "math.l3.decimals.02",
+  "subject": "math",
+  "level": "L3",
+  "order": 2,
+  "prerequisites": [
+    "math.l3.decimals.01"
+  ],
+  "skills": [
+    "math.decimals.add_sub"
+  ],
+  "title": {
+    "en": "Adding & Subtracting Decimals in Weights & Bills",
+    "ur": "وزن اور بلوں میں اعشاری اعداد کی جمع و تفریق",
+    "sd": "وزن ۽ بلن ۾ ڏهائي وارو جوڙ ۽ ڪٽ"
+  },
+  "objective": {
+    "en": "Line up decimal points to add and subtract decimal weights and measurements.",
+    "ur": "اعشاری نقطہ ایک سیدھ میں رکھ کر وزن اور پیمائش جمع و تفریق کرنا۔",
+    "sd": "ڏهائيءَ جو نقطو هڪ سڌ ۾ رکي وزن ۽ ماپ جوڙڻ ۽ ڪٽڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Adding & Subtracting Decimals in Weights & Bills",
+        "ur": "وزن اور بلوں میں اعشاری اعداد کی جمع و تفریق",
+        "sd": "وزن ۽ بلن ۾ ڏهائي وارو جوڙ ۽ ڪٽ"
+      },
+      "body": {
+        "en": "Always align the decimal points vertically before adding or subtracting: 2.50 + 1.75 = 4.25.",
+        "ur": "جمع یا تفریق سے پہلے اعشاریہ کو ایک سیدھ میں رکھیں: ۲.۵۰ + ۱.۷۵ = ۴.۲۵۔",
+        "sd": "جوڙ يا ڪٽ کان اڳ ڏهائيءَ جو نقطو هڪ سڌ ۾ رکو."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Visual Guide",
+        "ur": "تصویری رہنمائی",
+        "sd": "تصويري رهنمائي"
+      },
+      "visual": "  2.50 kg\n+ 1.75 kg\n---------\n  4.25 kg",
+      "caption": {
+        "en": "Pad shorter decimals with trailing zeros.",
+        "ur": "خالی خانے میں صفر لگا کر سیدھ برابر کریں۔",
+        "sd": "خالي خاني ۾ ٻُڙي لڳائي سڌ برابر ڪريو."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: 5.5 kg − 1.25 kg",
+      "ur": "مثال: ۵.۵ کلو − ۱.۲۵ کلو",
+      "sd": "مثال: ۵.۵ ڪلو − ۱.۲۵ ڪلو"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Align decimals",
+          "ur": "اعشاریہ سیدھ میں رکھیں",
+          "sd": "ڏهائي سڌ ۾ رکو"
+        },
+        "calculationOrNote": {
+          "en": "5.50 − 1.25",
+          "ur": "۵.۵۰ − ۱.۲۵",
+          "sd": "5.50 - 1.25"
+        },
+        "result": {
+          "en": "50−25 = 25",
+          "ur": "۵۰−۲۵ = ۲۵",
+          "sd": ".25"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Subtract wholes",
+          "ur": "مکمل عدد گھٹائیں",
+          "sd": "سڄا انگ ڪٽيو"
+        },
+        "calculationOrNote": {
+          "en": "5 − 1 = 4",
+          "ur": "۵ − ۱ = ۴",
+          "sd": "4"
+        },
+        "result": {
+          "en": "4.25 kg",
+          "ur": "۴.۲۵ کلو",
+          "sd": "4.25 kg"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "math.l3.decimals.02.item.1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Compute: 1.5 + 2.5 =",
+        "ur": "حساب کریں: ۱.۵ + ۲.۵ =",
+        "sd": "حساب ڪريو: ۱.۵ + ۲.۵ ="
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "3.5",
+            "ur": "3.5",
+            "sd": "3.5"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "4",
+            "ur": "4",
+            "sd": "4"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "4.5",
+            "ur": "4.5",
+            "sd": "4.5"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "3",
+            "ur": "3",
+            "sd": "3"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 1.5 + 2.5 = 4.0.",
+        "ur": "شاباش! ۱.۵ + ۲.۵ = ۴۔",
+        "sd": "شاباس! ۱.۵ + ۲.۵ = ۴."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 1.5 + 2.5 = 4.0.",
+        "ur": "دوبارہ دیکھیں۔ ۱.۵ + ۲.۵ = ۴۔",
+        "sd": "وري ڏسو. ۱.۵ + ۲.۵ = ۴."
+      }
+    },
+    {
+      "id": "math.l3.decimals.02.item.2",
+      "type": "numeric",
+      "prompt": {
+        "en": "Compute: 3.25 + 1.5 =",
+        "ur": "حساب کریں: ۳.۲۵ + ۱.۵ =",
+        "sd": "حساب ڪريو: ۳.۲۵ + ۱.۵ ="
+      },
+      "answer": 4.75,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 3.25 + 1.50 = 4.75.",
+        "ur": "بہترین! ۳.۲۵ + ۱.۵۰ = ۴.۷۵۔",
+        "sd": "تمام بهترين! ۳.۲۵ + ۱.۵۰ = ۴.۷۵."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 3.25 + 1.50 = 4.75.",
+        "ur": "طریقہ دیکھیں: ۳.۲۵ + ۱.۵۰ = ۴.۷۵۔",
+        "sd": "طريقو ڏسو: ۳.۲۵ + ۱.۵۰ = ۴.۷۵."
+      }
+    },
+    {
+      "id": "math.l3.decimals.02.item.3",
+      "type": "ordering",
+      "prompt": {
+        "en": "Arrange these values from smallest to largest:",
+        "ur": "ان اعداد کو سب سے چھوٹے سے بڑے کی ترتیب میں رکھیں:",
+        "sd": "هنن انگن کي ننڍي کان وڏي ترتيب ۾ رکو:"
+      },
+      "items": [
+        {
+          "id": "n2",
+          "label": {
+            "en": "4",
+            "ur": "4",
+            "sd": "4"
+          }
+        },
+        {
+          "id": "n3",
+          "label": {
+            "en": "4.75",
+            "ur": "4.75",
+            "sd": "4.75"
+          }
+        },
+        {
+          "id": "n1",
+          "label": {
+            "en": "3.25",
+            "ur": "3.25",
+            "sd": "3.25"
+          }
+        }
+      ],
+      "correctOrder": [
+        "n1",
+        "n2",
+        "n3"
+      ],
+      "hints": [
+        {
+          "en": "Start by finding the smallest number.",
+          "ur": "سب سے پہلے سب سے چھوٹا عدد تلاش کریں۔",
+          "sd": "سڀ کان اڳ ننڍو انگ ڳوليو."
+        },
+        {
+          "en": "3.25 is smaller than 4, which is smaller than 4.75.",
+          "ur": "3.25 عدد 4 سے چھوٹا ہے اور 4 عدد 4.75 سے چھوٹا ہے۔",
+          "sd": "3.25 انگ 4 کان ننڍو آهي ۽ 4 انگ 4.75 کان ننڍو آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct ascending order: 3.25 < 4 < 4.75.",
+        "ur": "درست ترتیب: 3.25 < 4 < 4.75۔",
+        "sd": "صحيح ترتيب: 3.25 < 4 < 4.75."
+      },
+      "explanationWrong": {
+        "en": "Smallest to largest is 3.25, then 4, then 4.75.",
+        "ur": "چھوٹے سے بڑے کی درست ترتیب 3.25، 4، 4.75 ہے۔",
+        "sd": "ننڍي کان وڏي ترتيب 3.25، 4، 4.75 آهي."
+      }
+    },
+    {
+      "id": "math.l3.decimals.02.item.4",
+      "type": "matching",
+      "prompt": {
+        "en": "Match each question with its correct answer:",
+        "ur": "ہر سوال کو اس کے درست جواب سے ملائیں:",
+        "sd": "هر سوال کي ان جي صحيح جواب سان ملايو:"
+      },
+      "pairs": [
+        {
+          "id": "m1",
+          "left": {
+            "en": "Compute: 5.5 − 2.25 =",
+            "ur": "حساب کریں: ۵.۵ − ۲.۲۵ =",
+            "sd": "حساب ڪريو: ۵.۵ − ۲.۲۵ ="
+          },
+          "right": {
+            "en": "3.25",
+            "ur": "3.25",
+            "sd": "3.25"
+          }
+        },
+        {
+          "id": "m2",
+          "left": {
+            "en": "Compute: 4.8 − 1.3 =",
+            "ur": "حساب کریں: ۴.۸ − ۱.۳ =",
+            "sd": "حساب ڪريو: ۴.۸ − ۱.۳ ="
+          },
+          "right": {
+            "en": "3.5",
+            "ur": "3.5",
+            "sd": "3.5"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "en": "Solve the first expression, then match it.",
+          "ur": "پہلی عبارت حل کریں اور جواب سے ملائیں۔",
+          "sd": "پهريون سوال حل ڪري جواب سان ملايو."
+        },
+        {
+          "en": "5.50 − 2.25 = 3.25.",
+          "ur": "۵.۵۰ − ۲.۲۵ = ۳.۲۵۔",
+          "sd": "۵.۵۰ − ۲.۲۵ = ۳.۲۵."
+        }
+      ],
+      "explanationRight": {
+        "en": "Great matching! Both pairs are accurate.",
+        "ur": "شاباش! دونوں جوڑے بالکل درست ہیں۔",
+        "sd": "شاباس! ٻئي جوڙا بلڪل صحيح آهن."
+      },
+      "explanationWrong": {
+        "en": "Review: 5.50 − 2.25 = 3.25. | 4.8 − 1.3 = 3.5.",
+        "ur": "جائزہ لیں: ۵.۵۰ − ۲.۲۵ = ۳.۲۵۔ | ۴.۸ − ۱.۳ = ۳.۵۔",
+        "sd": "جائزو وٺو: ۵.۵۰ − ۲.۲۵ = ۳.۲۵. | ۴.۸ − ۱.۳ = ۳.۵."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "math.l3.decimals.02.item.101",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Compute: 1.5 + 2.5 =",
+        "ur": "حساب کریں: ۱.۵ + ۲.۵ =",
+        "sd": "حساب ڪريو: ۱.۵ + ۲.۵ ="
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "3.5",
+            "ur": "3.5",
+            "sd": "3.5"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "4",
+            "ur": "4",
+            "sd": "4"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "4.5",
+            "ur": "4.5",
+            "sd": "4.5"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "3",
+            "ur": "3",
+            "sd": "3"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 1.5 + 2.5 = 4.0.",
+        "ur": "شاباش! ۱.۵ + ۲.۵ = ۴۔",
+        "sd": "شاباس! ۱.۵ + ۲.۵ = ۴."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 1.5 + 2.5 = 4.0.",
+        "ur": "دوبارہ دیکھیں۔ ۱.۵ + ۲.۵ = ۴۔",
+        "sd": "وري ڏسو. ۱.۵ + ۲.۵ = ۴."
+      }
+    },
+    {
+      "id": "math.l3.decimals.02.item.102",
+      "type": "numeric",
+      "prompt": {
+        "en": "Compute: 3.25 + 1.5 =",
+        "ur": "حساب کریں: ۳.۲۵ + ۱.۵ =",
+        "sd": "حساب ڪريو: ۳.۲۵ + ۱.۵ ="
+      },
+      "answer": 4.75,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 3.25 + 1.50 = 4.75.",
+        "ur": "بہترین! ۳.۲۵ + ۱.۵۰ = ۴.۷۵۔",
+        "sd": "تمام بهترين! ۳.۲۵ + ۱.۵۰ = ۴.۷۵."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 3.25 + 1.50 = 4.75.",
+        "ur": "طریقہ دیکھیں: ۳.۲۵ + ۱.۵۰ = ۴.۷۵۔",
+        "sd": "طريقو ڏسو: ۳.۲۵ + ۱.۵۰ = ۴.۷۵."
+      }
+    },
+    {
+      "id": "math.l3.decimals.02.item.103",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Compute: 5.5 − 2.25 =",
+        "ur": "حساب کریں: ۵.۵ − ۲.۲۵ =",
+        "sd": "حساب ڪريو: ۵.۵ − ۲.۲۵ ="
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "3.15",
+            "ur": "3.15",
+            "sd": "3.15"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "3.25",
+            "ur": "3.25",
+            "sd": "3.25"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "3.35",
+            "ur": "3.35",
+            "sd": "3.35"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "3.75",
+            "ur": "3.75",
+            "sd": "3.75"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 5.50 − 2.25 = 3.25.",
+        "ur": "شاباش! ۵.۵۰ − ۲.۲۵ = ۳.۲۵۔",
+        "sd": "شاباس! ۵.۵۰ − ۲.۲۵ = ۳.۲۵."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 5.50 − 2.25 = 3.25.",
+        "ur": "دوبارہ دیکھیں۔ ۵.۵۰ − ۲.۲۵ = ۳.۲۵۔",
+        "sd": "وري ڏسو. ۵.۵۰ − ۲.۲۵ = ۳.۲۵."
+      }
+    },
+    {
+      "id": "math.l3.decimals.02.item.104",
+      "type": "numeric",
+      "prompt": {
+        "en": "Compute: 4.8 − 1.3 =",
+        "ur": "حساب کریں: ۴.۸ − ۱.۳ =",
+        "sd": "حساب ڪريو: ۴.۸ − ۱.۳ ="
+      },
+      "answer": 3.5,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 4.8 − 1.3 = 3.5.",
+        "ur": "بہترین! ۴.۸ − ۱.۳ = ۳.۵۔",
+        "sd": "تمام بهترين! ۴.۸ − ۱.۳ = ۳.۵."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 4.8 − 1.3 = 3.5.",
+        "ur": "طریقہ دیکھیں: ۴.۸ − ۱.۳ = ۳.۵۔",
+        "sd": "طريقو ڏسو: ۴.۸ − ۱.۳ = ۳.۵."
+      }
+    },
+    {
+      "id": "math.l3.decimals.02.item.105",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Compute: 0.75 + 0.75 =",
+        "ur": "حساب کریں: ۰.۷۵ + ۰.۷۵ =",
+        "sd": "حساب ڪريو: ۰.۷۵ + ۰.۷۵ ="
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "1.25",
+            "ur": "1.25",
+            "sd": "1.25"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "1.4",
+            "ur": "1.4",
+            "sd": "1.4"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "1.5",
+            "ur": "1.5",
+            "sd": "1.5"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "1.75",
+            "ur": "1.75",
+            "sd": "1.75"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 0.75 + 0.75 = 1.50.",
+        "ur": "شاباش! ۰.۷۵ + ۰.۷۵ = ۱.۵۔",
+        "sd": "شاباس! ۰.۷۵ + ۰.۷۵ = ۱.۵."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 0.75 + 0.75 = 1.50.",
+        "ur": "دوبارہ دیکھیں۔ ۰.۷۵ + ۰.۷۵ = ۱.۵۔",
+        "sd": "وري ڏسو. ۰.۷۵ + ۰.۷۵ = ۱.۵."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review This Step Simply",
+      "ur": "آئیے اس تصور کو سادہ انداز میں دہرائیں",
+      "sd": "اچو ته هن تصور کي سادي طريقي سان دهرايون"
+    },
+    "explanation": {
+      "en": "Always align the decimal points vertically before adding or subtracting: 2.50 + 1.75 = 4.25.",
+      "ur": "جمع یا تفریق سے پہلے اعشاریہ کو ایک سیدھ میں رکھیں: ۲.۵۰ + ۱.۷۵ = ۴.۲۵۔",
+      "sd": "جوڙ يا ڪٽ کان اڳ ڏهائيءَ جو نقطو هڪ سڌ ۾ رکو."
+    },
+    "example": {
+      "en": "1.5 + 2.5 = 4.0.",
+      "ur": "۱.۵ + ۲.۵ = ۴۔",
+      "sd": "۱.۵ + ۲.۵ = ۴."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": []
+}

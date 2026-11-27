@@ -1,0 +1,607 @@
+{
+  "id": "math.l1.addition.04",
+  "subject": "math",
+  "level": "L1",
+  "order": 4,
+  "prerequisites": [
+    "math.l1.addition.03"
+  ],
+  "skills": [
+    "math.addition.two_digit"
+  ],
+  "title": {
+    "en": "Two-Digit Addition (With Carry)",
+    "ur": "دو ہندسوں کی جمع (حاصل کے ساتھ)",
+    "sd": "ٻن انگن جو جوڙ (حاصل سان)"
+  },
+  "objective": {
+    "en": "Add two-digit numbers by lining up Ones and Tens and carrying when Ones reach 10.",
+    "ur": "اکائی اور دہائی کو ترتیب دے کر دو ہندسوں کے اعداد جمع کرنا۔",
+    "sd": "ايڪي ۽ ڏهاڪي کي ترتيب ڏئي ٻن انگن وارو جوڙ ڪرڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Two-Digit Addition (With Carry)",
+        "ur": "دو ہندسوں کی جمع (حاصل کے ساتھ)",
+        "sd": "ٻن انگن جو جوڙ (حاصل سان)"
+      },
+      "body": {
+        "en": "Add the Ones column first. If the sum is 10 or more, write the ones digit and carry 1 ten to the Tens column.",
+        "ur": "پہلے اکائی کا کالم جمع کریں۔ اگر حاصل ۱۰ یا زیادہ ہو تو ۱ دہائی اگلے کالم میں حاصل دیں۔",
+        "sd": "پهرين ايڪي وارا انگ جوڙيو، جيڪڏهن ۱۰ کان وڌيڪ ٿين ته ۱ ڏهاڪي ۾ حاصل ڏيو."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Visual Guide",
+        "ur": "تصویری رہنمائی",
+        "sd": "تصويري رهنمائي"
+      },
+      "visual": "  28\n+ 15\n----\n  43  (8+5=13, carry 1)",
+      "caption": {
+        "en": "Always start from the Ones column.",
+        "ur": "ہمیشہ اکائی کے کالم سے شروع کریں۔",
+        "sd": "هميشه ايڪي کان شروع ڪريو."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: 36 + 27",
+      "ur": "مثال: ۳۶ + ۲۷",
+      "sd": "مثال: ۳۶ + ۲۷"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Add Ones",
+          "ur": "اکائیاں جمع کریں",
+          "sd": "ايڪا جوڙيو"
+        },
+        "calculationOrNote": {
+          "en": "6 + 7 = 13",
+          "ur": "۶ + ۷ = ۱۳",
+          "sd": "6 + 7 = 13"
+        },
+        "result": {
+          "en": "Write 3, carry 1",
+          "ur": "۳ لکھیں، ۱ حاصل",
+          "sd": "3 لکو، 1 حاصل"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Add Tens",
+          "ur": "دہائیاں جمع کریں",
+          "sd": "ڏهاڪا جوڙيو"
+        },
+        "calculationOrNote": {
+          "en": "3 + 2 + 1 = 6",
+          "ur": "۳ + ۲ + ۱ = ۶",
+          "sd": "3 + 2 + 1 = 6"
+        },
+        "result": {
+          "en": "63",
+          "ur": "۶۳",
+          "sd": "63"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "math.l1.addition.04.item.1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Compute: 24 + 15 =",
+        "ur": "حساب کریں: ۲۴ + ۱۵ =",
+        "sd": "حساب ڪريو: ۲۴ + ۱۵ ="
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "38",
+            "ur": "38",
+            "sd": "38"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "39",
+            "ur": "39",
+            "sd": "39"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "40",
+            "ur": "40",
+            "sd": "40"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "41",
+            "ur": "41",
+            "sd": "41"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 24 + 15 = 39.",
+        "ur": "شاباش! ۲۴ + ۱۵ = ۳۹۔",
+        "sd": "شاباس! ۲۴ + ۱۵ = ۳۹."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 24 + 15 = 39.",
+        "ur": "دوبارہ دیکھیں۔ ۲۴ + ۱۵ = ۳۹۔",
+        "sd": "وري ڏسو. ۲۴ + ۱۵ = ۳۹."
+      }
+    },
+    {
+      "id": "math.l1.addition.04.item.2",
+      "type": "numeric",
+      "prompt": {
+        "en": "Compute: 38 + 25 =",
+        "ur": "حساب کریں: ۳۸ + ۲۵ =",
+        "sd": "حساب ڪريو: ۳۸ + ۲۵ ="
+      },
+      "answer": 63,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 8+5=13, 30+20+13=63.",
+        "ur": "بہترین! ۳۸ + ۲۵ = ۶۳۔",
+        "sd": "تمام بهترين! ۳۸ + ۲۵ = ۶۳."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 8+5=13, 30+20+13=63.",
+        "ur": "طریقہ دیکھیں: ۳۸ + ۲۵ = ۶۳۔",
+        "sd": "طريقو ڏسو: ۳۸ + ۲۵ = ۶۳."
+      }
+    },
+    {
+      "id": "math.l1.addition.04.item.3",
+      "type": "ordering",
+      "prompt": {
+        "en": "Arrange these values from smallest to largest:",
+        "ur": "ان اعداد کو سب سے چھوٹے سے بڑے کی ترتیب میں رکھیں:",
+        "sd": "هنن انگن کي ننڍي کان وڏي ترتيب ۾ رکو:"
+      },
+      "items": [
+        {
+          "id": "n2",
+          "label": {
+            "en": "41",
+            "ur": "41",
+            "sd": "41"
+          }
+        },
+        {
+          "id": "n3",
+          "label": {
+            "en": "44",
+            "ur": "44",
+            "sd": "44"
+          }
+        },
+        {
+          "id": "n1",
+          "label": {
+            "en": "39",
+            "ur": "39",
+            "sd": "39"
+          }
+        }
+      ],
+      "correctOrder": [
+        "n1",
+        "n2",
+        "n3"
+      ],
+      "hints": [
+        {
+          "en": "Start by finding the smallest number.",
+          "ur": "سب سے پہلے سب سے چھوٹا عدد تلاش کریں۔",
+          "sd": "سڀ کان اڳ ننڍو انگ ڳوليو."
+        },
+        {
+          "en": "39 is smaller than 41, which is smaller than 44.",
+          "ur": "39 عدد 41 سے چھوٹا ہے اور 41 عدد 44 سے چھوٹا ہے۔",
+          "sd": "39 انگ 41 کان ننڍو آهي ۽ 41 انگ 44 کان ننڍو آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct ascending order: 39 < 41 < 44.",
+        "ur": "درست ترتیب: 39 < 41 < 44۔",
+        "sd": "صحيح ترتيب: 39 < 41 < 44."
+      },
+      "explanationWrong": {
+        "en": "Smallest to largest is 39, then 41, then 44.",
+        "ur": "چھوٹے سے بڑے کی درست ترتیب 39، 41، 44 ہے۔",
+        "sd": "ننڍي کان وڏي ترتيب 39، 41، 44 آهي."
+      }
+    },
+    {
+      "id": "math.l1.addition.04.item.4",
+      "type": "matching",
+      "prompt": {
+        "en": "Match each question with its correct answer:",
+        "ur": "ہر سوال کو اس کے درست جواب سے ملائیں:",
+        "sd": "هر سوال کي ان جي صحيح جواب سان ملايو:"
+      },
+      "pairs": [
+        {
+          "id": "m1",
+          "left": {
+            "en": "Compute: 47 + 16 =",
+            "ur": "حساب کریں: ۴۷ + ۱۶ =",
+            "sd": "حساب ڪريو: ۴۷ + ۱۶ ="
+          },
+          "right": {
+            "en": "63",
+            "ur": "63",
+            "sd": "63"
+          }
+        },
+        {
+          "id": "m2",
+          "left": {
+            "en": "Compute: 55 + 29 =",
+            "ur": "حساب کریں: ۵۵ + ۲۹ =",
+            "sd": "حساب ڪريو: ۵۵ + ۲۹ ="
+          },
+          "right": {
+            "en": "84",
+            "ur": "84",
+            "sd": "84"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "en": "Solve the first expression, then match it.",
+          "ur": "پہلی عبارت حل کریں اور جواب سے ملائیں۔",
+          "sd": "پهريون سوال حل ڪري جواب سان ملايو."
+        },
+        {
+          "en": "47 + 16 = 63.",
+          "ur": "۴۷ + ۱۶ = ۶۳۔",
+          "sd": "۴۷ + ۱۶ = ۶۳."
+        }
+      ],
+      "explanationRight": {
+        "en": "Great matching! Both pairs are accurate.",
+        "ur": "شاباش! دونوں جوڑے بالکل درست ہیں۔",
+        "sd": "شاباس! ٻئي جوڙا بلڪل صحيح آهن."
+      },
+      "explanationWrong": {
+        "en": "Review: 47 + 16 = 63. | 55 + 29 = 84.",
+        "ur": "جائزہ لیں: ۴۷ + ۱۶ = ۶۳۔ | ۵۵ + ۲۹ = ۸۴۔",
+        "sd": "جائزو وٺو: ۴۷ + ۱۶ = ۶۳. | ۵۵ + ۲۹ = ۸۴."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "math.l1.addition.04.item.101",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Compute: 24 + 15 =",
+        "ur": "حساب کریں: ۲۴ + ۱۵ =",
+        "sd": "حساب ڪريو: ۲۴ + ۱۵ ="
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "38",
+            "ur": "38",
+            "sd": "38"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "39",
+            "ur": "39",
+            "sd": "39"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "40",
+            "ur": "40",
+            "sd": "40"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "41",
+            "ur": "41",
+            "sd": "41"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 24 + 15 = 39.",
+        "ur": "شاباش! ۲۴ + ۱۵ = ۳۹۔",
+        "sd": "شاباس! ۲۴ + ۱۵ = ۳۹."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 24 + 15 = 39.",
+        "ur": "دوبارہ دیکھیں۔ ۲۴ + ۱۵ = ۳۹۔",
+        "sd": "وري ڏسو. ۲۴ + ۱۵ = ۳۹."
+      }
+    },
+    {
+      "id": "math.l1.addition.04.item.102",
+      "type": "numeric",
+      "prompt": {
+        "en": "Compute: 38 + 25 =",
+        "ur": "حساب کریں: ۳۸ + ۲۵ =",
+        "sd": "حساب ڪريو: ۳۸ + ۲۵ ="
+      },
+      "answer": 63,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 8+5=13, 30+20+13=63.",
+        "ur": "بہترین! ۳۸ + ۲۵ = ۶۳۔",
+        "sd": "تمام بهترين! ۳۸ + ۲۵ = ۶۳."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 8+5=13, 30+20+13=63.",
+        "ur": "طریقہ دیکھیں: ۳۸ + ۲۵ = ۶۳۔",
+        "sd": "طريقو ڏسو: ۳۸ + ۲۵ = ۶۳."
+      }
+    },
+    {
+      "id": "math.l1.addition.04.item.103",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Compute: 47 + 16 =",
+        "ur": "حساب کریں: ۴۷ + ۱۶ =",
+        "sd": "حساب ڪريو: ۴۷ + ۱۶ ="
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "53",
+            "ur": "53",
+            "sd": "53"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "61",
+            "ur": "61",
+            "sd": "61"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "63",
+            "ur": "63",
+            "sd": "63"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "65",
+            "ur": "65",
+            "sd": "65"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 47 + 16 = 63.",
+        "ur": "شاباش! ۴۷ + ۱۶ = ۶۳۔",
+        "sd": "شاباس! ۴۷ + ۱۶ = ۶۳."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 47 + 16 = 63.",
+        "ur": "دوبارہ دیکھیں۔ ۴۷ + ۱۶ = ۶۳۔",
+        "sd": "وري ڏسو. ۴۷ + ۱۶ = ۶۳."
+      }
+    },
+    {
+      "id": "math.l1.addition.04.item.104",
+      "type": "numeric",
+      "prompt": {
+        "en": "Compute: 55 + 29 =",
+        "ur": "حساب کریں: ۵۵ + ۲۹ =",
+        "sd": "حساب ڪريو: ۵۵ + ۲۹ ="
+      },
+      "answer": 84,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 55 + 29 = 84.",
+        "ur": "بہترین! ۵۵ + ۲۹ = ۸۴۔",
+        "sd": "تمام بهترين! ۵۵ + ۲۹ = ۸۴."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 55 + 29 = 84.",
+        "ur": "طریقہ دیکھیں: ۵۵ + ۲۹ = ۸۴۔",
+        "sd": "طريقو ڏسو: ۵۵ + ۲۹ = ۸۴."
+      }
+    },
+    {
+      "id": "math.l1.addition.04.item.105",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Compute: 64 + 18 =",
+        "ur": "حساب کریں: ۶۴ + ۱۸ =",
+        "sd": "حساب ڪريو: ۶۴ + ۱۸ ="
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "72",
+            "ur": "72",
+            "sd": "72"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "81",
+            "ur": "81",
+            "sd": "81"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "82",
+            "ur": "82",
+            "sd": "82"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "84",
+            "ur": "84",
+            "sd": "84"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 64 + 18 = 82.",
+        "ur": "شاباش! ۶۴ + ۱۸ = ۸۲۔",
+        "sd": "شاباس! ۶۴ + ۱۸ = ۸۲."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 64 + 18 = 82.",
+        "ur": "دوبارہ دیکھیں۔ ۶۴ + ۱۸ = ۸۲۔",
+        "sd": "وري ڏسو. ۶۴ + ۱۸ = ۸۲."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review This Step Simply",
+      "ur": "آئیے اس تصور کو سادہ انداز میں دہرائیں",
+      "sd": "اچو ته هن تصور کي سادي طريقي سان دهرايون"
+    },
+    "explanation": {
+      "en": "Add the Ones column first. If the sum is 10 or more, write the ones digit and carry 1 ten to the Tens column.",
+      "ur": "پہلے اکائی کا کالم جمع کریں۔ اگر حاصل ۱۰ یا زیادہ ہو تو ۱ دہائی اگلے کالم میں حاصل دیں۔",
+      "sd": "پهرين ايڪي وارا انگ جوڙيو، جيڪڏهن ۱۰ کان وڌيڪ ٿين ته ۱ ڏهاڪي ۾ حاصل ڏيو."
+    },
+    "example": {
+      "en": "24 + 15 = 39.",
+      "ur": "۲۴ + ۱۵ = ۳۹۔",
+      "sd": "۲۴ + ۱۵ = ۳۹."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": []
+}

@@ -13,8 +13,11 @@ import { OnboardingScreen } from './screens/OnboardingScreen';
 import { HomeHubScreen } from './screens/HomeHubScreen';
 import { SettingsScreen } from './screens/SettingsScreen';
 import { DistrictHubScreen } from './screens/DistrictHubScreen';
+import { SubjectCurriculumScreen } from './screens/SubjectCurriculumScreen';
+import { LessonPlayerScreen } from './screens/LessonPlayerScreen';
+import { PlacementQuizScreen } from './screens/PlacementQuizScreen';
+import { SpacedReviewScreen } from './screens/SpacedReviewScreen';
 import {
-  LessonsHubScreen,
   BusinessHubScreen,
   HealthHubScreen,
 } from './screens/PhasePlaceholderHubs';
@@ -88,7 +91,39 @@ const AppShell: React.FC = () => {
             path="/lessons"
             element={
               <RequireAuth>
-                <LessonsHubScreen />
+                <SubjectCurriculumScreen />
+              </RequireAuth>
+            }
+          />
+          <Route
+            path="/curriculum/:subject"
+            element={
+              <RequireAuth>
+                <SubjectCurriculumScreen />
+              </RequireAuth>
+            }
+          />
+          <Route
+            path="/lesson/:lessonId"
+            element={
+              <RequireAuth>
+                <LessonPlayerScreen />
+              </RequireAuth>
+            }
+          />
+          <Route
+            path="/placement"
+            element={
+              <RequireAuth>
+                <PlacementQuizScreen />
+              </RequireAuth>
+            }
+          />
+          <Route
+            path="/review"
+            element={
+              <RequireAuth>
+                <SpacedReviewScreen />
               </RequireAuth>
             }
           />

@@ -1,0 +1,669 @@
+{
+  "id": "lang.l0.english.01",
+  "subject": "languages",
+  "level": "L0",
+  "order": 3,
+  "prerequisites": [],
+  "skills": [
+    "english.alphabet.a_to_m"
+  ],
+  "title": {
+    "en": "English Letters & Phonics (A to M)",
+    "ur": "انگریزی حروف اور آوازیں (A تا M)",
+    "sd": "انگريزي اکر ۽ آواز (A کان M)"
+  },
+  "objective": {
+    "en": "Recognize uppercase and lowercase English letters A through M and their basic sounds.",
+    "ur": "انگریزی کے بڑے اور چھوٹے حروف A سے M تک اور ان کی آوازیں پہچانیں۔",
+    "sd": "انگريزي جا وڏا ۽ ننڍا اکر A کان M تائين ۽ انهن جا آواز سڃاڻو."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "English Letters & Phonics (A to M)",
+        "ur": "انگریزی حروف اور آوازیں (A تا M)",
+        "sd": "انگريزي اکر ۽ آواز (A کان M)"
+      },
+      "body": {
+        "en": "English is read left-to-right. Each letter has an uppercase (capital) form like A, B, C and a lowercase form like a, b, c.",
+        "ur": "انگریزی بائیں سے دائیں پڑھی جاتی ہے۔ ہر حرف کی بڑی (A, B, C) اور چھوٹی (a, b, c) شکل ہوتی ہے۔",
+        "sd": "انگريزي کاٻي کان ساڄي پڙهي ويندي آهي. هر اکر جي وڏي (A, B, C) ۽ ننڍي (a, b, c) شڪل هوندي آهي."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Letter & Word Guide",
+        "ur": "حروف و الفاظ کی رہنمائی",
+        "sd": "اکرن ۽ لفظن جي رهنمائي"
+      },
+      "visual": "Aa (Apple)  ·  Bb (Bag)  ·  Cc (Cup)  ·  Dd (Door)  ·  Mm (Milk)",
+      "caption": {
+        "en": "Recognize uppercase and lowercase English letters A through M and their basic sounds.",
+        "ur": "انگریزی کے بڑے اور چھوٹے حروف A سے M تک اور ان کی آوازیں پہچانیں۔",
+        "sd": "انگريزي جا وڏا ۽ ننڍا اکر A کان M تائين ۽ انهن جا آواز سڃاڻو."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Teacher Walkthrough",
+      "ur": "استاد کی حل شدہ مثال",
+      "sd": "استاد جو حل ٿيل مثال"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Step 1: Look at the shape/word.",
+          "ur": "مرحلہ ۱: شکل یا لفظ غور سے دیکھیں۔",
+          "sd": "مرحلو ۱: شڪل يا لفظ غور سان ڏسو."
+        },
+        "calculationOrNote": {
+          "en": "Aa (Apple)  ·  Bb (Bag)  ·  Cc (Cup)  ·  Dd (Door)  ·  Mm (Milk)",
+          "ur": "Aa (Apple)  ·  Bb (Bag)  ·  Cc (Cup)  ·  Dd (Door)  ·  Mm (Milk)",
+          "sd": "Aa (Apple)  ·  Bb (Bag)  ·  Cc (Cup)  ·  Dd (Door)  ·  Mm (Milk)"
+        },
+        "result": {
+          "en": "Identify the key sound.",
+          "ur": "بنیادی آواز پہچانیں۔",
+          "sd": "بنيادي آواز سڃاڻو."
+        }
+      },
+      {
+        "prompt": {
+          "en": "Step 2: Apply to an everyday word.",
+          "ur": "مرحلہ ۲: روزمرہ لفظ میں پہچانیں۔",
+          "sd": "مرحلو ۲: روزمره لفظ ۾ سڃاڻو."
+        },
+        "calculationOrNote": {
+          "en": "Which is the lowercase pair of uppercase 'B'?",
+          "ur": "بڑے حرف 'B' کا چھوٹا حرف کون سا ہے؟",
+          "sd": "وڏي اکر 'B' جو ننڍو اکر ڪهڙو آهي؟"
+        },
+        "result": {
+          "en": "b",
+          "ur": "b",
+          "sd": "b"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "lang.l0.english.01.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which is the lowercase pair of uppercase 'B'?",
+        "ur": "بڑے حرف 'B' کا چھوٹا حرف کون سا ہے؟",
+        "sd": "وڏي اکر 'B' جو ننڍو اکر ڪهڙو آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "b",
+            "ur": "b",
+            "sd": "b"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "d",
+            "ur": "d",
+            "sd": "d"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "p",
+            "ur": "p",
+            "sd": "p"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "m",
+            "ur": "m",
+            "sd": "m"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "Look closely at the shape and dots/letters in the guide above.",
+          "ur": "اوپر دی گئی رہنمائی میں شکل اور حروف غور سے دیکھیں۔",
+          "sd": "مٿي ڏنل رهنمائيءَ ۾ شڪل ۽ اکر غور سان ڏسو."
+        },
+        {
+          "en": "Uppercase B pairs with lowercase b.",
+          "ur": "بڑے B کا چھوٹا حرف b ہے۔",
+          "sd": "وڏي B جو ننڍو اکر b آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! Uppercase B pairs with lowercase b.",
+        "ur": "شاباش! بڑے B کا چھوٹا حرف b ہے۔",
+        "sd": "شاباس! وڏي B جو ننڍو اکر b آهي."
+      },
+      "explanationWrong": {
+        "en": "Try again: Uppercase B pairs with lowercase b.",
+        "ur": "دوبارہ کوشش کریں: بڑے B کا چھوٹا حرف b ہے۔",
+        "sd": "وري ڪوشش ڪريو: وڏي B جو ننڍو اکر b آهي."
+      }
+    },
+    {
+      "id": "lang.l0.english.01.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which letter starts the word 'Milk'?",
+        "ur": "لفظ 'Milk' کس حرف سے شروع ہوتا ہے؟",
+        "sd": "لفظ 'Milk' ڪهڙي اکر سان شروع ٿئي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "A",
+            "ur": "A",
+            "sd": "A"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "C",
+            "ur": "C",
+            "sd": "C"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "M",
+            "ur": "M",
+            "sd": "M"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "D",
+            "ur": "D",
+            "sd": "D"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Look closely at the shape and dots/letters in the guide above.",
+          "ur": "اوپر دی گئی رہنمائی میں شکل اور حروف غور سے دیکھیں۔",
+          "sd": "مٿي ڏنل رهنمائيءَ ۾ شڪل ۽ اکر غور سان ڏسو."
+        },
+        {
+          "en": "Milk starts with M.",
+          "ur": "Milk حرف M سے شروع ہوتا ہے۔",
+          "sd": "Milk اکر M مان شروع ٿئي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! Milk starts with M.",
+        "ur": "شاباش! Milk حرف M سے شروع ہوتا ہے۔",
+        "sd": "شاباس! Milk اکر M مان شروع ٿئي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Try again: Milk starts with M.",
+        "ur": "دوبارہ کوشش کریں: Milk حرف M سے شروع ہوتا ہے۔",
+        "sd": "وري ڪوشش ڪريو: Milk اکر M مان شروع ٿئي ٿو."
+      }
+    },
+    {
+      "id": "lang.l0.english.01.p3",
+      "type": "matching",
+      "prompt": {
+        "en": "Match each prompt with its correct answer:",
+        "ur": "ہر سوال کو اس کے درست جواب سے ملائیں:",
+        "sd": "هر سوال کي صحيح جواب سان ملايو:"
+      },
+      "pairs": [
+        {
+          "id": "m1",
+          "left": {
+            "en": "Which letter starts 'Apple'?",
+            "ur": "لفظ 'Apple' کس حرف سے شروع ہوتا ہے؟",
+            "sd": "لفظ 'Apple' ڪهڙي اکر سان شروع ٿئي ٿو؟"
+          },
+          "right": {
+            "en": "A",
+            "ur": "A",
+            "sd": "A"
+          }
+        },
+        {
+          "id": "m2",
+          "left": {
+            "en": "Which is the lowercase form of 'G'?",
+            "ur": "بڑے حرف 'G' کی چھوٹی شکل کون سی ہے؟",
+            "sd": "وڏي اکر 'G' جي ننڍي شڪل ڪهڙي آهي؟"
+          },
+          "right": {
+            "en": "g",
+            "ur": "g",
+            "sd": "g"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "en": "Read each item aloud slowly.",
+          "ur": "ہر جملہ آہستہ آواز سے پڑھیں۔",
+          "sd": "هر جملو آهستي آواز سان پڙهو."
+        },
+        {
+          "en": "Apple starts with A.",
+          "ur": "Apple حرف A سے شروع ہوتا ہے۔",
+          "sd": "Apple اکر A مان شروع ٿئي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! Both matches are right.",
+        "ur": "شاباش! دونوں جوڑے درست ہیں۔",
+        "sd": "شاباس! ٻئي جوڙا صحيح آهن."
+      },
+      "explanationWrong": {
+        "en": "Review: Apple starts with A. | Uppercase G matches lowercase g.",
+        "ur": "جائزہ لیں: Apple حرف A سے شروع ہوتا ہے۔ | G کی چھوٹی شکل g ہے۔",
+        "sd": "جائزو: Apple اکر A مان شروع ٿئي ٿو. | G جي ننڍي شڪل g آهي."
+      }
+    },
+    {
+      "id": "lang.l0.english.01.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort these items into the matching category:",
+        "ur": "ان اشیاء کو درست خانے میں رکھیں:",
+        "sd": "هنن شين کي صحيح خاني ۾ رکو:"
+      },
+      "buckets": [
+        {
+          "id": "b1",
+          "label": {
+            "en": "Correct Answer for Q1",
+            "ur": "پہلے سوال کا درست جواب",
+            "sd": "پهرين سوال جو صحيح جواب"
+          }
+        },
+        {
+          "id": "b2",
+          "label": {
+            "en": "Correct Answer for Q5",
+            "ur": "آخری سوال کا درست جواب",
+            "sd": "آخري سوال جو صحيح جواب"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "b",
+            "ur": "b",
+            "sd": "b"
+          },
+          "bucketId": "b1"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Left to Right",
+            "ur": "Left to Right",
+            "sd": "Left to Right"
+          },
+          "bucketId": "b2"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Recall Q1: Which is the lowercase pair of uppercase 'B'?",
+          "ur": "پہلا سوال یاد کریں: بڑے حرف 'B' کا چھوٹا حرف کون سا ہے؟",
+          "sd": "پهريون سوال ياد ڪريو: وڏي اکر 'B' جو ننڍو اکر ڪهڙو آهي؟"
+        },
+        {
+          "en": "Recall Q5: In which direction do we read English?",
+          "ur": "پانچواں سوال یاد کریں: انگریزی کس سمت میں پڑھی جاتی ہے؟",
+          "sd": "پنجون سوال ياد ڪريو: انگريزي ڪهڙي طرف کان پڙهي ويندي آهي؟"
+        }
+      ],
+      "explanationRight": {
+        "en": "Great sorting! You placed both answers accurately.",
+        "ur": "بہترین! آپ نے دونوں درست خانوں میں رکھے۔",
+        "sd": "تمام بهترين! ٻئي صحيح خاني ۾ رکيا."
+      },
+      "explanationWrong": {
+        "en": "Check which answer belongs to Q1 vs Q5.",
+        "ur": "دیکھیں کون سا جواب پہلے اور کون سا آخری سوال کا ہے۔",
+        "sd": "چيڪ ڪريو ڪهڙو جواب ڪهڙي سوال جو آهي."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "lang.l0.english.01.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which is the lowercase pair of uppercase 'B'?",
+        "ur": "بڑے حرف 'B' کا چھوٹا حرف کون سا ہے؟",
+        "sd": "وڏي اکر 'B' جو ننڍو اکر ڪهڙو آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "b",
+            "ur": "b",
+            "sd": "b"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "d",
+            "ur": "d",
+            "sd": "d"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "p",
+            "ur": "p",
+            "sd": "p"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "m",
+            "ur": "m",
+            "sd": "m"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "Uppercase B pairs with lowercase b.",
+          "ur": "بڑے B کا چھوٹا حرف b ہے۔",
+          "sd": "وڏي B جو ننڍو اکر b آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! Uppercase B pairs with lowercase b.",
+        "ur": "شاباش! بڑے B کا چھوٹا حرف b ہے۔",
+        "sd": "شاباس! وڏي B جو ننڍو اکر b آهي."
+      },
+      "explanationWrong": {
+        "en": "Review: Uppercase B pairs with lowercase b.",
+        "ur": "وضاحت: بڑے B کا چھوٹا حرف b ہے۔",
+        "sd": "سمجهاڻي: وڏي B جو ننڍو اکر b آهي."
+      }
+    },
+    {
+      "id": "lang.l0.english.01.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which letter starts the word 'Milk'?",
+        "ur": "لفظ 'Milk' کس حرف سے شروع ہوتا ہے؟",
+        "sd": "لفظ 'Milk' ڪهڙي اکر سان شروع ٿئي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "A",
+            "ur": "A",
+            "sd": "A"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "C",
+            "ur": "C",
+            "sd": "C"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "M",
+            "ur": "M",
+            "sd": "M"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "D",
+            "ur": "D",
+            "sd": "D"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Milk starts with M.",
+          "ur": "Milk حرف M سے شروع ہوتا ہے۔",
+          "sd": "Milk اکر M مان شروع ٿئي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! Milk starts with M.",
+        "ur": "شاباش! Milk حرف M سے شروع ہوتا ہے۔",
+        "sd": "شاباس! Milk اکر M مان شروع ٿئي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Review: Milk starts with M.",
+        "ur": "وضاحت: Milk حرف M سے شروع ہوتا ہے۔",
+        "sd": "سمجهاڻي: Milk اکر M مان شروع ٿئي ٿو."
+      }
+    },
+    {
+      "id": "lang.l0.english.01.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which letter starts 'Apple'?",
+        "ur": "لفظ 'Apple' کس حرف سے شروع ہوتا ہے؟",
+        "sd": "لفظ 'Apple' ڪهڙي اکر سان شروع ٿئي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "A",
+            "ur": "A",
+            "sd": "A"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "B",
+            "ur": "B",
+            "sd": "B"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "D",
+            "ur": "D",
+            "sd": "D"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "F",
+            "ur": "F",
+            "sd": "F"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "Apple starts with A.",
+          "ur": "Apple حرف A سے شروع ہوتا ہے۔",
+          "sd": "Apple اکر A مان شروع ٿئي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! Apple starts with A.",
+        "ur": "شاباش! Apple حرف A سے شروع ہوتا ہے۔",
+        "sd": "شاباس! Apple اکر A مان شروع ٿئي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Review: Apple starts with A.",
+        "ur": "وضاحت: Apple حرف A سے شروع ہوتا ہے۔",
+        "sd": "سمجهاڻي: Apple اکر A مان شروع ٿئي ٿو."
+      }
+    },
+    {
+      "id": "lang.l0.english.01.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which is the lowercase form of 'G'?",
+        "ur": "بڑے حرف 'G' کی چھوٹی شکل کون سی ہے؟",
+        "sd": "وڏي اکر 'G' جي ننڍي شڪل ڪهڙي آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "g",
+            "ur": "g",
+            "sd": "g"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "c",
+            "ur": "c",
+            "sd": "c"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "e",
+            "ur": "e",
+            "sd": "e"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "a",
+            "ur": "a",
+            "sd": "a"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "Uppercase G matches lowercase g.",
+          "ur": "G کی چھوٹی شکل g ہے۔",
+          "sd": "G جي ننڍي شڪل g آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! Uppercase G matches lowercase g.",
+        "ur": "شاباش! G کی چھوٹی شکل g ہے۔",
+        "sd": "شاباس! G جي ننڍي شڪل g آهي."
+      },
+      "explanationWrong": {
+        "en": "Review: Uppercase G matches lowercase g.",
+        "ur": "وضاحت: G کی چھوٹی شکل g ہے۔",
+        "sd": "سمجهاڻي: G جي ننڍي شڪل g آهي."
+      }
+    },
+    {
+      "id": "lang.l0.english.01.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "In which direction do we read English?",
+        "ur": "انگریزی کس سمت میں پڑھی جاتی ہے؟",
+        "sd": "انگريزي ڪهڙي طرف کان پڙهي ويندي آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "Left to Right",
+            "ur": "Left to Right",
+            "sd": "Left to Right"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "Right to Left",
+            "ur": "Right to Left",
+            "sd": "Right to Left"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "English is read left-to-right.",
+          "ur": "انگریزی بائیں سے دائیں پڑھی جاتی ہے۔",
+          "sd": "انگريزي کاٻي کان ساڄي پڙهي ويندي آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! English is read left-to-right.",
+        "ur": "شاباش! انگریزی بائیں سے دائیں پڑھی جاتی ہے۔",
+        "sd": "شاباس! انگريزي کاٻي کان ساڄي پڙهي ويندي آهي."
+      },
+      "explanationWrong": {
+        "en": "Review: English is read left-to-right.",
+        "ur": "وضاحت: انگریزی بائیں سے دائیں پڑھی جاتی ہے۔",
+        "sd": "سمجهاڻي: انگريزي کاٻي کان ساڄي پڙهي ويندي آهي."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Quick Phonics Review",
+      "ur": "صوتیات کی فوری دہرائی",
+      "sd": "آوازن جي فوري دهرائي"
+    },
+    "explanation": {
+      "en": "English is read left-to-right. Each letter has an uppercase (capital) form like A, B, C and a lowercase form like a, b, c.",
+      "ur": "انگریزی بائیں سے دائیں پڑھی جاتی ہے۔ ہر حرف کی بڑی (A, B, C) اور چھوٹی (a, b, c) شکل ہوتی ہے۔",
+      "sd": "انگريزي کاٻي کان ساڄي پڙهي ويندي آهي. هر اکر جي وڏي (A, B, C) ۽ ننڍي (a, b, c) شڪل هوندي آهي."
+    },
+    "example": {
+      "en": "Uppercase B pairs with lowercase b.",
+      "ur": "بڑے B کا چھوٹا حرف b ہے۔",
+      "sd": "وڏي B جو ننڍو اکر b آهي."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "review_status": "ai_draft",
+  "sources": []
+}

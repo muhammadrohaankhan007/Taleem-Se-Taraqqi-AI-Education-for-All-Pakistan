@@ -1,0 +1,687 @@
+{
+  "id": "lang.l0.english.02",
+  "subject": "languages",
+  "level": "L0",
+  "order": 4,
+  "prerequisites": [
+    "lang.l0.english.01"
+  ],
+  "skills": [
+    "english.alphabet.n_to_z_vowels"
+  ],
+  "title": {
+    "en": "English Letters (N to Z) & Five Vowels",
+    "ur": "انگریزی حروف (N تا Z) اور پانچ حروفِ علت",
+    "sd": "انگريزي اکر (N کان Z) ۽ پنج حرف علت"
+  },
+  "objective": {
+    "en": "Recognize letters N to Z and distinguish the five English vowels (A, E, I, O, U).",
+    "ur": "حروف N سے Z تک پہچانیں اور انگریزی کے پانچ حروفِ علت (A, E, I, O, U) کی شناخت کریں۔",
+    "sd": "اکر N کان Z تائين سڃاڻو ۽ انگريزي جا پنج حرف علت (A, E, I, O, U) ياد ڪريو."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "English Letters (N to Z) & Five Vowels",
+        "ur": "انگریزی حروف (N تا Z) اور پانچ حروفِ علت",
+        "sd": "انگريزي اکر (N کان Z) ۽ پنج حرف علت"
+      },
+      "body": {
+        "en": "Every English word needs a vowel sound. The 5 vowels are A, E, I, O, U. All other 21 letters (like N, R, S, T, W) are consonants.",
+        "ur": "انگریزی کے ہر لفظ میں حرفِ علت کی آواز ہوتی ہے۔ پانچ حروفِ علت A, E, I, O, U ہیں اور باقی ۲۱ حروفِ صحیح ہیں۔",
+        "sd": "انگريزي جي هر لفظ ۾ حرف علت جو آواز هوندو آهي. پنج حرف علت A, E, I, O, U آهن ۽ باقي ۲۱ حرف صحيح آهن."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Letter & Word Guide",
+        "ur": "حروف و الفاظ کی رہنمائی",
+        "sd": "اکرن ۽ لفظن جي رهنمائي"
+      },
+      "visual": "Vowels: A · E · I · O · U   |   Consonants: N · P · R · S · T · W",
+      "caption": {
+        "en": "Recognize letters N to Z and distinguish the five English vowels (A, E, I, O, U).",
+        "ur": "حروف N سے Z تک پہچانیں اور انگریزی کے پانچ حروفِ علت (A, E, I, O, U) کی شناخت کریں۔",
+        "sd": "اکر N کان Z تائين سڃاڻو ۽ انگريزي جا پنج حرف علت (A, E, I, O, U) ياد ڪريو."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Teacher Walkthrough",
+      "ur": "استاد کی حل شدہ مثال",
+      "sd": "استاد جو حل ٿيل مثال"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Step 1: Look at the shape/word.",
+          "ur": "مرحلہ ۱: شکل یا لفظ غور سے دیکھیں۔",
+          "sd": "مرحلو ۱: شڪل يا لفظ غور سان ڏسو."
+        },
+        "calculationOrNote": {
+          "en": "Vowels: A · E · I · O · U   |   Consonants: N · P · R · S · T · W",
+          "ur": "Vowels: A · E · I · O · U   |   Consonants: N · P · R · S · T · W",
+          "sd": "Vowels: A · E · I · O · U   |   Consonants: N · P · R · S · T · W"
+        },
+        "result": {
+          "en": "Identify the key sound.",
+          "ur": "بنیادی آواز پہچانیں۔",
+          "sd": "بنيادي آواز سڃاڻو."
+        }
+      },
+      {
+        "prompt": {
+          "en": "Step 2: Apply to an everyday word.",
+          "ur": "مرحلہ ۲: روزمرہ لفظ میں پہچانیں۔",
+          "sd": "مرحلو ۲: روزمره لفظ ۾ سڃاڻو."
+        },
+        "calculationOrNote": {
+          "en": "Which of these is an English vowel?",
+          "ur": "ان میں سے کون سا انگریزی حرفِ علت (Vowel) ہے؟",
+          "sd": "انهن مان ڪهڙو انگريزي حرف علت (Vowel) آهي؟"
+        },
+        "result": {
+          "en": "O",
+          "ur": "O",
+          "sd": "O"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "lang.l0.english.02.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which of these is an English vowel?",
+        "ur": "ان میں سے کون سا انگریزی حرفِ علت (Vowel) ہے؟",
+        "sd": "انهن مان ڪهڙو انگريزي حرف علت (Vowel) آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "O",
+            "ur": "O",
+            "sd": "O"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "R",
+            "ur": "R",
+            "sd": "R"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "S",
+            "ur": "S",
+            "sd": "S"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "W",
+            "ur": "W",
+            "sd": "W"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "Look closely at the shape and dots/letters in the guide above.",
+          "ur": "اوپر دی گئی رہنمائی میں شکل اور حروف غور سے دیکھیں۔",
+          "sd": "مٿي ڏنل رهنمائيءَ ۾ شڪل ۽ اکر غور سان ڏسو."
+        },
+        {
+          "en": "O is one of the five vowels (A, E, I, O, U).",
+          "ur": "O پانچ حروفِ علت (A, E, I, O, U) میں شامل ہے۔",
+          "sd": "O پنجن حرف علتن مان هڪ آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! O is one of the five vowels (A, E, I, O, U).",
+        "ur": "شاباش! O پانچ حروفِ علت (A, E, I, O, U) میں شامل ہے۔",
+        "sd": "شاباس! O پنجن حرف علتن مان هڪ آهي."
+      },
+      "explanationWrong": {
+        "en": "Try again: O is one of the five vowels (A, E, I, O, U).",
+        "ur": "دوبارہ کوشش کریں: O پانچ حروفِ علت (A, E, I, O, U) میں شامل ہے۔",
+        "sd": "وري ڪوشش ڪريو: O پنجن حرف علتن مان هڪ آهي."
+      }
+    },
+    {
+      "id": "lang.l0.english.02.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which letter starts the word 'Water'?",
+        "ur": "لفظ 'Water' کس حرف سے شروع ہوتا ہے؟",
+        "sd": "لفظ 'Water' ڪهڙي اکر سان شروع ٿئي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "W",
+            "ur": "W",
+            "sd": "W"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "N",
+            "ur": "N",
+            "sd": "N"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "T",
+            "ur": "T",
+            "sd": "T"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "Z",
+            "ur": "Z",
+            "sd": "Z"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "Look closely at the shape and dots/letters in the guide above.",
+          "ur": "اوپر دی گئی رہنمائی میں شکل اور حروف غور سے دیکھیں۔",
+          "sd": "مٿي ڏنل رهنمائيءَ ۾ شڪل ۽ اکر غور سان ڏسو."
+        },
+        {
+          "en": "Water begins with W.",
+          "ur": "Water حرف W سے شروع ہوتا ہے۔",
+          "sd": "Water اکر W مان شروع ٿئي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! Water begins with W.",
+        "ur": "شاباش! Water حرف W سے شروع ہوتا ہے۔",
+        "sd": "شاباس! Water اکر W مان شروع ٿئي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Try again: Water begins with W.",
+        "ur": "دوبارہ کوشش کریں: Water حرف W سے شروع ہوتا ہے۔",
+        "sd": "وري ڪوشش ڪريو: Water اکر W مان شروع ٿئي ٿو."
+      }
+    },
+    {
+      "id": "lang.l0.english.02.p3",
+      "type": "matching",
+      "prompt": {
+        "en": "Match each prompt with its correct answer:",
+        "ur": "ہر سوال کو اس کے درست جواب سے ملائیں:",
+        "sd": "هر سوال کي صحيح جواب سان ملايو:"
+      },
+      "pairs": [
+        {
+          "id": "m1",
+          "left": {
+            "en": "Which letter starts the word 'Sun'?",
+            "ur": "لفظ 'Sun' کس حرف سے شروع ہوتا ہے؟",
+            "sd": "لفظ 'Sun' ڪهڙي اکر سان شروع ٿئي ٿو؟"
+          },
+          "right": {
+            "en": "S",
+            "ur": "S",
+            "sd": "S"
+          }
+        },
+        {
+          "id": "m2",
+          "left": {
+            "en": "How many primary vowels are in the English alphabet?",
+            "ur": "انگریزی حروفِ تہجی میں بنیادی حروفِ علت کتنے ہیں؟",
+            "sd": "انگريزي الفابيٽ ۾ مکيه حرف علت ڪيترا آهن؟"
+          },
+          "right": {
+            "en": "5",
+            "ur": "5",
+            "sd": "5"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "en": "Read each item aloud slowly.",
+          "ur": "ہر جملہ آہستہ آواز سے پڑھیں۔",
+          "sd": "هر جملو آهستي آواز سان پڙهو."
+        },
+        {
+          "en": "Sun begins with S.",
+          "ur": "Sun حرف S سے شروع ہوتا ہے۔",
+          "sd": "Sun اکر S مان شروع ٿئي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! Both matches are right.",
+        "ur": "شاباش! دونوں جوڑے درست ہیں۔",
+        "sd": "شاباس! ٻئي جوڙا صحيح آهن."
+      },
+      "explanationWrong": {
+        "en": "Review: Sun begins with S. | There are 5 primary vowels: A, E, I, O, U.",
+        "ur": "جائزہ لیں: Sun حرف S سے شروع ہوتا ہے۔ | پانچ بنیادی حروفِ علت ہیں: A, E, I, O, U۔",
+        "sd": "جائزو: Sun اکر S مان شروع ٿئي ٿو. | پنج مکيه حرف علت آهن: A, E, I, O, U."
+      }
+    },
+    {
+      "id": "lang.l0.english.02.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort these items into the matching category:",
+        "ur": "ان اشیاء کو درست خانے میں رکھیں:",
+        "sd": "هنن شين کي صحيح خاني ۾ رکو:"
+      },
+      "buckets": [
+        {
+          "id": "b1",
+          "label": {
+            "en": "Correct Answer for Q1",
+            "ur": "پہلے سوال کا درست جواب",
+            "sd": "پهرين سوال جو صحيح جواب"
+          }
+        },
+        {
+          "id": "b2",
+          "label": {
+            "en": "Correct Answer for Q5",
+            "ur": "آخری سوال کا درست جواب",
+            "sd": "آخري سوال جو صحيح جواب"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "O",
+            "ur": "O",
+            "sd": "O"
+          },
+          "bucketId": "b1"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Z",
+            "ur": "Z",
+            "sd": "Z"
+          },
+          "bucketId": "b2"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Recall Q1: Which of these is an English vowel?",
+          "ur": "پہلا سوال یاد کریں: ان میں سے کون سا انگریزی حرفِ علت (Vowel) ہے؟",
+          "sd": "پهريون سوال ياد ڪريو: انهن مان ڪهڙو انگريزي حرف علت (Vowel) آهي؟"
+        },
+        {
+          "en": "Recall Q5: Which is the last letter of the English alphabet?",
+          "ur": "پانچواں سوال یاد کریں: انگریزی حروفِ تہجی کا آخری حرف کون سا ہے؟",
+          "sd": "پنجون سوال ياد ڪريو: انگريزي الفابيٽ جو آخري اکر ڪهڙو آهي؟"
+        }
+      ],
+      "explanationRight": {
+        "en": "Great sorting! You placed both answers accurately.",
+        "ur": "بہترین! آپ نے دونوں درست خانوں میں رکھے۔",
+        "sd": "تمام بهترين! ٻئي صحيح خاني ۾ رکيا."
+      },
+      "explanationWrong": {
+        "en": "Check which answer belongs to Q1 vs Q5.",
+        "ur": "دیکھیں کون سا جواب پہلے اور کون سا آخری سوال کا ہے۔",
+        "sd": "چيڪ ڪريو ڪهڙو جواب ڪهڙي سوال جو آهي."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "lang.l0.english.02.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which of these is an English vowel?",
+        "ur": "ان میں سے کون سا انگریزی حرفِ علت (Vowel) ہے؟",
+        "sd": "انهن مان ڪهڙو انگريزي حرف علت (Vowel) آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "O",
+            "ur": "O",
+            "sd": "O"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "R",
+            "ur": "R",
+            "sd": "R"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "S",
+            "ur": "S",
+            "sd": "S"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "W",
+            "ur": "W",
+            "sd": "W"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "O is one of the five vowels (A, E, I, O, U).",
+          "ur": "O پانچ حروفِ علت (A, E, I, O, U) میں شامل ہے۔",
+          "sd": "O پنجن حرف علتن مان هڪ آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! O is one of the five vowels (A, E, I, O, U).",
+        "ur": "شاباش! O پانچ حروفِ علت (A, E, I, O, U) میں شامل ہے۔",
+        "sd": "شاباس! O پنجن حرف علتن مان هڪ آهي."
+      },
+      "explanationWrong": {
+        "en": "Review: O is one of the five vowels (A, E, I, O, U).",
+        "ur": "وضاحت: O پانچ حروفِ علت (A, E, I, O, U) میں شامل ہے۔",
+        "sd": "سمجهاڻي: O پنجن حرف علتن مان هڪ آهي."
+      }
+    },
+    {
+      "id": "lang.l0.english.02.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which letter starts the word 'Water'?",
+        "ur": "لفظ 'Water' کس حرف سے شروع ہوتا ہے؟",
+        "sd": "لفظ 'Water' ڪهڙي اکر سان شروع ٿئي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "W",
+            "ur": "W",
+            "sd": "W"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "N",
+            "ur": "N",
+            "sd": "N"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "T",
+            "ur": "T",
+            "sd": "T"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "Z",
+            "ur": "Z",
+            "sd": "Z"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "Water begins with W.",
+          "ur": "Water حرف W سے شروع ہوتا ہے۔",
+          "sd": "Water اکر W مان شروع ٿئي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! Water begins with W.",
+        "ur": "شاباش! Water حرف W سے شروع ہوتا ہے۔",
+        "sd": "شاباس! Water اکر W مان شروع ٿئي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Review: Water begins with W.",
+        "ur": "وضاحت: Water حرف W سے شروع ہوتا ہے۔",
+        "sd": "سمجهاڻي: Water اکر W مان شروع ٿئي ٿو."
+      }
+    },
+    {
+      "id": "lang.l0.english.02.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which letter starts the word 'Sun'?",
+        "ur": "لفظ 'Sun' کس حرف سے شروع ہوتا ہے؟",
+        "sd": "لفظ 'Sun' ڪهڙي اکر سان شروع ٿئي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "P",
+            "ur": "P",
+            "sd": "P"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "S",
+            "ur": "S",
+            "sd": "S"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "V",
+            "ur": "V",
+            "sd": "V"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "N",
+            "ur": "N",
+            "sd": "N"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Sun begins with S.",
+          "ur": "Sun حرف S سے شروع ہوتا ہے۔",
+          "sd": "Sun اکر S مان شروع ٿئي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! Sun begins with S.",
+        "ur": "شاباش! Sun حرف S سے شروع ہوتا ہے۔",
+        "sd": "شاباس! Sun اکر S مان شروع ٿئي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Review: Sun begins with S.",
+        "ur": "وضاحت: Sun حرف S سے شروع ہوتا ہے۔",
+        "sd": "سمجهاڻي: Sun اکر S مان شروع ٿئي ٿو."
+      }
+    },
+    {
+      "id": "lang.l0.english.02.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "How many primary vowels are in the English alphabet?",
+        "ur": "انگریزی حروفِ تہجی میں بنیادی حروفِ علت کتنے ہیں؟",
+        "sd": "انگريزي الفابيٽ ۾ مکيه حرف علت ڪيترا آهن؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "3",
+            "ur": "3",
+            "sd": "3"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "5",
+            "ur": "5",
+            "sd": "5"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "7",
+            "ur": "7",
+            "sd": "7"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "10",
+            "ur": "10",
+            "sd": "10"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "There are 5 primary vowels: A, E, I, O, U.",
+          "ur": "پانچ بنیادی حروفِ علت ہیں: A, E, I, O, U۔",
+          "sd": "پنج مکيه حرف علت آهن: A, E, I, O, U."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! There are 5 primary vowels: A, E, I, O, U.",
+        "ur": "شاباش! پانچ بنیادی حروفِ علت ہیں: A, E, I, O, U۔",
+        "sd": "شاباس! پنج مکيه حرف علت آهن: A, E, I, O, U."
+      },
+      "explanationWrong": {
+        "en": "Review: There are 5 primary vowels: A, E, I, O, U.",
+        "ur": "وضاحت: پانچ بنیادی حروفِ علت ہیں: A, E, I, O, U۔",
+        "sd": "سمجهاڻي: پنج مکيه حرف علت آهن: A, E, I, O, U."
+      }
+    },
+    {
+      "id": "lang.l0.english.02.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which is the last letter of the English alphabet?",
+        "ur": "انگریزی حروفِ تہجی کا آخری حرف کون سا ہے؟",
+        "sd": "انگريزي الفابيٽ جو آخري اکر ڪهڙو آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "X",
+            "ur": "X",
+            "sd": "X"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "Y",
+            "ur": "Y",
+            "sd": "Y"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "Z",
+            "ur": "Z",
+            "sd": "Z"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "W",
+            "ur": "W",
+            "sd": "W"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Z is the 26th and final letter.",
+          "ur": "Z انگریزی کا آخری (۲۶واں) حرف ہے۔",
+          "sd": "Z آخري اکر آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! Z is the 26th and final letter.",
+        "ur": "شاباش! Z انگریزی کا آخری (۲۶واں) حرف ہے۔",
+        "sd": "شاباس! Z آخري اکر آهي."
+      },
+      "explanationWrong": {
+        "en": "Review: Z is the 26th and final letter.",
+        "ur": "وضاحت: Z انگریزی کا آخری (۲۶واں) حرف ہے۔",
+        "sd": "سمجهاڻي: Z آخري اکر آهي."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Quick Phonics Review",
+      "ur": "صوتیات کی فوری دہرائی",
+      "sd": "آوازن جي فوري دهرائي"
+    },
+    "explanation": {
+      "en": "Every English word needs a vowel sound. The 5 vowels are A, E, I, O, U. All other 21 letters (like N, R, S, T, W) are consonants.",
+      "ur": "انگریزی کے ہر لفظ میں حرفِ علت کی آواز ہوتی ہے۔ پانچ حروفِ علت A, E, I, O, U ہیں اور باقی ۲۱ حروفِ صحیح ہیں۔",
+      "sd": "انگريزي جي هر لفظ ۾ حرف علت جو آواز هوندو آهي. پنج حرف علت A, E, I, O, U آهن ۽ باقي ۲۱ حرف صحيح آهن."
+    },
+    "example": {
+      "en": "O is one of the five vowels (A, E, I, O, U).",
+      "ur": "O پانچ حروفِ علت (A, E, I, O, U) میں شامل ہے۔",
+      "sd": "O پنجن حرف علتن مان هڪ آهي."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "review_status": "ai_draft",
+  "sources": []
+}

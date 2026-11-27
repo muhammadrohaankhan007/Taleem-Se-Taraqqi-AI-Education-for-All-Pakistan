@@ -634,6 +634,18 @@ export const OnboardingScreen: React.FC = () => {
             <div className="flex flex-wrap items-center justify-end gap-3 pt-2">
               <button
                 type="button"
+                data-testid="start-placement-onboarding-btn"
+                onClick={() => {
+                  updateActiveProfile({ onboardingComplete: true });
+                  navigate('/placement');
+                }}
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl border border-teal-700 bg-teal-50 hover:bg-teal-100 text-teal-950 font-bold text-sm min-h-[48px]"
+              >
+                <span>{t('onboarding:placementTitle')}</span>
+                <ArrowRight className="w-4 h-4 rtl:-scale-x-100" />
+              </button>
+              <button
+                type="button"
                 data-testid="finish-onboarding-btn"
                 onClick={handleFinish}
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-teal-900 hover:bg-teal-950 text-white font-bold text-sm min-h-[48px]"
