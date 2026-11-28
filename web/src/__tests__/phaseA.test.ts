@@ -127,7 +127,6 @@ describe('Phase A — Zero Hard-Coded English JSX Text in Phase A Screens', () =
     'src/screens/OnboardingScreen.tsx',
     'src/screens/SettingsScreen.tsx',
     'src/screens/HomeHubScreen.tsx',
-    'src/screens/PhasePlaceholderHubs.tsx',
   ];
 
   it('contains no bare English sentence text nodes directly inside JSX tags', () => {

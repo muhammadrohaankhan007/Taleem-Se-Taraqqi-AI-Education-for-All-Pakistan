@@ -1,0 +1,632 @@
+{
+  "id": "agri.l1.soil.03",
+  "subject": "agriculture",
+  "level": "L1",
+  "order": 3,
+  "prerequisites": [
+    "agri.l1.plantparts.02"
+  ],
+  "skills": [
+    "agri.soil_basics"
+  ],
+  "title": {
+    "en": "Soil Basics: Clay, Loam, Sand & Organic Matter",
+    "ur": "مٹی کی بنیادی اقسام: چکنی، میرا، ریتلی اور کھاد",
+    "sd": "مٽيءَ جا بنيادي قسم: چيڪي، لٽ، وارياسي ۽ نامياتي ڀاڻ"
+  },
+  "objective": {
+    "en": "Compare sandy, clay, and loamy soils and understand how compost improves soil health.",
+    "ur": "ریتلی، چکنی اور میرا مٹی کا موازنہ کرنا اور دیسی کھاد (کمپوسٹ) کے فوائد سمجھنا۔",
+    "sd": "وارياسي، چيڪي ۽ لٽ مٽيءَ جو مقابلو ڪرڻ ۽ ديسي ڀاڻ جا فائدا سمجهڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Soil Basics: Clay, Loam, Sand & Organic Matter",
+        "ur": "مٹی کی بنیادی اقسام: چکنی، میرا، ریتلی اور کھاد",
+        "sd": "مٽيءَ جا بنيادي قسم: چيڪي، لٽ، وارياسي ۽ نامياتي ڀاڻ"
+      },
+      "body": {
+        "en": "Soil is more than dirt — it is a living mix of mineral particles, water, air, and organic matter. Sandy soil drains water very fast; heavy clay holds water tightly and cracks when dry; loamy soil (میرا مٹی) balances drainage and moisture for most crops. Adding well-rotted farmyard manure or compost improves both sandy and clay soils.",
+        "ur": "مٹی صرف دھول نہیں بلکہ ذرات، پانی، ہوا اور نامیاتی مادے کا مجموعہ ہے۔ ریتلی مٹی سے پانی تیزی سے نکل جاتا ہے، چکنی مٹی پانی روکتی ہے اور میرا مٹی زیادہ تر فصلوں کے لیے متوازن ہوتی ہے۔ گلی سڑی دیسی کھاد (کمپوسٹ) ہر مٹی کو بہتر بناتی ہے۔",
+        "sd": "مٽي رڳو ڌوڙ ناهي پر ذرن، پاڻي، هوا ۽ نامياتي مادي جو ميلاپ آهي. وارياسي مٽيءَ مان پاڻي جلدي نڪري وڃي ٿو، چيڪي مٽي پاڻي روڪي ٿي ۽ لٽ مٽي گهڻن فصلن لاءِ بهترين آهي. ديسي ڀاڻ مٽيءَ کي زرخيز بڻائي ٿو."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Key Visual Summary",
+        "ur": "اہم تصویری خلاصہ",
+        "sd": "اهم تصويري خلاصو"
+      },
+      "visual": "Sand (fast drain) · Loam / میرا (balanced) · Clay (holds water) + Compost = Rich Soil",
+      "caption": {
+        "en": "For soil salinity or fertilizer advice, always get a soil test through your local agriculture lab — never guess chemical amounts.",
+        "ur": "مٹی کی جانچ اور کھاد کی مقدار کے لیے مقامی زرعی لیبارٹری یا افسر سے مشورہ لیں — اندازے سے کیمیکل نہ ڈالیں۔",
+        "sd": "مٽيءَ جي ٽيسٽ ۽ ڀاڻ لاءِ مقامي زرعي ليبارٽري يا عملدار کان مشورو وٺو — اندازي سان ڪيميڪل نه وجھو."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Simple Hand Feel Check for Soil",
+      "ur": "مثال: ہاتھ سے مٹی کی پہچان",
+      "sd": "مثال: هٿ سان مٽيءَ جي سڃاڻپ"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Moisten a handful of soil and squeeze gently",
+          "ur": "مٹھی بھر مٹی گیلی کر کے دبائیں",
+          "sd": "مٺ ڀر مٽي آلي ڪري دٻايو"
+        },
+        "calculationOrNote": {
+          "en": "If it crumbles immediately and feels gritty, it is sandy. If it forms a sticky ribbon, it is clay.",
+          "ur": "اگر فوراً بکھر جائے تو ریتلی؛ چپک کر لیس دار بنے تو چکنی۔",
+          "sd": "جيڪڏهن فوري ڀري پوي ته وارياسي؛ جي چنبڙي ته چيڪي."
+        },
+        "result": {
+          "en": "Soft ball that breaks cleanly = Loam",
+          "ur": "نرم گولا جو آسانی سے ٹوٹے = میرا مٹی",
+          "sd": "نرم گولو جيڪو آسانيءَ سان ٽٽي = لٽ مٽي"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Need exact nutrient or salinity advice?",
+          "ur": "نمکیات یا کھاد کی درست ضرورت جاننی ہو؟",
+          "sd": "لوڻاٺ يا ڀاڻ جي صحيح ضرورت ڄاڻڻي هجي؟"
+        },
+        "calculationOrNote": {
+          "en": "Take a sample to your district Soil & Water Testing Lab.",
+          "ur": "اپنے ضلع کی سوائل ٹیسٹنگ لیب سے جانچ کروائیں۔",
+          "sd": "پنهنجي ضلعي جي سوائل ٽيسٽنگ ليب مان ٽيسٽ ڪرايو."
+        },
+        "result": {
+          "en": "Safe, tested guidance",
+          "ur": "مستند زرعی رہنمائی",
+          "sd": "مستند زرعي رهنمائي"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "agri.l1.soil.03.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which soil type generally holds a balanced mix of water and air for most crops?",
+        "ur": "کون سی مٹی زیادہ تر فصلوں کے لیے پانی اور ہوا کا بہترین توازن رکھتی ہے؟",
+        "sd": "ڪهڙي مٽي گهڻن فصلن لاءِ پاڻي ۽ هوا جو بهترين توازن رکي ٿي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Loam (میرا مٹی)",
+            "ur": "میرا مٹی (Loam)",
+            "sd": "لٽ مٽي (Loam)"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Pure gravel",
+            "ur": "صرف بجری",
+            "sd": "رڳو بجري"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Solid concrete",
+            "ur": "کنکریٹ",
+            "sd": "ڪنڪريٽ"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "It combines sand, silt, and clay.",
+          "ur": "یہ ریت، سلٹ اور چکنی مٹی کا متوازن مجموعہ ہے۔",
+          "sd": "اها واري، لٽ ۽ چيڪي مٽيءَ جو متوازن ميلاپ آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Loamy soil drains well while holding enough moisture for roots.",
+        "ur": "میرا مٹی پانی اور ہوا کا بہترین توازن رکھتی ہے۔",
+        "sd": "لٽ مٽي پاڻي ۽ هوا جو بهترين توازن رکي ٿي."
+      },
+      "explanationWrong": {
+        "en": "Loamy soil drains well while holding enough moisture for roots.",
+        "ur": "میرا مٹی پانی اور ہوا کا بہترین توازن رکھتی ہے۔",
+        "sd": "لٽ مٽي پاڻي ۽ هوا جو بهترين توازن رکي ٿي."
+      }
+    },
+    {
+      "id": "agri.l1.soil.03.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What happens when you pour water onto very sandy soil?",
+        "ur": "بہت زیادہ ریتلی مٹی میں پانی ڈالنے سے کیا ہوتا ہے؟",
+        "sd": "گهڻي وارياسي مٽيءَ ۾ پاڻي وجهڻ سان ڇا ٿئي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Water stays pooled for a month",
+            "ur": "پانی ایک مہینے تک کھڑا رہتا ہے",
+            "sd": "پاڻي هڪ مهينو بيٺو رهي ٿو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Water drains through very quickly",
+            "ur": "پانی بہت تیزی سے نیچے نکل جاتا ہے",
+            "sd": "پاڻي تمام جلدي هيٺ نڪري وڃي ٿو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Sand turns into clay",
+            "ur": "ریت چکنی مٹی بن جاتی ہے",
+            "sd": "واري چيڪي مٽي بڻجي ٿي"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Sand particles are large with big gaps.",
+          "ur": "ریت کے ذرات بڑے ہوتے ہیں۔",
+          "sd": "واريءَ جا ذرا وڏا هوندا آهن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Large gaps between sand grains let water pass through rapidly.",
+        "ur": "ریتلی مٹی میں پانی جلدی نیچے چلا جاتا ہے۔",
+        "sd": "وارياسي مٽيءَ ۾ پاڻي جلدي هيٺ هليو وڃي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Large gaps between sand grains let water pass through rapidly.",
+        "ur": "ریتلی مٹی میں پانی جلدی نیچے چلا جاتا ہے۔",
+        "sd": "وارياسي مٽيءَ ۾ پاڻي جلدي هيٺ هليو وڃي ٿو."
+      }
+    },
+    {
+      "id": "agri.l1.soil.03.p3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "How does well-rotted compost or farmyard manure help soil?",
+        "ur": "گلی سڑی دیسی کھاد (کمپوسٹ) مٹی کی کیسے مدد کرتی ہے؟",
+        "sd": "ڳريل ديسي ڀاڻ (ڪمپوسٽ) مٽيءَ جي ڪيئن مدد ڪري ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "It adds organic matter, improves moisture holding, and feeds soil life",
+            "ur": "یہ نامیاتی مادہ بڑھاتی، نمی محفوظ رکھتی اور مٹی کو زرخیز بناتی ہے",
+            "sd": "اهو نامياتي مادو وڌائي ٿو، آلاڻ رکي ٿو ۽ مٽي زرخيز ڪري ٿو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "It hardens soil like brick",
+            "ur": "مٹی کو اینٹ جیسا سخت بناتی ہے",
+            "sd": "مٽيءَ کي سر جهڙو سخت ڪري ٿو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "It removes all air",
+            "ur": "ساری ہوا نکال دیتی ہے",
+            "sd": "سڄي هوا ڪڍي ڇڏي ٿو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Organic matter acts like a sponge.",
+          "ur": "نامیاتی مادہ مٹی کو نرم اور زرخیز بناتا ہے۔",
+          "sd": "نامياتي مادو مٽيءَ کي نرم ۽ زرخيز بڻائي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Compost improves structure and fertility in both sandy and clay soils.",
+        "ur": "کمپوسٹ مٹی کی ساخت اور زرخیزی بہتر بناتی ہے۔",
+        "sd": "ديسي ڀاڻ مٽيءَ جي بناوت ۽ زرخيزي بهتر ڪري ٿو."
+      },
+      "explanationWrong": {
+        "en": "Compost improves structure and fertility in both sandy and clay soils.",
+        "ur": "کمپوسٹ مٹی کی ساخت اور زرخیزی بہتر بناتی ہے۔",
+        "sd": "ديسي ڀاڻ مٽيءَ جي بناوت ۽ زرخيزي بهتر ڪري ٿو."
+      }
+    },
+    {
+      "id": "agri.l1.soil.03.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort into 'Improves Soil Health' vs 'Harms Soil Health':",
+        "ur": "'مٹی کو بہتر بنانے والے' اور 'نقصان دہ' الگ کریں:",
+        "sd": "'مٽيءَ لاءِ مفيد' ۽ 'نقصانڪار' الڳ ڪريو:"
+      },
+      "buckets": [
+        {
+          "id": "good",
+          "label": {
+            "en": "Improves Soil",
+            "ur": "مٹی کے لیے مفید",
+            "sd": "مٽيءَ لاءِ مفيد"
+          }
+        },
+        {
+          "id": "bad",
+          "label": {
+            "en": "Harms Soil",
+            "ur": "مٹی کے لیے نقصان دہ",
+            "sd": "مٽيءَ لاءِ نقصانڪار"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Well-rotted compost",
+            "ur": "گلی سڑی دیسی کھاد",
+            "sd": "ڳريل ديسي ڀاڻ"
+          },
+          "bucketId": "good"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Crop rotation",
+            "ur": "فصلوں کی ادل بدل",
+            "sd": "فصل مٽائي پوکڻ"
+          },
+          "bucketId": "good"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "Burning crop stubble",
+            "ur": "فصل کی باقیات جلانا",
+            "sd": "فصل جو ٻوسو ساڙڻ"
+          },
+          "bucketId": "bad"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "Dumping plastic waste",
+            "ur": "پلاسٹک کچرا پھینکنا",
+            "sd": "پلاسٽڪ ڪچرو اڇلائڻ"
+          },
+          "bucketId": "bad"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Think carefully about the main rule from the explanation.",
+          "ur": "وضاحت میں بیان کردہ بنیادی اصول یاد کریں۔",
+          "sd": "وضاحت ۾ ڏنل بنيادي اصول ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Compost and crop rotation nourish soil; burning stubble and dumping plastic degrade it.",
+        "ur": "دیسی کھاد اور فصلوں کی ادل بدل مٹی کو زرخیز بناتی ہیں۔",
+        "sd": "ديسي ڀاڻ ۽ فصل مٽائڻ زمين لاءِ مفيد آهن."
+      },
+      "explanationWrong": {
+        "en": "Compost and crop rotation nourish soil; burning stubble and dumping plastic degrade it.",
+        "ur": "دیسی کھاد اور فصلوں کی ادل بدل مٹی کو زرخیز بناتی ہیں۔",
+        "sd": "ديسي ڀاڻ ۽ فصل مٽائڻ زمين لاءِ مفيد آهن."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "agri.l1.soil.03.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What happens when you pour water onto very sandy soil?",
+        "ur": "بہت زیادہ ریتلی مٹی میں پانی ڈالنے سے کیا ہوتا ہے؟",
+        "sd": "گهڻي وارياسي مٽيءَ ۾ پاڻي وجهڻ سان ڇا ٿئي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Water stays pooled for a month",
+            "ur": "پانی ایک مہینے تک کھڑا رہتا ہے",
+            "sd": "پاڻي هڪ مهينو بيٺو رهي ٿو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Water drains through very quickly",
+            "ur": "پانی بہت تیزی سے نیچے نکل جاتا ہے",
+            "sd": "پاڻي تمام جلدي هيٺ نڪري وڃي ٿو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Sand turns into clay",
+            "ur": "ریت چکنی مٹی بن جاتی ہے",
+            "sd": "واري چيڪي مٽي بڻجي ٿي"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Sand particles are large with big gaps.",
+          "ur": "ریت کے ذرات بڑے ہوتے ہیں۔",
+          "sd": "واريءَ جا ذرا وڏا هوندا آهن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Large gaps between sand grains let water pass through rapidly.",
+        "ur": "ریتلی مٹی میں پانی جلدی نیچے چلا جاتا ہے۔",
+        "sd": "وارياسي مٽيءَ ۾ پاڻي جلدي هيٺ هليو وڃي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Large gaps between sand grains let water pass through rapidly.",
+        "ur": "ریتلی مٹی میں پانی جلدی نیچے چلا جاتا ہے۔",
+        "sd": "وارياسي مٽيءَ ۾ پاڻي جلدي هيٺ هليو وڃي ٿو."
+      }
+    },
+    {
+      "id": "agri.l1.soil.03.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "How does well-rotted compost or farmyard manure help soil?",
+        "ur": "گلی سڑی دیسی کھاد (کمپوسٹ) مٹی کی کیسے مدد کرتی ہے؟",
+        "sd": "ڳريل ديسي ڀاڻ (ڪمپوسٽ) مٽيءَ جي ڪيئن مدد ڪري ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "It adds organic matter, improves moisture holding, and feeds soil life",
+            "ur": "یہ نامیاتی مادہ بڑھاتی، نمی محفوظ رکھتی اور مٹی کو زرخیز بناتی ہے",
+            "sd": "اهو نامياتي مادو وڌائي ٿو، آلاڻ رکي ٿو ۽ مٽي زرخيز ڪري ٿو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "It hardens soil like brick",
+            "ur": "مٹی کو اینٹ جیسا سخت بناتی ہے",
+            "sd": "مٽيءَ کي سر جهڙو سخت ڪري ٿو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "It removes all air",
+            "ur": "ساری ہوا نکال دیتی ہے",
+            "sd": "سڄي هوا ڪڍي ڇڏي ٿو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Organic matter acts like a sponge.",
+          "ur": "نامیاتی مادہ مٹی کو نرم اور زرخیز بناتا ہے۔",
+          "sd": "نامياتي مادو مٽيءَ کي نرم ۽ زرخيز بڻائي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Compost improves structure and fertility in both sandy and clay soils.",
+        "ur": "کمپوسٹ مٹی کی ساخت اور زرخیزی بہتر بناتی ہے۔",
+        "sd": "ديسي ڀاڻ مٽيءَ جي بناوت ۽ زرخيزي بهتر ڪري ٿو."
+      },
+      "explanationWrong": {
+        "en": "Compost improves structure and fertility in both sandy and clay soils.",
+        "ur": "کمپوسٹ مٹی کی ساخت اور زرخیزی بہتر بناتی ہے۔",
+        "sd": "ديسي ڀاڻ مٽيءَ جي بناوت ۽ زرخيزي بهتر ڪري ٿو."
+      }
+    },
+    {
+      "id": "agri.l1.soil.03.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Before applying any chemical fertilizer or salinity treatment, what is the safest step?",
+        "ur": "کوئی بھی کیمیائی کھاد استعمال کرنے سے پہلے محفوظ ترین قدم کیا ہے؟",
+        "sd": "ڪو به ڪيميائي ڀاڻ وجهڻ کان اڳ محفوظ ترين قدم ڇا آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Double the amount blindly",
+            "ur": "بغیر سوچے دگنی مقدار ڈال دیں",
+            "sd": "بنا سوچي ٻيڻي مقدار وجھو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Get a soil test and consult your district Agriculture Extension Officer",
+            "ur": "مٹی کا ٹیسٹ کروائیں اور مقامی زرعی افسر سے مشورہ کریں",
+            "sd": "مٽيءَ جي ٽيسٽ ڪرايو ۽ مقامي زرعي عملدار کان مشورو وٺو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Mix unknown chemicals together",
+            "ur": "نامعلوم کیمیکل ملا دیں",
+            "sd": "اڻڄاتل ڪيميڪل ملايو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Never guess chemical quantities.",
+          "ur": "کیمیکل کی مقدار کا اندازہ نہ لگائیں۔",
+          "sd": "ڪيميڪل جي مقدار جو اندازو نه لڳايو."
+        }
+      ],
+      "explanationRight": {
+        "en": "District soil labs give exact, safe recommendations and save money.",
+        "ur": "مٹی کے ٹیسٹ سے درست رہنمائی ملتی ہے اور خرچ بچتا ہے۔",
+        "sd": "مٽيءَ جي ٽيسٽ سان صحيح رهنمائي ملي ٿي."
+      },
+      "explanationWrong": {
+        "en": "District soil labs give exact, safe recommendations and save money.",
+        "ur": "مٹی کے ٹیسٹ سے درست رہنمائی ملتی ہے اور خرچ بچتا ہے۔",
+        "sd": "مٽيءَ جي ٽيسٽ سان صحيح رهنمائي ملي ٿي."
+      }
+    },
+    {
+      "id": "agri.l1.soil.03.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which soil feels sticky when wet and cracks deeply when completely dry?",
+        "ur": "کون سی مٹی گیلی ہونے پر چپچپی اور سوکھنے پر دراڑیں بناتی ہے؟",
+        "sd": "ڪهڙي مٽي آلي هئڻ تي چنبڙندڙ ۽ سڪڻ تي ڏار ٺاهي ٿي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Clay soil",
+            "ur": "چکنی مٹی",
+            "sd": "چيڪي مٽي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Pure sand",
+            "ur": "خالص ریت",
+            "sd": "خالص واري"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Dry leaves",
+            "ur": "خشک پتے",
+            "sd": "سڪل پن"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Clay particles are tiny and pack tightly.",
+          "ur": "چکنی مٹی کے ذرات بہت باریک ہوتے ہیں۔",
+          "sd": "چيڪي مٽيءَ جا ذرا تمام باريڪ هوندا آهن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Heavy clay holds water tightly and cracks as it dries.",
+        "ur": "چکنی مٹی گیلی ہونے پر چپچپی اور خشک ہونے پر پھٹتی ہے۔",
+        "sd": "چيڪي مٽي سڪڻ تي ڏار ٺاهي ٿي."
+      },
+      "explanationWrong": {
+        "en": "Heavy clay holds water tightly and cracks as it dries.",
+        "ur": "چکنی مٹی گیلی ہونے پر چپچپی اور خشک ہونے پر پھٹتی ہے۔",
+        "sd": "چيڪي مٽي سڪڻ تي ڏار ٺاهي ٿي."
+      }
+    },
+    {
+      "id": "agri.l1.soil.03.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why is burning crop stubble in the field discouraged by agriculture and health departments?",
+        "ur": "کھیت میں فصل کی باقیات جلانے سے کیوں منع کیا جاتا ہے؟",
+        "sd": "ٻنيءَ ۾ فصل جو ٻوسو ساڙڻ کان ڇو منع ڪيو وڃي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "It makes rain fall faster",
+            "ur": "بارش تیز ہوتی ہے",
+            "sd": "مينهن تيز پوي ٿو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "It destroys helpful soil organisms and creates dangerous smog",
+            "ur": "اس سے مٹی کے مفید جرثومے ختم ہوتے ہیں اور خطرناک سموگ پھیلتا ہے",
+            "sd": "ان سان زمين جا مفيد جيوڙا مرن ٿا ۽ خطرناڪ سموگ پکڙجي ٿو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "It cools the air",
+            "ur": "ہوا ٹھنڈی ہوتی ہے",
+            "sd": "هوا ٿڌي ٿئي ٿي"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Think of Punjab/Sindh winter smog and soil humus.",
+          "ur": "سموگ اور مٹی کی زرخیزی کا نقصان یاد کریں۔",
+          "sd": "سموگ ۽ مٽيءَ جي نقصان بابت سوچيو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Incorporating stubble or composting preserves soil health and clean air.",
+        "ur": "باقیات جلانے کے بجائے کھاد بنانا مٹی اور صحت دونوں کے لیے بہتر ہے۔",
+        "sd": "ٻوسو ساڙڻ بدران ڀاڻ ٺاهڻ زمين ۽ صحت لاءِ بهتر آهي."
+      },
+      "explanationWrong": {
+        "en": "Incorporating stubble or composting preserves soil health and clean air.",
+        "ur": "باقیات جلانے کے بجائے کھاد بنانا مٹی اور صحت دونوں کے لیے بہتر ہے۔",
+        "sd": "ٻوسو ساڙڻ بدران ڀاڻ ٺاهڻ زمين ۽ صحت لاءِ بهتر آهي."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review the Core Idea",
+      "ur": "آئیے بنیادی بات دہرائیں",
+      "sd": "اچو ته بنيادي ڳالهه دهرايون"
+    },
+    "explanation": {
+      "en": "Soil is more than dirt — it is a living mix of mineral particles, water, air, and organic matter. Sandy soil drains water very fast; heavy clay holds water tightly and cracks when dry; loamy soil (میرا مٹی) balances drainage and moisture for most crops. Adding well-rotted farmyard manure or compost improves both sandy and clay soils.",
+      "ur": "مٹی صرف دھول نہیں بلکہ ذرات، پانی، ہوا اور نامیاتی مادے کا مجموعہ ہے۔ ریتلی مٹی سے پانی تیزی سے نکل جاتا ہے، چکنی مٹی پانی روکتی ہے اور میرا مٹی زیادہ تر فصلوں کے لیے متوازن ہوتی ہے۔ گلی سڑی دیسی کھاد (کمپوسٹ) ہر مٹی کو بہتر بناتی ہے۔",
+      "sd": "مٽي رڳو ڌوڙ ناهي پر ذرن، پاڻي، هوا ۽ نامياتي مادي جو ميلاپ آهي. وارياسي مٽيءَ مان پاڻي جلدي نڪري وڃي ٿو، چيڪي مٽي پاڻي روڪي ٿي ۽ لٽ مٽي گهڻن فصلن لاءِ بهترين آهي. ديسي ڀاڻ مٽيءَ کي زرخيز بڻائي ٿو."
+    },
+    "example": {
+      "en": "For soil salinity or fertilizer advice, always get a soil test through your local agriculture lab — never guess chemical amounts.",
+      "ur": "مٹی کی جانچ اور کھاد کی مقدار کے لیے مقامی زرعی لیبارٹری یا افسر سے مشورہ لیں — اندازے سے کیمیکل نہ ڈالیں۔",
+      "sd": "مٽيءَ جي ٽيسٽ ۽ ڀاڻ لاءِ مقامي زرعي ليبارٽري يا عملدار کان مشورو وٺو — اندازي سان ڪيميڪل نه وجھو."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "PARC Soil Fertility & Management Guidelines",
+    "Punjab/Sindh Agriculture Extension Advisory"
+  ]
+}

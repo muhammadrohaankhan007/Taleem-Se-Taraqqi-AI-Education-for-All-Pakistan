@@ -236,6 +236,11 @@ export const DistrictHubScreen: React.FC = () => {
                     })}
                   </tbody>
                 </table>
+                <p className="text-xs text-stone-500 mt-3">
+                  <strong>{t('landing:previewSourceLabel')}:</strong>{' '}
+                  {sourceTitle(cropAreaFacts[0].source_id)} ({cropAreaFacts[0].source_ref}) ·{' '}
+                  {cropAreaFacts[0].year} · {cropAreaFacts[0].retrieved_on}
+                </p>
               </div>
             ) : (
               <p className="text-xs text-amber-900 bg-amber-50 border border-amber-200 rounded-xl p-4">

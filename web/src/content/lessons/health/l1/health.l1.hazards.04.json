@@ -1,0 +1,649 @@
+{
+  "id": "health.l1.hazards.04",
+  "subject": "health",
+  "level": "L1",
+  "order": 4,
+  "prerequisites": [
+    "health.l1.handwashing.01"
+  ],
+  "skills": [
+    "health.hazards_safety"
+  ],
+  "title": {
+    "en": "Heat, Flood, Road & Fire Safety Basics",
+    "ur": "گرمی، سیلاب، سڑک اور آگ سے حفاظت کے اصول",
+    "sd": "گرمي، ٻوڏ، روڊ ۽ باهه کان حفاظت جا اصول"
+  },
+  "objective": {
+    "en": "Follow NDMA/Rescue 1122 preparedness actions for heatwaves, floods, rural roads, and kitchen fires.",
+    "ur": "این ڈی ایم اے اور ریسکیو 1122 کے مطابق لو، سیلاب، سڑک اور باورچی خانے کی آگ سے بچاؤ کے اصول اپنانا۔",
+    "sd": "اين ڊي ايم اي ۽ ريسڪيو 1122 موجب گرمي، ٻوڏ، روڊ ۽ باهه کان بچاءُ جا اصول سکڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Heat, Flood, Road & Fire Safety Basics",
+        "ur": "گرمی، سیلاب، سڑک اور آگ سے حفاظت کے اصول",
+        "sd": "گرمي، ٻوڏ، روڊ ۽ باهه کان حفاظت جا اصول"
+      },
+      "body": {
+        "en": "Preparedness saves lives across Pakistan. In heatwaves: drink water often, rest in shade, cover your head, and check on elders. In floods: move early to higher ground, never walk or drive through fast floodwater, and avoid electric poles. On roads: wear helmets on motorcycles and look both ways. In kitchen fires: keep children away from open stoves and never throw water on burning cooking oil (cover with a metal lid or switch off gas).",
+        "ur": "پیشگی احتیاط جانیں بچاتی ہے۔ شدید گرمی میں: بار بار پانی پیئیں، سائے میں آرام کریں اور بزرگوں کا خیال رکھیں۔ سیلاب میں: بروقت اونچی جگہ جائیں اور تیز بہتے پانی میں ہرگز نہ اتریں۔ سڑک پر: موٹر سائیکل پر ہیلمٹ پہنیں۔ باورچی خانے میں: جلتی تیل کی کڑاہی پر پانی نہ ڈالیں بلکہ دھاتی ڈھکن سے ڈھانپ دیں اور گیس بند کریں۔",
+        "sd": "اڳواٽ احتياط جانيون بچائي ٿو. سخت گرميءَ ۾ پاڻي وڌيڪ پيئو ۽ ڇانو ۾ رهو. ٻوڏ ۾ مٿانهين جاءِ تي وڃو ۽ تيز وهندڙ پاڻيءَ ۾ نه لهو. روڊ تي هيلمٽ پايو. رڌڻي ۾ ٻرندڙ تيل تي پاڻي نه هاريو پر ڌاتوءَ جو ڍڪ رکي گيس بند ڪريو."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Key Visual Summary",
+        "ur": "اہم تصویری خلاصہ",
+        "sd": "اهم تصويري خلاصو"
+      },
+      "visual": "☀️ Shade & Water · 🌊 Move High (Never Cross Fast Water) · 🪖 Helmet · 🔥 Cover Oil Fire (No Water)",
+      "caption": {
+        "en": "In any life-threatening emergency in Pakistan, call Rescue 1122 immediately.",
+        "ur": "پاکستان میں کسی بھی ہنگامی صورتحال میں فوراً ریسکیو 1122 پر کال کریں۔",
+        "sd": "پاڪستان ۾ ڪنهن به ايمرجنسيءَ ۾ فوري ريسڪيو 1122 تي ڪال ڪريو."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Grease Fire in a Cooking Pan",
+      "ur": "مثال: کڑاہی میں تیل کو آگ لگ جانا",
+      "sd": "مثال: ڪڙاهيءَ ۾ تيل کي باهه لڳڻ"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Turn off the gas cylinder/stove knob if safely reachable",
+          "ur": "اگر محفوظ ہو تو چولہے یا سلنڈر کا والو بند کریں",
+          "sd": "جي محفوظ هجي ته چلهي يا سلينڊر جو والو بند ڪريو"
+        },
+        "calculationOrNote": {
+          "en": "Never pour water — water causes burning oil to explode outward.",
+          "ur": "پانی ہرگز نہ ڈالیں ورنہ جلتا تیل اچھل کر پھیل جائے گا۔",
+          "sd": "پاڻي هرگز نه هاريو ورنه ٻرندڙ تيل اڇلجي پکڙجي ويندو."
+        },
+        "result": {
+          "en": "Fuel cut off",
+          "ur": "ایندھن بند",
+          "sd": "گيس بند"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Slide a flat metal lid over the pan to cut off oxygen",
+          "ur": "کڑاہی پر دھاتی ڈھکن رکھ کر آکسیجن روک دیں",
+          "sd": "ڪڙاهيءَ تي ڌاتوءَ جو ڍڪ رکي هوا بند ڪريو"
+        },
+        "calculationOrNote": {
+          "en": "Leave covered until completely cool, or evacuate and call 1122 if fire spreads.",
+          "ur": "آگ پھیلے تو باہر نکلیں اور 1122 کو کال کریں۔",
+          "sd": "باهه پکڙجي ته ٻاهر نڪري 1122 کي ڪال ڪريو."
+        },
+        "result": {
+          "en": "Fire smothered safely",
+          "ur": "آگ محفوظ طریقے سے بجھ گئی",
+          "sd": "باهه محفوظ طريقي سان وسامي وئي"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "health.l1.hazards.04.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What should you NEVER pour on a burning cooking-oil pan?",
+        "ur": "جلتے ہوئے کھانے کے تیل پر کیا چیز ہرگز نہیں ڈالنی چاہیے؟",
+        "sd": "ٻرندڙ کائڻ جي تيل تي ڪهڙي شيءِ هرگز نه هارڻ گهرجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Water",
+            "ur": "پانی",
+            "sd": "پاڻي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "A flat metal lid",
+            "ur": "دھاتی ڈھکن",
+            "sd": "ڌاتوءَ جو ڍڪ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Turning off the stove",
+            "ur": "چولہا بند کرنا",
+            "sd": "چلهو بند ڪرڻ"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Water turns to steam under hot oil and splashes flames everywhere.",
+          "ur": "پانی گرم تیل میں بھاپ بن کر آگ پھیلا دیتا ہے۔",
+          "sd": "پاڻي گرم تيل ۾ ٻاڦ بڻجي باهه پکيڙي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Never pour water on an oil fire — turn off heat and cover with a metal lid.",
+        "ur": "تیل کی آگ پر پانی ہرگز نہ ڈالیں۔",
+        "sd": "تيل جي باهه تي پاڻي هرگز نه هاريو."
+      },
+      "explanationWrong": {
+        "en": "Never pour water on an oil fire — turn off heat and cover with a metal lid.",
+        "ur": "تیل کی آگ پر پانی ہرگز نہ ڈالیں۔",
+        "sd": "تيل جي باهه تي پاڻي هرگز نه هاريو."
+      }
+    },
+    {
+      "id": "health.l1.hazards.04.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "During a flood, why should you NEVER walk or drive through fast-moving water?",
+        "ur": "سیلاب میں تیز بہتے پانی میں پیدل یا گاڑی لے کر کیوں نہیں اترنا چاہیے؟",
+        "sd": "ٻوڏ ۾ تيز وهندڙ پاڻيءَ ۾ پيادل يا گاڏي کڻي ڇو نه لهڻ گهرجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Floodwater is always clean",
+            "ur": "سیلابی پانی صاف ہوتا ہے",
+            "sd": "ٻوڏ جو پاڻي صاف آهي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Even knee-deep moving water can sweep away people and vehicles and hides open drains",
+            "ur": "گھٹنوں تک تیز پانی بھی انسان اور گاڑی بہا سکتا ہے اور کھلے گڑھے چھپا دیتا ہے",
+            "sd": "گوڏن تائين تيز پاڻي به انسان ۽ گاڏي لوڙهي سگهي ٿو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Walking makes the flood stop",
+            "ur": "چلنے سے سیلاب رک جاتا ہے",
+            "sd": "هلڻ سان ٻوڏ رڪجي ٿي"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Moving water carries enormous force.",
+          "ur": "بہتے پانی کی طاقت بہت زیادہ ہوتی ہے۔",
+          "sd": "وهندڙ پاڻيءَ جي طاقت تمام وڌيڪ هوندي آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Move early to high ground and stay out of moving floodwater.",
+        "ur": "بروقت اونچی جگہ جائیں اور بہتے پانی سے دور رہیں۔",
+        "sd": "مٿانهين جاءِ تي وڃو ۽ وهندڙ پاڻيءَ کان پري رهو."
+      },
+      "explanationWrong": {
+        "en": "Move early to high ground and stay out of moving floodwater.",
+        "ur": "بروقت اونچی جگہ جائیں اور بہتے پانی سے دور رہیں۔",
+        "sd": "مٿانهين جاءِ تي وڃو ۽ وهندڙ پاڻيءَ کان پري رهو."
+      }
+    },
+    {
+      "id": "health.l1.hazards.04.p3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which two groups need extra checking during extreme summer heatwaves?",
+        "ur": "شدید گرمی (ہیٹ ویو) میں کن دو گروہوں کا خاص خیال رکھنا ضروری ہے؟",
+        "sd": "سخت گرميءَ (هيٽ ويو) ۾ ڪهڙن ٻن گروپن جو خاص خيال رکڻ ضروري آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Elderly family members and young children",
+            "ur": "بزرگ افراد اور چھوٹے بچے",
+            "sd": "بزرگ ۽ ننڍڙا ٻار"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Rocks and walls",
+            "ur": "پتھر اور دیواریں",
+            "sd": "پٿر ۽ ڀتيون"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "No one is affected by heat",
+            "ur": "گرمی کسی پر اثر نہیں کرتی",
+            "sd": "گرمي ڪنهن تي اثر نٿي ڪري"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Elders and infants dehydrate fastest.",
+          "ur": "بزرگ اور بچے جلد گرمی اور پانی کی کمی کا شکار ہوتے ہیں۔",
+          "sd": "بزرگ ۽ ٻار جلدي گرميءَ جو شڪار ٿين ٿا."
+        }
+      ],
+      "explanationRight": {
+        "en": "Keep elders and young children cool, shaded, and hydrated.",
+        "ur": "بزرگوں اور بچوں کو سائے اور پانی کی سہولت دیں۔",
+        "sd": "بزرگن ۽ ٻارن کي ڇانو ۽ پاڻي ڏيو."
+      },
+      "explanationWrong": {
+        "en": "Keep elders and young children cool, shaded, and hydrated.",
+        "ur": "بزرگوں اور بچوں کو سائے اور پانی کی سہولت دیں۔",
+        "sd": "بزرگن ۽ ٻارن کي ڇانو ۽ پاڻي ڏيو."
+      }
+    },
+    {
+      "id": "health.l1.hazards.04.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort into 'Safe Emergency Action' vs 'Dangerous Mistake':",
+        "ur": "'محفوظ عمل' اور 'خطرناک غلطی' الگ کریں:",
+        "sd": "'محفوظ عمل' ۽ 'خطرناڪ غلطي' الڳ ڪريو:"
+      },
+      "buckets": [
+        {
+          "id": "safe",
+          "label": {
+            "en": "Safe Action",
+            "ur": "محفوظ عمل",
+            "sd": "محفوظ عمل"
+          }
+        },
+        {
+          "id": "danger",
+          "label": {
+            "en": "Dangerous Mistake",
+            "ur": "خطرناک غلطی",
+            "sd": "خطرناڪ غلطي"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Cover pan fire with metal lid",
+            "ur": "کڑاہی کی آگ پر دھاتی ڈھکن",
+            "sd": "ڪڙاهيءَ تي ڌاتوءَ جو ڍڪ"
+          },
+          "bucketId": "safe"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Move to high ground before flood",
+            "ur": "سیلاب سے پہلے اونچی جگہ جانا",
+            "sd": "ٻوڏ کان اڳ مٿانهين جاءِ تي وڃڻ"
+          },
+          "bucketId": "safe"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "Pour water on burning oil",
+            "ur": "جلتے تیل پر پانی ڈالنا",
+            "sd": "ٻرندڙ تيل تي پاڻي هارڻ"
+          },
+          "bucketId": "danger"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "Flip light switch during gas leak",
+            "ur": "گیس لیک میں بجلی سوئچ چلانا",
+            "sd": "گيس ليڪ ۾ سوئچ هلائڻ"
+          },
+          "bucketId": "danger"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Think carefully about the main rule from the explanation.",
+          "ur": "وضاحت میں بیان کردہ بنیادی اصول یاد کریں۔",
+          "sd": "وضاحت ۾ ڏنل بنيادي اصول ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Metal lids and moving to high ground save lives; water on oil and sparks near gas cause explosions.",
+        "ur": "دھاتی ڈھکن اور اونچی جگہ جان بچاتی ہیں؛ تیل پر پانی اور گیس میں چنگاری خطرناک۔",
+        "sd": "ڌاتوءَ جو ڍڪ ۽ مٿانهين جاءِ جانيون بچائن ٿيون."
+      },
+      "explanationWrong": {
+        "en": "Metal lids and moving to high ground save lives; water on oil and sparks near gas cause explosions.",
+        "ur": "دھاتی ڈھکن اور اونچی جگہ جان بچاتی ہیں؛ تیل پر پانی اور گیس میں چنگاری خطرناک۔",
+        "sd": "ڌاتوءَ جو ڍڪ ۽ مٿانهين جاءِ جانيون بچائن ٿيون."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "health.l1.hazards.04.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "During a flood, why should you NEVER walk or drive through fast-moving water?",
+        "ur": "سیلاب میں تیز بہتے پانی میں پیدل یا گاڑی لے کر کیوں نہیں اترنا چاہیے؟",
+        "sd": "ٻوڏ ۾ تيز وهندڙ پاڻيءَ ۾ پيادل يا گاڏي کڻي ڇو نه لهڻ گهرجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Floodwater is always clean",
+            "ur": "سیلابی پانی صاف ہوتا ہے",
+            "sd": "ٻوڏ جو پاڻي صاف آهي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Even knee-deep moving water can sweep away people and vehicles and hides open drains",
+            "ur": "گھٹنوں تک تیز پانی بھی انسان اور گاڑی بہا سکتا ہے اور کھلے گڑھے چھپا دیتا ہے",
+            "sd": "گوڏن تائين تيز پاڻي به انسان ۽ گاڏي لوڙهي سگهي ٿو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Walking makes the flood stop",
+            "ur": "چلنے سے سیلاب رک جاتا ہے",
+            "sd": "هلڻ سان ٻوڏ رڪجي ٿي"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Moving water carries enormous force.",
+          "ur": "بہتے پانی کی طاقت بہت زیادہ ہوتی ہے۔",
+          "sd": "وهندڙ پاڻيءَ جي طاقت تمام وڌيڪ هوندي آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Move early to high ground and stay out of moving floodwater.",
+        "ur": "بروقت اونچی جگہ جائیں اور بہتے پانی سے دور رہیں۔",
+        "sd": "مٿانهين جاءِ تي وڃو ۽ وهندڙ پاڻيءَ کان پري رهو."
+      },
+      "explanationWrong": {
+        "en": "Move early to high ground and stay out of moving floodwater.",
+        "ur": "بروقت اونچی جگہ جائیں اور بہتے پانی سے دور رہیں۔",
+        "sd": "مٿانهين جاءِ تي وڃو ۽ وهندڙ پاڻيءَ کان پري رهو."
+      }
+    },
+    {
+      "id": "health.l1.hazards.04.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which two groups need extra checking during extreme summer heatwaves?",
+        "ur": "شدید گرمی (ہیٹ ویو) میں کن دو گروہوں کا خاص خیال رکھنا ضروری ہے؟",
+        "sd": "سخت گرميءَ (هيٽ ويو) ۾ ڪهڙن ٻن گروپن جو خاص خيال رکڻ ضروري آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Elderly family members and young children",
+            "ur": "بزرگ افراد اور چھوٹے بچے",
+            "sd": "بزرگ ۽ ننڍڙا ٻار"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Rocks and walls",
+            "ur": "پتھر اور دیواریں",
+            "sd": "پٿر ۽ ڀتيون"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "No one is affected by heat",
+            "ur": "گرمی کسی پر اثر نہیں کرتی",
+            "sd": "گرمي ڪنهن تي اثر نٿي ڪري"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Elders and infants dehydrate fastest.",
+          "ur": "بزرگ اور بچے جلد گرمی اور پانی کی کمی کا شکار ہوتے ہیں۔",
+          "sd": "بزرگ ۽ ٻار جلدي گرميءَ جو شڪار ٿين ٿا."
+        }
+      ],
+      "explanationRight": {
+        "en": "Keep elders and young children cool, shaded, and hydrated.",
+        "ur": "بزرگوں اور بچوں کو سائے اور پانی کی سہولت دیں۔",
+        "sd": "بزرگن ۽ ٻارن کي ڇانو ۽ پاڻي ڏيو."
+      },
+      "explanationWrong": {
+        "en": "Keep elders and young children cool, shaded, and hydrated.",
+        "ur": "بزرگوں اور بچوں کو سائے اور پانی کی سہولت دیں۔",
+        "sd": "بزرگن ۽ ٻارن کي ڇانو ۽ پاڻي ڏيو."
+      }
+    },
+    {
+      "id": "health.l1.hazards.04.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What simple gear protects a motorcycle rider's head on rural and city roads?",
+        "ur": "موٹر سائیکل سوار کے سر کی حفاظت کے لیے کیا پہننا ضروری ہے؟",
+        "sd": "موٽرسائيڪل هلائيندڙ جي مٿي جي حفاظت لاءِ ڇا پائڻ ضروري آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "A loose scarf only",
+            "ur": "صرف ڈھیلا دوپٹہ",
+            "sd": "رڳو ڍلو رومال"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "A properly fastened helmet",
+            "ur": "مضبوط بندھا ہوا ہیلمٹ",
+            "sd": "چڱيءَ طرح ٻڌل هيلمٽ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Nothing is needed",
+            "ur": "کچھ ضروری نہیں",
+            "sd": "ڪجهه ضروري ناهي"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Head injuries are the leading cause of fatal road crashes.",
+          "ur": "سر کی چوٹ حادثات میں سب سے خطرناک ہوتی ہے۔",
+          "sd": "مٿي جي ڌڪ حادثن ۾ سڀ کان خطرناڪ آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "A fastened helmet dramatically lowers the risk of fatal head injury.",
+        "ur": "ہیلمٹ جان بچانے کا مؤثر ذریعہ ہے۔",
+        "sd": "هيلمٽ جان بچائڻ جو مؤثر ذريعو آهي."
+      },
+      "explanationWrong": {
+        "en": "A fastened helmet dramatically lowers the risk of fatal head injury.",
+        "ur": "ہیلمٹ جان بچانے کا مؤثر ذریعہ ہے۔",
+        "sd": "هيلمٽ جان بچائڻ جو مؤثر ذريعو آهي."
+      }
+    },
+    {
+      "id": "health.l1.hazards.04.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "If you smell leaking LPG gas in a closed kitchen, what should you do FIRST?",
+        "ur": "بند باورچی خانے میں گیس لیک ہونے کی بو آئے تو سب سے پہلے کیا کریں؟",
+        "sd": "بند رڌڻي ۾ گيس ليڪ ٿيڻ جي بوءِ اچي ته سڀ کان اڳ ڇا ڪريو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Open doors/windows, turn off the cylinder, and do NOT strike matches or flip electric switches",
+            "ur": "دروازے کھڑکیاں کھولیں، سلنڈر بند کریں اور ماچس یا بجلی کا سوئچ ہرگز نہ چلائیں",
+            "sd": "در دريون کوليو، سلينڊر بند ڪريو ۽ ماچس يا بجليءَ جو سوئچ هرگز نه هلايو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Light a match to check where the leak is",
+            "ur": "ماچس جلا کر چیک کریں",
+            "sd": "ماچس ٻاري چيڪ ڪريو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Turn on the exhaust fan switch immediately",
+            "ur": "فوراً بجلی کا بٹن دبائیں",
+            "sd": "فوري بجليءَ جو بٽڻ دٻايو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Any spark — even a light switch — can ignite gas.",
+          "ur": "بجلی کے سوئچ کی چنگاری سے بھی آگ بھڑک سکتی ہے۔",
+          "sd": "بجليءَ جي سوئچ جي چڻنگ سان به باهه لڳي سگهي ٿي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Ventilate immediately, shut off the valve, and avoid any spark.",
+        "ur": "ہوا کا گزر بنائیں، سلنڈر بند کریں اور چنگاری سے بچیں۔",
+        "sd": "هوا کوليو، سلينڊر بند ڪريو ۽ چڻنگ کان بچو."
+      },
+      "explanationWrong": {
+        "en": "Ventilate immediately, shut off the valve, and avoid any spark.",
+        "ur": "ہوا کا گزر بنائیں، سلنڈر بند کریں اور چنگاری سے بچیں۔",
+        "sd": "هوا کوليو، سلينڊر بند ڪريو ۽ چڻنگ کان بچو."
+      }
+    },
+    {
+      "id": "health.l1.hazards.04.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What is the emergency rescue helpline number across Punjab, KP, Sindh, and Balochistan?",
+        "ur": "پاکستان کے بیشتر علاقوں میں ہنگامی ریسکیو ہیلپ لائن نمبر کیا ہے؟",
+        "sd": "پاڪستان ۾ ايمرجنسي ريسڪيو هيلپ لائين نمبر ڪهڙو آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "999999",
+            "ur": "999999",
+            "sd": "999999"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "1122",
+            "ur": "1122",
+            "sd": "1122"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "000",
+            "ur": "000",
+            "sd": "000"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Rescue 1122 handles ambulance and fire emergencies.",
+          "ur": "ریسکیو 1122 ایمبولینس اور آگ کی ایمرجنسی میں مدد کرتا ہے۔",
+          "sd": "ريسڪيو 1122 ايمبولينس ۽ باهه جي ايمرجنسيءَ ۾ مدد ڪري ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Call 1122 in medical, fire, road, or flood emergencies.",
+        "ur": "ہنگامی صورتحال میں 1122 پر کال کریں۔",
+        "sd": "ايمرجنسيءَ ۾ 1122 تي ڪال ڪريو."
+      },
+      "explanationWrong": {
+        "en": "Call 1122 in medical, fire, road, or flood emergencies.",
+        "ur": "ہنگامی صورتحال میں 1122 پر کال کریں۔",
+        "sd": "ايمرجنسيءَ ۾ 1122 تي ڪال ڪريو."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review the Core Idea",
+      "ur": "آئیے بنیادی بات دہرائیں",
+      "sd": "اچو ته بنيادي ڳالهه دهرايون"
+    },
+    "explanation": {
+      "en": "Preparedness saves lives across Pakistan. In heatwaves: drink water often, rest in shade, cover your head, and check on elders. In floods: move early to higher ground, never walk or drive through fast floodwater, and avoid electric poles. On roads: wear helmets on motorcycles and look both ways. In kitchen fires: keep children away from open stoves and never throw water on burning cooking oil (cover with a metal lid or switch off gas).",
+      "ur": "پیشگی احتیاط جانیں بچاتی ہے۔ شدید گرمی میں: بار بار پانی پیئیں، سائے میں آرام کریں اور بزرگوں کا خیال رکھیں۔ سیلاب میں: بروقت اونچی جگہ جائیں اور تیز بہتے پانی میں ہرگز نہ اتریں۔ سڑک پر: موٹر سائیکل پر ہیلمٹ پہنیں۔ باورچی خانے میں: جلتی تیل کی کڑاہی پر پانی نہ ڈالیں بلکہ دھاتی ڈھکن سے ڈھانپ دیں اور گیس بند کریں۔",
+      "sd": "اڳواٽ احتياط جانيون بچائي ٿو. سخت گرميءَ ۾ پاڻي وڌيڪ پيئو ۽ ڇانو ۾ رهو. ٻوڏ ۾ مٿانهين جاءِ تي وڃو ۽ تيز وهندڙ پاڻيءَ ۾ نه لهو. روڊ تي هيلمٽ پايو. رڌڻي ۾ ٻرندڙ تيل تي پاڻي نه هاريو پر ڌاتوءَ جو ڍڪ رکي گيس بند ڪريو."
+    },
+    "example": {
+      "en": "In any life-threatening emergency in Pakistan, call Rescue 1122 immediately.",
+      "ur": "پاکستان میں کسی بھی ہنگامی صورتحال میں فوراً ریسکیو 1122 پر کال کریں۔",
+      "sd": "پاڪستان ۾ ڪنهن به ايمرجنسيءَ ۾ فوري ريسڪيو 1122 تي ڪال ڪريو."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "NDMA Pakistan Multi-Hazard Preparedness Guidelines",
+    "Rescue 1122 Public Safety Manual"
+  ],
+  "helpBox": {
+    "title": {
+      "en": "When to Get Professional Help",
+      "ur": "پیشہ ورانہ طبی مدد کب لیں",
+      "sd": "پيشيور طبي مدد ڪڏهن وٺجي"
+    },
+    "body": {
+      "en": "This lesson is for educational awareness only — never medical diagnosis or medicine dosing. Go immediately to your nearest Basic Health Unit (BHU), Rural Health Center (RHC), or qualified doctor if anyone has high fever, trouble breathing, chest pain, severe dehydration, fainting, bleeding, or symptoms that worsen.",
+      "ur": "یہ سبق صرف تعلیمی آگاہی کے لیے ہے — طبی تشخیص یا دوا کی خوراک ہرگز نہیں۔ اگر کسی کو تیز بخار، سانس میں دشواری، سینے میں درد، شدید پانی کی کمی، بے ہوشی یا خون بہنے کی علامات ہوں تو فوراً قریبی بنیادی مرکز صحت (BHU)، دیہی ہیلتھ سنٹر (RHC) یا مستند ڈاکٹر سے رجوع کریں۔",
+      "sd": "هي سبق رڳو تعليمي آگاهي لاءِ آهي — طبي تشخيص يا دوا جي مقدار هرگز ناهي. جيڪڏهن تيز بخار، ساهه جي تڪليف، سيني جو سور، پاڻي جي سخت گهٽتائي، بيهوشي يا رت وهڻ هجي ته فوري طور ويجھي بنيادي صحت مرڪز (BHU)، آر ايڇ سي (RHC) يا مستند ڊاڪٽر وٽ وڃو."
+    },
+    "referral": {
+      "en": "Emergency: Rescue 1122 · Routine Care: Nearest BHU / RHC / Lady Health Worker (LHW)",
+      "ur": "ایمرجنسی: ریسکیو 1122 · معمول کا معائنہ: قریبی BHU / RHC / لیڈی ہیلتھ ورکر (LHW)",
+      "sd": "ايمرجنسي: ريسڪيو 1122 · معمول جو معائنو: ويجھو BHU / RHC / ليڊي هيلٿ ورڪر (LHW)"
+    }
+  }
+}

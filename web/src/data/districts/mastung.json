@@ -8,7 +8,7 @@
   },
   "tier": "tier_a",
   "review_status": "ai_draft",
-  "retrieved_on": "2026-11-27",
+  "retrieved_on": "2026-11-28",
   "facts": [
     {
       "id": "balochistan.mastung.demographics.population",
@@ -86,7 +86,7 @@
       "year": "2024-25",
       "source_id": "mnfsr-cap-2024-25",
       "source_ref": "Table 1, page 22",
-      "retrieved_on": "2026-11-27",
+      "retrieved_on": "2026-11-28",
       "confidence": "official",
       "notes": ""
     },
@@ -106,7 +106,7 @@
       "year": "2024-25",
       "source_id": "mnfsr-cap-2024-25",
       "source_ref": "Table 1, page 22",
-      "retrieved_on": "2026-11-27",
+      "retrieved_on": "2026-11-28",
       "confidence": "official",
       "notes": ""
     },

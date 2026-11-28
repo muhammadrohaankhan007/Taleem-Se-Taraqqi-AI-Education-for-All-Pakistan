@@ -1,0 +1,650 @@
+{
+  "id": "health.l1.nutrition.03",
+  "subject": "health",
+  "level": "L1",
+  "order": 3,
+  "prerequisites": [
+    "health.l1.handwashing.01"
+  ],
+  "skills": [
+    "health.nutrition"
+  ],
+  "title": {
+    "en": "Everyday Nutrition Basics for Pakistani Families",
+    "ur": "پاکستانی خاندانوں کے لیے متوازن خوراک کی بنیادی باتیں",
+    "sd": "پاڪستاني خاندانن لاءِ متوازن خوراڪ جون بنيادي ڳالهيون"
+  },
+  "objective": {
+    "en": "Recognise balanced local food groups (grains, lentils/eggs/milk, seasonal vegetables & fruits) and safe hygiene.",
+    "ur": "مقامی متوازن خوراک (اناج، دالیں/انڈے/دودھ، موسمی سبزیاں و پھل) کے گروپ پہچاننا۔",
+    "sd": "مقامي متوازن خوراڪ (اناج، داليون/آنا/کير، موسمي ڀاڄيون ۽ ميوا) جا گروپ سڃاڻڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Everyday Nutrition Basics for Pakistani Families",
+        "ur": "پاکستانی خاندانوں کے لیے متوازن خوراک کی بنیادی باتیں",
+        "sd": "پاڪستاني خاندانن لاءِ متوازن خوراڪ جون بنيادي ڳالهيون"
+      },
+      "body": {
+        "en": "Good nutrition does not require expensive packaged snacks. Everyday Pakistani foods provide what growing bodies need: whole grains (roti, rice) give energy; lentils (daal), chickpeas, eggs, milk, and meat build strength; seasonal vegetables (saag, spinach, carrots, tomatoes) and fruits (guava, citrus, mango) provide vitamins that help fight illness.",
+        "ur": "متوازن خوراک کے لیے مہنگے پیکٹ والے اسنیکس ضروری نہیں۔ روزمرہ پاکستانی غذائیں مکمل طاقت دیتی ہیں: روٹی اور چاول توانائی دیتے ہیں؛ دالیں، چنے، انڈے، دودھ اور گوشت جسم مضبوط بناتے ہیں؛ موسمی سبزیاں (ساگ، پالک، گاجر) اور پھل (امرود، کینو، آم) بیماریوں سے لڑنے کی قوت دیتے ہیں۔",
+        "sd": "سٺي خوراڪ لاءِ مهانگيون پيڪيٽ شيون ضروري ناهن. ماني ۽ چانور توانائي ڏين ٿا؛ داليون، چڻا، آنا ۽ کير طاقت ڏين ٿا؛ موسمي ڀاڄيون ۽ ميوا بيمارين سان وڙهڻ جي طاقت ڏين ٿا."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Key Visual Summary",
+        "ur": "اہم تصویری خلاصہ",
+        "sd": "اهم تصويري خلاصو"
+      },
+      "visual": "🌾 Energy (Roti/Rice) + 🥚 Body-Building (Daal/Eggs/Milk) + 🥬 Protective (Vegetables/Fruits) + 💧 Safe Water",
+      "caption": {
+        "en": "Wash all raw fruits and vegetables with clean water before eating.",
+        "ur": "تمام کچے پھل اور سبزیاں کھانے سے پہلے صاف پانی سے دھوئیں۔",
+        "sd": "سڀ ڪچا ميوا ۽ ڀاڄيون کائڻ کان اڳ صاف پاڻيءَ سان ڌوئو."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Building an Affordable Balanced Meal",
+      "ur": "مثال: کم خرچ متوازن کھانا",
+      "sd": "مثال: گهٽ خرچ متوازن کاڌو"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Start with staple grain + protein",
+          "ur": "اناج اور پروٹین شامل کریں",
+          "sd": "اناج ۽ پروٽين شامل ڪريو"
+        },
+        "calculationOrNote": {
+          "en": "Whole-wheat roti + daal (lentils) gives energy and protein.",
+          "ur": "گندم کی روٹی اور دال توانائی اور پروٹین دیتی ہے۔",
+          "sd": "ڪڻڪ جي ماني ۽ دال توانائي ۽ پروٽين ڏئي ٿي."
+        },
+        "result": {
+          "en": "Energy + strength",
+          "ur": "توانائی + طاقت",
+          "sd": "توانائي + طاقت"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Add seasonal vegetable or fruit",
+          "ur": "موسمی سبزی یا پھل شامل کریں",
+          "sd": "موسمي ڀاڄي يا ميوو شامل ڪريو"
+        },
+        "calculationOrNote": {
+          "en": "Spinach/saag, onion-tomato salad, or a seasonal guava adds vitamins.",
+          "ur": "پالک، سلاد یا موسمی امرود وٹامن فراہم کرتا ہے۔",
+          "sd": "پالڪ، سلاد يا زيتون/امرود وٽامن ڏين ٿا."
+        },
+        "result": {
+          "en": "Complete balanced plate",
+          "ur": "مکمل متوازن تھالی",
+          "sd": "مڪمل متوازن کاڌو"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "health.l1.nutrition.03.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which affordable Pakistani food group is rich in protein for growing children?",
+        "ur": "کون سی کم خرچ پاکستانی خوراک بچوں کی نشوونما کے لیے پروٹین سے بھرپور ہے؟",
+        "sd": "ڪهڙي سستي پاڪستاني خوراڪ ٻارن جي واڌ لاءِ پروٽين سان ڀرپور آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Lentils (daal), chickpeas, eggs, and milk",
+            "ur": "دالیں، چنے، انڈے اور دودھ",
+            "sd": "داليون، چڻا، آنا ۽ کير"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Sugary fizzy drinks",
+            "ur": "میٹھے سوڈے",
+            "sd": "مٺا سوڊا"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Plain white sugar",
+            "ur": "صرف چینی",
+            "sd": "رڳو کنڊ"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Daal and eggs are everyday protein staples.",
+          "ur": "دالیں اور انڈے پروٹین کا بہترین ذریعہ ہیں۔",
+          "sd": "داليون ۽ آنا پروٽين جو بهترين ذريعو آهن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Lentils, chickpeas, eggs, and milk build strong muscles and growth.",
+        "ur": "دالیں، چنے، انڈے اور دودھ جسم کو مضبوط بناتے ہیں۔",
+        "sd": "داليون، چڻا، آنا ۽ کير جسم کي مضبوط بڻائين ٿا."
+      },
+      "explanationWrong": {
+        "en": "Lentils, chickpeas, eggs, and milk build strong muscles and growth.",
+        "ur": "دالیں، چنے، انڈے اور دودھ جسم کو مضبوط بناتے ہیں۔",
+        "sd": "داليون، چڻا، آنا ۽ کير جسم کي مضبوط بڻائين ٿا."
+      }
+    },
+    {
+      "id": "health.l1.nutrition.03.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why are dark green leafy vegetables like spinach and saag valuable?",
+        "ur": "پالک اور ساگ جیسی گہری سبز سبزیاں کیوں قیمتی ہیں؟",
+        "sd": "پالڪ ۽ ساڳ جهڙيون سايون ڀاڄيون ڇو قيمتي آهن؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "They contain only sugar",
+            "ur": "ان میں صرف چینی ہوتی ہے",
+            "sd": "انهن ۾ رڳو کنڊ آهي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "They provide vitamins and iron that help keep blood and immunity healthy",
+            "ur": "یہ وٹامن اور آئرن دیتی ہیں جو خون اور قوتِ مدافعت کے لیے مفید ہیں",
+            "sd": "اهي وٽامن ۽ آئرن ڏين ٿيون جيڪي رت ۽ قوتِ مدافعت لاءِ مفيد آهن"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "They replace drinking water",
+            "ur": "پانی کی جگہ لیتی ہیں",
+            "sd": "پاڻيءَ جي جاءِ وٺن ٿيون"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Leafy greens help prevent anaemia and boost immunity.",
+          "ur": "سبز پتے آئرن اور وٹامن کا ذریعہ ہیں۔",
+          "sd": "سايون ڀاڄيون آئرن ۽ وٽامن ڏين ٿيون."
+        }
+      ],
+      "explanationRight": {
+        "en": "Green leafy vegetables supply vital vitamins and iron.",
+        "ur": "پالک اور ساگ وٹامن اور آئرن فراہم کرتے ہیں۔",
+        "sd": "پالڪ ۽ ساڳ وٽامن ۽ آئرن ڏين ٿا."
+      },
+      "explanationWrong": {
+        "en": "Green leafy vegetables supply vital vitamins and iron.",
+        "ur": "پالک اور ساگ وٹامن اور آئرن فراہم کرتے ہیں۔",
+        "sd": "پالڪ ۽ ساڳ وٽامن ۽ آئرن ڏين ٿا."
+      }
+    },
+    {
+      "id": "health.l1.nutrition.03.p3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What should you do before eating raw fruits like guava or cucumbers?",
+        "ur": "امرود یا کھیرے جیسے کچے پھل کھانے سے پہلے کیا کرنا چاہیے؟",
+        "sd": "زيتون يا کيري جهڙا ڪچا ميوا کائڻ کان اڳ ڇا ڪجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Wash them well with clean water",
+            "ur": "انہیں صاف پانی سے اچھی طرح دھوئیں",
+            "sd": "انهن کي صاف پاڻيءَ سان چڱيءَ طرح ڌوئو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Eat them straight from dusty ground",
+            "ur": "مٹی سمیت کھا لیں",
+            "sd": "مٽيءَ سميت کائو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Dip in dirty pond water",
+            "ur": "گندے جوہڑ میں دھوئیں",
+            "sd": "گندي تلاءَ ۾ ڌوئو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Dust and handling leave germs on skins.",
+          "ur": "چھلکے پر دھول اور جراثیم لگے ہو سکتے ہیں۔",
+          "sd": "کل تي مٽي ۽ جراثيم لڳل هوندا آهن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Washing raw produce with clean water removes dirt and germs.",
+        "ur": "صاف پانی سے دھونا بیماریوں سے بچاتا ہے۔",
+        "sd": "صاف پاڻيءَ سان ڌوئڻ بيمارين کان بچائي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Washing raw produce with clean water removes dirt and germs.",
+        "ur": "صاف پانی سے دھونا بیماریوں سے بچاتا ہے۔",
+        "sd": "صاف پاڻيءَ سان ڌوئڻ بيمارين کان بچائي ٿو."
+      }
+    },
+    {
+      "id": "health.l1.nutrition.03.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort into 'Nourishing Everyday Food' vs 'Limit / Occasional Only':",
+        "ur": "'صحت بخش روزمرہ خوراک' اور 'کم استعمال کریں' الگ کریں:",
+        "sd": "'صحت بخش روزمره خوراڪ' ۽ 'گهٽ استعمال ڪريو' الڳ ڪريو:"
+      },
+      "buckets": [
+        {
+          "id": "good",
+          "label": {
+            "en": "Nourishing Food",
+            "ur": "صحت بخش خوراک",
+            "sd": "صحت بخش خوراڪ"
+          }
+        },
+        {
+          "id": "limit",
+          "label": {
+            "en": "Limit / Occasional",
+            "ur": "کم استعمال کریں",
+            "sd": "گهٽ استعمال ڪريو"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Roti & Daal",
+            "ur": "روٹی اور دال",
+            "sd": "ماني ۽ دال"
+          },
+          "bucketId": "good"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Spinach & Guava",
+            "ur": "پالک اور امرود",
+            "sd": "پالڪ ۽ زيتون/امرود"
+          },
+          "bucketId": "good"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "Sugary fizzy soda",
+            "ur": "میٹھا سوڈا",
+            "sd": "مٺو سوڊا"
+          },
+          "bucketId": "limit"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "Packaged salty chips",
+            "ur": "پیکٹ والے چپس",
+            "sd": "پيڪيٽ چپس"
+          },
+          "bucketId": "limit"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Think carefully about the main rule from the explanation.",
+          "ur": "وضاحت میں بیان کردہ بنیادی اصول یاد کریں۔",
+          "sd": "وضاحت ۾ ڏنل بنيادي اصول ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Roti, daal, greens, and local fruit nourish families; sugary sodas and packaged chips should be limited.",
+        "ur": "روٹی، دال، ساگ اور پھل صحت بخش ہیں؛ میٹھے سوڈے اور چپس کم رکھیں۔",
+        "sd": "ماني، دال ۽ ميوا صحت بخش آهن؛ مٺا سوڊا ۽ چپس گهٽ رکو."
+      },
+      "explanationWrong": {
+        "en": "Roti, daal, greens, and local fruit nourish families; sugary sodas and packaged chips should be limited.",
+        "ur": "روٹی، دال، ساگ اور پھل صحت بخش ہیں؛ میٹھے سوڈے اور چپس کم رکھیں۔",
+        "sd": "ماني، دال ۽ ميوا صحت بخش آهن؛ مٺا سوڊا ۽ چپس گهٽ رکو."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "health.l1.nutrition.03.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why are dark green leafy vegetables like spinach and saag valuable?",
+        "ur": "پالک اور ساگ جیسی گہری سبز سبزیاں کیوں قیمتی ہیں؟",
+        "sd": "پالڪ ۽ ساڳ جهڙيون سايون ڀاڄيون ڇو قيمتي آهن؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "They contain only sugar",
+            "ur": "ان میں صرف چینی ہوتی ہے",
+            "sd": "انهن ۾ رڳو کنڊ آهي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "They provide vitamins and iron that help keep blood and immunity healthy",
+            "ur": "یہ وٹامن اور آئرن دیتی ہیں جو خون اور قوتِ مدافعت کے لیے مفید ہیں",
+            "sd": "اهي وٽامن ۽ آئرن ڏين ٿيون جيڪي رت ۽ قوتِ مدافعت لاءِ مفيد آهن"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "They replace drinking water",
+            "ur": "پانی کی جگہ لیتی ہیں",
+            "sd": "پاڻيءَ جي جاءِ وٺن ٿيون"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Leafy greens help prevent anaemia and boost immunity.",
+          "ur": "سبز پتے آئرن اور وٹامن کا ذریعہ ہیں۔",
+          "sd": "سايون ڀاڄيون آئرن ۽ وٽامن ڏين ٿيون."
+        }
+      ],
+      "explanationRight": {
+        "en": "Green leafy vegetables supply vital vitamins and iron.",
+        "ur": "پالک اور ساگ وٹامن اور آئرن فراہم کرتے ہیں۔",
+        "sd": "پالڪ ۽ ساڳ وٽامن ۽ آئرن ڏين ٿا."
+      },
+      "explanationWrong": {
+        "en": "Green leafy vegetables supply vital vitamins and iron.",
+        "ur": "پالک اور ساگ وٹامن اور آئرن فراہم کرتے ہیں۔",
+        "sd": "پالڪ ۽ ساڳ وٽامن ۽ آئرن ڏين ٿا."
+      }
+    },
+    {
+      "id": "health.l1.nutrition.03.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What should you do before eating raw fruits like guava or cucumbers?",
+        "ur": "امرود یا کھیرے جیسے کچے پھل کھانے سے پہلے کیا کرنا چاہیے؟",
+        "sd": "زيتون يا کيري جهڙا ڪچا ميوا کائڻ کان اڳ ڇا ڪجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Wash them well with clean water",
+            "ur": "انہیں صاف پانی سے اچھی طرح دھوئیں",
+            "sd": "انهن کي صاف پاڻيءَ سان چڱيءَ طرح ڌوئو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Eat them straight from dusty ground",
+            "ur": "مٹی سمیت کھا لیں",
+            "sd": "مٽيءَ سميت کائو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Dip in dirty pond water",
+            "ur": "گندے جوہڑ میں دھوئیں",
+            "sd": "گندي تلاءَ ۾ ڌوئو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Dust and handling leave germs on skins.",
+          "ur": "چھلکے پر دھول اور جراثیم لگے ہو سکتے ہیں۔",
+          "sd": "کل تي مٽي ۽ جراثيم لڳل هوندا آهن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Washing raw produce with clean water removes dirt and germs.",
+        "ur": "صاف پانی سے دھونا بیماریوں سے بچاتا ہے۔",
+        "sd": "صاف پاڻيءَ سان ڌوئڻ بيمارين کان بچائي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Washing raw produce with clean water removes dirt and germs.",
+        "ur": "صاف پانی سے دھونا بیماریوں سے بچاتا ہے۔",
+        "sd": "صاف پاڻيءَ سان ڌوئڻ بيمارين کان بچائي ٿو."
+      }
+    },
+    {
+      "id": "health.l1.nutrition.03.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why should sugary sodas and salty packaged chips be limited for children?",
+        "ur": "بچوں کے لیے میٹھے سوڈے اور پیکٹ والے چپس کم کیوں رکھنے چاہئیں؟",
+        "sd": "ٻارن لاءِ مٺا سوڊا ۽ پيڪيٽ چپس گهٽ ڇو رکڻ گهرجن؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "They are healthier than milk",
+            "ur": "دودھ سے زیادہ صحت مند ہیں",
+            "sd": "کير کان وڌيڪ صحت مند آهن"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "They fill stomachs with sugar/salt without vitamins or protein",
+            "ur": "یہ وٹامن اور پروٹین کے بغیر صرف چینی اور نمک سے پیٹ بھرتے ہیں",
+            "sd": "اهي وٽامن ۽ پروٽين بنا رڳو کنڊ ۽ لوڻ سان پيٽ ڀرين ٿا"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "They build strong teeth",
+            "ur": "دانت مضبوط بناتے ہیں",
+            "sd": "ڏند مضبوط ڪن ٿا"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Real local food gives far more nutrition per rupee.",
+          "ur": "مقامی تازہ خوراک کہیں زیادہ غذائیت دیتی ہے۔",
+          "sd": "مقامي تازي خوراڪ گهڻي غذائيت ڏئي ٿي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Fresh fruit, roasted chickpeas, or milk nourish children much better than sugary snacks.",
+        "ur": "تازہ پھل، بھنے چنے اور دودھ بچوں کے لیے کہیں بہتر ہیں۔",
+        "sd": "تازا ميوا، ڀڳل چڻا ۽ کير ٻارن لاءِ تمام بهتر آهن."
+      },
+      "explanationWrong": {
+        "en": "Fresh fruit, roasted chickpeas, or milk nourish children much better than sugary snacks.",
+        "ur": "تازہ پھل، بھنے چنے اور دودھ بچوں کے لیے کہیں بہتر ہیں۔",
+        "sd": "تازا ميوا، ڀڳل چڻا ۽ کير ٻارن لاءِ تمام بهتر آهن."
+      }
+    },
+    {
+      "id": "health.l1.nutrition.03.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "If a child looks very pale, unusually tired, or is not gaining weight, what should parents do?",
+        "ur": "اگر بچہ بہت پیلا، کمزور یا وزن نہ بڑھا رہا ہو تو والدین کیا کریں؟",
+        "sd": "جيڪڏهن ٻار تمام پيلو، ڪمزور هجي يا وزن نه وڌائي ته والدين ڇا ڪن؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Have the child checked at the nearest BHU, RHC, or by a Lady Health Worker",
+            "ur": "قریبی BHU، RHC یا لیڈی ہیلتھ ورکر سے معائنہ کروائیں",
+            "sd": "ويجھي BHU، RHC يا ليڊي هيلٿ ورڪر کان معائنو ڪرايو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Give random vitamin syrups without advice",
+            "ur": "بغیر مشورے کوئی بھی شربت پلا دیں",
+            "sd": "بنا مشوري ڪو به شربت پياريو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Ignore it for a year",
+            "ur": "ایک سال نظر انداز کریں",
+            "sd": "هڪ سال نظر انداز ڪريو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Health workers can check growth and guide safe nutrition.",
+          "ur": "ہیلتھ ورکر بچے کی نشوونما جانچ کر درست رہنمائی کرتے ہیں۔",
+          "sd": "هيلٿ ورڪر ٻار جي واڌ چيڪ ڪري صحيح رهنمائي ڪن ٿا."
+        }
+      ],
+      "explanationRight": {
+        "en": "Always seek qualified health worker guidance for growth concerns.",
+        "ur": "نشوونما کے مسائل پر ہیلتھ ورکر یا ڈاکٹر سے مشورہ کریں۔",
+        "sd": "واڌ جي مسئلن تي هيلٿ ورڪر يا ڊاڪٽر کان مشورو وٺو."
+      },
+      "explanationWrong": {
+        "en": "Always seek qualified health worker guidance for growth concerns.",
+        "ur": "نشوونما کے مسائل پر ہیلتھ ورکر یا ڈاکٹر سے مشورہ کریں۔",
+        "sd": "واڌ جي مسئلن تي هيلٿ ورڪر يا ڊاڪٽر کان مشورو وٺو."
+      }
+    },
+    {
+      "id": "health.l1.nutrition.03.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which food group provides the main daily energy for farming and schoolwork?",
+        "ur": "کھیتی باڑی اور پڑھائی کے لیے بنیادی توانائی کس خوراک سے ملتی ہے؟",
+        "sd": "زراعت ۽ پڙهائيءَ لاءِ بنيادي توانائي ڪهڙي خوراڪ مان ملي ٿي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Only salt",
+            "ur": "صرف نمک",
+            "sd": "رڳو لوڻ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Whole grains such as wheat roti, rice, and maize",
+            "ur": "اناج جیسے گندم کی روٹی، چاول اور مکئی",
+            "sd": "اناج جهڙوڪ ڪڻڪ جي ماني، چانور ۽ مڪئي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Only tea",
+            "ur": "صرف چائے",
+            "sd": "رڳو چانهه"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Grains supply steady carbohydrates.",
+          "ur": "اناج جسم کو توانائی دیتا ہے۔",
+          "sd": "اناج جسم کي توانائي ڏئي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Whole grains provide steady energy when paired with protein and vegetables.",
+        "ur": "اناج توانائی کا بنیادی ذریعہ ہے۔",
+        "sd": "اناج توانائيءَ جو بنيادي ذريعو آهي."
+      },
+      "explanationWrong": {
+        "en": "Whole grains provide steady energy when paired with protein and vegetables.",
+        "ur": "اناج توانائی کا بنیادی ذریعہ ہے۔",
+        "sd": "اناج توانائيءَ جو بنيادي ذريعو آهي."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review the Core Idea",
+      "ur": "آئیے بنیادی بات دہرائیں",
+      "sd": "اچو ته بنيادي ڳالهه دهرايون"
+    },
+    "explanation": {
+      "en": "Good nutrition does not require expensive packaged snacks. Everyday Pakistani foods provide what growing bodies need: whole grains (roti, rice) give energy; lentils (daal), chickpeas, eggs, milk, and meat build strength; seasonal vegetables (saag, spinach, carrots, tomatoes) and fruits (guava, citrus, mango) provide vitamins that help fight illness.",
+      "ur": "متوازن خوراک کے لیے مہنگے پیکٹ والے اسنیکس ضروری نہیں۔ روزمرہ پاکستانی غذائیں مکمل طاقت دیتی ہیں: روٹی اور چاول توانائی دیتے ہیں؛ دالیں، چنے، انڈے، دودھ اور گوشت جسم مضبوط بناتے ہیں؛ موسمی سبزیاں (ساگ، پالک، گاجر) اور پھل (امرود، کینو، آم) بیماریوں سے لڑنے کی قوت دیتے ہیں۔",
+      "sd": "سٺي خوراڪ لاءِ مهانگيون پيڪيٽ شيون ضروري ناهن. ماني ۽ چانور توانائي ڏين ٿا؛ داليون، چڻا، آنا ۽ کير طاقت ڏين ٿا؛ موسمي ڀاڄيون ۽ ميوا بيمارين سان وڙهڻ جي طاقت ڏين ٿا."
+    },
+    "example": {
+      "en": "Wash all raw fruits and vegetables with clean water before eating.",
+      "ur": "تمام کچے پھل اور سبزیاں کھانے سے پہلے صاف پانی سے دھوئیں۔",
+      "sd": "سڀ ڪچا ميوا ۽ ڀاڄيون کائڻ کان اڳ صاف پاڻيءَ سان ڌوئو."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "WHO Healthy Diet Guidelines",
+    "UNICEF Pakistan Nutrition Guidance",
+    "MoNHSRC Pakistan"
+  ],
+  "helpBox": {
+    "title": {
+      "en": "When to Get Professional Help",
+      "ur": "پیشہ ورانہ طبی مدد کب لیں",
+      "sd": "پيشيور طبي مدد ڪڏهن وٺجي"
+    },
+    "body": {
+      "en": "This lesson is for educational awareness only — never medical diagnosis or medicine dosing. Go immediately to your nearest Basic Health Unit (BHU), Rural Health Center (RHC), or qualified doctor if anyone has high fever, trouble breathing, chest pain, severe dehydration, fainting, bleeding, or symptoms that worsen.",
+      "ur": "یہ سبق صرف تعلیمی آگاہی کے لیے ہے — طبی تشخیص یا دوا کی خوراک ہرگز نہیں۔ اگر کسی کو تیز بخار، سانس میں دشواری، سینے میں درد، شدید پانی کی کمی، بے ہوشی یا خون بہنے کی علامات ہوں تو فوراً قریبی بنیادی مرکز صحت (BHU)، دیہی ہیلتھ سنٹر (RHC) یا مستند ڈاکٹر سے رجوع کریں۔",
+      "sd": "هي سبق رڳو تعليمي آگاهي لاءِ آهي — طبي تشخيص يا دوا جي مقدار هرگز ناهي. جيڪڏهن تيز بخار، ساهه جي تڪليف، سيني جو سور، پاڻي جي سخت گهٽتائي، بيهوشي يا رت وهڻ هجي ته فوري طور ويجھي بنيادي صحت مرڪز (BHU)، آر ايڇ سي (RHC) يا مستند ڊاڪٽر وٽ وڃو."
+    },
+    "referral": {
+      "en": "Emergency: Rescue 1122 · Routine Care: Nearest BHU / RHC / Lady Health Worker (LHW)",
+      "ur": "ایمرجنسی: ریسکیو 1122 · معمول کا معائنہ: قریبی BHU / RHC / لیڈی ہیلتھ ورکر (LHW)",
+      "sd": "ايمرجنسي: ريسڪيو 1122 · معمول جو معائنو: ويجھو BHU / RHC / ليڊي هيلٿ ورڪر (LHW)"
+    }
+  }
+}

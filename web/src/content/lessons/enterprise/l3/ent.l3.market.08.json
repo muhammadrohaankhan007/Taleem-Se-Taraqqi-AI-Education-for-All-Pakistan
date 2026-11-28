@@ -1,0 +1,632 @@
+{
+  "id": "ent.l3.market.08",
+  "subject": "enterprise",
+  "level": "L3",
+  "order": 8,
+  "prerequisites": [
+    "ent.l3.localproduct.07"
+  ],
+  "skills": [
+    "enterprise.local_market"
+  ],
+  "title": {
+    "en": "Selling Fairly & Clearly at a Local Market",
+    "ur": "مقامی بازار میں دیانتداری اور واضح انداز سے فروخت",
+    "sd": "مقامي بازار ۾ ايمانداري ۽ صاف طريقي سان وڪرو"
+  },
+  "objective": {
+    "en": "Build repeat customers through honest weights, clean display, polite service, and checking real local market rates.",
+    "ur": "درست تول، صفائی، خوش اخلاقی اور مقامی منڈی کے حقیقی نرخ جان کر مستقل گاہک بنانا۔",
+    "sd": "صحيح تور، صفائي، سٺي اخلاق ۽ مقامي منڊيءَ جا اصل اگهه ڄاڻي مستقل گراهڪ ٺاهڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Selling Fairly & Clearly at a Local Market",
+        "ur": "مقامی بازار میں دیانتداری اور واضح انداز سے فروخت",
+        "sd": "مقامي بازار ۾ ايمانداري ۽ صاف طريقي سان وڪرو"
+      },
+      "body": {
+        "en": "Repeat customers are the backbone of every local business. Honest scales, clean packaging, clear prices, and respectful communication earn community trust. Before setting your selling price, check live local market rates with your market committee or nearby shops.",
+        "ur": "مستقل گاہک ہر مقامی کاروبار کی ریڑھ کی ہڈی ہیں۔ درست ترازو، صاف پیکنگ اور خوش اخلاقی اعتماد بناتی ہے۔ قیمت طے کرنے سے پہلے مقامی مارکیٹ کمیٹی یا بازار سے تازہ نرخ ضرور معلوم کریں۔",
+        "sd": "مستقل گراهڪ هر مقامي ڪاروبار جو بنياد آهن. صحيح ترازو، صاف پيڪنگ ۽ سٺو اخلاق اعتماد ٺاهين ٿا. اگهه مقرر ڪرڻ کان اڳ مقامي منڊيءَ مان تازا اگهه پڇو."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Key Visual Summary",
+        "ur": "اہم تصویری خلاصہ",
+        "sd": "اهم تصويري خلاصو"
+      },
+      "visual": "Honest Weight + Clean Product + Fair Local Rate = Repeat Customers",
+      "caption": {
+        "en": "Always test decisions with your own real numbers — never guess prices.",
+        "ur": "ہمیشہ اپنے حقیقی اعداد سے حساب لگائیں — قیمتوں کا اندازہ نہ لگائیں۔",
+        "sd": "هميشه پنهنجي حقيقي انگن سان حساب لڳايو."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Applying This Business Principle",
+      "ur": "مثال: اس کاروباری اصول کا عملی اطلاق",
+      "sd": "مثال: هن ڪاروباري اصول جو عملي استعمال"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Write down your own real numbers first",
+          "ur": "پہلے اپنے حقیقی اعداد الگ لکھیں",
+          "sd": "پهرين پنهنجا حقيقي انگ الڳ لکو"
+        },
+        "calculationOrNote": {
+          "en": "Check receipts, transport costs, and local customer demand.",
+          "ur": "رسیدیں، کرایہ اور مقامی گاہکوں کی طلب چیک کریں۔",
+          "sd": "رسيدون، ڀاڙو ۽ مقامي گراهڪن جي طلب چيڪ ڪريو."
+        },
+        "result": {
+          "en": "Clear facts, no guesswork",
+          "ur": "واضح حقائق، کوئی اندازہ نہیں",
+          "sd": "صاف حقيقتون، ڪو اندازو نه"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Verify before spending savings",
+          "ur": "بچت خرچ کرنے سے پہلے تصدیق کریں",
+          "sd": "بچت خرچ ڪرڻ کان اڳ تصديق ڪريو"
+        },
+        "calculationOrNote": {
+          "en": "Use the Practice Simulators in /business with your own numbers.",
+          "ur": "اپنے اعداد کے ساتھ /business کے مشقی کیلکولیٹر استعمال کریں۔",
+          "sd": "پنهنجي انگن سان /business جا مشقي ڪيلڪيوليٽر استعمال ڪريو."
+        },
+        "result": {
+          "en": "Safer livelihood decision",
+          "ur": "محفوظ کاروباری فیصلہ",
+          "sd": "محفوظ ڪاروباري فيصلو"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "ent.l3.market.08.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What is the core takeaway of 'Selling Fairly & Clearly at a Local Market'?",
+        "ur": "سبق 'مقامی بازار میں دیانتداری اور واضح انداز سے فروخت' کا بنیادی اصول کیا ہے؟",
+        "sd": "سبق 'مقامي بازار ۾ ايمانداري ۽ صاف طريقي سان وڪرو' جو بنيادي اصول ڇا آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Plan with your own real numbers, honesty, and written records",
+            "ur": "اپنے حقیقی اعداد، دیانتداری اور تحریری ریکارڈ سے منصوبہ بندی کریں",
+            "sd": "پنهنجي حقيقي انگن، ايمانداري ۽ لکيل رڪارڊ سان منصوبابندي ڪريو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Spend all savings without checking costs",
+            "ur": "بغیر حساب تمام بچت خرچ کر دیں",
+            "sd": "بنا حساب سڄي بچت خرچ ڪريو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Rely on rumours instead of facts",
+            "ur": "حقائق کے بجائے افواہوں پر چلیں",
+            "sd": "حقيقتن بدران افواهن تي هلو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Review the main explanation above.",
+          "ur": "اوپر دی گئی وضاحت دیکھیں۔",
+          "sd": "مٿين وضاحت ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Careful planning with your own real numbers protects your family's income.",
+        "ur": "اپنے حقیقی اعداد سے منصوبہ بندی خاندانی آمدنی محفوظ رکھتی ہے۔",
+        "sd": "پنهنجي حقيقي انگن سان منصوبابندي آمدني محفوظ رکي ٿي."
+      },
+      "explanationWrong": {
+        "en": "Careful planning with your own real numbers protects your family's income.",
+        "ur": "اپنے حقیقی اعداد سے منصوبہ بندی خاندانی آمدنی محفوظ رکھتی ہے۔",
+        "sd": "پنهنجي حقيقي انگن سان منصوبابندي آمدني محفوظ رکي ٿي."
+      }
+    },
+    {
+      "id": "ent.l3.market.08.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why should you never mix business cash with household spending?",
+        "ur": "کاروبار کی رقم کو گھریلو خرچ کے ساتھ کیوں نہیں ملانا چاہیے؟",
+        "sd": "ڪاروبار جا پئسا گهريلو خرچ سان ڇو نه ملائجن؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Mixing doubles your cash",
+            "ur": "رقم ملانے سے پیسے دگنے ہو جاتے ہیں",
+            "sd": "پئسا ملائڻ سان رقم ٻيڻي ٿئي ٿي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Mixing hides whether the business is truly making a profit or shrinking",
+            "ur": "رقم ملانے سے پتہ نہیں چلتا کہ کاروبار منافع میں ہے یا نقصان میں",
+            "sd": "پئسا ملائڻ سان خبر نٿي پوي ته ڪاروبار نفعي ۾ آهي يا نقصان ۾"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Notebooks are unnecessary",
+            "ur": "کاپی کی ضرورت نہیں",
+            "sd": "ڪاپيءَ جي ضرورت ناهي"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Keep two envelopes or boxes.",
+          "ur": "دو الگ لفافے رکھیں۔",
+          "sd": "ٻه الڳ لفافا رکو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Separate cash boxes let you see true business performance clearly.",
+        "ur": "الگ رقم رکھنے سے کاروبار کی اصل حالت واضح رہتی ہے۔",
+        "sd": "الڳ پئسا رکڻ سان ڪاروبار جي اصل حالت صاف رهي ٿي."
+      },
+      "explanationWrong": {
+        "en": "Separate cash boxes let you see true business performance clearly.",
+        "ur": "الگ رقم رکھنے سے کاروبار کی اصل حالت واضح رہتی ہے۔",
+        "sd": "الڳ پئسا رکڻ سان ڪاروبار جي اصل حالت صاف رهي ٿي."
+      }
+    },
+    {
+      "id": "ent.l3.market.08.p3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "If someone phones claiming you won a prize and asks for your mobile-wallet PIN or SMS OTP, what should you do?",
+        "ur": "اگر کوئی فون پر انعام کا کہہ کر موبائل والٹ پن یا او ٹی پی مانگے تو کیا کریں؟",
+        "sd": "جيڪڏهن ڪو فون تي انعام جو چئي پن يا او ٽي پي گهري ته ڇا ڪريو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Hang up immediately — never share your PIN or OTP with anyone",
+            "ur": "فوراً فون بند کریں — پن یا او ٹی پی کسی کو ہرگز نہ بتائیں",
+            "sd": "فوري فون بند ڪريو — پن يا او ٽي پي ڪنهن کي نه ٻڌايو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Read the code aloud quickly",
+            "ur": "فوراً کوڈ بتا دیں",
+            "sd": "فوري ڪوڊ ٻڌايو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Send them cash first",
+            "ur": "پہلے پیسے بھیج دیں",
+            "sd": "پهرين پئسا موڪليو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Banks and legitimate services NEVER ask for your PIN or OTP.",
+          "ur": "بینک یا اصل ادارے کبھی پن یا او ٹی پی نہیں مانگتے۔",
+          "sd": "بئنڪون ڪڏهن به پن يا او ٽي پي نٿيون گهرن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Refusing to share PINs and OTPs stops mobile-money scams completely.",
+        "ur": "پن اور او ٹی پی خفیہ رکھنا فراڈ سے مکمل بچاؤ ہے۔",
+        "sd": "پن ۽ او ٽي پي ڳجهو رکڻ فراڊ کان بچائي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Refusing to share PINs and OTPs stops mobile-money scams completely.",
+        "ur": "پن اور او ٹی پی خفیہ رکھنا فراڈ سے مکمل بچاؤ ہے۔",
+        "sd": "پن ۽ او ٽي پي ڳجهو رکڻ فراڊ کان بچائي ٿو."
+      }
+    },
+    {
+      "id": "ent.l3.market.08.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort into 'Sound Business Habit' vs 'Risky Habit':",
+        "ur": "'درست کاروباری عادت' اور 'خطرناک عادت' الگ کریں:",
+        "sd": "'صحيح ڪاروباري عادت' ۽ 'خطرناڪ عادت' الڳ ڪريو:"
+      },
+      "buckets": [
+        {
+          "id": "good",
+          "label": {
+            "en": "Sound Habit",
+            "ur": "درست عادت",
+            "sd": "صحيح عادت"
+          }
+        },
+        {
+          "id": "risky",
+          "label": {
+            "en": "Risky Habit",
+            "ur": "خطرناک عادت",
+            "sd": "خطرناڪ عادت"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Record daily sales & expenses",
+            "ur": "روزانہ آمدنی اور خرچ لکھنا",
+            "sd": "روزانو آمدني ۽ خرچ لکڻ"
+          },
+          "bucketId": "good"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Keep PIN & OTP strictly secret",
+            "ur": "پن اور او ٹی پی خفیہ رکھنا",
+            "sd": "پن ۽ او ٽي پي ڳجهو رکڻ"
+          },
+          "bucketId": "good"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "Mix shop cash with home pocket",
+            "ur": "دکان اور گھر کی رقم ملانا",
+            "sd": "دڪان ۽ گهر جا پئسا ملائڻ"
+          },
+          "bucketId": "risky"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "Skip counting transport costs",
+            "ur": "کرائے کا خرچ حساب میں نہ رکھنا",
+            "sd": "ڀاڙي جو خرچ نه ڳڻڻ"
+          },
+          "bucketId": "risky"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Think carefully about the main rule from the explanation.",
+          "ur": "وضاحت میں بیان کردہ بنیادی اصول یاد کریں۔",
+          "sd": "وضاحت ۾ ڏنل بنيادي اصول ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Daily records and PIN secrecy protect your business; mixing cash and ignoring costs cause hidden losses.",
+        "ur": "روزانہ کھاتہ اور پن کی حفاظت کاروبار بچاتی ہے؛ رقم ملانا نقصان کا سبب بنتا ہے۔",
+        "sd": "روزانو کاتو ۽ پن جي حفاظت ڪاروبار بچائي ٿي."
+      },
+      "explanationWrong": {
+        "en": "Daily records and PIN secrecy protect your business; mixing cash and ignoring costs cause hidden losses.",
+        "ur": "روزانہ کھاتہ اور پن کی حفاظت کاروبار بچاتی ہے؛ رقم ملانا نقصان کا سبب بنتا ہے۔",
+        "sd": "روزانو کاتو ۽ پن جي حفاظت ڪاروبار بچائي ٿي."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ent.l3.market.08.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why should you never mix business cash with household spending?",
+        "ur": "کاروبار کی رقم کو گھریلو خرچ کے ساتھ کیوں نہیں ملانا چاہیے؟",
+        "sd": "ڪاروبار جا پئسا گهريلو خرچ سان ڇو نه ملائجن؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Mixing doubles your cash",
+            "ur": "رقم ملانے سے پیسے دگنے ہو جاتے ہیں",
+            "sd": "پئسا ملائڻ سان رقم ٻيڻي ٿئي ٿي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Mixing hides whether the business is truly making a profit or shrinking",
+            "ur": "رقم ملانے سے پتہ نہیں چلتا کہ کاروبار منافع میں ہے یا نقصان میں",
+            "sd": "پئسا ملائڻ سان خبر نٿي پوي ته ڪاروبار نفعي ۾ آهي يا نقصان ۾"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Notebooks are unnecessary",
+            "ur": "کاپی کی ضرورت نہیں",
+            "sd": "ڪاپيءَ جي ضرورت ناهي"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Keep two envelopes or boxes.",
+          "ur": "دو الگ لفافے رکھیں۔",
+          "sd": "ٻه الڳ لفافا رکو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Separate cash boxes let you see true business performance clearly.",
+        "ur": "الگ رقم رکھنے سے کاروبار کی اصل حالت واضح رہتی ہے۔",
+        "sd": "الڳ پئسا رکڻ سان ڪاروبار جي اصل حالت صاف رهي ٿي."
+      },
+      "explanationWrong": {
+        "en": "Separate cash boxes let you see true business performance clearly.",
+        "ur": "الگ رقم رکھنے سے کاروبار کی اصل حالت واضح رہتی ہے۔",
+        "sd": "الڳ پئسا رکڻ سان ڪاروبار جي اصل حالت صاف رهي ٿي."
+      }
+    },
+    {
+      "id": "ent.l3.market.08.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "If someone phones claiming you won a prize and asks for your mobile-wallet PIN or SMS OTP, what should you do?",
+        "ur": "اگر کوئی فون پر انعام کا کہہ کر موبائل والٹ پن یا او ٹی پی مانگے تو کیا کریں؟",
+        "sd": "جيڪڏهن ڪو فون تي انعام جو چئي پن يا او ٽي پي گهري ته ڇا ڪريو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Hang up immediately — never share your PIN or OTP with anyone",
+            "ur": "فوراً فون بند کریں — پن یا او ٹی پی کسی کو ہرگز نہ بتائیں",
+            "sd": "فوري فون بند ڪريو — پن يا او ٽي پي ڪنهن کي نه ٻڌايو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Read the code aloud quickly",
+            "ur": "فوراً کوڈ بتا دیں",
+            "sd": "فوري ڪوڊ ٻڌايو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Send them cash first",
+            "ur": "پہلے پیسے بھیج دیں",
+            "sd": "پهرين پئسا موڪليو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Banks and legitimate services NEVER ask for your PIN or OTP.",
+          "ur": "بینک یا اصل ادارے کبھی پن یا او ٹی پی نہیں مانگتے۔",
+          "sd": "بئنڪون ڪڏهن به پن يا او ٽي پي نٿيون گهرن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Refusing to share PINs and OTPs stops mobile-money scams completely.",
+        "ur": "پن اور او ٹی پی خفیہ رکھنا فراڈ سے مکمل بچاؤ ہے۔",
+        "sd": "پن ۽ او ٽي پي ڳجهو رکڻ فراڊ کان بچائي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Refusing to share PINs and OTPs stops mobile-money scams completely.",
+        "ur": "پن اور او ٹی پی خفیہ رکھنا فراڈ سے مکمل بچاؤ ہے۔",
+        "sd": "پن ۽ او ٽي پي ڳجهو رکڻ فراڊ کان بچائي ٿو."
+      }
+    },
+    {
+      "id": "ent.l3.market.08.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Before investing in a new local product, what is the smartest first check?",
+        "ur": "نئی مقامی مصنوعات میں سرمایہ لگانے سے پہلے ذہین ترین پہلا قدم کیا ہے؟",
+        "sd": "نئين مقامي شيءِ ۾ پئسا لڳائڻ کان اڳ سڀ کان سٺو پهريون قدم ڇا آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Borrow a large high-interest loan immediately",
+            "ur": "فوراً بڑا مہنگا قرض لے لیں",
+            "sd": "فوري وڏو مهانگو قرض کڻو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Talk to 5–10 real local buyers and calculate your own total costs",
+            "ur": "۵ سے ۱۰ مقامی گاہکوں سے پوچھیں اور اپنی کل لاگت کا حساب لگائیں",
+            "sd": "۵ کان ۱۰ مقامي گراهڪن کان پڇو ۽ پنهنجي ڪل لاڳت جو حساب لڳايو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Assume everyone will buy at any price",
+            "ur": "فرض کریں ہر کوئی ہر قیمت پر خریدے گا",
+            "sd": "فرض ڪريو هر ڪو خريديندو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Demand and costs must be verified locally.",
+          "ur": "مقامی طلب اور لاگت کی تصدیق ضروری ہے۔",
+          "sd": "مقامي طلب ۽ لاڳت جي تصديق ضروري آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Testing demand with real local buyers and counting all costs avoids costly mistakes.",
+        "ur": "گاہکوں کی طلب اور لاگت جانچنا نقصان سے بچاتا ہے۔",
+        "sd": "گراهڪن جي طلب ۽ لاڳت چيڪ ڪرڻ نقصان کان بچائي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Testing demand with real local buyers and counting all costs avoids costly mistakes.",
+        "ur": "گاہکوں کی طلب اور لاگت جانچنا نقصان سے بچاتا ہے۔",
+        "sd": "گراهڪن جي طلب ۽ لاڳت چيڪ ڪرڻ نقصان کان بچائي ٿو."
+      }
+    },
+    {
+      "id": "ent.l3.market.08.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which formula correctly calculates business profit?",
+        "ur": "کاروباری نفع کا درست فارمولا کون سا ہے؟",
+        "sd": "ڪاروباري نفعي جو صحيح فارمولو ڪهڙو آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Profit = Total Sales Revenue − Total Costs",
+            "ur": "نفع = کل فروخت − کل لاگت",
+            "sd": "نفعو = ڪل وڪرو − ڪل لاڳت"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Profit = Total Costs + Rent",
+            "ur": "نفع = کل لاگت + کرایہ",
+            "sd": "نفعو = ڪل لاڳت + ڀاڙو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Profit = Number of items × 0",
+            "ur": "نفع = تعداد × صفر",
+            "sd": "نفعو = تعداد × صفر"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Subtract all expenses from sales.",
+          "ur": "کل فروخت سے کل اخراجات گھٹائیں۔",
+          "sd": "ڪل وڪري مان ڪل خرچ ڪٽيو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Profit is what remains after subtracting ALL costs from sales revenue.",
+        "ur": "فروخت سے تمام اخراجات نکال کر نفع بچتا ہے۔",
+        "sd": "وڪري مان سڀ خرچ ڪڍي نفعو بچي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Profit is what remains after subtracting ALL costs from sales revenue.",
+        "ur": "فروخت سے تمام اخراجات نکال کر نفع بچتا ہے۔",
+        "sd": "وڪري مان سڀ خرچ ڪڍي نفعو بچي ٿو."
+      }
+    },
+    {
+      "id": "ent.l3.market.08.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Where should you check today's real local commodity prices?",
+        "ur": "آج کے حقیقی مقامی منڈی نرخ کہاں سے معلوم کرنے چاہئیں؟",
+        "sd": "اڄ جا حقيقي مقامي منڊي اگهه ڪٿان معلوم ڪجن؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Old guessed numbers from a practice screen",
+            "ur": "مشقی اسکرین کے فرضی اعداد سے",
+            "sd": "مشقي اسڪرين جي فرضي انگن مان"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Your local market committee, mandi, or facilitator",
+            "ur": "مقامی مارکیٹ کمیٹی، منڈی یا سہولت کار سے",
+            "sd": "مقامي مارڪيٽ ڪميٽي، منڊي يا سهولتڪار کان"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Never check prices",
+            "ur": "کبھی قیمت نہ پوچھیں",
+            "sd": "ڪڏهن اگهه نه پڇو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Practice screens only use your own typed numbers.",
+          "ur": "مشقی ٹول صرف آپ کے دیے اعداد پر حساب لگاتے ہیں۔",
+          "sd": "مشقي اوزار رڳو اوهان جي لکيل انگن تي هلن ٿا."
+        }
+      ],
+      "explanationRight": {
+        "en": "Always verify live prices directly at your local market committee or mandi.",
+        "ur": "ہمیشہ مقامی منڈی سے تازہ نرخ معلوم کریں۔",
+        "sd": "هميشه مقامي منڊيءَ مان تازا اگهه پڇو."
+      },
+      "explanationWrong": {
+        "en": "Always verify live prices directly at your local market committee or mandi.",
+        "ur": "ہمیشہ مقامی منڈی سے تازہ نرخ معلوم کریں۔",
+        "sd": "هميشه مقامي منڊيءَ مان تازا اگهه پڇو."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review the Core Idea",
+      "ur": "آئیے بنیادی بات دہرائیں",
+      "sd": "اچو ته بنيادي ڳالهه دهرايون"
+    },
+    "explanation": {
+      "en": "Repeat customers are the backbone of every local business. Honest scales, clean packaging, clear prices, and respectful communication earn community trust. Before setting your selling price, check live local market rates with your market committee or nearby shops.",
+      "ur": "مستقل گاہک ہر مقامی کاروبار کی ریڑھ کی ہڈی ہیں۔ درست ترازو، صاف پیکنگ اور خوش اخلاقی اعتماد بناتی ہے۔ قیمت طے کرنے سے پہلے مقامی مارکیٹ کمیٹی یا بازار سے تازہ نرخ ضرور معلوم کریں۔",
+      "sd": "مستقل گراهڪ هر مقامي ڪاروبار جو بنياد آهن. صحيح ترازو، صاف پيڪنگ ۽ سٺو اخلاق اعتماد ٺاهين ٿا. اگهه مقرر ڪرڻ کان اڳ مقامي منڊيءَ مان تازا اگهه پڇو."
+    },
+    "example": {
+      "en": "Always test decisions with your own real numbers — never guess prices.",
+      "ur": "ہمیشہ اپنے حقیقی اعداد سے حساب لگائیں — قیمتوں کا اندازہ نہ لگائیں۔",
+      "sd": "هميشه پنهنجي حقيقي انگن سان حساب لڳايو."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "ILO Start and Improve Your Business (SIYB) Fundamentals",
+    "SMEDA Small Business Literacy Principles"
+  ]
+}

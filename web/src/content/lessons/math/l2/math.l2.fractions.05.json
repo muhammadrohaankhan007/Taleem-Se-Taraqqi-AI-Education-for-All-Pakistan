@@ -3,605 +3,212 @@
   "subject": "math",
   "level": "L2",
   "order": 5,
-  "prerequisites": [
-    "math.l2.division.03"
-  ],
-  "skills": [
-    "math.fractions.intro"
-  ],
+  "prerequisites": ["math.l2.division.03"],
+  "skills": ["math.fractions.halves_quarters"],
   "title": {
-    "en": "Introduction to Fractions (1/2, 1/4, 3/4)",
-    "ur": "کسر کا تعارف (آدھا، پاؤ، پونا)",
-    "sd": "ڪسر جو تعارف (اڌ، پا، ٽي چوٿائي)"
+    "en": "Practical Fractions: Half (1/2), Quarter (1/4), Three-Quarters (3/4)",
+    "ur": "عملی کسور: آدھا (1/2)، پاؤ (1/4) اور پونا (3/4)",
+    "sd": "عملي ڪسر: اڌ (1/2)، چوٿائي (1/4) ۽ ٽي چوٿائي (3/4)"
   },
   "objective": {
-    "en": "Find halves and quarters of whole quantities in everyday settings.",
-    "ur": "روزمرہ مقداروں کا آدھا (۱/۲) اور چوتھائی (۱/۴) نکالنا۔",
-    "sd": "روزمره مقدارن جو اڌ (۱/۲) ۽ چوٿون حصو (۱/۴) ڪڍڻ."
+    "en": "Calculate 1/2, 1/4, and 3/4 of everyday quantities such as milk, land kanals, and grain bags.",
+    "ur": "دودھ، زمین کے کنال اور اناج کی بوریوں کا آدھا (1/2)، چوتھائی (1/4) اور تین چوتھائی (3/4) نکالنا۔",
+    "sd": "کير، زمين جي ڪنالن ۽ اناج جي ڳوڻين جو اڌ (1/2)، چوٿائي (1/4) ۽ ٽي چوٿائي (3/4) ڪڍڻ."
   },
   "explain": [
     {
       "type": "text",
       "heading": {
-        "en": "Introduction to Fractions (1/2, 1/4, 3/4)",
-        "ur": "کسر کا تعارف (آدھا، پاؤ، پونا)",
-        "sd": "ڪسر جو تعارف (اڌ، پا، ٽي چوٿائي)"
+        "en": "Splitting Fairly into Equal Parts",
+        "ur": "برابر حصوں میں تقسیم",
+        "sd": "برابر حصن ۾ ورهاست"
       },
       "body": {
-        "en": "A fraction shows equal parts of a whole. 1/2 means divide by 2. 1/4 means divide by 4. 3/4 means three quarters.",
-        "ur": "کسر کسی مکمل چیز کے برابر حصے دکھاتی ہے۔ آدھا (۱/۲) یعنی ۲ پر تقسیم، اور پاؤ (۱/۴) یعنی ۴ پر تقسیم۔",
-        "sd": "ڪسر برابر حصن کي ظاهر ڪري ٿي. ۱/۲ يعني ۲ سان ونڊ، ۱/۴ يعني ۴ سان ونڊ."
+        "en": "A fraction names equal pieces of a whole. Cut a roti into 2 equal pieces: each piece is 1/2 (half / آدھا). Cut it again into 4 equal pieces: 1 piece is 1/4 (quarter / پاؤ) and 3 pieces together make 3/4 (three-quarters / پونا). To find 1/4 of any number, divide by 4 (or halve it twice!).",
+        "ur": "کسر کسی مکمل چیز کے برابر حصوں کو ظاہر کرتی ہے۔ روٹی کے ۲ برابر حصے کریں تو ہر حصہ آدھا (1/2) ہے، ۴ برابر حصے کریں تو ایک حصہ پاؤ (1/4) اور تین حصے پونا (3/4) کہلاتے ہیں۔ کسی عدد کا 1/4 نکالنے کے لیے اسے ۴ پر تقسیم کریں یا دو بار آدھا کریں۔",
+        "sd": "ڪسر ڪنهن سڄي شيءِ جي برابر حصن کي ڏيکاري ٿي. مانيءَ جا ۲ برابر حصا ڪجن ته هر حصو اڌ (1/2) آهي، ۴ برابر حصا ڪجن ته هڪ حصو چوٿائي (1/4) ۽ ٽي حصا ٽي چوٿائي (3/4) آهن."
       }
     },
     {
       "type": "diagram",
       "heading": {
-        "en": "Visual Guide",
-        "ur": "تصویری رہنمائی",
-        "sd": "تصويري رهنمائي"
+        "en": "Visualizing 1/4, 1/2, and 3/4",
+        "ur": "کسور کی تصویری سمجھ",
+        "sd": "ڪسرن جي تصويري سمجهه"
       },
-      "visual": "1/2 of 100 = 50  ·  1/4 of 100 = 25  ·  3/4 of 100 = 75",
+      "visual": "[■□□□] = 1/4 (25%)   |   [■■□□] = 1/2 (50%)   |   [■■■□] = 3/4 (75%)",
       "caption": {
-        "en": "1/4 + 1/4 = 1/2 (two quarters make a half).",
-        "ur": "دو پاؤ مل کر ایک آدھا بناتے ہیں۔",
-        "sd": "ٻه چوٿائيون ملي اڌ ٺاهين ٿيون."
+        "en": "Notice that two quarters (2/4) equal one half (1/2).",
+        "ur": "غور کریں کہ دو چوتھائی (2/4) مل کر ایک آدھا (1/2) بنتا ہے۔",
+        "sd": "غور ڪريو ته ٻه چوٿائي (2/4) ملي هڪ اڌ (1/2) ٿئي ٿو."
+      }
+    },
+    {
+      "type": "district_fact",
+      "heading": {
+        "en": "Fractions in Your District's Farms",
+        "ur": "آپ کے ضلع کے کھیتوں میں کسور",
+        "sd": "اوهان جي ضلعي جي زمينن ۾ ڪسر"
+      },
+      "factCategory": "crops",
+      "intro": {
+        "en": "Farmers often split an acre into half-acre and quarter-acre plots when planting crops from your district:",
+        "ur": "کسان اکثر اپنے ضلع کی فصلوں کے لیے ایکڑ کو آدھے اور چوتھائی حصوں میں تقسیم کرتے ہیں:",
+        "sd": "هاري اڪثر پنهنجي ضلعي جي فصلن لاءِ ايڪڙ کي اڌ ۽ چوٿائي حصن ۾ ورهائيندا آهن:"
       }
     }
   ],
   "workedExample": {
     "title": {
-      "en": "Worked Example: 3/4 of 40 kg",
-      "ur": "مثال: ۴۰ کلو کا ۳/۴ حصہ",
-      "sd": "مثال: ۴۰ ڪلو جو ۳/۴ حصو"
+      "en": "Worked Example: Finding 3/4 of a 40 kg Grain Sack",
+      "ur": "حل شدہ مثال: ۴۰ کلو بوری کا تین چوتھائی (3/4)",
+      "sd": "حل ٿيل مثال: ۴۰ ڪلو ڳوڻيءَ جو ٽي چوٿائي (3/4)"
     },
     "steps": [
       {
-        "prompt": {
-          "en": "Find 1/4 first",
-          "ur": "پہلے ۱/۴ نکالیں",
-          "sd": "پهرين ۱/۴ ڪڍو"
-        },
-        "calculationOrNote": {
-          "en": "40 ÷ 4 = 10 kg",
-          "ur": "۴۰ ÷ ۴ = ۱۰ کلو",
-          "sd": "40 ÷ 4 = 10"
-        },
-        "result": {
-          "en": "10 kg",
-          "ur": "۱۰ کلو",
-          "sd": "10 kg"
-        }
+        "prompt": { "en": "First find one quarter (1/4) of 40 kg.", "ur": "پہلے ۴۰ کلو کا ایک چوتھائی (1/4) نکالیں۔", "sd": "پهرين ۴۰ ڪلو جو هڪ چوٿائي (1/4) ڪڍو." },
+        "calculationOrNote": { "en": "40 ÷ 4 = 10 kg", "ur": "۴۰ ÷ ۴ = ۱۰ کلو", "sd": "40 ÷ 4 = 10 ڪلو" },
+        "result": { "en": "1/4 of 40 kg = 10 kg", "ur": "۴۰ کا 1/4 = ۱۰ کلو", "sd": "40 جو 1/4 = 10 ڪلو" }
       },
       {
-        "prompt": {
-          "en": "Multiply by 3",
-          "ur": "۳ سے ضرب دیں",
-          "sd": "۳ سان ضرب ڏيو"
-        },
-        "calculationOrNote": {
-          "en": "10 × 3 = 30 kg",
-          "ur": "۱۰ × ۳ = ۳۰ کلو",
-          "sd": "10 × 3 = 30"
-        },
-        "result": {
-          "en": "30 kg",
-          "ur": "۳۰ کلو",
-          "sd": "30 kg"
-        }
+        "prompt": { "en": "Now take 3 such quarters for 3/4.", "ur": "اب ۳/۴ کے لیے ۳ حصے لیں۔", "sd": "هاڻي 3/4 لاءِ ۳ حصا وٺو." },
+        "calculationOrNote": { "en": "3 × 10 kg = 30 kg", "ur": "۳ × ۱۰ کلو = ۳۰ کلو", "sd": "3 × 10 ڪلو = 30 ڪلو" },
+        "result": { "en": "3/4 of 40 kg = 30 kg", "ur": "۴۰ کا 3/4 = ۳۰ کلو", "sd": "40 جو 3/4 = 30 ڪلو" }
       }
     ]
   },
   "practice": [
     {
-      "id": "math.l2.fractions.05.item.1",
-      "type": "multiple_choice",
-      "prompt": {
-        "en": "What is 1/2 of 60?",
-        "ur": "۶۰ کا آدھا (۱/۲) کتنا ہے؟",
-        "sd": "۶۰ جو اڌ (۱/۲) ڪيترو آهي؟"
-      },
-      "options": [
-        {
-          "id": "o0",
-          "label": {
-            "en": "15",
-            "ur": "15",
-            "sd": "15"
-          }
-        },
-        {
-          "id": "o1",
-          "label": {
-            "en": "20",
-            "ur": "20",
-            "sd": "20"
-          }
-        },
-        {
-          "id": "o2",
-          "label": {
-            "en": "30",
-            "ur": "30",
-            "sd": "30"
-          }
-        },
-        {
-          "id": "o3",
-          "label": {
-            "en": "40",
-            "ur": "40",
-            "sd": "40"
-          }
-        }
-      ],
-      "answer": "o2",
-      "hints": [
-        {
-          "en": "Read the numbers carefully and check the operation.",
-          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
-          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
-        },
-        {
-          "en": "Follow the worked example step by step.",
-          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
-          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
-        }
-      ],
-      "explanationRight": {
-        "en": "Correct! 60 ÷ 2 = 30.",
-        "ur": "شاباش! ۶۰ ÷ ۲ = ۳۰۔",
-        "sd": "شاباس! ۶۰ ÷ ۲ = ۳۰."
-      },
-      "explanationWrong": {
-        "en": "Not quite. 60 ÷ 2 = 30.",
-        "ur": "دوبارہ دیکھیں۔ ۶۰ ÷ ۲ = ۳۰۔",
-        "sd": "وري ڏسو. ۶۰ ÷ ۲ = ۳۰."
-      }
-    },
-    {
-      "id": "math.l2.fractions.05.item.2",
+      "id": "math.l2.fractions.05.p1",
       "type": "numeric",
       "prompt": {
-        "en": "What is 1/4 of 80?",
-        "ur": "۸۰ کا چوتھائی (۱/۴) کتنا ہے؟",
-        "sd": "۸۰ جو چوٿون حصو (۱/۴) ڪيترو آهي؟"
+        "en": "A milk can holds 24 litres. You sell half (1/2) in the morning. How many litres did you sell?",
+        "ur": "دودھ کے کین میں ۲۴ لیٹر دودھ ہے۔ صبح آدھا (1/2) بک گیا۔ کتنے لیٹر بکا؟",
+        "sd": "کير جي ڪين ۾ ۲۴ ليٽر کير آهي. صبح اڌ (1/2) وڪامي ويو. ڪيترا ليٽر وڪاميا؟"
       },
-      "answer": 20,
+      "answer": 12,
       "tolerance": 0,
-      "hints": [
-        {
-          "en": "Write down the given numbers first.",
-          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
-          "sd": "پهرين ڏنل انگ الڳ لکو."
-        },
-        {
-          "en": "Double-check your arithmetic before submitting.",
-          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
-          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
-        }
-      ],
-      "explanationRight": {
-        "en": "Well done! 80 ÷ 4 = 20.",
-        "ur": "بہترین! ۸۰ ÷ ۴ = ۲۰۔",
-        "sd": "تمام بهترين! ۸۰ ÷ ۴ = ۲۰."
-      },
-      "explanationWrong": {
-        "en": "Check the steps: 80 ÷ 4 = 20.",
-        "ur": "طریقہ دیکھیں: ۸۰ ÷ ۴ = ۲۰۔",
-        "sd": "طريقو ڏسو: ۸۰ ÷ ۴ = ۲۰."
-      }
+      "hints": [{ "en": "Divide 24 by 2.", "ur": "۲۴ کو ۲ پر تقسیم کریں۔", "sd": "۲۴ کي ۲ تي ورهايو." }],
+      "explanationRight": { "en": "Correct! Half of 24 is 24 ÷ 2 = 12 litres.", "ur": "شاباش! ۲۴ کا آدھا ۱۲ لیٹر ہے۔", "sd": "شاباس! ۲۴ جو اڌ ۱۲ ليٽر آهي." },
+      "explanationWrong": { "en": "To find 1/2, divide by 2: 24 ÷ 2 = 12.", "ur": "آدھا نکالنے کے لیے ۲ پر تقسیم کریں: ۲۴ ÷ ۲ = ۱۲۔", "sd": "اڌ ڪڍڻ لاءِ ۲ تي ورهايو: ۲۴ ÷ ۲ = ۱۲." }
     },
     {
-      "id": "math.l2.fractions.05.item.3",
+      "id": "math.l2.fractions.05.p2",
+      "type": "numeric",
+      "prompt": {
+        "en": "One acre has 8 kanals. How many kanals are in one quarter (1/4) of an acre?",
+        "ur": "ایک ایکڑ میں ۸ کنال ہوتے ہیں۔ ایک چوتھائی (1/4) ایکڑ میں کتنے کنال ہوں گے؟",
+        "sd": "هڪ ايڪڙ ۾ ۸ ڪنال هوندا آهن. چوٿائي (1/4) ايڪڙ ۾ ڪيترا ڪنال ٿيندا؟"
+      },
+      "answer": 2,
+      "tolerance": 0,
+      "hints": [{ "en": "Divide 8 by 4.", "ur": "۸ کو ۴ پر تقسیم کریں۔", "sd": "۸ کي ۴ تي ورهايو." }],
+      "explanationRight": { "en": "Exact! 8 ÷ 4 = 2 kanals.", "ur": "بالکل درست! ۸ ÷ ۴ = ۲ کنال۔", "sd": "بلڪل صحيح! ۸ ÷ ۴ = ۲ ڪنال." },
+      "explanationWrong": { "en": "1/4 of 8 kanals is 8 ÷ 4 = 2 kanals.", "ur": "۸ کا چوتھائی ۲ کنال ہوتا ہے۔", "sd": "۸ جو چوٿائي ۲ ڪنال ٿئي ٿو." }
+    },
+    {
+      "id": "math.l2.fractions.05.p3",
       "type": "ordering",
       "prompt": {
-        "en": "Arrange these values from smallest to largest:",
-        "ur": "ان اعداد کو سب سے چھوٹے سے بڑے کی ترتیب میں رکھیں:",
-        "sd": "هنن انگن کي ننڍي کان وڏي ترتيب ۾ رکو:"
+        "en": "Order these fractions from smallest piece to largest piece:",
+        "ur": "ان کسور کو سب سے چھوٹے سے بڑے حصے کی ترتیب میں رکھیں:",
+        "sd": "هنن ڪسرن کي ننڍي کان وڏي حصي جي ترتيب ۾ رکو:"
       },
       "items": [
-        {
-          "id": "n2",
-          "label": {
-            "en": "20",
-            "ur": "20",
-            "sd": "20"
-          }
-        },
-        {
-          "id": "n3",
-          "label": {
-            "en": "30",
-            "ur": "30",
-            "sd": "30"
-          }
-        },
-        {
-          "id": "n1",
-          "label": {
-            "en": "15",
-            "ur": "15",
-            "sd": "15"
-          }
-        }
+        { "id": "f2", "label": { "en": "1/2 (Half)", "ur": "1/2 (آدھا)", "sd": "1/2 (اڌ)" } },
+        { "id": "f3", "label": { "en": "3/4 (Three-quarters)", "ur": "3/4 (پونا)", "sd": "3/4 (ٽي چوٿائي)" } },
+        { "id": "f1", "label": { "en": "1/4 (Quarter)", "ur": "1/4 (پاؤ)", "sd": "1/4 (چوٿائي)" } }
       ],
-      "correctOrder": [
-        "n1",
-        "n2",
-        "n3"
-      ],
-      "hints": [
-        {
-          "en": "Start by finding the smallest number.",
-          "ur": "سب سے پہلے سب سے چھوٹا عدد تلاش کریں۔",
-          "sd": "سڀ کان اڳ ننڍو انگ ڳوليو."
-        },
-        {
-          "en": "15 is smaller than 20, which is smaller than 30.",
-          "ur": "15 عدد 20 سے چھوٹا ہے اور 20 عدد 30 سے چھوٹا ہے۔",
-          "sd": "15 انگ 20 کان ننڍو آهي ۽ 20 انگ 30 کان ننڍو آهي."
-        }
-      ],
-      "explanationRight": {
-        "en": "Correct ascending order: 15 < 20 < 30.",
-        "ur": "درست ترتیب: 15 < 20 < 30۔",
-        "sd": "صحيح ترتيب: 15 < 20 < 30."
-      },
-      "explanationWrong": {
-        "en": "Smallest to largest is 15, then 20, then 30.",
-        "ur": "چھوٹے سے بڑے کی درست ترتیب 15، 20، 30 ہے۔",
-        "sd": "ننڍي کان وڏي ترتيب 15، 20، 30 آهي."
-      }
+      "correctOrder": ["f1", "f2", "f3"],
+      "hints": [{ "en": "1/4 is 1 slice out of 4, 1/2 is 2 slices, 3/4 is 3 slices.", "ur": "۱/۴ = ایک ٹکڑا، ۱/۲ = دو ٹکڑے، ۳/۴ = تین ٹکڑے۔", "sd": "1/4 هڪ حصو، 1/2 ٻه حصا، 3/4 ٽي حصا." }],
+      "explanationRight": { "en": "Correct! 1/4 < 1/2 < 3/4.", "ur": "درست ترتیب: 1/4 < 1/2 < 3/4۔", "sd": "صحيح ترتيب: 1/4 < 1/2 < 3/4." },
+      "explanationWrong": { "en": "From smallest to largest: 1/4, then 1/2, then 3/4.", "ur": "چھوٹے سے بڑے کی ترتیب 1/4، 1/2، 3/4 ہے۔", "sd": "ننڍي کان وڏي ترتيب 1/4، 1/2، 3/4 آهي." }
     },
     {
-      "id": "math.l2.fractions.05.item.4",
-      "type": "matching",
+      "id": "math.l2.fractions.05.p4",
+      "type": "multiple_choice",
       "prompt": {
-        "en": "Match each question with its correct answer:",
-        "ur": "ہر سوال کو اس کے درست جواب سے ملائیں:",
-        "sd": "هر سوال کي ان جي صحيح جواب سان ملايو:"
+        "en": "Which fraction is equal to two quarters (2/4)?",
+        "ur": "دو چوتھائی (2/4) کس کسر کے برابر ہوتا ہے؟",
+        "sd": "ٻه چوٿائي (2/4) ڪهڙي ڪسر جي برابر آهي؟"
       },
-      "pairs": [
-        {
-          "id": "m1",
-          "left": {
-            "en": "What is 3/4 of 20?",
-            "ur": "۲۰ کا تین چوتھائی (۳/۴) کتنا ہے؟",
-            "sd": "۲۰ جو ۳/۴ حصو ڪيترو آهي؟"
-          },
-          "right": {
-            "en": "15",
-            "ur": "15",
-            "sd": "15"
-          }
-        },
-        {
-          "id": "m2",
-          "left": {
-            "en": "How many ml are in 1/2 liter (1 liter = 1000 ml)?",
-            "ur": "آدھے لیٹر میں کتنے ملی لیٹر ہوتے ہیں؟",
-            "sd": "اڌ ليٽر ۾ ڪيترا ملي ليٽر هوندا آهن؟"
-          },
-          "right": {
-            "en": "500",
-            "ur": "500",
-            "sd": "500"
-          }
-        }
+      "options": [
+        { "id": "a", "label": { "en": "1/2", "ur": "1/2", "sd": "1/2" } },
+        { "id": "b", "label": { "en": "3/4", "ur": "3/4", "sd": "3/4" } },
+        { "id": "c", "label": { "en": "1/4", "ur": "1/4", "sd": "1/4" } }
       ],
-      "hints": [
-        {
-          "en": "Solve the first expression, then match it.",
-          "ur": "پہلی عبارت حل کریں اور جواب سے ملائیں۔",
-          "sd": "پهريون سوال حل ڪري جواب سان ملايو."
-        },
-        {
-          "en": "1/4 of 20 is 5; 3 × 5 = 15.",
-          "ur": "۲۰ کا چوتھائی ۵ ہے، ۳ × ۵ = ۱۵۔",
-          "sd": "۲۰ جو ۱/۴ پنج آهي، ۳ × ۵ = ۱۵."
-        }
-      ],
-      "explanationRight": {
-        "en": "Great matching! Both pairs are accurate.",
-        "ur": "شاباش! دونوں جوڑے بالکل درست ہیں۔",
-        "sd": "شاباس! ٻئي جوڙا بلڪل صحيح آهن."
-      },
-      "explanationWrong": {
-        "en": "Review: 1/4 of 20 is 5; 3 × 5 = 15. | 1000 ÷ 2 = 500 ml.",
-        "ur": "جائزہ لیں: ۲۰ کا چوتھائی ۵ ہے، ۳ × ۵ = ۱۵۔ | ۱۰۰۰ ÷ ۲ = ۵۰۰ ملی لیٹر۔",
-        "sd": "جائزو وٺو: ۲۰ جو ۱/۴ پنج آهي، ۳ × ۵ = ۱۵. | ۱۰۰۰ ÷ ۲ = ۵۰۰ ملي ليٽر."
-      }
+      "answer": "a",
+      "hints": [{ "en": "Two slices out of four is half the roti.", "ur": "چار میں سے دو ٹکڑے آدھی روٹی کے برابر ہیں۔", "sd": "چئن مان ٻه ٽڪرا اڌ مانيءَ جي برابر آهن." }],
+      "explanationRight": { "en": "Yes! 2/4 = 1/2.", "ur": "شاباش! 2/4 اور 1/2 برابر ہیں۔", "sd": "شاباس! 2/4 ۽ 1/2 برابر آهن." },
+      "explanationWrong": { "en": "Two quarters make exactly one half (1/2).", "ur": "دو چوتھائی ایک آدھے (1/2) کے برابر ہوتے ہیں۔", "sd": "ٻه چوٿائي هڪ اڌ (1/2) جي برابر آهن." }
     }
   ],
   "quiz": [
     {
-      "id": "math.l2.fractions.05.item.101",
-      "type": "multiple_choice",
-      "prompt": {
-        "en": "What is 1/2 of 60?",
-        "ur": "۶۰ کا آدھا (۱/۲) کتنا ہے؟",
-        "sd": "۶۰ جو اڌ (۱/۲) ڪيترو آهي؟"
-      },
-      "options": [
-        {
-          "id": "o0",
-          "label": {
-            "en": "15",
-            "ur": "15",
-            "sd": "15"
-          }
-        },
-        {
-          "id": "o1",
-          "label": {
-            "en": "20",
-            "ur": "20",
-            "sd": "20"
-          }
-        },
-        {
-          "id": "o2",
-          "label": {
-            "en": "30",
-            "ur": "30",
-            "sd": "30"
-          }
-        },
-        {
-          "id": "o3",
-          "label": {
-            "en": "40",
-            "ur": "40",
-            "sd": "40"
-          }
-        }
-      ],
-      "answer": "o2",
-      "hints": [
-        {
-          "en": "Read the numbers carefully and check the operation.",
-          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
-          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
-        },
-        {
-          "en": "Follow the worked example step by step.",
-          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
-          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
-        }
-      ],
-      "explanationRight": {
-        "en": "Correct! 60 ÷ 2 = 30.",
-        "ur": "شاباش! ۶۰ ÷ ۲ = ۳۰۔",
-        "sd": "شاباس! ۶۰ ÷ ۲ = ۳۰."
-      },
-      "explanationWrong": {
-        "en": "Not quite. 60 ÷ 2 = 30.",
-        "ur": "دوبارہ دیکھیں۔ ۶۰ ÷ ۲ = ۳۰۔",
-        "sd": "وري ڏسو. ۶۰ ÷ ۲ = ۳۰."
-      }
-    },
-    {
-      "id": "math.l2.fractions.05.item.102",
+      "id": "math.l2.fractions.05.q1",
       "type": "numeric",
-      "prompt": {
-        "en": "What is 1/4 of 80?",
-        "ur": "۸۰ کا چوتھائی (۱/۴) کتنا ہے؟",
-        "sd": "۸۰ جو چوٿون حصو (۱/۴) ڪيترو آهي؟"
-      },
-      "answer": 20,
+      "prompt": { "en": "What is 1/2 of 30 kg of onions?", "ur": "۳۰ کلو پیاز کا آدھا (1/2) کتنے کلو ہے؟", "sd": "۳۰ ڪلو بصر جو اڌ (1/2) ڪيترا ڪلو آهي؟" },
+      "answer": 15,
       "tolerance": 0,
-      "hints": [
-        {
-          "en": "Write down the given numbers first.",
-          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
-          "sd": "پهرين ڏنل انگ الڳ لکو."
-        },
-        {
-          "en": "Double-check your arithmetic before submitting.",
-          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
-          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
-        }
-      ],
-      "explanationRight": {
-        "en": "Well done! 80 ÷ 4 = 20.",
-        "ur": "بہترین! ۸۰ ÷ ۴ = ۲۰۔",
-        "sd": "تمام بهترين! ۸۰ ÷ ۴ = ۲۰."
-      },
-      "explanationWrong": {
-        "en": "Check the steps: 80 ÷ 4 = 20.",
-        "ur": "طریقہ دیکھیں: ۸۰ ÷ ۴ = ۲۰۔",
-        "sd": "طريقو ڏسو: ۸۰ ÷ ۴ = ۲۰."
-      }
+      "hints": [{ "en": "30 ÷ 2.", "ur": "۳۰ ÷ ۲۔", "sd": "30 ÷ 2." }],
+      "explanationRight": { "en": "Correct! 30 ÷ 2 = 15 kg.", "ur": "درست! ۳۰ کا آدھا ۱۵ کلو ہے۔", "sd": "صحيح! ۳۰ جو اڌ ۱۵ ڪلو آهي." },
+      "explanationWrong": { "en": "Half of 30 is 15.", "ur": "۳۰ ÷ ۲ = ۱۵۔", "sd": "30 ÷ 2 = 15." }
     },
     {
-      "id": "math.l2.fractions.05.item.103",
-      "type": "multiple_choice",
-      "prompt": {
-        "en": "What is 3/4 of 20?",
-        "ur": "۲۰ کا تین چوتھائی (۳/۴) کتنا ہے؟",
-        "sd": "۲۰ جو ۳/۴ حصو ڪيترو آهي؟"
-      },
-      "options": [
-        {
-          "id": "o0",
-          "label": {
-            "en": "5",
-            "ur": "5",
-            "sd": "5"
-          }
-        },
-        {
-          "id": "o1",
-          "label": {
-            "en": "10",
-            "ur": "10",
-            "sd": "10"
-          }
-        },
-        {
-          "id": "o2",
-          "label": {
-            "en": "15",
-            "ur": "15",
-            "sd": "15"
-          }
-        },
-        {
-          "id": "o3",
-          "label": {
-            "en": "18",
-            "ur": "18",
-            "sd": "18"
-          }
-        }
-      ],
-      "answer": "o2",
-      "hints": [
-        {
-          "en": "Read the numbers carefully and check the operation.",
-          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
-          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
-        },
-        {
-          "en": "Follow the worked example step by step.",
-          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
-          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
-        }
-      ],
-      "explanationRight": {
-        "en": "Correct! 1/4 of 20 is 5; 3 × 5 = 15.",
-        "ur": "شاباش! ۲۰ کا چوتھائی ۵ ہے، ۳ × ۵ = ۱۵۔",
-        "sd": "شاباس! ۲۰ جو ۱/۴ پنج آهي، ۳ × ۵ = ۱۵."
-      },
-      "explanationWrong": {
-        "en": "Not quite. 1/4 of 20 is 5; 3 × 5 = 15.",
-        "ur": "دوبارہ دیکھیں۔ ۲۰ کا چوتھائی ۵ ہے، ۳ × ۵ = ۱۵۔",
-        "sd": "وري ڏسو. ۲۰ جو ۱/۴ پنج آهي، ۳ × ۵ = ۱۵."
-      }
-    },
-    {
-      "id": "math.l2.fractions.05.item.104",
+      "id": "math.l2.fractions.05.q2",
       "type": "numeric",
-      "prompt": {
-        "en": "How many ml are in 1/2 liter (1 liter = 1000 ml)?",
-        "ur": "آدھے لیٹر میں کتنے ملی لیٹر ہوتے ہیں؟",
-        "sd": "اڌ ليٽر ۾ ڪيترا ملي ليٽر هوندا آهن؟"
-      },
-      "answer": 500,
+      "prompt": { "en": "What is 1/4 of 20 litres of water?", "ur": "۲۰ لیٹر پانی کا چوتھائی (1/4) کتنے لیٹر ہے؟", "sd": "۲۰ ليٽر پاڻيءَ جو چوٿائي (1/4) ڪيترا ليٽر آهي؟" },
+      "answer": 5,
       "tolerance": 0,
-      "hints": [
-        {
-          "en": "Write down the given numbers first.",
-          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
-          "sd": "پهرين ڏنل انگ الڳ لکو."
-        },
-        {
-          "en": "Double-check your arithmetic before submitting.",
-          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
-          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
-        }
-      ],
-      "explanationRight": {
-        "en": "Well done! 1000 ÷ 2 = 500 ml.",
-        "ur": "بہترین! ۱۰۰۰ ÷ ۲ = ۵۰۰ ملی لیٹر۔",
-        "sd": "تمام بهترين! ۱۰۰۰ ÷ ۲ = ۵۰۰ ملي ليٽر."
-      },
-      "explanationWrong": {
-        "en": "Check the steps: 1000 ÷ 2 = 500 ml.",
-        "ur": "طریقہ دیکھیں: ۱۰۰۰ ÷ ۲ = ۵۰۰ ملی لیٹر۔",
-        "sd": "طريقو ڏسو: ۱۰۰۰ ÷ ۲ = ۵۰۰ ملي ليٽر."
-      }
+      "hints": [{ "en": "20 ÷ 4.", "ur": "۲۰ ÷ ۴۔", "sd": "20 ÷ 4." }],
+      "explanationRight": { "en": "Exact! 20 ÷ 4 = 5 litres.", "ur": "شاباش! ۲۰ ÷ ۴ = ۵ لیٹر۔", "sd": "شاباس! ۲۰ ÷ ۴ = ۵ ليٽر." },
+      "explanationWrong": { "en": "1/4 of 20 is 20 ÷ 4 = 5.", "ur": "۲۰ کو ۴ پر تقسیم کرنے سے ۵ آتا ہے۔", "sd": "۲۰ کي ۴ تي ورهائڻ سان ۵ اچي ٿو." }
     },
     {
-      "id": "math.l2.fractions.05.item.105",
+      "id": "math.l2.fractions.05.q3",
+      "type": "numeric",
+      "prompt": { "en": "What is 3/4 of 16 kanals of land?", "ur": "۱۶ کنال زمین کا تین چوتھائی (3/4) کتنے کنال ہے؟", "sd": "۱۶ ڪنال زمين جو ٽي چوٿائي (3/4) ڪيترا ڪنال آهي؟" },
+      "answer": 12,
+      "tolerance": 0,
+      "hints": [{ "en": "First find 1/4 of 16 (= 4), then multiply by 3.", "ur": "پہلے ۱۶ ÷ ۴ = ۴ نکالیں، پھر ۳ سے ضرب دیں۔", "sd": "پهرين 16 ÷ 4 = 4 ڪڍو، پوءِ 3 سان ضرب ڏيو." }],
+      "explanationRight": { "en": "Great! (16 ÷ 4) × 3 = 12 kanals.", "ur": "بہترین! ۴ × ۳ = ۱۲ کنال۔", "sd": "بهترين! 4 × 3 = 12 ڪنال." },
+      "explanationWrong": { "en": "1/4 of 16 is 4, so 3/4 is 3 × 4 = 12.", "ur": "۱۶ کا 3/4 بارہ (۱۲) ہوتا ہے۔", "sd": "۱۶ جو 3/4 ٻارهن (۱۲) ٿئي ٿو." }
+    },
+    {
+      "id": "math.l2.fractions.05.q4",
       "type": "multiple_choice",
-      "prompt": {
-        "en": "What is 1/4 of 1000 grams (1 kg)?",
-        "ur": "ایک کلو (۱۰۰۰ گرام) کا پاؤ (۱/۴) کتنے گرام؟",
-        "sd": "هڪ ڪلو (۱۰۰۰ گرام) جو پا ڪيترا گرام؟"
-      },
+      "prompt": { "en": "Which is larger: 1/2 of a roti or 3/4 of the same roti?", "ur": "کون سا حصہ بڑا ہے: آدھی روٹی (1/2) یا پونی روٹی (3/4)؟", "sd": "ڪهڙو حصو وڏو آهي: اڌ ماني (1/2) يا ٽي چوٿائي (3/4)؟" },
       "options": [
-        {
-          "id": "o0",
-          "label": {
-            "en": "200",
-            "ur": "200",
-            "sd": "200"
-          }
-        },
-        {
-          "id": "o1",
-          "label": {
-            "en": "250",
-            "ur": "250",
-            "sd": "250"
-          }
-        },
-        {
-          "id": "o2",
-          "label": {
-            "en": "500",
-            "ur": "500",
-            "sd": "500"
-          }
-        },
-        {
-          "id": "o3",
-          "label": {
-            "en": "750",
-            "ur": "750",
-            "sd": "750"
-          }
-        }
+        { "id": "a", "label": { "en": "1/2", "ur": "1/2 (آدھا)", "sd": "1/2 (اڌ)" } },
+        { "id": "b", "label": { "en": "3/4", "ur": "3/4 (پونا)", "sd": "3/4 (ٽي چوٿائي)" } }
       ],
-      "answer": "o1",
-      "hints": [
-        {
-          "en": "Read the numbers carefully and check the operation.",
-          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
-          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
-        },
-        {
-          "en": "Follow the worked example step by step.",
-          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
-          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
-        }
-      ],
-      "explanationRight": {
-        "en": "Correct! 1000 ÷ 4 = 250 grams.",
-        "ur": "شاباش! ۱۰۰۰ ÷ ۴ = ۲۵۰ گرام (ایک پاؤ)۔",
-        "sd": "شاباس! ۱۰۰۰ ÷ ۴ = ۲۵۰ گرام."
-      },
-      "explanationWrong": {
-        "en": "Not quite. 1000 ÷ 4 = 250 grams.",
-        "ur": "دوبارہ دیکھیں۔ ۱۰۰۰ ÷ ۴ = ۲۵۰ گرام (ایک پاؤ)۔",
-        "sd": "وري ڏسو. ۱۰۰۰ ÷ ۴ = ۲۵۰ گرام."
-      }
+      "answer": "b",
+      "hints": [{ "en": "1/2 = 2/4, which is less than 3/4.", "ur": "آدھا = 2/4، جو 3/4 سے کم ہے۔", "sd": "اڌ = 2/4 آهي جيڪو 3/4 کان گهٽ آهي." }],
+      "explanationRight": { "en": "Correct! 3/4 is larger than 1/2.", "ur": "درست! پونا (3/4) آدھے (1/2) سے بڑا ہے۔", "sd": "صحيح! 3/4 اڌ (1/2) کان وڏو آهي." },
+      "explanationWrong": { "en": "3/4 (three quarters) is bigger than 1/2 (two quarters).", "ur": "3/4 بڑا حصہ ہے۔", "sd": "3/4 وڏو حصو آهي." }
+    },
+    {
+      "id": "math.l2.fractions.05.q5",
+      "type": "numeric",
+      "prompt": { "en": "A farmer plants wheat on 1/2 of his 10-acre farm. How many acres have wheat?", "ur": "کسان ۱۰ ایکڑ کے آدھے (1/2) حصے پر گندم بوتا ہے۔ کتنے ایکڑ پر گندم ہے؟", "sd": "هاري ۱۰ ايڪڙن جي اڌ (1/2) تي ڪڻڪ پوکي ٿو. ڪيترن ايڪڙن تي ڪڻڪ آهي؟" },
+      "answer": 5,
+      "tolerance": 0,
+      "hints": [{ "en": "10 ÷ 2.", "ur": "۱۰ ÷ ۲۔", "sd": "10 ÷ 2." }],
+      "explanationRight": { "en": "Correct! Half of 10 acres is 5 acres.", "ur": "شاباش! ۱۰ کا آدھا ۵ ایکڑ ہے۔", "sd": "شاباس! ۱۰ جو اڌ ۵ ايڪڙ آهي." },
+      "explanationWrong": { "en": "10 ÷ 2 = 5 acres.", "ur": "۱۰ ÷ ۲ = ۵ ایکڑ۔", "sd": "10 ÷ 2 = 5 ايڪڙ." }
     }
   ],
   "remediation": {
-    "title": {
-      "en": "Let's Review This Step Simply",
-      "ur": "آئیے اس تصور کو سادہ انداز میں دہرائیں",
-      "sd": "اچو ته هن تصور کي سادي طريقي سان دهرايون"
-    },
+    "title": { "en": "Halve Once for 1/2, Halve Twice for 1/4", "ur": "ایک بار آدھا = 1/2، دو بار آدھا = 1/4", "sd": "هڪ ڀيرو اڌ = 1/2، ٻه ڀيرا اڌ = 1/4" },
     "explanation": {
-      "en": "A fraction shows equal parts of a whole. 1/2 means divide by 2. 1/4 means divide by 4. 3/4 means three quarters.",
-      "ur": "کسر کسی مکمل چیز کے برابر حصے دکھاتی ہے۔ آدھا (۱/۲) یعنی ۲ پر تقسیم، اور پاؤ (۱/۴) یعنی ۴ پر تقسیم۔",
-      "sd": "ڪسر برابر حصن کي ظاهر ڪري ٿي. ۱/۲ يعني ۲ سان ونڊ، ۱/۴ يعني ۴ سان ونڊ."
+      "en": "To find 1/4 without heavy division, simply cut the number in half twice! Example: half of 40 is 20, and half of 20 is 10 — so 1/4 of 40 is 10.",
+      "ur": "آسان طریقہ: کسی عدد کو دو بار آدھا کریں تو 1/4 مل جاتا ہے۔ مثلاً ۴۰ کا آدھا ۲۰، اور ۲۰ کا آدھا ۱۰ — یعنی ۴۰ کا 1/4 = ۱۰۔",
+      "sd": "سولو طريقو: ڪنهن انگ کي ٻه ڀيرا اڌ ڪيو ته 1/4 ملي ويندو. جيئن ۴۰ جو اڌ ۲۰ ۽ ۲۰ جو اڌ ۱۰ — يعني ۴۰ جو 1/4 = ۱۰."
     },
-    "example": {
-      "en": "60 ÷ 2 = 30.",
-      "ur": "۶۰ ÷ ۲ = ۳۰۔",
-      "sd": "۶۰ ÷ ۲ = ۳۰."
-    }
+    "example": { "en": "1/4 of 20 → half is 10 → half again is 5.", "ur": "۲۰ کا 1/4 ← آدھا ۱۰ ← پھر آدھا ۵۔", "sd": "۲۰ جو 1/4 ← اڌ ۱۰ ← وري اڌ ۵." }
   },
-  "districtContext": {
-    "uses": [
-      "livelihoods"
-    ]
-  },
+  "districtContext": { "uses": ["crops"] },
   "illustrativeCurrencyNote": false,
   "review_status": "ai_draft",
-  "sources": []
+  "sources": ["mnfsr-cap-2024-25"]
 }

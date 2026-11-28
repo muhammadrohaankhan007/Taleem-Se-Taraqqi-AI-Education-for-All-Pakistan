@@ -1,7 +1,11 @@
 import { describe, it, expect } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';
-import { getAllValidatedLessons, getLessonsBySubject } from '../services/lessonLoader';
+import {
+  getAllLessonSummaries,
+  getLessonSummariesBySubject,
+  loadAllValidatedLessons,
+} from '../services/lessonLoader';
 import { LessonSchema, resolveLocalized } from '../schemas/lessonSchema';
 import {
   evaluateMastery,
@@ -25,12 +29,12 @@ function flattenKeys(obj: Record<string, unknown>, prefix = ''): string[] {
 }
 
 describe('Phase C — Lesson Schema, Content Count & Honesty Guarantees', () => {
-  it('loads and validates all 32 trilingual lessons (8 Languages L0-L1 + 24 Math L1-L3)', () => {
-    const all = getAllValidatedLessons();
-    expect(all.length).toBe(32);
+  it('loads and validates all core Languages (8) & Math (24) lessons via lazy loader', async () => {
+    const all = await loadAllValidatedLessons();
+    expect(all.length).toBeGreaterThanOrEqual(32);
 
-    const langLessons = getLessonsBySubject('languages');
-    const mathLessons = getLessonsBySubject('math');
+    const langLessons = getLessonSummariesBySubject('languages');
+    const mathLessons = getLessonSummariesBySubject('math');
     expect(langLessons.length).toBe(8);
     expect(mathLessons.length).toBe(24);
 
@@ -90,7 +94,7 @@ describe('Phase C — Mastery Gate, Remediation, Spaced Review & Placement', () 
     expect(computePerSubjectPlacement(3, 2)).toEqual({ languages: 'L1', math: 'L2' });
     expect(computePerSubjectPlacement(0, 0)).toEqual({ languages: 'L0', math: 'L1' });
 
-    const l3Entry = getAllValidatedLessons().find((l) => l.id === 'math.l3.decimals.01')!;
+    const l3Entry = getAllLessonSummaries().find((l) => l.id === 'math.l3.decimals.01')!;
     expect(isLessonUnlocked(l3Entry, {}, 'L1')).toBe(false);
     expect(isLessonUnlocked(l3Entry, {}, 'L3')).toBe(true);
   });

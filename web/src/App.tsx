@@ -17,10 +17,8 @@ import { SubjectCurriculumScreen } from './screens/SubjectCurriculumScreen';
 import { LessonPlayerScreen } from './screens/LessonPlayerScreen';
 import { PlacementQuizScreen } from './screens/PlacementQuizScreen';
 import { SpacedReviewScreen } from './screens/SpacedReviewScreen';
-import {
-  BusinessHubScreen,
-  HealthHubScreen,
-} from './screens/PhasePlaceholderHubs';
+import { BusinessHubScreen } from './screens/BusinessHubScreen';
+import { HealthHubScreen } from './screens/HealthHubScreen';
 
 const RequireAuth: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const { user, authReady } = useAuth();

@@ -1,6 +1,6 @@
 {
   "review_status": "ai_draft",
-  "retrieved_on": "2026-11-27",
+  "retrieved_on": "2026-11-28",
   "sources": {
     "pbs-census-2023-punjab": {
       "source_id": "pbs-census-2023-punjab",
@@ -864,13 +864,13 @@
     {
       "id": "muzaffargarh",
       "provinceId": "punjab",
-      "tier": "tier_b",
+      "tier": "tier_a",
       "name": {
         "en": "Muzaffargarh",
         "ur": "مظفرگڑھ",
         "sd": "مظفرڳڙهه"
       },
-      "hasCrops": false,
+      "hasCrops": true,
       "hasLivestock": true,
       "census2023": {
         "population": 5015325,
@@ -1853,13 +1853,13 @@
     {
       "id": "umer-kot",
       "provinceId": "sindh",
-      "tier": "tier_b",
+      "tier": "tier_a",
       "name": {
         "en": "Umer Kot",
         "ur": "عمرکوٹ",
         "sd": "عمرڪوٽ"
       },
-      "hasCrops": false,
+      "hasCrops": true,
       "hasLivestock": true,
       "census2023": {
         "population": 1159831,
@@ -1968,13 +1968,13 @@
     {
       "id": "buner",
       "provinceId": "kp",
-      "tier": "tier_b",
+      "tier": "tier_a",
       "name": {
         "en": "Buner",
         "ur": "بونیر",
         "sd": "بونير"
       },
-      "hasCrops": false,
+      "hasCrops": true,
       "hasLivestock": true,
       "census2023": {
         "population": 1016869,
@@ -2520,13 +2520,13 @@
     {
       "id": "swabi",
       "provinceId": "kp",
-      "tier": "tier_b",
+      "tier": "tier_a",
       "name": {
         "en": "Swabi",
         "ur": "صوابی",
         "sd": "صوابي"
       },
-      "hasCrops": false,
+      "hasCrops": true,
       "hasLivestock": true,
       "census2023": {
         "population": 1894600,
@@ -2589,13 +2589,13 @@
     {
       "id": "torghar",
       "provinceId": "kp",
-      "tier": "tier_b",
+      "tier": "tier_a",
       "name": {
         "en": "Torghar",
         "ur": "تورغر",
         "sd": "تورغر"
       },
-      "hasCrops": false,
+      "hasCrops": true,
       "hasLivestock": true,
       "census2023": {
         "population": 200445,
@@ -2773,13 +2773,13 @@
     {
       "id": "dera-bugti",
       "provinceId": "balochistan",
-      "tier": "tier_b",
+      "tier": "tier_a",
       "name": {
         "en": "Dera Bugti",
         "ur": "ڈیرہ بگٹی",
         "sd": "ڊيره بگٽي"
       },
-      "hasCrops": false,
+      "hasCrops": true,
       "hasLivestock": true,
       "census2023": {
         "population": 355274,
@@ -3164,13 +3164,13 @@
     {
       "id": "musakhel",
       "provinceId": "balochistan",
-      "tier": "tier_b",
+      "tier": "tier_a",
       "name": {
         "en": "Musakhel",
         "ur": "موسیٰ خیل",
         "sd": "موسيٰ خيل"
       },
-      "hasCrops": false,
+      "hasCrops": true,
       "hasLivestock": true,
       "census2023": {
         "population": 182275,

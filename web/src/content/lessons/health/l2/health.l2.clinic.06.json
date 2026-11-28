@@ -1,0 +1,649 @@
+{
+  "id": "health.l2.clinic.06",
+  "subject": "health",
+  "level": "L2",
+  "order": 6,
+  "prerequisites": [
+    "health.l1.handwashing.01"
+  ],
+  "skills": [
+    "health.when_to_visit_clinic"
+  ],
+  "title": {
+    "en": "Recognising Danger Signs: When to Go to a Clinic",
+    "ur": "خطرے کی علامات پہچاننا: کلینک یا اسپتال کب جائیں",
+    "sd": "خطري جون نشانيون سڃاڻڻ: ڪلينڪ يا اسپتال ڪڏهن وڃجي"
+  },
+  "objective": {
+    "en": "Identify red-flag danger signs in children and adults that require prompt clinic or hospital care.",
+    "ur": "بچوں اور بڑوں میں خطرے کی وہ علامات پہچاننا جن پر فوری کلینک یا اسپتال جانا لازمی ہے۔",
+    "sd": "ٻارن ۽ وڏن ۾ خطري جون اهي نشانيون سڃاڻڻ جن تي فوري ڪلينڪ يا اسپتال وڃڻ لازمي آهي."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Recognising Danger Signs: When to Go to a Clinic",
+        "ur": "خطرے کی علامات پہچاننا: کلینک یا اسپتال کب جائیں",
+        "sd": "خطري جون نشانيون سڃاڻڻ: ڪلينڪ يا اسپتال ڪڏهن وڃجي"
+      },
+      "body": {
+        "en": "Waiting too long when warning signs appear puts lives at risk. Go immediately to a Basic Health Unit (BHU), Rural Health Center (RHC), or DHQ Emergency if you see: fast or struggling breathing, chest pain, very high fever, convulsions/fits, inability to drink or keep fluids down, sunken eyes/dry mouth (severe dehydration), severe bleeding, or confusion/unconsciousness.",
+        "ur": "خطرے کی علامات پر تاخیر جان لیوا ہو سکتی ہے۔ ان علامات پر فوراً بنیادی مرکز صحت (BHU)، RHC یا DHQ ایمرجنسی جائیں: سانس میں دشواری یا تیز سانس، سینے میں درد، بہت تیز بخار، جھٹکے، پانی نہ پی سکنا، شدید پانی کی کمی، زیادہ خون بہنا یا بے ہوشی۔",
+        "sd": "خطري جي نشانين تي دير جان ليوا ٿي سگهي ٿي. تيز يا ڏکيو ساهه، سيني جو سور، تيز بخار، جهٽڪا، پاڻي نه پي سگهڻ، سخت رت وهڻ يا بيهوشيءَ تي فوري اسپتال وڃو."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Key Visual Summary",
+        "ur": "اہم تصویری خلاصہ",
+        "sd": "اهم تصويري خلاصو"
+      },
+      "visual": "🚨 Red Flags: Trouble Breathing · Chest Pain · Fits · Cannot Drink · Heavy Bleeding → Go to BHU/RHC/1122 NOW",
+      "caption": {
+        "en": "Bring any previous prescription slips or vaccination cards when visiting the clinic.",
+        "ur": "کلینک جاتے وقت پرانی پرچیاں یا ویکسینیشن کارڈ ساتھ لے جائیں۔",
+        "sd": "ڪلينڪ ويندي پراڻيون پرچيون يا ويڪسينيشن ڪارڊ گڏ کڻي وڃو."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Child With Fast Breathing and Fever",
+      "ur": "مثال: بخار اور تیز سانس والا بچہ",
+      "sd": "مثال: بخار ۽ تيز ساهه وارو ٻار"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Spot the red flag",
+          "ur": "خطرے کی علامت پہچانیں",
+          "sd": "خطري جي نشاني سڃاڻو"
+        },
+        "calculationOrNote": {
+          "en": "Fast, difficult breathing with chest indrawing is an urgent danger sign.",
+          "ur": "تیز سانس اور پسلیوں کا چلنا فوری خطرے کی علامت ہے۔",
+          "sd": "تيز ساهه ۽ پاسرين جو هلڻ فوري خطري جي نشاني آهي."
+        },
+        "result": {
+          "en": "Needs immediate clinic exam",
+          "ur": "فوری طبی معائنہ لازم",
+          "sd": "فوري طبي معائنو لازمي"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Action to take",
+          "ur": "کیا قدم اٹھائیں",
+          "sd": "ڪهڙو قدم کڻجي"
+        },
+        "calculationOrNote": {
+          "en": "Go straight to the nearest RHC/DHQ hospital — do not wait overnight.",
+          "ur": "رات گزرنے کا انتظار نہ کریں، فوراً اسپتال لے جائیں۔",
+          "sd": "رات گذرڻ جو انتظار نه ڪريو، فوري اسپتال وٺي وڃو."
+        },
+        "result": {
+          "en": "Timely life-saving care",
+          "ur": "بروقت علاج",
+          "sd": "بروقت علاج"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "health.l2.clinic.06.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which symptom in a young child is an URGENT reason to go to a clinic immediately?",
+        "ur": "چھوٹے بچے میں کون سی علامت فوری اسپتال لے جانے کی وجہ ہے؟",
+        "sd": "ننڍڙي ٻار ۾ ڪهڙي نشاني فوري اسپتال کڻي وڃڻ جو سبب آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Fast or struggling breathing, inability to drink, or convulsions",
+            "ur": "تیز یا مشکل سانس، پانی نہ پی سکنا یا جھٹکے",
+            "sd": "تيز يا ڏکيو ساهه، پاڻي نه پي سگهڻ يا جهٽڪا"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Playing happily outdoors",
+            "ur": "خوشی سے کھیلنا",
+            "sd": "خوشيءَ سان کيڏڻ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Asking for food",
+            "ur": "کھانا مانگنا",
+            "sd": "کاڌو گهرڻ"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Difficulty breathing and fits are classic IMCI danger signs.",
+          "ur": "سانس کی دشواری اور جھٹکے خطرے کی بڑی علامات ہیں۔",
+          "sd": "ساهه جي تڪليف ۽ جهٽڪا خطري جون وڏيون نشانيون آهن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Seek immediate medical care for breathing trouble, inability to drink, or fits.",
+        "ur": "ان علامات پر فوراً اسپتال جائیں۔",
+        "sd": "انهن نشانين تي فوري اسپتال وڃو."
+      },
+      "explanationWrong": {
+        "en": "Seek immediate medical care for breathing trouble, inability to drink, or fits.",
+        "ur": "ان علامات پر فوراً اسپتال جائیں۔",
+        "sd": "انهن نشانين تي فوري اسپتال وڃو."
+      }
+    },
+    {
+      "id": "health.l2.clinic.06.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "An adult complains of heavy chest pain and sweating. What should you do?",
+        "ur": "اگر کسی بڑے کو سینے میں شدید درد اور پسینہ آ رہا ہو تو کیا کریں؟",
+        "sd": "جيڪڏهن ڪنهن وڏي کي سيني ۾ سخت سور ۽ پگهر اچي ته ڇا ڪجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Ask them to run outside",
+            "ur": "باہر دوڑنے کو کہیں",
+            "sd": "ٻاهر ڊوڙڻ لاءِ چئو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Keep them seated calmly and call Rescue 1122 / go to emergency immediately",
+            "ur": "مریض کو پرسکون بٹھائیں اور فوراً 1122 یا ایمرجنسی لے جائیں",
+            "sd": "مريض کي ويهاري فوري 1122 يا ايمرجنسي وٺي وڃو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Wait two days",
+            "ur": "دو دن انتظار کریں",
+            "sd": "ٻه ڏينهن انتظار ڪريو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Chest pain can signal a heart emergency.",
+          "ur": "سینے کا درد دل کی ایمرجنسی ہو سکتی ہے۔",
+          "sd": "سيني جو سور دل جي ايمرجنسي ٿي سگهي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Chest pain requires urgent emergency evaluation.",
+        "ur": "سینے کے شدید درد میں فوری ایمرجنسی مدد لیں۔",
+        "sd": "سيني جي سخت سور ۾ فوري ايمرجنسي مدد وٺو."
+      },
+      "explanationWrong": {
+        "en": "Chest pain requires urgent emergency evaluation.",
+        "ur": "سینے کے شدید درد میں فوری ایمرجنسی مدد لیں۔",
+        "sd": "سيني جي سخت سور ۾ فوري ايمرجنسي مدد وٺو."
+      }
+    },
+    {
+      "id": "health.l2.clinic.06.p3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why is it unsafe to buy leftover or unprescribed antibiotics from an unqualified seller?",
+        "ur": "بغیر ڈاکٹر کے نسخے کے اینٹی بائیوٹک لینا کیوں غیر محفوظ ہے؟",
+        "sd": "بنا ڊاڪٽر جي نسخي جي اينٽي بايوٽڪ وٺڻ ڇو غير محفوظ آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Wrong medicine or wrong dose can harm the patient and cause antibiotic resistance",
+            "ur": "غلط دوا یا غلط مقدار نقصان دہ ہے اور جراثیم کو دوا کے خلاف مضبوط بناتی ہے",
+            "sd": "غلط دوا يا مقدار نقصانڪار آهي ۽ مزاحمت پيدا ڪري ٿي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "All medicines cure every illness",
+            "ur": "ہر دوا ہر بیماری کا علاج ہے",
+            "sd": "هر دوا هر بيماريءَ جو علاج آهي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Doctors never examine patients",
+            "ur": "ڈاکٹر معائنہ نہیں کرتے",
+            "sd": "ڊاڪٽر معائنو نٿا ڪن"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Only a qualified clinician can diagnose and prescribe.",
+          "ur": "صرف مستند ڈاکٹر ہی تشخیص اور دوا تجویز کر سکتا ہے۔",
+          "sd": "رڳو مستند ڊاڪٽر ئي تشخيص ۽ دوا تجويز ڪري سگهي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Always visit a qualified doctor or BHU/RHC for diagnosis and prescriptions.",
+        "ur": "تشخیص اور دوا کے لیے ہمیشہ مستند ڈاکٹر یا BHU جائیں۔",
+        "sd": "تشخيص ۽ دوا لاءِ هميشه مستند ڊاڪٽر وٽ وڃو."
+      },
+      "explanationWrong": {
+        "en": "Always visit a qualified doctor or BHU/RHC for diagnosis and prescriptions.",
+        "ur": "تشخیص اور دوا کے لیے ہمیشہ مستند ڈاکٹر یا BHU جائیں۔",
+        "sd": "تشخيص ۽ دوا لاءِ هميشه مستند ڊاڪٽر وٽ وڃو."
+      }
+    },
+    {
+      "id": "health.l2.clinic.06.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort into 'Go to Clinic / 1122 Immediately' vs 'Good Clinic Preparation':",
+        "ur": "'فوراً اسپتال / 1122 جائیں' اور 'کلینک کی تیاری' الگ کریں:",
+        "sd": "'فوري اسپتال / 1122 وڃو' ۽ 'ڪلينڪ جي تياري' الڳ ڪريو:"
+      },
+      "buckets": [
+        {
+          "id": "urgent",
+          "label": {
+            "en": "Urgent Red Flag",
+            "ur": "فوری خطرہ",
+            "sd": "فوري خطرو"
+          }
+        },
+        {
+          "id": "prep",
+          "label": {
+            "en": "Clinic Preparation",
+            "ur": "کلینک کی تیاری",
+            "sd": "ڪلينڪ جي تياري"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Chest pain or trouble breathing",
+            "ur": "سینے میں درد یا سانس رکنا",
+            "sd": "سيني جو سور يا ساهه جي تڪليف"
+          },
+          "bucketId": "urgent"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Convulsions or cannot drink",
+            "ur": "جھٹکے یا پانی نہ پی سکنا",
+            "sd": "جهٽڪا يا پاڻي نه پي سگهڻ"
+          },
+          "bucketId": "urgent"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "Bring child's vaccination card",
+            "ur": "بچے کا ویکسینیشن کارڈ ساتھ رکھنا",
+            "sd": "ٻار جو ويڪسينيشن ڪارڊ کڻڻ"
+          },
+          "bucketId": "prep"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "Note when symptoms started",
+            "ur": "علامات شروع ہونے کا وقت یاد رکھنا",
+            "sd": "نشانين شروع ٿيڻ جو وقت ياد رکڻ"
+          },
+          "bucketId": "prep"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Think carefully about the main rule from the explanation.",
+          "ur": "وضاحت میں بیان کردہ بنیادی اصول یاد کریں۔",
+          "sd": "وضاحت ۾ ڏنل بنيادي اصول ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Red-flag symptoms require immediate care; health cards and symptom notes help the doctor.",
+        "ur": "خطرے کی علامات پر فوری علاج لیں؛ کارڈ اور تفصیل ڈاکٹر کی مدد کرتے ہیں۔",
+        "sd": "خطري جي نشانين تي فوري علاج وٺو؛ ڪارڊ ڊاڪٽر جي مدد ڪن ٿا."
+      },
+      "explanationWrong": {
+        "en": "Red-flag symptoms require immediate care; health cards and symptom notes help the doctor.",
+        "ur": "خطرے کی علامات پر فوری علاج لیں؛ کارڈ اور تفصیل ڈاکٹر کی مدد کرتے ہیں۔",
+        "sd": "خطري جي نشانين تي فوري علاج وٺو؛ ڪارڊ ڊاڪٽر جي مدد ڪن ٿا."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "health.l2.clinic.06.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "An adult complains of heavy chest pain and sweating. What should you do?",
+        "ur": "اگر کسی بڑے کو سینے میں شدید درد اور پسینہ آ رہا ہو تو کیا کریں؟",
+        "sd": "جيڪڏهن ڪنهن وڏي کي سيني ۾ سخت سور ۽ پگهر اچي ته ڇا ڪجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Ask them to run outside",
+            "ur": "باہر دوڑنے کو کہیں",
+            "sd": "ٻاهر ڊوڙڻ لاءِ چئو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Keep them seated calmly and call Rescue 1122 / go to emergency immediately",
+            "ur": "مریض کو پرسکون بٹھائیں اور فوراً 1122 یا ایمرجنسی لے جائیں",
+            "sd": "مريض کي ويهاري فوري 1122 يا ايمرجنسي وٺي وڃو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Wait two days",
+            "ur": "دو دن انتظار کریں",
+            "sd": "ٻه ڏينهن انتظار ڪريو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Chest pain can signal a heart emergency.",
+          "ur": "سینے کا درد دل کی ایمرجنسی ہو سکتی ہے۔",
+          "sd": "سيني جو سور دل جي ايمرجنسي ٿي سگهي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Chest pain requires urgent emergency evaluation.",
+        "ur": "سینے کے شدید درد میں فوری ایمرجنسی مدد لیں۔",
+        "sd": "سيني جي سخت سور ۾ فوري ايمرجنسي مدد وٺو."
+      },
+      "explanationWrong": {
+        "en": "Chest pain requires urgent emergency evaluation.",
+        "ur": "سینے کے شدید درد میں فوری ایمرجنسی مدد لیں۔",
+        "sd": "سيني جي سخت سور ۾ فوري ايمرجنسي مدد وٺو."
+      }
+    },
+    {
+      "id": "health.l2.clinic.06.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why is it unsafe to buy leftover or unprescribed antibiotics from an unqualified seller?",
+        "ur": "بغیر ڈاکٹر کے نسخے کے اینٹی بائیوٹک لینا کیوں غیر محفوظ ہے؟",
+        "sd": "بنا ڊاڪٽر جي نسخي جي اينٽي بايوٽڪ وٺڻ ڇو غير محفوظ آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Wrong medicine or wrong dose can harm the patient and cause antibiotic resistance",
+            "ur": "غلط دوا یا غلط مقدار نقصان دہ ہے اور جراثیم کو دوا کے خلاف مضبوط بناتی ہے",
+            "sd": "غلط دوا يا مقدار نقصانڪار آهي ۽ مزاحمت پيدا ڪري ٿي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "All medicines cure every illness",
+            "ur": "ہر دوا ہر بیماری کا علاج ہے",
+            "sd": "هر دوا هر بيماريءَ جو علاج آهي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Doctors never examine patients",
+            "ur": "ڈاکٹر معائنہ نہیں کرتے",
+            "sd": "ڊاڪٽر معائنو نٿا ڪن"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Only a qualified clinician can diagnose and prescribe.",
+          "ur": "صرف مستند ڈاکٹر ہی تشخیص اور دوا تجویز کر سکتا ہے۔",
+          "sd": "رڳو مستند ڊاڪٽر ئي تشخيص ۽ دوا تجويز ڪري سگهي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Always visit a qualified doctor or BHU/RHC for diagnosis and prescriptions.",
+        "ur": "تشخیص اور دوا کے لیے ہمیشہ مستند ڈاکٹر یا BHU جائیں۔",
+        "sd": "تشخيص ۽ دوا لاءِ هميشه مستند ڊاڪٽر وٽ وڃو."
+      },
+      "explanationWrong": {
+        "en": "Always visit a qualified doctor or BHU/RHC for diagnosis and prescriptions.",
+        "ur": "تشخیص اور دوا کے لیے ہمیشہ مستند ڈاکٹر یا BHU جائیں۔",
+        "sd": "تشخيص ۽ دوا لاءِ هميشه مستند ڊاڪٽر وٽ وڃو."
+      }
+    },
+    {
+      "id": "health.l2.clinic.06.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What helpful items should you bring along to a clinic visit?",
+        "ur": "کلینک جاتے وقت کون سی مفید چیزیں ساتھ لے جانی چاہئیں؟",
+        "sd": "ڪلينڪ ويندي ڪهڙيون مفيد شيون گڏ کڻي وڃڻ گهرجن؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Nothing at all",
+            "ur": "کچھ نہیں",
+            "sd": "ڪجهه نه"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Previous medical slips, vaccination card, and any current medicine packets",
+            "ur": "پرانی طبی پرچیاں، ویکسینیشن کارڈ اور موجودہ ادویات کے ڈبے",
+            "sd": "پراڻيون پرچيون، ويڪسينيشن ڪارڊ ۽ موجوده دوائن جا دٻا"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Heavy farm tools",
+            "ur": "بھاری زرعی اوزار",
+            "sd": "ڳرا زرعي اوزار"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Seeing past records helps doctors treat safely.",
+          "ur": "پرانا ریکارڈ ڈاکٹر کو بہتر علاج میں مدد دیتا ہے۔",
+          "sd": "پراڻو رڪارڊ ڊاڪٽر کي بهتر علاج ۾ مدد ڏئي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Bringing health cards and medicine packets helps clinicians give safer care.",
+        "ur": "ریکارڈ ساتھ لے جانے سے علاج بہتر اور محفوظ ہوتا ہے۔",
+        "sd": "رڪارڊ گڏ کڻڻ سان علاج محفوظ ٿئي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Bringing health cards and medicine packets helps clinicians give safer care.",
+        "ur": "ریکارڈ ساتھ لے جانے سے علاج بہتر اور محفوظ ہوتا ہے۔",
+        "sd": "رڪارڊ گڏ کڻڻ سان علاج محفوظ ٿئي ٿو."
+      }
+    },
+    {
+      "id": "health.l2.clinic.06.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What does 'BHU' stand for in Pakistan's public health system?",
+        "ur": "پاکستان کے صحت کے نظام میں 'BHU' سے کیا مراد ہے؟",
+        "sd": "پاڪستان جي صحت واري نظام ۾ 'BHU' مان ڇا مراد آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Basic Health Unit",
+            "ur": "بنیادی مرکز صحت (Basic Health Unit)",
+            "sd": "بنيادي صحت مرڪز (Basic Health Unit)"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Bus Highway Union",
+            "ur": "بس ہائی وے یونین",
+            "sd": "بس هاءِ وي يونين"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Bank Housing Unit",
+            "ur": "بینک ہاؤسنگ یونٹ",
+            "sd": "بئنڪ هائوسنگ يونٽ"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "BHUs serve union councils across Pakistan.",
+          "ur": "ہر یونین کونسل کی سطح پر بنیادی مرکز صحت ہوتا ہے۔",
+          "sd": "هر يونين ڪائونسل سطح تي بنيادي صحت مرڪز هوندو آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Basic Health Units provide primary public healthcare in rural union councils.",
+        "ur": "بنیادی مرکز صحت دیہی علاقوں میں بنیادی طبی سہولت فراہم کرتا ہے۔",
+        "sd": "بنيادي صحت مرڪز ڳوٺاڻن علائقن ۾ بنيادي علاج ڏئي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Basic Health Units provide primary public healthcare in rural union councils.",
+        "ur": "بنیادی مرکز صحت دیہی علاقوں میں بنیادی طبی سہولت فراہم کرتا ہے۔",
+        "sd": "بنيادي صحت مرڪز ڳوٺاڻن علائقن ۾ بنيادي علاج ڏئي ٿو."
+      }
+    },
+    {
+      "id": "health.l2.clinic.06.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "If a fever lasts more than 2–3 days or comes with shivering, rash, or stiff neck, what should you do?",
+        "ur": "اگر بخار ۲ سے ۳ دن سے زیادہ رہے یا کپکپی، دانے یا گردن میں اکڑاؤ ہو تو کیا کریں؟",
+        "sd": "جيڪڏهن بخار ۲–۳ ڏينهن کان وڌيڪ رهي يا ڏڪڻي يا داڻا هجن ته ڇا ڪجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Ignore it for two weeks",
+            "ur": "دو ہفتے نظر انداز کریں",
+            "sd": "ٻه هفتا نظر انداز ڪريو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Visit a clinic or doctor promptly for proper testing",
+            "ur": "درست جانچ کے لیے فوراً کلینک یا ڈاکٹر سے رجوع کریں",
+            "sd": "صحيح جاچ لاءِ فوري ڪلينڪ يا ڊاڪٽر وٽ وڃو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Hide it from family",
+            "ur": "گھر والوں سے چھپائیں",
+            "sd": "گهر وارن کان لڪايو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Malaria, dengue, typhoid, and other fevers require proper testing.",
+          "ur": "ملیریا، ڈینگی یا ٹائیفائیڈ کی تشخیص ٹیسٹ سے ہوتی ہے۔",
+          "sd": "مليريا، ڊينگي يا ٽائيفائيڊ جي سڃاڻپ ٽيسٽ سان ٿئي ٿي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Persistent or severe fevers need clinical assessment and testing.",
+        "ur": "مسلسل یا تیز بخار میں فوری کلینک سے رجوع کریں۔",
+        "sd": "لڳاتار بخار ۾ فوري ڪلينڪ وڃو."
+      },
+      "explanationWrong": {
+        "en": "Persistent or severe fevers need clinical assessment and testing.",
+        "ur": "مسلسل یا تیز بخار میں فوری کلینک سے رجوع کریں۔",
+        "sd": "لڳاتار بخار ۾ فوري ڪلينڪ وڃو."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review the Core Idea",
+      "ur": "آئیے بنیادی بات دہرائیں",
+      "sd": "اچو ته بنيادي ڳالهه دهرايون"
+    },
+    "explanation": {
+      "en": "Waiting too long when warning signs appear puts lives at risk. Go immediately to a Basic Health Unit (BHU), Rural Health Center (RHC), or DHQ Emergency if you see: fast or struggling breathing, chest pain, very high fever, convulsions/fits, inability to drink or keep fluids down, sunken eyes/dry mouth (severe dehydration), severe bleeding, or confusion/unconsciousness.",
+      "ur": "خطرے کی علامات پر تاخیر جان لیوا ہو سکتی ہے۔ ان علامات پر فوراً بنیادی مرکز صحت (BHU)، RHC یا DHQ ایمرجنسی جائیں: سانس میں دشواری یا تیز سانس، سینے میں درد، بہت تیز بخار، جھٹکے، پانی نہ پی سکنا، شدید پانی کی کمی، زیادہ خون بہنا یا بے ہوشی۔",
+      "sd": "خطري جي نشانين تي دير جان ليوا ٿي سگهي ٿي. تيز يا ڏکيو ساهه، سيني جو سور، تيز بخار، جهٽڪا، پاڻي نه پي سگهڻ، سخت رت وهڻ يا بيهوشيءَ تي فوري اسپتال وڃو."
+    },
+    "example": {
+      "en": "Bring any previous prescription slips or vaccination cards when visiting the clinic.",
+      "ur": "کلینک جاتے وقت پرانی پرچیاں یا ویکسینیشن کارڈ ساتھ لے جائیں۔",
+      "sd": "ڪلينڪ ويندي پراڻيون پرچيون يا ويڪسينيشن ڪارڊ گڏ کڻي وڃو."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "WHO IMCI Danger Signs",
+    "Ministry of National Health Services (MoNHSRC) Pakistan"
+  ],
+  "helpBox": {
+    "title": {
+      "en": "When to Get Professional Help",
+      "ur": "پیشہ ورانہ طبی مدد کب لیں",
+      "sd": "پيشيور طبي مدد ڪڏهن وٺجي"
+    },
+    "body": {
+      "en": "This lesson is for educational awareness only — never medical diagnosis or medicine dosing. Go immediately to your nearest Basic Health Unit (BHU), Rural Health Center (RHC), or qualified doctor if anyone has high fever, trouble breathing, chest pain, severe dehydration, fainting, bleeding, or symptoms that worsen.",
+      "ur": "یہ سبق صرف تعلیمی آگاہی کے لیے ہے — طبی تشخیص یا دوا کی خوراک ہرگز نہیں۔ اگر کسی کو تیز بخار، سانس میں دشواری، سینے میں درد، شدید پانی کی کمی، بے ہوشی یا خون بہنے کی علامات ہوں تو فوراً قریبی بنیادی مرکز صحت (BHU)، دیہی ہیلتھ سنٹر (RHC) یا مستند ڈاکٹر سے رجوع کریں۔",
+      "sd": "هي سبق رڳو تعليمي آگاهي لاءِ آهي — طبي تشخيص يا دوا جي مقدار هرگز ناهي. جيڪڏهن تيز بخار، ساهه جي تڪليف، سيني جو سور، پاڻي جي سخت گهٽتائي، بيهوشي يا رت وهڻ هجي ته فوري طور ويجھي بنيادي صحت مرڪز (BHU)، آر ايڇ سي (RHC) يا مستند ڊاڪٽر وٽ وڃو."
+    },
+    "referral": {
+      "en": "Emergency: Rescue 1122 · Routine Care: Nearest BHU / RHC / Lady Health Worker (LHW)",
+      "ur": "ایمرجنسی: ریسکیو 1122 · معمول کا معائنہ: قریبی BHU / RHC / لیڈی ہیلتھ ورکر (LHW)",
+      "sd": "ايمرجنسي: ريسڪيو 1122 · معمول جو معائنو: ويجھو BHU / RHC / ليڊي هيلٿ ورڪر (LHW)"
+    }
+  }
+}

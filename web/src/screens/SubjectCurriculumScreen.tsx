@@ -3,7 +3,10 @@ import { Link, useNavigate, useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
-import { getAllValidatedLessons, getLessonsBySubject } from '../services/lessonLoader';
+import {
+  getAllLessonSummaries,
+  getLessonSummariesBySubject,
+} from '../services/lessonLoader';
 import {
   getDueReviewItems,
   isLessonUnlocked,
@@ -11,9 +14,9 @@ import {
 } from '../services/spacedReview';
 import {
   resolveLocalized,
-  type Lesson,
   type LessonLevel,
   type LessonSubject,
+  type LessonSummary,
 } from '../schemas/lessonSchema';
 import { tts } from '../services/tts';
 import {
@@ -28,7 +31,14 @@ import {
   Compass,
 } from 'lucide-react';
 
-const ACTIVE_SUBJECTS: LessonSubject[] = ['languages', 'math'];
+const ACTIVE_SUBJECTS: LessonSubject[] = [
+  'languages',
+  'math',
+  'science',
+  'agriculture',
+  'health',
+  'enterprise',
+];
 
 export const SubjectCurriculumScreen: React.FC = () => {
   const { subject: subjectParam } = useParams<{ subject?: string }>();
@@ -38,11 +48,12 @@ export const SubjectCurriculumScreen: React.FC = () => {
   const { activeProfile } = useAuth();
   const missingLabel = t('common:notYetTranslated');
 
-  const activeSubject: LessonSubject =
-    subjectParam === 'languages' || subjectParam === 'math' ? subjectParam : 'math';
+  const activeSubject: LessonSubject = ACTIVE_SUBJECTS.includes(subjectParam as LessonSubject)
+    ? (subjectParam as LessonSubject)
+    : 'math';
 
-  const allLessons = getAllValidatedLessons();
-  const subjectLessons = getLessonsBySubject(activeSubject);
+  const allLessons = getAllLessonSummaries();
+  const subjectLessons = getLessonSummariesBySubject(activeSubject);
   const masteryMap = activeProfile?.lessonMastery ?? {};
   const subjectLevels = activeProfile?.subjectLevels ?? {};
   const dueReviews = getDueReviewItems(activeProfile?.reviewQueue ?? []);
@@ -54,7 +65,6 @@ export const SubjectCurriculumScreen: React.FC = () => {
     activeProfile?.livelihoods ?? [],
   );
 
-  // Group lessons by level
   const levelsOrder: LessonLevel[] = ['L0', 'L1', 'L2', 'L3'];
   const grouped = levelsOrder
     .map((lvl) => ({
@@ -62,6 +72,23 @@ export const SubjectCurriculumScreen: React.FC = () => {
       lessons: subjectLessons.filter((l) => l.level === lvl),
     }))
     .filter((g) => g.lessons.length > 0);
+
+  const subjectLabel = (subj: LessonSubject): string => {
+    switch (subj) {
+      case 'languages':
+        return t('lessons:subjectLanguages');
+      case 'math':
+        return t('lessons:subjectMath');
+      case 'science':
+        return t('lessons:subjectScience');
+      case 'agriculture':
+        return t('lessons:subjectAgriculture');
+      case 'health':
+        return t('lessons:subjectHealth');
+      case 'enterprise':
+        return t('lessons:subjectEnterprise');
+    }
+  };
 
   const levelHeading = (lvl: LessonLevel): string => {
     switch (lvl) {
@@ -78,7 +105,7 @@ export const SubjectCurriculumScreen: React.FC = () => {
     }
   };
 
-  const getPrereqTitle = (lesson: Lesson): string => {
+  const getPrereqTitle = (lesson: LessonSummary): string => {
     const firstPre = lesson.prerequisites[0];
     const found = allLessons.find((l) => l.id === firstPre);
     return found ? resolveLocalized(found.title, lang, missingLabel) : firstPre ?? '';
@@ -120,7 +147,10 @@ export const SubjectCurriculumScreen: React.FC = () => {
       {/* Header */}
       <section className="bg-white border border-stone-200 rounded-2xl p-6 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <h1 data-testid="curriculum-heading" className="text-2xl font-bold text-stone-950 flex items-center gap-2">
+          <h1
+            data-testid="curriculum-heading"
+            className="text-2xl font-bold text-stone-950 flex items-center gap-2"
+          >
             <BookOpen className="w-5 h-5 text-teal-800" />
             <span>{t('lessons:title')}</span>
           </h1>
@@ -130,7 +160,7 @@ export const SubjectCurriculumScreen: React.FC = () => {
         </div>
         <p className="text-sm text-stone-600">{t('lessons:subtitle')}</p>
 
-        {/* Subject Tabs */}
+        {/* All 6 Subject Tabs */}
         <div className="flex flex-wrap gap-2 pt-2">
           {ACTIVE_SUBJECTS.map((subj) => {
             const active = subj === activeSubject;
@@ -146,7 +176,7 @@ export const SubjectCurriculumScreen: React.FC = () => {
                     : 'border-stone-200 bg-stone-50 text-stone-800 hover:border-teal-700'
                 }`}
               >
-                {subj === 'languages' ? t('lessons:subjectLanguages') : t('lessons:subjectMath')}
+                {subjectLabel(subj)}
               </button>
             );
           })}

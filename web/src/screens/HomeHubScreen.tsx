@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
 import geoData from '../data/geo/districts.json';
-import { getAllValidatedLessons } from '../services/lessonLoader';
+import { getAllLessonSummaries } from '../services/lessonLoader';
 import { getDueReviewItems, recommendNextLesson } from '../services/spacedReview';
 import { resolveLocalized } from '../schemas/lessonSchema';
 import {
@@ -34,7 +34,7 @@ export const HomeHubScreen: React.FC = () => {
   const gentleStreak = activeProfile?.gentleStreakDays ?? 0;
 
   const recommended = recommendNextLesson(
-    getAllValidatedLessons(),
+    getAllLessonSummaries(),
     masteryMap,
     activeProfile?.subjectLevels ?? {},
     activeProfile?.livelihoods ?? [],

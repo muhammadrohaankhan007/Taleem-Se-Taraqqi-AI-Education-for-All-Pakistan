@@ -175,6 +175,13 @@ export const LessonSchema = z.object({
     explanation: LocalizedStringSchema,
     example: LocalizedStringSchema,
   }),
+  helpBox: z
+    .object({
+      title: LocalizedStringSchema,
+      body: LocalizedStringSchema,
+      referral: LocalizedStringSchema,
+    })
+    .optional(),
   districtContext: z.object({
     uses: z.array(z.enum(['crops', 'livestock', 'demographics', 'livelihoods'])),
     templateKey: z.string().optional(),
@@ -185,3 +192,19 @@ export const LessonSchema = z.object({
 });
 
 export type Lesson = z.infer<typeof LessonSchema>;
+
+export interface LessonSummary {
+  id: string;
+  subject: LessonSubject;
+  level: LessonLevel;
+  order: number;
+  prerequisites: string[];
+  skills: string[];
+  title: LocalizedString;
+  objective: LocalizedString;
+  districtContext: {
+    uses: ('crops' | 'livestock' | 'demographics' | 'livelihoods')[];
+  };
+  review_status: 'ai_draft';
+  path: string;
+}

@@ -1,0 +1,631 @@
+{
+  "id": "sci.l2.machines.06",
+  "subject": "science",
+  "level": "L2",
+  "order": 6,
+  "prerequisites": [
+    "sci.l1.materials.03"
+  ],
+  "skills": [
+    "science.simple_machines"
+  ],
+  "title": {
+    "en": "Simple Machines in Everyday Life",
+    "ur": "روزمرہ زندگی میں سادہ مشینیں",
+    "sd": "روزمره جي زندگيءَ ۾ ساديون مشينون"
+  },
+  "objective": {
+    "en": "Recognise levers, pulleys, ramps (inclined planes), and wheels in village and household tools.",
+    "ur": "گاؤں اور گھر کے اوزاروں میں لیور، چرخی، ڈھلوان اور پہیے کی شناخت کرنا۔",
+    "sd": "ڳوٺ ۽ گهر جي اوزارن ۾ ليور، چرخي، ڍلوان ۽ ڦيٿي جي سڃاڻپ ڪرڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Simple Machines in Everyday Life",
+        "ur": "روزمرہ زندگی میں سادہ مشینیں",
+        "sd": "روزمره جي زندگيءَ ۾ ساديون مشينون"
+      },
+      "body": {
+        "en": "Simple machines make heavy work easier by changing the direction or size of force. A pulley at a well lets you pull downward to lift a bucket up; a wooden ramp lets you roll a sack onto a cart; a wheelbarrow uses a wheel and lever together.",
+        "ur": "سادہ مشینیں طاقت کا رخ یا اثر بدل کر بھاری کام آسان بناتی ہیں۔ کنویں کی چرخی سے نیچے کھینچ کر بالٹی اوپر آتی ہے، ڈھلوان تختے سے بوری گاڑی پر چڑھتی ہے اور ہاتھ ریڑھی پہیے اور لیور کی مدد سے وزن آسان کرتی ہے۔",
+        "sd": "ساديون مشينون ڳرو ڪم سولو ڪن ٿيون. کوهه جي چرخي هيٺ ڇڪڻ سان بالٽي مٿي آڻي ٿي، ڍلوان تختي تان ڳوڻي گاڏيءَ تي چڙهي ٿي ۽ هٿ ريڙهي ڦيٿي ۽ ليور سان وزن کڻي ٿي."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Key Visual Summary",
+        "ur": "اہم تصویری خلاصہ",
+        "sd": "اهم تصويري خلاصو"
+      },
+      "visual": "Lever (crowbar/scissors) · Pulley (well wheel) · Ramp (loading plank) · Wheel & Axle (cart)",
+      "caption": {
+        "en": "Simple machines save effort and prevent back injuries when lifting.",
+        "ur": "سادہ مشینیں محنت کم کرتی ہیں اور کمر کی چوٹ سے بچاتی ہیں۔",
+        "sd": "ساديون مشينون محنت گهٽائين ٿيون ۽ چيلهه جي تڪليف کان بچائين ٿيون."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Loading a Heavy Flour Sack",
+      "ur": "مثال: آٹے کی بھاری بوری گاڑی پر چڑھانا",
+      "sd": "مثال: اٽي جي ڳري ڳوڻي گاڏيءَ تي چاڙهڻ"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Place a sturdy wooden plank as a ramp",
+          "ur": "مضبوط لکڑی کا تختہ ڈھلوان کے طور پر رکھیں",
+          "sd": "مضبوط ڪاٺ جو تختو ڍلوان طور رکو"
+        },
+        "calculationOrNote": {
+          "en": "Pushing up a gentle slope needs less force than lifting straight up.",
+          "ur": "سیدھا اٹھانے کے بجائے ڈھلوان پر دھکیلنا آسان ہے۔",
+          "sd": "سڌو کڻڻ بدران ڍلوان تي ڌڪڻ سولو آهي."
+        },
+        "result": {
+          "en": "Inclined plane (ramp)",
+          "ur": "ڈھلوان (سادہ مشین)",
+          "sd": "ڍلوان (سادي مشين)"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Use a hand-cart with wheels",
+          "ur": "پہیے والی ریڑھی استعمال کریں",
+          "sd": "ڦيٿي واري ريڙهي استعمال ڪريو"
+        },
+        "calculationOrNote": {
+          "en": "Wheels reduce friction against the ground.",
+          "ur": "پہیے رگڑ کو کم کر دیتے ہیں۔",
+          "sd": "ڦيٿا زمين سان رڳڙ گهٽائين ٿا."
+        },
+        "result": {
+          "en": "Wheel and axle",
+          "ur": "پہیہ اور ایکسل",
+          "sd": "ڦيٿو ۽ ايڪسل"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "sci.l2.machines.06.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which simple machine is used at a traditional well to lift a water bucket?",
+        "ur": "کنویں سے پانی کی بالٹی کھینچنے کے لیے کون سی سادہ مشین استعمال ہوتی ہے؟",
+        "sd": "کوهه مان پاڻيءَ جي بالٽي ڪڍڻ لاءِ ڪهڙي سادي مشين استعمال ٿئي ٿي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Pulley",
+            "ur": "چرخی (Pulley)",
+            "sd": "چرخي (Pulley)"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Magnet",
+            "ur": "مقناطیس",
+            "sd": "مقناطيس"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Thermometer",
+            "ur": "تھرمامیٹر",
+            "sd": "ٿرماميٽر"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "A rope runs over a grooved wheel.",
+          "ur": "رسی ایک پہیے کے اوپر سے گزرتی ہے۔",
+          "sd": "رسو هڪ ڦيٿي مٿان گذري ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "A pulley redirects your downward pull to lift the bucket upward.",
+        "ur": "چرخی نیچے کھینچنے سے بالٹی اوپر اٹھاتی ہے۔",
+        "sd": "چرخي هيٺ ڇڪڻ سان بالٽي مٿي کڻي ٿي."
+      },
+      "explanationWrong": {
+        "en": "A pulley redirects your downward pull to lift the bucket upward.",
+        "ur": "چرخی نیچے کھینچنے سے بالٹی اوپر اٹھاتی ہے۔",
+        "sd": "چرخي هيٺ ڇڪڻ سان بالٽي مٿي کڻي ٿي."
+      }
+    },
+    {
+      "id": "sci.l2.machines.06.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "A pair of tailor's scissors is an example of which simple machine?",
+        "ur": "درزی کی قینچی کس سادہ مشین کی مثال ہے؟",
+        "sd": "درزيءَ جي ڪينچي ڪهڙي سادي مشين جو مثال آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Pulley",
+            "ur": "چرخی",
+            "sd": "چرخي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Lever",
+            "ur": "لیور (Lever)",
+            "sd": "ليور (Lever)"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Ramp",
+            "ur": "ڈھلوان",
+            "sd": "ڍلوان"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Two blades pivot on a central screw.",
+          "ur": "دو بلیڈ درمیان کے پیچ پر گھومتے ہیں۔",
+          "sd": "ٻه ڦر وچ واري پيچ تي ڦرن ٿا."
+        }
+      ],
+      "explanationRight": {
+        "en": "Scissors are a double lever pivoting at the center pin.",
+        "ur": "قینچی لیور کی مثال ہے۔",
+        "sd": "ڪينچي ليور جو مثال آهي."
+      },
+      "explanationWrong": {
+        "en": "Scissors are a double lever pivoting at the center pin.",
+        "ur": "قینچی لیور کی مثال ہے۔",
+        "sd": "ڪينچي ليور جو مثال آهي."
+      }
+    },
+    {
+      "id": "sci.l2.machines.06.p3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why does a ramp make loading heavy sacks easier?",
+        "ur": "ڈھلوان تختے سے بھاری بوری چڑھانا کیوں آسان ہوتا ہے؟",
+        "sd": "ڍلوان تختي سان ڳري ڳوڻي چاڙهڻ ڇو سولو هوندو آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "It spreads the lifting effort over a longer distance",
+            "ur": "یہ وزن اٹھانے کی طاقت کو لمبے فاصلے پر بانٹ دیتا ہے",
+            "sd": "اهو وزن کڻڻ جي طاقت کي وڌيڪ مفاصلي تي ورهائي ٿو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "It makes the sack weigh zero",
+            "ur": "بوری کا وزن صفر کر دیتا ہے",
+            "sd": "ڳوڻيءَ جو وزن صفر ڪري ٿو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "It shrinks the sack",
+            "ur": "بوری چھوٹی کر دیتا ہے",
+            "sd": "ڳوڻي ننڍي ڪري ٿو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Longer gentle slope = less push needed.",
+          "ur": "کم ڈھلان پر کم زور لگتا ہے۔",
+          "sd": "هلڪي ڍلوان تي گهٽ زور لڳي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "A ramp reduces the force needed at each moment.",
+        "ur": "ڈھلوان ہر لمحے درکار زور کو کم کرتی ہے۔",
+        "sd": "ڍلوان گهربل زور گهٽائي ٿي."
+      },
+      "explanationWrong": {
+        "en": "A ramp reduces the force needed at each moment.",
+        "ur": "ڈھلوان ہر لمحے درکار زور کو کم کرتی ہے۔",
+        "sd": "ڍلوان گهربل زور گهٽائي ٿي."
+      }
+    },
+    {
+      "id": "sci.l2.machines.06.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort into 'Lever' vs 'Wheel / Pulley':",
+        "ur": "'لیور' اور 'پہیہ / چرخی' الگ کریں:",
+        "sd": "'ليور' ۽ 'ڦيٿو / چرخي' الڳ ڪريو:"
+      },
+      "buckets": [
+        {
+          "id": "lever",
+          "label": {
+            "en": "Lever",
+            "ur": "لیور",
+            "sd": "ليور"
+          }
+        },
+        {
+          "id": "wheel",
+          "label": {
+            "en": "Wheel / Pulley",
+            "ur": "پہیہ / چرخی",
+            "sd": "ڦيٿو / چرخي"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Scissors",
+            "ur": "قینچی",
+            "sd": "ڪينچي"
+          },
+          "bucketId": "lever"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Crowbar",
+            "ur": "سبل / لوہے کا سریا",
+            "sd": "لوهه جو سريو"
+          },
+          "bucketId": "lever"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "Well pulley",
+            "ur": "کنویں کی چرخی",
+            "sd": "کوهه جي چرخي"
+          },
+          "bucketId": "wheel"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "Bicycle wheel",
+            "ur": "سائیکل کا پہیہ",
+            "sd": "سائيڪل جو ڦيٿو"
+          },
+          "bucketId": "wheel"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Think carefully about the main rule from the explanation.",
+          "ur": "وضاحت میں بیان کردہ بنیادی اصول یاد کریں۔",
+          "sd": "وضاحت ۾ ڏنل بنيادي اصول ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Scissors and crowbar are levers; well pulley and bicycle wheel use wheels.",
+        "ur": "قینچی اور سبل لیور ہیں؛ چرخی اور سائیکل کا پہیہ پہیہ/چرخی ہیں۔",
+        "sd": "ڪينچي ۽ سريو ليور آهن؛ چرخي ۽ سائيڪل جو ڦيٿو ڦيٿو/چرخي آهن."
+      },
+      "explanationWrong": {
+        "en": "Scissors and crowbar are levers; well pulley and bicycle wheel use wheels.",
+        "ur": "قینچی اور سبل لیور ہیں؛ چرخی اور سائیکل کا پہیہ پہیہ/چرخی ہیں۔",
+        "sd": "ڪينچي ۽ سريو ليور آهن؛ چرخي ۽ سائيڪل جو ڦيٿو ڦيٿو/چرخي آهن."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "sci.l2.machines.06.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "A pair of tailor's scissors is an example of which simple machine?",
+        "ur": "درزی کی قینچی کس سادہ مشین کی مثال ہے؟",
+        "sd": "درزيءَ جي ڪينچي ڪهڙي سادي مشين جو مثال آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Pulley",
+            "ur": "چرخی",
+            "sd": "چرخي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Lever",
+            "ur": "لیور (Lever)",
+            "sd": "ليور (Lever)"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Ramp",
+            "ur": "ڈھلوان",
+            "sd": "ڍلوان"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Two blades pivot on a central screw.",
+          "ur": "دو بلیڈ درمیان کے پیچ پر گھومتے ہیں۔",
+          "sd": "ٻه ڦر وچ واري پيچ تي ڦرن ٿا."
+        }
+      ],
+      "explanationRight": {
+        "en": "Scissors are a double lever pivoting at the center pin.",
+        "ur": "قینچی لیور کی مثال ہے۔",
+        "sd": "ڪينچي ليور جو مثال آهي."
+      },
+      "explanationWrong": {
+        "en": "Scissors are a double lever pivoting at the center pin.",
+        "ur": "قینچی لیور کی مثال ہے۔",
+        "sd": "ڪينچي ليور جو مثال آهي."
+      }
+    },
+    {
+      "id": "sci.l2.machines.06.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why does a ramp make loading heavy sacks easier?",
+        "ur": "ڈھلوان تختے سے بھاری بوری چڑھانا کیوں آسان ہوتا ہے؟",
+        "sd": "ڍلوان تختي سان ڳري ڳوڻي چاڙهڻ ڇو سولو هوندو آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "It spreads the lifting effort over a longer distance",
+            "ur": "یہ وزن اٹھانے کی طاقت کو لمبے فاصلے پر بانٹ دیتا ہے",
+            "sd": "اهو وزن کڻڻ جي طاقت کي وڌيڪ مفاصلي تي ورهائي ٿو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "It makes the sack weigh zero",
+            "ur": "بوری کا وزن صفر کر دیتا ہے",
+            "sd": "ڳوڻيءَ جو وزن صفر ڪري ٿو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "It shrinks the sack",
+            "ur": "بوری چھوٹی کر دیتا ہے",
+            "sd": "ڳوڻي ننڍي ڪري ٿو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Longer gentle slope = less push needed.",
+          "ur": "کم ڈھلان پر کم زور لگتا ہے۔",
+          "sd": "هلڪي ڍلوان تي گهٽ زور لڳي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "A ramp reduces the force needed at each moment.",
+        "ur": "ڈھلوان ہر لمحے درکار زور کو کم کرتی ہے۔",
+        "sd": "ڍلوان گهربل زور گهٽائي ٿي."
+      },
+      "explanationWrong": {
+        "en": "A ramp reduces the force needed at each moment.",
+        "ur": "ڈھلوان ہر لمحے درکار زور کو کم کرتی ہے۔",
+        "sd": "ڍلوان گهربل زور گهٽائي ٿي."
+      }
+    },
+    {
+      "id": "sci.l2.machines.06.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What does a wheel reduce when moving a cart across a road?",
+        "ur": "پہیہ گاڑی چلاتے وقت کس چیز کو کم کرتا ہے؟",
+        "sd": "ڦيٿو گاڏي هلائڻ وقت ڪهڙي شيءِ گهٽائي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Sunlight",
+            "ur": "دھوپ",
+            "sd": "اس"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Friction against the ground",
+            "ur": "زمین کے ساتھ رگڑ",
+            "sd": "زمين سان رڳڙ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Rain",
+            "ur": "بارش",
+            "sd": "مينهن"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Dragging a box is much harder than rolling it.",
+          "ur": "ڈبہ گھسیٹنے کے مقابلے میں پہیے پر چلانا آسان ہے۔",
+          "sd": "دٻو گهلڻ کان ڦيٿي تي هلائڻ سولو آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Wheels dramatically lower sliding friction.",
+        "ur": "پہیے رگڑ کو بہت کم کر دیتے ہیں۔",
+        "sd": "ڦيٿا رڳڙ گهٽائين ٿا."
+      },
+      "explanationWrong": {
+        "en": "Wheels dramatically lower sliding friction.",
+        "ur": "پہیے رگڑ کو بہت کم کر دیتے ہیں۔",
+        "sd": "ڦيٿا رڳڙ گهٽائين ٿا."
+      }
+    },
+    {
+      "id": "sci.l2.machines.06.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which household tool uses a wedge to split wood or cut vegetables?",
+        "ur": "کون سا گھریلو اوزار لکڑی چیرنے یا سبزی کاٹنے کے لیے پچّر (Wedge) استعمال کرتا ہے؟",
+        "sd": "ڪهڙو گهريلو اوزار ڪاٺ ڦاڙڻ يا ڀاڄي ڪٽڻ لاءِ تيز ڌار (Wedge) استعمال ڪري ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Knife or axe blade",
+            "ur": "چھری یا کلہاڑی کا پھل",
+            "sd": "ڇري يا ڪهاڙيءَ جو ڦر"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Rubber ball",
+            "ur": "ربڑ کی گیند",
+            "sd": "ربڙ جو بال"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Cotton rope",
+            "ur": "سوتی رسی",
+            "sd": "سوتي رسو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Sharp sloped edges push material apart.",
+          "ur": "تیز دھار چیز کو دو حصوں میں بانٹتی ہے۔",
+          "sd": "تيز ڌار شيءِ کي ٻن حصن ۾ ڪٽي ٿي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Knives and axes are wedges.",
+        "ur": "چھری اور کلہاڑی پچّر (Wedge) کی مثالیں ہیں۔",
+        "sd": "ڇري ۽ ڪهاڙي تيز ڌار وارا اوزار آهن."
+      },
+      "explanationWrong": {
+        "en": "Knives and axes are wedges.",
+        "ur": "چھری اور کلہاڑی پچّر (Wedge) کی مثالیں ہیں۔",
+        "sd": "ڇري ۽ ڪهاڙي تيز ڌار وارا اوزار آهن."
+      }
+    },
+    {
+      "id": "sci.l2.machines.06.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "How should you lift a heavy box to protect your back?",
+        "ur": "کمر کو محفوظ رکھنے کے لیے بھاری ڈبہ کیسے اٹھائیں؟",
+        "sd": "چيلهه بچائڻ لاءِ ڳرو دٻو ڪيئن کڻجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Bend only your waist sharply",
+            "ur": "صرف کمر جھکا کر جھٹکے سے اٹھائیں",
+            "sd": "رڳو چيلهه جهڪائي جهٽڪي سان کڻو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Bend your knees and keep your back straight, or use a cart",
+            "ur": "گھٹنے موڑ کر کمر سیدھی رکھیں یا ریڑھی استعمال کریں",
+            "sd": "گوڏا موڙي چيلهه سڌي رکو يا ريڙهي استعمال ڪريو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Twist while lifting",
+            "ur": "اٹھاتے وقت کمر مروڑیں",
+            "sd": "کڻندي چيلهه مروڙيو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Strong leg muscles protect your spine.",
+          "ur": "ٹانگوں کی طاقت کمر کو بچاتی ہے۔",
+          "sd": "ٽنگن جي طاقت چيلهه بچائي ٿي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Bending knees or using a wheeled cart prevents back injury.",
+        "ur": "گھٹنے موڑ کر اٹھانا یا ریڑھی استعمال کرنا محفوظ ہے۔",
+        "sd": "گوڏا موڙي کڻڻ يا ريڙهي استعمال ڪرڻ محفوظ آهي."
+      },
+      "explanationWrong": {
+        "en": "Bending knees or using a wheeled cart prevents back injury.",
+        "ur": "گھٹنے موڑ کر اٹھانا یا ریڑھی استعمال کرنا محفوظ ہے۔",
+        "sd": "گوڏا موڙي کڻڻ يا ريڙهي استعمال ڪرڻ محفوظ آهي."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review the Core Idea",
+      "ur": "آئیے بنیادی بات دہرائیں",
+      "sd": "اچو ته بنيادي ڳالهه دهرايون"
+    },
+    "explanation": {
+      "en": "Simple machines make heavy work easier by changing the direction or size of force. A pulley at a well lets you pull downward to lift a bucket up; a wooden ramp lets you roll a sack onto a cart; a wheelbarrow uses a wheel and lever together.",
+      "ur": "سادہ مشینیں طاقت کا رخ یا اثر بدل کر بھاری کام آسان بناتی ہیں۔ کنویں کی چرخی سے نیچے کھینچ کر بالٹی اوپر آتی ہے، ڈھلوان تختے سے بوری گاڑی پر چڑھتی ہے اور ہاتھ ریڑھی پہیے اور لیور کی مدد سے وزن آسان کرتی ہے۔",
+      "sd": "ساديون مشينون ڳرو ڪم سولو ڪن ٿيون. کوهه جي چرخي هيٺ ڇڪڻ سان بالٽي مٿي آڻي ٿي، ڍلوان تختي تان ڳوڻي گاڏيءَ تي چڙهي ٿي ۽ هٿ ريڙهي ڦيٿي ۽ ليور سان وزن کڻي ٿي."
+    },
+    "example": {
+      "en": "Simple machines save effort and prevent back injuries when lifting.",
+      "ur": "سادہ مشینیں محنت کم کرتی ہیں اور کمر کی چوٹ سے بچاتی ہیں۔",
+      "sd": "ساديون مشينون محنت گهٽائين ٿيون ۽ چيلهه جي تڪليف کان بچائين ٿيون."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "Single National Curriculum (SNC) Pakistan — General Science Grade 5"
+  ]
+}

@@ -1,4 +1,6 @@
-import type { Lesson, LessonLevel, LessonSubject } from '../schemas/lessonSchema';
+import type { Lesson, LessonLevel, LessonSubject, LessonSummary } from '../schemas/lessonSchema';
+
+export type LessonLike = Lesson | LessonSummary;
 
 export interface MasteryRecord {
   lessonId: string;
@@ -66,7 +68,7 @@ export function getDueReviewItems(
 }
 
 export function isLessonUnlocked(
-  lesson: Lesson,
+  lesson: LessonLike,
   masteryMap: Record<string, MasteryRecord>,
   startingLevel?: LessonLevel,
 ): boolean {
@@ -94,12 +96,12 @@ export function computePerSubjectPlacement(
 }
 
 export interface RecommendedLesson {
-  lesson: Lesson;
+  lesson: LessonLike;
   reasonKey: 'reasonLivelihood' | 'reasonPlacement' | 'reasonNextStep';
 }
 
 export function recommendNextLesson(
-  lessons: Lesson[],
+  lessons: LessonLike[],
   masteryMap: Record<string, MasteryRecord>,
   subjectLevels: Partial<Record<LessonSubject, LessonLevel>>,
   livelihoods: string[],

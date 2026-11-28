@@ -3,7 +3,10 @@ import { Link, useNavigate, useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
-import { getLessonById, getLessonsBySubject } from '../services/lessonLoader';
+import {
+  getLessonSummariesBySubject,
+  loadLessonById,
+} from '../services/lessonLoader';
 import { resolveLocalized, type Lesson } from '../schemas/lessonSchema';
 import { loadDistrictProfile, loadProvinceProfile } from '../services/districtLoader';
 import type { DistrictProfile, ProvinceProfile } from '../schemas/districtSchema';
@@ -19,6 +22,7 @@ import {
   AlertTriangle,
   Sparkles,
   RotateCcw,
+  ShieldAlert,
 } from 'lucide-react';
 
 type LessonStep = 'objective' | 'explain' | 'worked' | 'guided' | 'independent' | 'quiz';
@@ -44,7 +48,8 @@ export const LessonPlayerScreen: React.FC = () => {
   const { activeProfile, updateActiveProfile } = useAuth();
   const missingLabel = t('common:notYetTranslated');
 
-  const lesson: Lesson | undefined = lessonId ? getLessonById(lessonId) : undefined;
+  const [loadedId, setLoadedId] = useState<string>('');
+  const [lesson, setLesson] = useState<Lesson | undefined>(undefined);
   const [step, setStep] = useState<LessonStep>('objective');
   const [quizScores, setQuizScores] = useState<Record<string, boolean>>({});
   const [quizFinalized, setQuizFinalized] = useState(false);
@@ -55,6 +60,26 @@ export const LessonPlayerScreen: React.FC = () => {
 
   const districtId = activeProfile?.districtId ?? null;
   const provinceId = activeProfile?.provinceId ?? null;
+  const currentId = lessonId ?? '';
+  const loadingLesson = loadedId !== currentId;
+
+  useEffect(() => {
+    let active = true;
+    async function loadCurrent() {
+      const found = currentId ? await loadLessonById(currentId) : undefined;
+      if (active) {
+        setLesson(found);
+        setLoadedId(currentId);
+        setStep('objective');
+        setQuizScores({});
+        setQuizFinalized(false);
+      }
+    }
+    void loadCurrent();
+    return () => {
+      active = false;
+    };
+  }, [currentId]);
 
   useEffect(() => {
     let active = true;
@@ -74,6 +99,14 @@ export const LessonPlayerScreen: React.FC = () => {
     };
   }, [districtId, provinceId]);
 
+  if (loadingLesson) {
+    return (
+      <div className="max-w-3xl mx-auto px-4 py-12 text-center text-sm text-stone-500">
+        {t('common:loading')}
+      </div>
+    );
+  }
+
   if (!lesson) {
     return (
       <div className="max-w-3xl mx-auto px-4 py-12 text-center space-y-4">
@@ -89,7 +122,7 @@ export const LessonPlayerScreen: React.FC = () => {
     );
   }
 
-  const subjectLessons = getLessonsBySubject(lesson.subject);
+  const subjectLessons = getLessonSummariesBySubject(lesson.subject);
   const currentIdx = subjectLessons.findIndex((l) => l.id === lesson.id);
   const nextLesson = currentIdx >= 0 ? subjectLessons[currentIdx + 1] : undefined;
 
@@ -295,6 +328,11 @@ export const LessonPlayerScreen: React.FC = () => {
             <span>{stepLabels.objective}</span>
           </h2>
           <p className="text-base text-stone-800 leading-relaxed">{objectiveText}</p>
+          {lesson.sources.length > 0 && (
+            <p className="text-xs text-stone-500 pt-2 border-t border-stone-100">
+              <strong>{t('lessons:sourcesLabel')}:</strong> {lesson.sources.join(' · ')}
+            </p>
+          )}
         </section>
       )}
 
@@ -464,7 +502,6 @@ export const LessonPlayerScreen: React.FC = () => {
                 </div>
               </div>
 
-              {/* Targeted Remediation if < 80% */}
               {quizOutcome.needsRemediation && (
                 <div
                   data-testid="remediation-box"
@@ -501,12 +538,7 @@ export const LessonPlayerScreen: React.FC = () => {
                   <button
                     type="button"
                     data-testid="next-lesson-btn"
-                    onClick={() => {
-                      setStep('objective');
-                      setQuizScores({});
-                      setQuizFinalized(false);
-                      navigate(`/lesson/${nextLesson.id}`);
-                    }}
+                    onClick={() => navigate(`/lesson/${nextLesson.id}`)}
                     className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-teal-900 hover:bg-teal-950 text-white text-xs font-bold min-h-[44px]"
                   >
                     <span>{t('lessons:nextLessonBtn')}</span>
@@ -524,6 +556,25 @@ export const LessonPlayerScreen: React.FC = () => {
             </div>
           )}
         </section>
+      )}
+
+      {/* Required "When to get professional help" box for Health & Safety lessons */}
+      {lesson.helpBox && (
+        <aside
+          data-testid="lesson-help-box"
+          className="rounded-2xl bg-rose-50 border border-rose-200 p-5 space-y-2 text-rose-950"
+        >
+          <h3 className="text-sm font-bold flex items-center gap-2">
+            <ShieldAlert className="w-4 h-4 text-rose-700 shrink-0" />
+            <span>{resolveLocalized(lesson.helpBox.title, lang, missingLabel)}</span>
+          </h3>
+          <p className="text-xs sm:text-sm leading-relaxed">
+            {resolveLocalized(lesson.helpBox.body, lang, missingLabel)}
+          </p>
+          <p className="text-xs font-bold text-rose-900">
+            {resolveLocalized(lesson.helpBox.referral, lang, missingLabel)}
+          </p>
+        </aside>
       )}
 
       {/* Footer Prev / Next Step controls */}

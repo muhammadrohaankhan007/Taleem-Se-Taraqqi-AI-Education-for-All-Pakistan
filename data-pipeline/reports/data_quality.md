@@ -1,20 +1,20 @@
 # Data Quality & Verification Report (Phase B)
 
-*Generated: 2026-11-27 · Automated integrity errors: **0***
+*Generated: 2026-11-29 · Automated integrity errors: **0***
 
 ## Coverage Summary (All Pakistan)
 - **District JSON files emitted:** 136
 - **Province/Territory JSON files emitted:** 7
-- **Total official district facts extracted:** 2,411
+- **Total official district facts extracted:** 2,489
 - **Total provincial aggregate facts extracted:** 30
-- **Districts with verified 2024–25 Crops (MNFSR CAP):** 113 / 136
+- **Districts with verified 2024–25 Crops (MNFSR CAP):** 120 / 136
 - **Districts with verified 2024–25 Livestock (PBS Ag Census):** 135 / 136
 
 ## Coverage by Tier
 | Tier | Definition | District Count |
 | :--- | :--- | ---: |
-| `tier_a` | Verified Census 2023 + Crops 2024–25 + Livestock 2024–25 | 112 |
-| `tier_b` | Verified Census 2023 + partial Crops or Livestock | 24 |
+| `tier_a` | Verified Census 2023 + Crops 2024–25 + Livestock 2024–25 | 119 |
+| `tier_b` | Verified Census 2023 + partial Crops or Livestock | 17 |
 | `tier_c` | Verified Census 2023 only / provincial fallback | 0 |
 
 ## Districts per Province / Territory
@@ -31,7 +31,7 @@
 ## Official Facts per Source
 | Source ID | Facts Extracted |
 | :--- | ---: |
-| `mnfsr-cap-2024-25` | 1,328 |
+| `mnfsr-cap-2024-25` | 1,406 |
 | `pbs-ag-census-2024-balochistan` | 170 |
 | `pbs-ag-census-2024-country` | 5 |
 | `pbs-ag-census-2024-kp` | 170 |

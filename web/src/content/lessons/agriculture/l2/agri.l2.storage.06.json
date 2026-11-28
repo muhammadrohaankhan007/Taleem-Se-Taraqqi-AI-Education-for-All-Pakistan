@@ -1,0 +1,632 @@
+{
+  "id": "agri.l2.storage.06",
+  "subject": "agriculture",
+  "level": "L2",
+  "order": 6,
+  "prerequisites": [
+    "agri.l1.seasons.01"
+  ],
+  "skills": [
+    "agri.post_harvest"
+  ],
+  "title": {
+    "en": "Post-Harvest Storage & Reducing Grain Waste",
+    "ur": "کٹائی کے بعد محفوظ ذخیرہ اور نقصان میں کمی",
+    "sd": "لاباري کان پوءِ محفوظ ذخيرو ۽ نقصان گهٽائڻ"
+  },
+  "objective": {
+    "en": "Protect harvested grain from moisture, rodents, and mould using clean, dry, elevated storage practices — without guessing chemical fumigants.",
+    "ur": "کٹائی کے بعد اناج کو نمی، چوہوں اور پھپھوندی سے بچانے کے محفوظ طریقے سیکھنا — بغیر خود سے کیمیکل کی مقدار تجویز کیے۔",
+    "sd": "لاباري کان پوءِ اناج کي آلاڻ، ڪوئن ۽ فنگس کان بچائڻ جا محفوظ طريقا سکڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Post-Harvest Storage & Reducing Grain Waste",
+        "ur": "کٹائی کے بعد محفوظ ذخیرہ اور نقصان میں کمی",
+        "sd": "لاباري کان پوءِ محفوظ ذخيرو ۽ نقصان گهٽائڻ"
+      },
+      "body": {
+        "en": "A large share of rural harvest value is lost AFTER harvest due to damp grain, leaky roofs, rats, and dirty old sacks. Drying grain thoroughly before storing, cleaning bins, placing sacks on wooden pallets off the floor, and keeping storage rooms cool and dry cuts waste safely. Never use chemical fumigant tablets without trained extension supervision — they are highly toxic inside homes.",
+        "ur": "فصل کا بڑا حصہ کٹائی کے بعد نمی، ٹپکتی چھت، چوہوں اور گندی بوریوں کی وجہ سے ضائع ہو جاتا ہے۔ ذخیرہ کرنے سے پہلے اناج کو اچھی طرح خشک کرنا، بھڑولہ صاف کرنا اور بوریوں کو زمین سے اونچے لکڑی کے تختوں پر رکھنا محفوظ طریقے ہیں۔ گھر کے اندر کیمیائی زہر کی گولیاں ہرگز اندازے سے استعمال نہ کریں۔",
+        "sd": "فصل جو وڏو حصو لاباري کان پوءِ آلاڻ، ڪوئن ۽ گندي ڳوڻين سبب ضايع ٿي وڃي ٿو. اناج کي چڱيءَ طرح سڪائڻ، صاف ڀڙولي ۾ رکڻ ۽ ڳوڻين کي زمين کان مٿي ڪاٺ جي تختن تي رکڻ محفوظ طريقا آهن. گهر اندر زهريليون گوريون هرگز اندازي سان استعمال نه ڪريو."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Key Visual Summary",
+        "ur": "اہم تصویری خلاصہ",
+        "sd": "اهم تصويري خلاصو"
+      },
+      "visual": "☀️ Dry Grain Thoroughly → 🧹 Clean Container → 🪵 Raised Off Floor → 🔒 Rodent-Tight Lid",
+      "caption": {
+        "en": "Keep grain storage separate from living rooms and strictly away from children if any pest control is advised by an officer.",
+        "ur": "اناج کا ذخیرہ رہائشی کمروں اور بچوں کی پہنچ سے الگ محفوظ رکھیں۔",
+        "sd": "اناج جو ذخيرو رهائشي ڪمرن ۽ ٻارن جي پهچ کان الڳ رکو."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Checking a Grain Room Before Wheat Storage",
+      "ur": "مثال: گندم ذخیرہ کرنے سے پہلے کمرے کی جانچ",
+      "sd": "مثال: ڪڻڪ رکڻ کان اڳ ڪمري جي جاچ"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Check floor and walls for dampness",
+          "ur": "فرش اور دیواروں میں نمی چیک کریں",
+          "sd": "فرش ۽ ڀتين ۾ آلاڻ چيڪ ڪريو"
+        },
+        "calculationOrNote": {
+          "en": "Place sacks on wooden planks rather than directly on damp cement.",
+          "ur": "بوریوں کو سیدھے فرش کے بجائے لکڑی کے تختوں پر رکھیں۔",
+          "sd": "ڳوڻيون سڌي فرش بدران ڪاٺ جي تختن تي رکو."
+        },
+        "result": {
+          "en": "Stops ground moisture",
+          "ur": "زمینی نمی سے بچاؤ",
+          "sd": "زميني آلاڻ کان بچاءُ"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Seal holes and clean out old spilled grain",
+          "ur": "سوراخ بند کریں اور پرانے گرے دانے صاف کریں",
+          "sd": "سوراخ بند ڪريو ۽ پراڻا داڻا صاف ڪريو"
+        },
+        "calculationOrNote": {
+          "en": "Old grain attracts weevils and rodents to the new harvest.",
+          "ur": "پرانے دانوں میں موجود کیڑے نئی فصل کو لگ جاتے ہیں۔",
+          "sd": "پراڻن داڻن جا جيت نئين فصل کي لڳن ٿا."
+        },
+        "result": {
+          "en": "Clean, pest-resistant store",
+          "ur": "صاف اور محفوظ ذخیرہ",
+          "sd": "صاف ۽ محفوظ ذخيرو"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "agri.l2.storage.06.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What is the #1 cause of mould and spoilage in stored wheat or maize?",
+        "ur": "ذخیرہ شدہ گندم یا مکئی میں پھپھوندی اور خرابی کی سب سے بڑی وجہ کیا ہے؟",
+        "sd": "رکيل ڪڻڪ يا مڪئي ۾ فنگس ۽ خرابيءَ جو سڀ کان وڏو سبب ڇا آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Storing grain while it is still damp (high moisture)",
+            "ur": "اناج کو نم حالت میں ذخیرہ کرنا",
+            "sd": "اناج کي آلي حالت ۾ ذخيرو ڪرڻ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Storing grain in clean dry bins",
+            "ur": "صاف خشک ڈرم میں رکھنا",
+            "sd": "صاف سڪل ڊرم ۾ رکڻ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Raising sacks on wooden pallets",
+            "ur": "بوریوں کو لکڑی کے تختوں پر رکھنا",
+            "sd": "ڳوڻين کي ڪاٺ جي تختن تي رکڻ"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Mould grows whenever moisture is trapped.",
+          "ur": "نمی سے پھپھوندی پیدا ہوتی ہے۔",
+          "sd": "آلاڻ سان فنگس پيدا ٿئي ٿي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Drying grain well before storage prevents mould and heating.",
+        "ur": "ذخیرہ کرنے سے پہلے اناج کو خشک کرنا پھپھوندی سے بچاتا ہے۔",
+        "sd": "اناج سڪائي رکڻ فنگس کان بچائي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Drying grain well before storage prevents mould and heating.",
+        "ur": "ذخیرہ کرنے سے پہلے اناج کو خشک کرنا پھپھوندی سے بچاتا ہے۔",
+        "sd": "اناج سڪائي رکڻ فنگس کان بچائي ٿو."
+      }
+    },
+    {
+      "id": "agri.l2.storage.06.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why should grain sacks be stacked on wooden planks instead of bare ground?",
+        "ur": "اناج کی بوریاں ننگی زمین کے بجائے لکڑی کے تختوں پر کیوں رکھنی چاہئیں؟",
+        "sd": "اناج جون ڳوڻيون خالي زمين بدران ڪاٺ جي تختن تي ڇو رکڻ گهرجن؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "To make sacks heavier",
+            "ur": "بوریاں بھاری کرنے کے لیے",
+            "sd": "ڳوڻيون ڳريون ڪرڻ لاءِ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "To stop floor moisture from seeping into the bottom sacks",
+            "ur": "فرش کی نمی کو نیچے والی بوریوں میں جانے سے روکنے کے لیے",
+            "sd": "فرش جي آلاڻ کي هيٺين ڳوڻين ۾ وڃڻ کان روڪڻ لاءِ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "So rats can reach easily",
+            "ur": "تاکہ چوہے آسانی سے پہنچیں",
+            "sd": "ته جيئن ڪوئا آسانيءَ سان پهچن"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Cement and mud floors wick moisture upward.",
+          "ur": "فرش سے نمی بوریوں میں چڑھ جاتی ہے۔",
+          "sd": "فرش مان آلاڻ ڳوڻين ۾ چڙهي ٿي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Raising sacks off the floor keeps bottom layers dry.",
+        "ur": "اونچے تختوں پر رکھنے سے نیچے کی بوریاں خشک رہتی ہیں۔",
+        "sd": "مٿي تختن تي رکڻ سان ڳوڻيون سڪل رهن ٿيون."
+      },
+      "explanationWrong": {
+        "en": "Raising sacks off the floor keeps bottom layers dry.",
+        "ur": "اونچے تختوں پر رکھنے سے نیچے کی بوریاں خشک رہتی ہیں۔",
+        "sd": "مٿي تختن تي رکڻ سان ڳوڻيون سڪل رهن ٿيون."
+      }
+    },
+    {
+      "id": "agri.l2.storage.06.p3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why must toxic grain-fumigant tablets NEVER be used carelessly inside living spaces?",
+        "ur": "اناج کی زہریلی گولیاں رہائشی کمروں میں لاپروائی سے کیوں نہیں رکھنی چاہئیں؟",
+        "sd": "اناج جون زهريليون گوريون رهائشي ڪمرن ۾ ڇو نه رکڻ گهرجن؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "They release deadly poisonous gas that can kill family members",
+            "ur": "ان سے جان لیوا زہریلی گیس نکلتی ہے جو گھر والوں کے لیے مہلک ہے",
+            "sd": "انهن مان جان ليوا زهريلي گيس نڪري ٿي جيڪا خاندان لاءِ مهلك آهي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "They make grain taste sweet",
+            "ur": "اناج میٹھا ہو جاتا ہے",
+            "sd": "اناج مٺو ٿئي ٿو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "They turn wheat into rice",
+            "ur": "گندم چاول بن جاتی ہے",
+            "sd": "ڪڻڪ چانور بڻجي ٿي"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Phosphine fumigants are a leading cause of rural accidental poisoning.",
+          "ur": "یہ گولیاں شدید زہریلی گیس خارج کرتی ہیں۔",
+          "sd": "اهي گوريون سخت زهريلي گيس ڇڏين ٿيون."
+        }
+      ],
+      "explanationRight": {
+        "en": "Avoid toxic fumigants in homes; use dry, clean airtight bins (like metal silos) and consult extension officers.",
+        "ur": "گھر میں زہریلی گولیاں نہ رکھیں؛ صاف خشک دھاتی ڈرم یا محفوظ طریقے اپنائیں۔",
+        "sd": "گهر ۾ زهريليون گوريون نه رکو؛ صاف سڪل ڊرم استعمال ڪريو."
+      },
+      "explanationWrong": {
+        "en": "Avoid toxic fumigants in homes; use dry, clean airtight bins (like metal silos) and consult extension officers.",
+        "ur": "گھر میں زہریلی گولیاں نہ رکھیں؛ صاف خشک دھاتی ڈرم یا محفوظ طریقے اپنائیں۔",
+        "sd": "گهر ۾ زهريليون گوريون نه رکو؛ صاف سڪل ڊرم استعمال ڪريو."
+      }
+    },
+    {
+      "id": "agri.l2.storage.06.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort into 'Safe Storage Practice' vs 'Causes Waste / Danger':",
+        "ur": "'محفوظ ذخیرہ کاری' اور 'نقصان / خطرہ' الگ کریں:",
+        "sd": "'محفوظ ذخيرو' ۽ 'نقصان / خطرو' الڳ ڪريو:"
+      },
+      "buckets": [
+        {
+          "id": "safe",
+          "label": {
+            "en": "Safe Storage",
+            "ur": "محفوظ ذخیرہ",
+            "sd": "محفوظ ذخيرو"
+          }
+        },
+        {
+          "id": "bad",
+          "label": {
+            "en": "Waste / Danger",
+            "ur": "نقصان / خطرہ",
+            "sd": "نقصان / خطرو"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Dry grain well before bagging",
+            "ur": "بوری میں بھرنے سے پہلے اناج خشک کرنا",
+            "sd": "ڳوڻيءَ کان اڳ اناج سڪائڻ"
+          },
+          "bucketId": "safe"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Use raised wooden pallets",
+            "ur": "زمین سے اونچے تختوں پر رکھنا",
+            "sd": "زمين کان مٿي تختن تي رکڻ"
+          },
+          "bucketId": "safe"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "Stacking sacks on damp floor",
+            "ur": "گیلے فرش پر بوریاں رکھنا",
+            "sd": "آلي فرش تي ڳوڻيون رکڻ"
+          },
+          "bucketId": "bad"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "Keeping toxic tablets in bedroom",
+            "ur": "رہائشی کمرے میں زہریلی گولیاں رکھنا",
+            "sd": "رهائشي ڪمري ۾ زهريليون گوريون رکڻ"
+          },
+          "bucketId": "bad"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Think carefully about the main rule from the explanation.",
+          "ur": "وضاحت میں بیان کردہ بنیادی اصول یاد کریں۔",
+          "sd": "وضاحت ۾ ڏنل بنيادي اصول ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Dry grain and raised pallets preserve harvest; damp floors and indoor fumigants cause spoilage and poisoning.",
+        "ur": "خشک اناج اور اونچے تختے محفوظ ہیں؛ گیلے فرش اور زہریلی گولیاں خطرناک۔",
+        "sd": "سڪل اناج ۽ مٿي تختا محفوظ آهن؛ آلو فرش ۽ زهريليون گوريون خطرناڪ."
+      },
+      "explanationWrong": {
+        "en": "Dry grain and raised pallets preserve harvest; damp floors and indoor fumigants cause spoilage and poisoning.",
+        "ur": "خشک اناج اور اونچے تختے محفوظ ہیں؛ گیلے فرش اور زہریلی گولیاں خطرناک۔",
+        "sd": "سڪل اناج ۽ مٿي تختا محفوظ آهن؛ آلو فرش ۽ زهريليون گوريون خطرناڪ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "agri.l2.storage.06.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why should grain sacks be stacked on wooden planks instead of bare ground?",
+        "ur": "اناج کی بوریاں ننگی زمین کے بجائے لکڑی کے تختوں پر کیوں رکھنی چاہئیں؟",
+        "sd": "اناج جون ڳوڻيون خالي زمين بدران ڪاٺ جي تختن تي ڇو رکڻ گهرجن؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "To make sacks heavier",
+            "ur": "بوریاں بھاری کرنے کے لیے",
+            "sd": "ڳوڻيون ڳريون ڪرڻ لاءِ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "To stop floor moisture from seeping into the bottom sacks",
+            "ur": "فرش کی نمی کو نیچے والی بوریوں میں جانے سے روکنے کے لیے",
+            "sd": "فرش جي آلاڻ کي هيٺين ڳوڻين ۾ وڃڻ کان روڪڻ لاءِ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "So rats can reach easily",
+            "ur": "تاکہ چوہے آسانی سے پہنچیں",
+            "sd": "ته جيئن ڪوئا آسانيءَ سان پهچن"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Cement and mud floors wick moisture upward.",
+          "ur": "فرش سے نمی بوریوں میں چڑھ جاتی ہے۔",
+          "sd": "فرش مان آلاڻ ڳوڻين ۾ چڙهي ٿي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Raising sacks off the floor keeps bottom layers dry.",
+        "ur": "اونچے تختوں پر رکھنے سے نیچے کی بوریاں خشک رہتی ہیں۔",
+        "sd": "مٿي تختن تي رکڻ سان ڳوڻيون سڪل رهن ٿيون."
+      },
+      "explanationWrong": {
+        "en": "Raising sacks off the floor keeps bottom layers dry.",
+        "ur": "اونچے تختوں پر رکھنے سے نیچے کی بوریاں خشک رہتی ہیں۔",
+        "sd": "مٿي تختن تي رکڻ سان ڳوڻيون سڪل رهن ٿيون."
+      }
+    },
+    {
+      "id": "agri.l2.storage.06.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why must toxic grain-fumigant tablets NEVER be used carelessly inside living spaces?",
+        "ur": "اناج کی زہریلی گولیاں رہائشی کمروں میں لاپروائی سے کیوں نہیں رکھنی چاہئیں؟",
+        "sd": "اناج جون زهريليون گوريون رهائشي ڪمرن ۾ ڇو نه رکڻ گهرجن؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "They release deadly poisonous gas that can kill family members",
+            "ur": "ان سے جان لیوا زہریلی گیس نکلتی ہے جو گھر والوں کے لیے مہلک ہے",
+            "sd": "انهن مان جان ليوا زهريلي گيس نڪري ٿي جيڪا خاندان لاءِ مهلك آهي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "They make grain taste sweet",
+            "ur": "اناج میٹھا ہو جاتا ہے",
+            "sd": "اناج مٺو ٿئي ٿو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "They turn wheat into rice",
+            "ur": "گندم چاول بن جاتی ہے",
+            "sd": "ڪڻڪ چانور بڻجي ٿي"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Phosphine fumigants are a leading cause of rural accidental poisoning.",
+          "ur": "یہ گولیاں شدید زہریلی گیس خارج کرتی ہیں۔",
+          "sd": "اهي گوريون سخت زهريلي گيس ڇڏين ٿيون."
+        }
+      ],
+      "explanationRight": {
+        "en": "Avoid toxic fumigants in homes; use dry, clean airtight bins (like metal silos) and consult extension officers.",
+        "ur": "گھر میں زہریلی گولیاں نہ رکھیں؛ صاف خشک دھاتی ڈرم یا محفوظ طریقے اپنائیں۔",
+        "sd": "گهر ۾ زهريليون گوريون نه رکو؛ صاف سڪل ڊرم استعمال ڪريو."
+      },
+      "explanationWrong": {
+        "en": "Avoid toxic fumigants in homes; use dry, clean airtight bins (like metal silos) and consult extension officers.",
+        "ur": "گھر میں زہریلی گولیاں نہ رکھیں؛ صاف خشک دھاتی ڈرم یا محفوظ طریقے اپنائیں۔",
+        "sd": "گهر ۾ زهريليون گوريون نه رکو؛ صاف سڪل ڊرم استعمال ڪريو."
+      }
+    },
+    {
+      "id": "agri.l2.storage.06.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What should you do with old spilled grain before bringing in the new harvest?",
+        "ur": "نئی فصل لانے سے پہلے گودام میں بکھرے پرانے دانوں کا کیا کریں؟",
+        "sd": "نئون فصل آڻڻ کان اڳ گودام ۾ پيل پراڻن داڻن جو ڇا ڪريو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Mix old insect-ridden grain with fresh grain",
+            "ur": "پرانے کیڑے والے دانے نئے میں ملا دیں",
+            "sd": "پراڻا جيتن وارا داڻا نئين ۾ ملايو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Sweep and clean the store completely so old insects do not infest new grain",
+            "ur": "مکمل صفائی کریں تاکہ پرانے کیڑے نئے اناج کو نہ لگیں",
+            "sd": "مڪمل صفائي ڪريو ته جيئن پراڻا جيت نئين اناج کي نه لڳن"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Leave it in the corners",
+            "ur": "کونوں میں پڑا رہنے دیں",
+            "sd": "ڪنڊن ۾ پيل رهڻ ڏيو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Old residues hide weevils.",
+          "ur": "پرانے دانوں میں سسری چھپی ہوتی ہے۔",
+          "sd": "پراڻن داڻن ۾ جيت لڪل هوندا آهن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Thorough cleaning breaks the storage-pest cycle.",
+        "ur": "گودام کی مکمل صفائی نئی فصل کو کیڑوں سے بچاتی ہے۔",
+        "sd": "گودام جي صفائي نئين فصل کي جيتن کان بچائي ٿي."
+      },
+      "explanationWrong": {
+        "en": "Thorough cleaning breaks the storage-pest cycle.",
+        "ur": "گودام کی مکمل صفائی نئی فصل کو کیڑوں سے بچاتی ہے۔",
+        "sd": "گودام جي صفائي نئين فصل کي جيتن کان بچائي ٿي."
+      }
+    },
+    {
+      "id": "agri.l2.storage.06.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "How can vegetable or fruit farmers reduce bruising on the way to market?",
+        "ur": "سبزی اور پھل کے کسان منڈی لے جاتے وقت نقصان کیسے کم کر سکتے ہیں؟",
+        "sd": "ڀاڄي ۽ ميوي جا هاري منڊي وڃندي نقصان ڪيئن گهٽائي سگهن ٿا؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Pack in sturdy ventilated crates instead of overstuffed sacks",
+            "ur": "بھری ہوئی بوریوں کے بجائے مضبوط ہوا دار کریٹس میں پیک کریں",
+            "sd": "ڀريل ڳوڻين بدران مضبوط هوادار ڪريٽن ۾ پيڪ ڪريو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Stack heavy stones on top of mangoes",
+            "ur": "آموں پر بھاری پتھر رکھیں",
+            "sd": "انبن تي ڳرا پٿر رکو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Leave produce in hot noon sun for hours",
+            "ur": "تیز دھوپ میں گھنٹوں چھوڑ دیں",
+            "sd": "تيز اس ۾ ڪلاڪن تائين ڇڏيو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Crushed produce sells for far less.",
+          "ur": "دبے اور خراب پھل کی قیمت کم ملتی ہے۔",
+          "sd": "دٻيل ميوي جو اگهه گهٽ ملي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Ventilated crates and shaded transport keep produce fresh and higher value.",
+        "ur": "ہوا دار کریٹس اور سائے میں ترسیل سے معیار برقرار رہتا ہے۔",
+        "sd": "هوادار ڪريٽ ۽ ڇانو ۾ پهچائڻ سان معيار برقرار رهي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Ventilated crates and shaded transport keep produce fresh and higher value.",
+        "ur": "ہوا دار کریٹس اور سائے میں ترسیل سے معیار برقرار رہتا ہے۔",
+        "sd": "هوادار ڪريٽ ۽ ڇانو ۾ پهچائڻ سان معيار برقرار رهي ٿو."
+      }
+    },
+    {
+      "id": "agri.l2.storage.06.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "How often should you inspect stored grain during monsoon?",
+        "ur": "مون سون کے دوران ذخیرہ شدہ اناج کا معائنہ کتنی بار کرنا چاہیے؟",
+        "sd": "مون سون دوران رکيل اناج جو معائنو ڪيتري وقت کان پوءِ ڪرڻ گهرجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Never check until next year",
+            "ur": "اگلے سال تک کبھی نہ دیکھیں",
+            "sd": "ايندڙ سال تائين ڪڏهن نه ڏسو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Regularly every 1–2 weeks to catch dampness or leaks early",
+            "ur": "ہر ۱ سے ۲ ہفتے بعد تاکہ نمی یا رساؤ کا فوراً پتہ چلے",
+            "sd": "هر ۱ کان ۲ هفتن بعد ته جيئن آلاڻ يا ٽمڻ جي فوري خبر پوي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Leave roof leaks open",
+            "ur": "چھت کا رساؤ کھلا چھوڑ دیں",
+            "sd": "ڇت جو ٽمڻ کليل ڇڏيو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Early checks prevent losing the entire bin.",
+          "ur": "جلد معائنے سے پورا ذخیرہ بچایا جا سکتا ہے۔",
+          "sd": "جلدي معائني سان سڄو ذخيرو بچي سگهي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Regular checks let you re-dry grain before spoilage spreads.",
+        "ur": "باقاعدہ معائنے سے بروقت کارروائی ممکن ہوتی ہے۔",
+        "sd": "باقاعدي معائني سان بروقت بچاءُ ممڪن آهي."
+      },
+      "explanationWrong": {
+        "en": "Regular checks let you re-dry grain before spoilage spreads.",
+        "ur": "باقاعدہ معائنے سے بروقت کارروائی ممکن ہوتی ہے۔",
+        "sd": "باقاعدي معائني سان بروقت بچاءُ ممڪن آهي."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review the Core Idea",
+      "ur": "آئیے بنیادی بات دہرائیں",
+      "sd": "اچو ته بنيادي ڳالهه دهرايون"
+    },
+    "explanation": {
+      "en": "A large share of rural harvest value is lost AFTER harvest due to damp grain, leaky roofs, rats, and dirty old sacks. Drying grain thoroughly before storing, cleaning bins, placing sacks on wooden pallets off the floor, and keeping storage rooms cool and dry cuts waste safely. Never use chemical fumigant tablets without trained extension supervision — they are highly toxic inside homes.",
+      "ur": "فصل کا بڑا حصہ کٹائی کے بعد نمی، ٹپکتی چھت، چوہوں اور گندی بوریوں کی وجہ سے ضائع ہو جاتا ہے۔ ذخیرہ کرنے سے پہلے اناج کو اچھی طرح خشک کرنا، بھڑولہ صاف کرنا اور بوریوں کو زمین سے اونچے لکڑی کے تختوں پر رکھنا محفوظ طریقے ہیں۔ گھر کے اندر کیمیائی زہر کی گولیاں ہرگز اندازے سے استعمال نہ کریں۔",
+      "sd": "فصل جو وڏو حصو لاباري کان پوءِ آلاڻ، ڪوئن ۽ گندي ڳوڻين سبب ضايع ٿي وڃي ٿو. اناج کي چڱيءَ طرح سڪائڻ، صاف ڀڙولي ۾ رکڻ ۽ ڳوڻين کي زمين کان مٿي ڪاٺ جي تختن تي رکڻ محفوظ طريقا آهن. گهر اندر زهريليون گوريون هرگز اندازي سان استعمال نه ڪريو."
+    },
+    "example": {
+      "en": "Keep grain storage separate from living rooms and strictly away from children if any pest control is advised by an officer.",
+      "ur": "اناج کا ذخیرہ رہائشی کمروں اور بچوں کی پہنچ سے الگ محفوظ رکھیں۔",
+      "sd": "اناج جو ذخيرو رهائشي ڪمرن ۽ ٻارن جي پهچ کان الڳ رکو."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "FAO Post-Harvest Grain Storage Guidelines",
+    "PARC Grain Storage Advisory"
+  ]
+}

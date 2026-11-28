@@ -1,0 +1,629 @@
+{
+  "id": "sci.l1.living.01",
+  "subject": "science",
+  "level": "L1",
+  "order": 1,
+  "prerequisites": [],
+  "skills": [
+    "science.living_nonliving"
+  ],
+  "title": {
+    "en": "Living & Non-Living Things",
+    "ur": "جاندار اور بے جان اشیاء",
+    "sd": "جاندار ۽ بي جان شيون"
+  },
+  "objective": {
+    "en": "Distinguish living things (grow, breathe, need food/water) from non-living objects in daily surroundings.",
+    "ur": "اپنے اردگرد جاندار (بڑھنے، سانس لینے اور خوراک لینے والی) اور بے جان اشیاء میں فرق کرنا۔",
+    "sd": "پنهنجي چوڌاري جاندار (وڌندڙ، ساهه کڻندڙ) ۽ بي جان شين ۾ فرق ڪرڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Living & Non-Living Things",
+        "ur": "جاندار اور بے جان اشیاء",
+        "sd": "جاندار ۽ بي جان شيون"
+      },
+      "body": {
+        "en": "Living things — such as humans, goats, neem trees, and wheat plants — grow, need water and food, breathe, and reproduce. Non-living things — such as stones, clay bricks, water buckets, and bicycles — do not grow or breathe on their own.",
+        "ur": "جاندار اشیاء جیسے انسان، بکریاں، نیم کے درخت اور گندم کے پودے بڑھتے ہیں، سانس لیتے ہیں اور انہیں پانی و خوراک چاہیے۔ بے جان اشیاء جیسے پتھر، اینٹیں، بالٹیاں اور سائیکلیں خود سے نہیں بڑھتیں۔",
+        "sd": "جاندار شيون جهڙوڪ انسان، ٻڪريون، نم جا وڻ ۽ ڪڻڪ جا ٻوٽا وڌن ٿا، ساهه کڻن ٿا ۽ پاڻي وٺن ٿا. بي جان شيون جهڙوڪ پٿر، سرون، بالٽي ۽ سائيڪل پاڻمرادو نٿيون وڌن."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Key Visual Summary",
+        "ur": "اہم تصویری خلاصہ",
+        "sd": "اهم تصويري خلاصو"
+      },
+      "visual": "Living: 🐐 🌾 🌳 👧  |  Non-Living: 🪨 🧱 🪣 🚲",
+      "caption": {
+        "en": "Plants are living things even though they stay rooted in one place.",
+        "ur": "پودے ایک جگہ رہتے ہوئے بھی جاندار ہوتے ہیں کیونکہ وہ بڑھتے ہیں۔",
+        "sd": "ٻوٽا هڪ جاءِ تي رهندي به جاندار آهن ڇاڪاڻ ته اهي وڌن ٿا."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Is a Wheat Seed Living?",
+      "ur": "مثال: کیا گندم کا بیج جاندار ہے؟",
+      "sd": "مثال: ڇا ڪڻڪ جو ٻج جاندار آهي؟"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Check if it grows with water and soil",
+          "ur": "دیکھیں کیا یہ پانی اور مٹی سے اگتا ہے",
+          "sd": "ڏسو ته ڇا پاڻي ۽ مٽيءَ سان ڦٽي ٿو"
+        },
+        "calculationOrNote": {
+          "en": "A healthy seed sprouts roots and leaves.",
+          "ur": "صحت مند بیج سے جڑیں اور پتے نکلتے ہیں۔",
+          "sd": "صحيح ٻج مان پاڙون ۽ پن نڪرن ٿا."
+        },
+        "result": {
+          "en": "Living (dormant plant)",
+          "ur": "جاندار (پودے کی ابتدائی حالت)",
+          "sd": "جاندار"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Compare with a pebble",
+          "ur": "کنکر سے موازنہ کریں",
+          "sd": "پٿر سان مقابلو ڪريو"
+        },
+        "calculationOrNote": {
+          "en": "A pebble never sprouts even with water.",
+          "ur": "کنکر پانی دینے سے کبھی نہیں اگتا۔",
+          "sd": "پٿر پاڻي ڏيڻ سان ڪڏهن به نٿو ڦٽي."
+        },
+        "result": {
+          "en": "Non-living",
+          "ur": "بے جان",
+          "sd": "بي جان"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "sci.l1.living.01.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which of these is a living thing?",
+        "ur": "ان میں سے کون سی چیز جاندار ہے؟",
+        "sd": "هنن مان ڪهڙي شيءِ جاندار آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "A mango tree",
+            "ur": "آم کا درخت",
+            "sd": "انب جو وڻ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "A clay brick",
+            "ur": "مٹی کی اینٹ",
+            "sd": "مٽيءَ جي سر"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "A metal spoon",
+            "ur": "دھات کا چمچ",
+            "sd": "ڌاتوءَ جو چمچو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Trees grow and need water.",
+          "ur": "درخت بڑھتے ہیں اور پانی لیتے ہیں۔",
+          "sd": "وڻ وڌن ٿا ۽ پاڻي وٺن ٿا."
+        }
+      ],
+      "explanationRight": {
+        "en": "A mango tree grows, breathes, and makes fruit — it is living.",
+        "ur": "آم کا درخت بڑھتا ہے اس لیے جاندار ہے۔",
+        "sd": "انب جو وڻ جاندار آهي."
+      },
+      "explanationWrong": {
+        "en": "A mango tree grows, breathes, and makes fruit — it is living.",
+        "ur": "آم کا درخت بڑھتا ہے اس لیے جاندار ہے۔",
+        "sd": "انب جو وڻ جاندار آهي."
+      }
+    },
+    {
+      "id": "sci.l1.living.01.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which of these is NON-living?",
+        "ur": "ان میں سے کون سی چیز بے جان ہے؟",
+        "sd": "هنن مان ڪهڙي شيءِ بي جان آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "A buffalo calf",
+            "ur": "بھینس کا کٹا",
+            "sd": "مينهن جو ڪٽو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "A tractor wheel",
+            "ur": "ٹریکٹر کا پہیہ",
+            "sd": "ٽريڪٽر جو ڦيٿو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "A sunflower",
+            "ur": "سورج مکھی کا پودا",
+            "sd": "سورج مکيءَ جو ٻوٽو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Does a wheel grow by itself?",
+          "ur": "کیا پہیہ خود سے بڑا ہوتا ہے؟",
+          "sd": "ڇا ڦيٿو پاڻ وڏو ٿئي ٿو؟"
+        }
+      ],
+      "explanationRight": {
+        "en": "A wheel cannot grow, eat, or breathe — it is non-living.",
+        "ur": "پہیہ بے جان ہے۔",
+        "sd": "ڦيٿو بي جان آهي."
+      },
+      "explanationWrong": {
+        "en": "A wheel cannot grow, eat, or breathe — it is non-living.",
+        "ur": "پہیہ بے جان ہے۔",
+        "sd": "ڦيٿو بي جان آهي."
+      }
+    },
+    {
+      "id": "sci.l1.living.01.p3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why is a cotton plant classified as living?",
+        "ur": "کپاس کے پودے کو جاندار کیوں کہا جاتا ہے؟",
+        "sd": "ڪپهه جي ٻوٽي کي جاندار ڇو چئبو آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "It grows, uses sunlight and water, and makes seeds",
+            "ur": "یہ بڑھتا ہے، دھوپ و پانی لیتا ہے اور بیج بناتا ہے",
+            "sd": "اهو وڌي ٿو، سج ۽ پاڻي وٺي ٿو ۽ ٻج ٺاهي ٿو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "It is green in colour",
+            "ur": "یہ صرف سبز رنگ کا ہے",
+            "sd": "اهو رڳو سائي رنگ جو آهي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "It sits in the field",
+            "ur": "یہ کھیت میں کھڑا ہے",
+            "sd": "اهو ٻنيءَ ۾ بيٺل آهي"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Think about growth and seeds.",
+          "ur": "نشوونما اور بیج یاد کریں۔",
+          "sd": "واڌ ويجهه ۽ ٻج ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Growth, water uptake, and reproduction define living organisms.",
+        "ur": "بڑھنا، پانی لینا اور بیج بنانا جاندار کی نشانیاں ہیں۔",
+        "sd": "وڌڻ ۽ ٻج ٺاهڻ جاندار جي نشاني آهي."
+      },
+      "explanationWrong": {
+        "en": "Growth, water uptake, and reproduction define living organisms.",
+        "ur": "بڑھنا، پانی لینا اور بیج بنانا جاندار کی نشانیاں ہیں۔",
+        "sd": "وڌڻ ۽ ٻج ٺاهڻ جاندار جي نشاني آهي."
+      }
+    },
+    {
+      "id": "sci.l1.living.01.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort into Living vs Non-Living:",
+        "ur": "جاندار اور بے جان الگ کریں:",
+        "sd": "جاندار ۽ بي جان الڳ ڪريو:"
+      },
+      "buckets": [
+        {
+          "id": "living",
+          "label": {
+            "en": "Living",
+            "ur": "جاندار",
+            "sd": "جاندار"
+          }
+        },
+        {
+          "id": "nonliving",
+          "label": {
+            "en": "Non-Living",
+            "ur": "بے جان",
+            "sd": "بي جان"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Wheat plant",
+            "ur": "گندم کا پودا",
+            "sd": "ڪڻڪ جو ٻوٽو"
+          },
+          "bucketId": "living"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Sparrow",
+            "ur": "چڑیا",
+            "sd": "جهرڪي"
+          },
+          "bucketId": "living"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "Brick",
+            "ur": "اینٹ",
+            "sd": "سر"
+          },
+          "bucketId": "nonliving"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "Plastic jug",
+            "ur": "پلاسٹک جگ",
+            "sd": "پلاسٽڪ جڳ"
+          },
+          "bucketId": "nonliving"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Think carefully about the main rule from the explanation.",
+          "ur": "وضاحت میں بیان کردہ بنیادی اصول یاد کریں۔",
+          "sd": "وضاحت ۾ ڏنل بنيادي اصول ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Wheat plant and sparrow are living; brick and jug are non-living.",
+        "ur": "گندم کا پودا اور چڑیا جاندار ہیں؛ اینٹ اور جگ بے جان۔",
+        "sd": "ڪڻڪ جو ٻوٽو ۽ جهرڪي جاندار آهن؛ سر ۽ جڳ بي جان."
+      },
+      "explanationWrong": {
+        "en": "Wheat plant and sparrow are living; brick and jug are non-living.",
+        "ur": "گندم کا پودا اور چڑیا جاندار ہیں؛ اینٹ اور جگ بے جان۔",
+        "sd": "ڪڻڪ جو ٻوٽو ۽ جهرڪي جاندار آهن؛ سر ۽ جڳ بي جان."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "sci.l1.living.01.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which of these is NON-living?",
+        "ur": "ان میں سے کون سی چیز بے جان ہے؟",
+        "sd": "هنن مان ڪهڙي شيءِ بي جان آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "A buffalo calf",
+            "ur": "بھینس کا کٹا",
+            "sd": "مينهن جو ڪٽو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "A tractor wheel",
+            "ur": "ٹریکٹر کا پہیہ",
+            "sd": "ٽريڪٽر جو ڦيٿو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "A sunflower",
+            "ur": "سورج مکھی کا پودا",
+            "sd": "سورج مکيءَ جو ٻوٽو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Does a wheel grow by itself?",
+          "ur": "کیا پہیہ خود سے بڑا ہوتا ہے؟",
+          "sd": "ڇا ڦيٿو پاڻ وڏو ٿئي ٿو؟"
+        }
+      ],
+      "explanationRight": {
+        "en": "A wheel cannot grow, eat, or breathe — it is non-living.",
+        "ur": "پہیہ بے جان ہے۔",
+        "sd": "ڦيٿو بي جان آهي."
+      },
+      "explanationWrong": {
+        "en": "A wheel cannot grow, eat, or breathe — it is non-living.",
+        "ur": "پہیہ بے جان ہے۔",
+        "sd": "ڦيٿو بي جان آهي."
+      }
+    },
+    {
+      "id": "sci.l1.living.01.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why is a cotton plant classified as living?",
+        "ur": "کپاس کے پودے کو جاندار کیوں کہا جاتا ہے؟",
+        "sd": "ڪپهه جي ٻوٽي کي جاندار ڇو چئبو آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "It grows, uses sunlight and water, and makes seeds",
+            "ur": "یہ بڑھتا ہے، دھوپ و پانی لیتا ہے اور بیج بناتا ہے",
+            "sd": "اهو وڌي ٿو، سج ۽ پاڻي وٺي ٿو ۽ ٻج ٺاهي ٿو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "It is green in colour",
+            "ur": "یہ صرف سبز رنگ کا ہے",
+            "sd": "اهو رڳو سائي رنگ جو آهي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "It sits in the field",
+            "ur": "یہ کھیت میں کھڑا ہے",
+            "sd": "اهو ٻنيءَ ۾ بيٺل آهي"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Think about growth and seeds.",
+          "ur": "نشوونما اور بیج یاد کریں۔",
+          "sd": "واڌ ويجهه ۽ ٻج ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Growth, water uptake, and reproduction define living organisms.",
+        "ur": "بڑھنا، پانی لینا اور بیج بنانا جاندار کی نشانیاں ہیں۔",
+        "sd": "وڌڻ ۽ ٻج ٺاهڻ جاندار جي نشاني آهي."
+      },
+      "explanationWrong": {
+        "en": "Growth, water uptake, and reproduction define living organisms.",
+        "ur": "بڑھنا، پانی لینا اور بیج بنانا جاندار کی نشانیاں ہیں۔",
+        "sd": "وڌڻ ۽ ٻج ٺاهڻ جاندار جي نشاني آهي."
+      }
+    },
+    {
+      "id": "sci.l1.living.01.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What do ALL living things need to stay alive?",
+        "ur": "تمام جانداروں کو زندہ رہنے کے لیے کیا چاہیے؟",
+        "sd": "سڀني جاندارن کي زنده رهڻ لاءِ ڇا گهرجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Electricity",
+            "ur": "بجلی",
+            "sd": "بجلي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Water and energy/food",
+            "ur": "پانی اور خوراک/توانائی",
+            "sd": "پاڻي ۽ خوراڪ/توانائي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Metal tools",
+            "ur": "دھات کے اوزار",
+            "sd": "ڌاتوءَ جا اوزار"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Humans, animals, and plants all need water.",
+          "ur": "انسان، جانور اور پودے سب کو پانی چاہیے۔",
+          "sd": "انسان، جانور ۽ ٻوٽا سڀ پاڻي گهرن ٿا."
+        }
+      ],
+      "explanationRight": {
+        "en": "All living things need water and energy to survive.",
+        "ur": "تمام جانداروں کو پانی اور خوراک درکار ہے۔",
+        "sd": "سڀني جاندارن کي پاڻي ۽ خوراڪ گهرجي."
+      },
+      "explanationWrong": {
+        "en": "All living things need water and energy to survive.",
+        "ur": "تمام جانداروں کو پانی اور خوراک درکار ہے۔",
+        "sd": "سڀني جاندارن کي پاڻي ۽ خوراڪ گهرجي."
+      }
+    },
+    {
+      "id": "sci.l1.living.01.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Can a stone reproduce or grow on its own?",
+        "ur": "کیا پتھر خود سے بڑھ سکتا ہے؟",
+        "sd": "ڇا پٿر پاڻمرادو وڌي سگهي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "No, stones are non-living",
+            "ur": "نہیں، پتھر بے جان ہے",
+            "sd": "نه، پٿر بي جان آهي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Yes, if you water it",
+            "ur": "ہاں، پانی دینے سے",
+            "sd": "ها، پاڻي ڏيڻ سان"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Yes, in winter",
+            "ur": "ہاں، سردیوں میں",
+            "sd": "ها، سياري ۾"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Stones are rocks.",
+          "ur": "پتھر بے جان ہوتا ہے۔",
+          "sd": "پٿر بي جان آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Stones do not grow or reproduce.",
+        "ur": "پتھر بے جان ہے۔",
+        "sd": "پٿر بي جان آهي."
+      },
+      "explanationWrong": {
+        "en": "Stones do not grow or reproduce.",
+        "ur": "پتھر بے جان ہے۔",
+        "sd": "پٿر بي جان آهي."
+      }
+    },
+    {
+      "id": "sci.l1.living.01.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which pair contains ONLY living things?",
+        "ur": "کس جوڑے میں صرف جاندار ہیں؟",
+        "sd": "ڪهڙي جوڙي ۾ رڳو جاندار آهن؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Bucket and clay pot",
+            "ur": "بالٹی اور مٹی کا گھڑا",
+            "sd": "بالٽي ۽ مٽيءَ جو دلو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Goat and neem tree",
+            "ur": "بکری اور نیم کا درخت",
+            "sd": "ٻڪري ۽ نم جو وڻ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Bicycle and goat",
+            "ur": "سائیکل اور بکری",
+            "sd": "سائيڪل ۽ ٻڪري"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Both must grow and need water.",
+          "ur": "دونوں کا جاندار ہونا ضروری ہے۔",
+          "sd": "ٻنهي جو جاندار هئڻ ضروري آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Both a goat and a neem tree are living things.",
+        "ur": "بکری اور نیم کا درخت دونوں جاندار ہیں۔",
+        "sd": "ٻڪري ۽ نم جو وڻ ٻئي جاندار آهن."
+      },
+      "explanationWrong": {
+        "en": "Both a goat and a neem tree are living things.",
+        "ur": "بکری اور نیم کا درخت دونوں جاندار ہیں۔",
+        "sd": "ٻڪري ۽ نم جو وڻ ٻئي جاندار آهن."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review the Core Idea",
+      "ur": "آئیے بنیادی بات دہرائیں",
+      "sd": "اچو ته بنيادي ڳالهه دهرايون"
+    },
+    "explanation": {
+      "en": "Living things — such as humans, goats, neem trees, and wheat plants — grow, need water and food, breathe, and reproduce. Non-living things — such as stones, clay bricks, water buckets, and bicycles — do not grow or breathe on their own.",
+      "ur": "جاندار اشیاء جیسے انسان، بکریاں، نیم کے درخت اور گندم کے پودے بڑھتے ہیں، سانس لیتے ہیں اور انہیں پانی و خوراک چاہیے۔ بے جان اشیاء جیسے پتھر، اینٹیں، بالٹیاں اور سائیکلیں خود سے نہیں بڑھتیں۔",
+      "sd": "جاندار شيون جهڙوڪ انسان، ٻڪريون، نم جا وڻ ۽ ڪڻڪ جا ٻوٽا وڌن ٿا، ساهه کڻن ٿا ۽ پاڻي وٺن ٿا. بي جان شيون جهڙوڪ پٿر، سرون، بالٽي ۽ سائيڪل پاڻمرادو نٿيون وڌن."
+    },
+    "example": {
+      "en": "Plants are living things even though they stay rooted in one place.",
+      "ur": "پودے ایک جگہ رہتے ہوئے بھی جاندار ہوتے ہیں کیونکہ وہ بڑھتے ہیں۔",
+      "sd": "ٻوٽا هڪ جاءِ تي رهندي به جاندار آهن ڇاڪاڻ ته اهي وڌن ٿا."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "Single National Curriculum (SNC) Pakistan — General Science Grade 3–4"
+  ]
+}

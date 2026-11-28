@@ -6,7 +6,7 @@
     "sd": "بلوچستان"
   },
   "review_status": "ai_draft",
-  "retrieved_on": "2026-11-27",
+  "retrieved_on": "2026-11-28",
   "district_count": 34,
   "facts": [
     {
@@ -25,7 +25,7 @@
       "year": "2023",
       "source_id": "pbs-census-2023-balochistan",
       "source_ref": "Derived sum of 34 districts in Table 1",
-      "retrieved_on": "2026-11-27",
+      "retrieved_on": "2026-11-28",
       "confidence": "derived",
       "notes": "Sum of official PBS Census 2023 Table 1 district populations."
     },

@@ -8,7 +8,7 @@
   },
   "tier": "tier_a",
   "review_status": "ai_draft",
-  "retrieved_on": "2026-11-27",
+  "retrieved_on": "2026-11-28",
   "facts": [
     {
       "id": "balochistan.harnai.demographics.population",
@@ -86,7 +86,7 @@
       "year": "2024-25",
       "source_id": "mnfsr-cap-2024-25",
       "source_ref": "Table 1, page 22",
-      "retrieved_on": "2026-11-27",
+      "retrieved_on": "2026-11-28",
       "confidence": "official",
       "notes": ""
     },
@@ -106,7 +106,7 @@
       "year": "2024-25",
       "source_id": "mnfsr-cap-2024-25",
       "source_ref": "Table 1, page 22",
-      "retrieved_on": "2026-11-27",
+      "retrieved_on": "2026-11-28",
       "confidence": "official",
       "notes": ""
     },
@@ -126,7 +126,7 @@
       "year": "2024-25",
       "source_id": "mnfsr-cap-2024-25",
       "source_ref": "Table 2, page 25",
-      "retrieved_on": "2026-11-27",
+      "retrieved_on": "2026-11-28",
       "confidence": "official",
       "notes": ""
     },
@@ -146,7 +146,7 @@
       "year": "2024-25",
       "source_id": "mnfsr-cap-2024-25",
       "source_ref": "Table 2, page 25",
-      "retrieved_on": "2026-11-27",
+      "retrieved_on": "2026-11-28",
       "confidence": "official",
       "notes": ""
     },
@@ -166,7 +166,7 @@
       "year": "2024-25",
       "source_id": "mnfsr-cap-2024-25",
       "source_ref": "Table 3, page 28",
-      "retrieved_on": "2026-11-27",
+      "retrieved_on": "2026-11-28",
       "confidence": "official",
       "notes": ""
     },
@@ -186,7 +186,7 @@
       "year": "2024-25",
       "source_id": "mnfsr-cap-2024-25",
       "source_ref": "Table 3, page 28",
-      "retrieved_on": "2026-11-27",
+      "retrieved_on": "2026-11-28",
       "confidence": "official",
       "notes": ""
     },
@@ -206,7 +206,7 @@
       "year": "2024-25",
       "source_id": "mnfsr-cap-2024-25",
       "source_ref": "Table 7, page 40",
-      "retrieved_on": "2026-11-27",
+      "retrieved_on": "2026-11-28",
       "confidence": "official",
       "notes": ""
     },
@@ -226,7 +226,7 @@
       "year": "2024-25",
       "source_id": "mnfsr-cap-2024-25",
       "source_ref": "Table 7, page 40",
-      "retrieved_on": "2026-11-27",
+      "retrieved_on": "2026-11-28",
       "confidence": "official",
       "notes": ""
     },
@@ -246,7 +246,7 @@
       "year": "2024-25",
       "source_id": "mnfsr-cap-2024-25",
       "source_ref": "Table 38, page 123",
-      "retrieved_on": "2026-11-27",
+      "retrieved_on": "2026-11-28",
       "confidence": "official",
       "notes": ""
     },
@@ -266,7 +266,7 @@
       "year": "2024-25",
       "source_id": "mnfsr-cap-2024-25",
       "source_ref": "Table 38, page 123",
-      "retrieved_on": "2026-11-27",
+      "retrieved_on": "2026-11-28",
       "confidence": "official",
       "notes": ""
     },
