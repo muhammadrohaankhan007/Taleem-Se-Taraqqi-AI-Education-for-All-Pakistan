@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useMemo, useRef, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { useLanguage } from '../context/LanguageContext';
@@ -45,8 +45,10 @@ export const OnboardingScreen: React.FC = () => {
   const [provinceId, setProvinceId] = useState<string>(activeProfile?.provinceId ?? '');
   const [districtId, setDistrictId] = useState<string>(activeProfile?.districtId ?? '');
   const [districtQuery, setDistrictQuery] = useState('');
+  const [highlightedIdx, setHighlightedIdx] = useState<number>(-1);
   const [tehsil, setTehsil] = useState<string>(activeProfile?.tehsil ?? '');
   const [showHelp, setShowHelp] = useState(false);
+  const optionRefs = useRef<Record<string, HTMLButtonElement | null>>({});
 
   // Step 4: livelihoods
   const [selectedLivelihoods, setSelectedLivelihoods] = useState<string[]>(
@@ -112,6 +114,42 @@ export const OnboardingScreen: React.FC = () => {
     }
     setName('');
     goStep('area');
+  };
+
+  const handleSelectDistrict = (id: string, idx: number) => {
+    setDistrictId(id);
+    setHighlightedIdx(idx);
+    setFormError(null);
+  };
+
+  const handleDistrictKeyDown = (e: React.KeyboardEvent) => {
+    if (filteredDistricts.length === 0) return;
+    if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      const nextIdx =
+        highlightedIdx < filteredDistricts.length - 1 ? highlightedIdx + 1 : 0;
+      setHighlightedIdx(nextIdx);
+      const target = filteredDistricts[nextIdx];
+      if (target) {
+        optionRefs.current[target.id]?.scrollIntoView({ block: 'nearest' });
+      }
+    } else if (e.key === 'ArrowUp') {
+      e.preventDefault();
+      const prevIdx =
+        highlightedIdx > 0 ? highlightedIdx - 1 : filteredDistricts.length - 1;
+      setHighlightedIdx(prevIdx);
+      const target = filteredDistricts[prevIdx];
+      if (target) {
+        optionRefs.current[target.id]?.scrollIntoView({ block: 'nearest' });
+      }
+    } else if (e.key === 'Enter') {
+      const idxToPick = highlightedIdx >= 0 && highlightedIdx < filteredDistricts.length ? highlightedIdx : 0;
+      const target = filteredDistricts[idxToPick];
+      if (target) {
+        e.preventDefault();
+        handleSelectDistrict(target.id, idxToPick);
+      }
+    }
   };
 
   const handleAreaContinue = () => {
@@ -209,11 +247,10 @@ export const OnboardingScreen: React.FC = () => {
                     data-testid={`onboarding-lang-${item.code}`}
                     aria-pressed={active}
                     onClick={() => handleLanguageSelect(item.code)}
-                    className={`min-h-[72px] p-4 rounded-xl border-2 font-bold flex items-center justify-between transition-colors ${item.font} ${
-                      active
-                        ? 'border-teal-800 bg-teal-50 text-teal-950'
-                        : 'border-stone-200 bg-white hover:border-teal-400 text-stone-800'
-                    }`}
+                    className={`min-h-[72px] p-4 rounded-xl border-2 font-bold flex items-center justify-between transition-colors ${item.font} ${active
+                      ? 'border-teal-800 bg-teal-50 text-teal-950'
+                      : 'border-stone-200 bg-white hover:border-teal-400 text-stone-800'
+                      }`}
                   >
                     <span>{t(`common:${item.key}`)}</span>
                     {active && <Check className="w-5 h-5 text-teal-800" />}
@@ -312,11 +349,10 @@ export const OnboardingScreen: React.FC = () => {
                       data-testid={`role-${r.id}`}
                       aria-pressed={role === r.id}
                       onClick={() => setRole(r.id)}
-                      className={`p-3 rounded-xl border-2 text-xs font-bold min-h-[48px] transition-colors ${
-                        role === r.id
-                          ? 'border-teal-800 bg-teal-50 text-teal-950'
-                          : 'border-stone-200 bg-white text-stone-700 hover:border-stone-400'
-                      }`}
+                      className={`p-3 rounded-xl border-2 text-xs font-bold min-h-[48px] transition-colors ${role === r.id
+                        ? 'border-teal-800 bg-teal-50 text-teal-950'
+                        : 'border-stone-200 bg-white text-stone-700 hover:border-stone-400'
+                        }`}
                     >
                       {t(`onboarding:${r.key}`)}
                     </button>
@@ -335,11 +371,10 @@ export const OnboardingScreen: React.FC = () => {
                       type="button"
                       aria-pressed={avatar === av}
                       onClick={() => setAvatar(av)}
-                      className={`w-12 h-12 rounded-xl border-2 text-2xl flex items-center justify-center ${
-                        avatar === av
-                          ? 'border-teal-800 bg-teal-50'
-                          : 'border-stone-200 bg-white hover:border-stone-400'
-                      }`}
+                      className={`w-12 h-12 rounded-xl border-2 text-2xl flex items-center justify-center ${avatar === av
+                        ? 'border-teal-800 bg-teal-50'
+                        : 'border-stone-200 bg-white hover:border-stone-400'
+                        }`}
                     >
                       {av}
                     </button>
@@ -416,6 +451,8 @@ export const OnboardingScreen: React.FC = () => {
                     setProvinceId(e.target.value);
                     setDistrictId('');
                     setDistrictQuery('');
+                    setHighlightedIdx(-1);
+                    setFormError(null);
                   }}
                   className="w-full min-h-[48px] px-3.5 py-2.5 rounded-xl border border-stone-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-teal-700"
                 >
@@ -441,41 +478,70 @@ export const OnboardingScreen: React.FC = () => {
                     data-testid="district-search-input"
                     type="search"
                     value={districtQuery}
-                    onChange={(e) => setDistrictQuery(e.target.value)}
+                    onChange={(e) => {
+                      setDistrictQuery(e.target.value);
+                      setHighlightedIdx(0);
+                    }}
+                    onKeyDown={handleDistrictKeyDown}
                     placeholder={t('onboarding:districtSearchPlaceholder')}
                     className="w-full min-h-[48px] px-3.5 py-2.5 rounded-xl border border-stone-300 text-sm focus:outline-none focus:ring-2 focus:ring-teal-700"
                   />
                   <div
                     role="listbox"
+                    tabIndex={0}
                     aria-label={t('onboarding:districtLabel')}
-                    className="max-h-56 overflow-y-auto border border-stone-200 rounded-xl divide-y divide-stone-100"
+                    data-testid="district-listbox"
+                    onKeyDown={handleDistrictKeyDown}
+                    className="max-h-[244px] overflow-y-auto overscroll-contain touch-pan-y scroll-py-1 border border-stone-200 rounded-xl divide-y divide-stone-100 bg-white"
                   >
-                    {filteredDistricts.map((d) => {
+                    {filteredDistricts.map((d, idx) => {
                       const active = d.id === districtId;
+                      const highlighted = idx === highlightedIdx;
                       return (
                         <button
                           key={d.id}
+                          ref={(el) => {
+                            optionRefs.current[d.id] = el;
+                          }}
                           type="button"
                           role="option"
                           aria-selected={active}
                           data-testid={`district-option-${d.id}`}
-                          onClick={() => setDistrictId(d.id)}
-                          className={`w-full px-4 py-3 text-start text-sm flex items-center justify-between min-h-[48px] transition-colors ${
+                          onClick={() => handleSelectDistrict(d.id, idx)}
+                          className={`w-full px-4 py-3 text-start text-sm flex items-center justify-between gap-2 min-h-[48px] select-none cursor-pointer touch-manipulation transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-teal-700 ${
                             active
                               ? 'bg-teal-50 text-teal-950 font-bold'
+                              : highlighted
+                              ? 'bg-stone-100 text-stone-950'
                               : 'bg-white hover:bg-stone-50 text-stone-800'
                           }`}
                         >
-                          <span className="flex items-center gap-2">
-                            <MapPin className="w-4 h-4 text-teal-700 shrink-0" />
-                            <span>{d.name[lang]}</span>
+                          <span className="flex items-center gap-2.5 pointer-events-none min-w-0">
+                            <MapPin
+                              data-testid={`district-pin-${d.id}`}
+                              className="w-4 h-4 text-teal-700 shrink-0"
+                            />
+                            <span data-testid={`district-name-${d.id}`} className="truncate">
+                              {d.name[lang]}
+                            </span>
                           </span>
-                          <span className="text-[11px] font-semibold text-stone-500">
-                            {d.tier === 'tier_a'
-                              ? 'Tier A'
-                              : d.tier === 'tier_b'
-                              ? 'Tier B'
-                              : 'Tier C'}
+                          <span className="flex items-center gap-2 pointer-events-none shrink-0">
+                            <span
+                              data-testid={`district-tier-${d.id}`}
+                              className="text-[11px] font-semibold text-stone-500"
+                            >
+                              {d.tier === 'tier_a'
+                                ? 'Tier A'
+                                : d.tier === 'tier_b'
+                                ? 'Tier B'
+                                : 'Tier C'}
+                            </span>
+                            {active && (
+                              <Check
+                                data-testid={`district-check-${d.id}`}
+                                className="w-4 h-4 text-teal-800 shrink-0"
+                              />
+                            )}
                           </span>
                         </button>
                       );
@@ -484,21 +550,34 @@ export const OnboardingScreen: React.FC = () => {
                 </div>
               )}
 
-              {/* Honest Tier A / B / C banner */}
+              {/* Visible selected-district confirmation + honest Tier A / B / C banner */}
               {selectedDistrict && (
                 <div
                   data-testid="district-tier-banner"
-                  className={`p-3.5 rounded-xl border text-xs font-semibold ${
+                  className={`p-3.5 rounded-xl border text-xs space-y-1 ${
                     selectedDistrict.tier === 'tier_a'
-                      ? 'bg-teal-50 border-teal-200 text-teal-900'
-                      : 'bg-amber-50 border-amber-200 text-amber-900'
+                      ? 'bg-teal-50 border-teal-200 text-teal-950'
+                      : 'bg-amber-50 border-amber-200 text-amber-950'
                   }`}
                 >
-                  {selectedDistrict.tier === 'tier_a'
-                    ? t('onboarding:tierABadge')
-                    : selectedDistrict.tier === 'tier_b'
-                    ? t('onboarding:tierBBadge')
-                    : t('onboarding:tierCBadge')}
+                  <p
+                    data-testid="selected-district-summary"
+                    className="font-bold flex items-center gap-1.5"
+                  >
+                    <Check className="w-4 h-4 text-teal-800 shrink-0" />
+                    <span>
+                      {t('onboarding:selectedDistrictLabel', {
+                        name: selectedDistrict.name[lang],
+                      })}
+                    </span>
+                  </p>
+                  <p className="font-semibold">
+                    {selectedDistrict.tier === 'tier_a'
+                      ? t('onboarding:tierABadge')
+                      : selectedDistrict.tier === 'tier_b'
+                      ? t('onboarding:tierBBadge')
+                      : t('onboarding:tierCBadge')}
+                  </p>
                 </div>
               )}
 
@@ -583,11 +662,10 @@ export const OnboardingScreen: React.FC = () => {
                   <label
                     key={item.id}
                     data-testid={`livelihood-${item.id}`}
-                    className={`p-3.5 rounded-xl border-2 text-xs sm:text-sm font-semibold flex items-start gap-3 cursor-pointer min-h-[56px] transition-colors ${
-                      checked
-                        ? 'border-teal-800 bg-teal-50 text-teal-950'
-                        : 'border-stone-200 bg-white hover:border-stone-400 text-stone-800'
-                    }`}
+                    className={`p-3.5 rounded-xl border-2 text-xs sm:text-sm font-semibold flex items-start gap-3 cursor-pointer min-h-[56px] transition-colors ${checked
+                      ? 'border-teal-800 bg-teal-50 text-teal-950'
+                      : 'border-stone-200 bg-white hover:border-stone-400 text-stone-800'
+                      }`}
                   >
                     <input
                       type="checkbox"

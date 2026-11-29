@@ -135,6 +135,7 @@
     "provinceLabel": "صوبہ",
     "provincePlaceholder": "صوبہ منتخب کریں...",
     "districtLabel": "ضلع",
+    "selectedDistrictLabel": "منتخب ضلع: {{name}}",
     "districtSearchPlaceholder": "ضلع کا نام تلاش کریں...",
     "tehsilLabel": "تحصیل / قصبہ (اختیاری)",
     "tehsilPlaceholder": "مثلاً شجاع آباد، رتوڈیرو، کورنگی",

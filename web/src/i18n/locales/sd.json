@@ -135,6 +135,7 @@
     "provinceLabel": "صوبو",
     "provincePlaceholder": "صوبو چونڊيو...",
     "districtLabel": "ضلعو",
+    "selectedDistrictLabel": "چونڊيل ضلعو: {{name}}",
     "districtSearchPlaceholder": "ضلعي جو نالو ڳوليو...",
     "tehsilLabel": "تعلقو / شهر (اختياري)",
     "tehsilPlaceholder": "جهڙوڪ رتو ديرو، شجاع آباد، ڪورنگي",

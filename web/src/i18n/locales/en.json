@@ -135,6 +135,7 @@
     "provinceLabel": "Province",
     "provincePlaceholder": "Select a province...",
     "districtLabel": "District",
+    "selectedDistrictLabel": "Selected district: {{name}}",
     "districtSearchPlaceholder": "Search district by name...",
     "tehsilLabel": "Tehsil / Town (optional)",
     "tehsilPlaceholder": "e.g. Shujabad, Ratodero, Korangi",
