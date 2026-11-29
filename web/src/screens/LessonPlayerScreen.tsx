@@ -43,13 +43,15 @@ function computeNextStreak(lastStudiedDate: string | undefined, currentStreak: n
 export const LessonPlayerScreen: React.FC = () => {
   const { lessonId } = useParams<{ lessonId: string }>();
   const navigate = useNavigate();
-  const { t } = useTranslation(['lessons', 'common']);
+  const { t } = useTranslation(['lessons', 'common', 'errors']);
   const { lang } = useLanguage();
   const { activeProfile, updateActiveProfile } = useAuth();
   const missingLabel = t('common:notYetTranslated');
 
   const [loadedId, setLoadedId] = useState<string>('');
   const [lesson, setLesson] = useState<Lesson | undefined>(undefined);
+  const [loadFailed, setLoadFailed] = useState(false);
+  const [reloadNonce, setReloadNonce] = useState(0);
   const [step, setStep] = useState<LessonStep>('objective');
   const [quizScores, setQuizScores] = useState<Record<string, boolean>>({});
   const [quizFinalized, setQuizFinalized] = useState(false);
@@ -60,26 +62,35 @@ export const LessonPlayerScreen: React.FC = () => {
 
   const districtId = activeProfile?.districtId ?? null;
   const provinceId = activeProfile?.provinceId ?? null;
-  const currentId = lessonId ?? '';
+  const currentId = `${lessonId ?? ''}:${reloadNonce}`;
   const loadingLesson = loadedId !== currentId;
 
   useEffect(() => {
     let active = true;
     async function loadCurrent() {
-      const found = currentId ? await loadLessonById(currentId) : undefined;
-      if (active) {
-        setLesson(found);
-        setLoadedId(currentId);
-        setStep('objective');
-        setQuizScores({});
-        setQuizFinalized(false);
+      try {
+        const found = lessonId ? await loadLessonById(lessonId) : undefined;
+        if (active) {
+          setLesson(found);
+          setLoadFailed(false);
+          setLoadedId(currentId);
+          setStep('objective');
+          setQuizScores({});
+          setQuizFinalized(false);
+        }
+      } catch {
+        if (active) {
+          setLesson(undefined);
+          setLoadFailed(true);
+          setLoadedId(currentId);
+        }
       }
     }
     void loadCurrent();
     return () => {
       active = false;
     };
-  }, [currentId]);
+  }, [lessonId, currentId]);
 
   useEffect(() => {
     let active = true;
@@ -103,6 +114,37 @@ export const LessonPlayerScreen: React.FC = () => {
     return (
       <div className="max-w-3xl mx-auto px-4 py-12 text-center text-sm text-stone-500">
         {t('common:loading')}
+      </div>
+    );
+  }
+
+  if (loadFailed) {
+    return (
+      <div
+        role="alert"
+        data-testid="lesson-load-error"
+        className="max-w-lg mx-auto px-4 py-12 text-center space-y-4"
+      >
+        <p className="text-sm font-bold text-rose-900 bg-rose-50 border border-rose-200 rounded-xl p-4">
+          {t('errors:lessonLoadFailed')}
+        </p>
+        <div className="flex flex-wrap items-center justify-center gap-3">
+          <button
+            type="button"
+            data-testid="lesson-retry-load-btn"
+            onClick={() => setReloadNonce((n) => n + 1)}
+            className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-teal-900 hover:bg-teal-950 text-white text-xs font-bold min-h-[44px]"
+          >
+            <RotateCcw className="w-4 h-4" />
+            <span>{t('errors:retryLoad')}</span>
+          </button>
+          <Link
+            to="/lessons"
+            className="inline-flex items-center gap-2 px-5 py-3 rounded-xl border border-stone-300 bg-white text-stone-800 text-xs font-bold min-h-[44px]"
+          >
+            <span>{t('lessons:backToCurriculum')}</span>
+          </Link>
+        </div>
       </div>
     );
   }

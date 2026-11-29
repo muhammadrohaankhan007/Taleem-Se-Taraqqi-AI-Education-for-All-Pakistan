@@ -369,6 +369,8 @@
     "selectProvinceDistrict": "Please select both a province and a district.",
     "notFoundTitle": "Page not found",
     "notFoundBody": "The page you requested does not exist.",
-    "goHome": "Return to front page"
+    "goHome": "Return to front page",
+    "lessonLoadFailed": "Could not load this lesson right now. Check your internet connection and try again.",
+    "retryLoad": "Retry loading lesson"
   }
 }

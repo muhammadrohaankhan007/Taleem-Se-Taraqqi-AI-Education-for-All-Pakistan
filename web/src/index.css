@@ -10,6 +10,17 @@
     background-color: #faf8f4;
     color: #0f172a;
     -webkit-tap-highlight-color: transparent;
+    overflow-x: hidden;
+  }
+
+  /* Accessible visible keyboard focus indicator across all interactive controls */
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #0f766e;
+    outline-offset: 2px;
   }
 
   /* Default Urdu body: Noto Naskh Arabic for reliable low-RAM legibility (ADR-003, Section 9.6) */

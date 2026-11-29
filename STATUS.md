@@ -3,6 +3,12 @@
 *Last Updated: 2026-11-27 · Branch: `feat/react-web-prototype` · Workspace: `D:\dev\taleem-se-taraqqi`*
 
 > **Boundary Guarantee:** Parked folders (`mobile/`, `backend/`, `admin-web/`, `docker-compose.yml`) are 100% untouched.
+>
+> **Storage / Backend Honesty:**
+> - **Firebase:** Optional Google Sign-In only (local `DEMO` sign-in when `VITE_FIREBASE_*` keys are unset).
+> - **Learner Progress & Family Profiles:** Stored strictly in browser `localStorage` (not a cloud database), with JSON export & delete in `/settings`.
+> - **District Statistics:** Static JSON files (`web/src/data/districts/*.json`) generated from official PDFs and bundled into the Vite build.
+> - **`backend/` & `mobile/`:** Not used in this web prototype.
 
 ## Phase Progress
 
@@ -29,5 +35,9 @@
   - **Part 3 New Subjects:** Added **21 new trilingual lessons** (**7 Science**, **7 Agriculture**, **7 Health & Safety** with mandatory `"When to Get Professional Help"` box, zero dosing/chemical quantities, cited to SNC/PARC/WHO/UNICEF/NDMA/MoNHSRC).
   - **Part 4 Start-a-Business (`/business`):** Built Opportunity Finder (district top crops/livestock with clear non-guarantee disclaimer + derived formula), **9 Business Basics lessons (L2–L3)** (**62 total lessons** across 6 subjects), AMIS honest `"Data pending"`, and **4 tested Practice Simulators** (`Profit & Loss`, `Break-Even`, `Monthly Budget`, `Local Unit Converter`) with `"Practice tool — your numbers, not real prices"` banner.
   - **Part 5 Safety & Gates:** Extended `safetyEngine.ts` with Phase D dosage/chlorine/bleach/pesticide/diagnosis refusals in `en`/`ur`/`sd`, built live `HealthHubScreen.tsx`, added comprehensive Vitest + Playwright E2E + dead-control crawler.
-- [ ] **Phase E: Dashboards (learner/parent/facilitator), Ustad grounded tutor**
-- [ ] **Phase F: Release build, Netlify deploy notes, demo script**
+- [ ] **Phase E: Dashboards (learner/parent/facilitator), Ustad grounded tutor** *(Deferred — not started before demo)*
+- [x] **Phase F: Deploy-Ready Prototype (Vercel) + Demo Pack** *(COMPLETE)*
+  - Added [web/vercel.json](web/vercel.json) SPA rewrite for deep-route reloads (`/lesson/...`, `/business`, `/district`, `/review`).
+  - Added route-level `React.lazy()` + `Suspense` splitting in `App.tsx`, friendly chunk-load error retry UI in `LessonPlayerScreen.tsx`, and keyboard `:focus-visible` outlines in `index.css`.
+  - Switched Playwright E2E to run against the **production build** (`npx vite preview`), verifying local bundled fonts (0 external CDN requests), phone-width (`390×844`) zero-overflow QA crawler, reload & back/forward across all routes, and 24 phone screenshots in `demo/screenshots/`.
+  - Created complete Demo Pack (`demo/DEMO_SCRIPT.md`, `demo/FALLBACKS.md`, `demo/WHAT_IS_REAL.md`, `demo/QUESTIONS_AND_ANSWERS.md`), `reports/QA_REPORT.md`, and Vercel/Firebase `HUMAN_TODO.md`.

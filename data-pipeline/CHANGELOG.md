@@ -1,5 +1,8 @@
 # Data Pipeline Changelog
 
+## 2026-11-29 — Phase F (Production Build Verification)
+- Re-verified `audit_spotcheck.py` (40/40 PASS, 0 FAIL) and `validate.py` (136 districts, 2,489 facts, 0 errors) against the Vercel production build and Demo Pack (`demo/WHAT_IS_REAL.md`).
+
 ## 2026-11-28 — Phase D (Part 1 Independent Audit & Alias Recovery)
 - Added independent spot-check auditor `data-pipeline/audit_spotcheck.py` using `pdfplumber` (`pdfminer.six` backend — does not import `extract_*.py` or `pypdf`) with fixed seed `20261128`.
 - **Spot-Check Result:** **40/40 PASS (0 FAIL)** across all 5 regions (Crops, Livestock, Demographics); full report at `data-pipeline/reports/spotcheck.md`.
