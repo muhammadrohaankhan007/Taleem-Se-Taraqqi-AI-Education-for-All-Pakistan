@@ -1,609 +1,655 @@
-import React, { useState } from 'react';
-import {
-  getLessonById,
-  getNextLesson,
-  getPreviousLesson,
-  SUBJECTS_MAP,
-} from '../data/curriculumData';
+import React, { useEffect, useState } from 'react';
+import { Link, useNavigate, useParams } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
+import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
-import { tts } from '../services/tts';
 import {
-  markLessonCompleted,
-  isLessonCompleted,
-  isLessonUnlocked,
-} from '../services/storage';
-import { TracingCanvasTool } from '../components/tools/TracingCanvasTool';
-import { PulleyLeverSimulatorTool } from '../components/tools/PulleyLeverSimulatorTool';
-import { CashRegisterTool } from '../components/tools/CashRegisterTool';
-import { WaterPurifierTool } from '../components/tools/WaterPurifierTool';
-import { FarmProfitCalculatorTool } from '../components/tools/FarmProfitCalculatorTool';
-import { HealthTriageTool } from '../components/tools/HealthTriageTool';
+  getLessonSummariesBySubject,
+  loadLessonById,
+} from '../services/lessonLoader';
+import { resolveLocalized, type Lesson } from '../schemas/lessonSchema';
+import { loadDistrictProfile, loadProvinceProfile } from '../services/districtLoader';
+import type { DistrictProfile, ProvinceProfile } from '../schemas/districtSchema';
+import { evaluateMastery, scheduleReviewItem } from '../services/spacedReview';
+import { ExerciseRenderer } from '../components/ExerciseRenderer';
+import { ListenButton } from '../components/ListenButton';
 import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
-  FlaskConical,
-  HelpCircle,
-  Trophy,
-  Volume2,
   CheckCircle2,
-  XCircle,
+  AlertTriangle,
   Sparkles,
-  ChevronRight,
+  RotateCcw,
+  ShieldAlert,
 } from 'lucide-react';
-import confetti from 'canvas-confetti';
 
-interface Props {
-  lessonId: string;
-  onBackToSyllabus: () => void;
-  onNavigateLesson: (nextLessonId: string) => void;
+type LessonStep = 'objective' | 'explain' | 'worked' | 'guided' | 'independent' | 'quiz';
+
+const STEPS: LessonStep[] = ['objective', 'explain', 'worked', 'guided', 'independent', 'quiz'];
+
+function computeNextStreak(lastStudiedDate: string | undefined, currentStreak: number): {
+  gentleStreakDays: number;
+  lastStudiedDate: string;
+} {
+  const today = new Date().toISOString().slice(0, 10);
+  if (lastStudiedDate === today) {
+    return { gentleStreakDays: Math.max(1, currentStreak), lastStudiedDate: today };
+  }
+  return { gentleStreakDays: Math.max(1, currentStreak + 1), lastStudiedDate: today };
 }
 
-type LessonTab = 'concept' | 'lab' | 'exercises' | 'completion';
+export const LessonPlayerScreen: React.FC = () => {
+  const { lessonId } = useParams<{ lessonId: string }>();
+  const navigate = useNavigate();
+  const { t } = useTranslation(['lessons', 'common', 'errors']);
+  const { lang } = useLanguage();
+  const { activeProfile, updateActiveProfile } = useAuth();
+  const missingLabel = t('common:notYetTranslated');
 
-export const LessonPlayerScreen: React.FC<Props> = ({
-  lessonId,
-  onBackToSyllabus,
-  onNavigateLesson,
-}) => {
-  const { lang, isUrdu, isSindhi, t } = useLanguage();
-  const [activeTab, setActiveTab] = useState<LessonTab>('concept');
+  const [loadedId, setLoadedId] = useState<string>('');
+  const [lesson, setLesson] = useState<Lesson | undefined>(undefined);
+  const [loadFailed, setLoadFailed] = useState(false);
+  const [reloadNonce, setReloadNonce] = useState(0);
+  const [step, setStep] = useState<LessonStep>('objective');
+  const [quizScores, setQuizScores] = useState<Record<string, boolean>>({});
+  const [quizFinalized, setQuizFinalized] = useState(false);
+  const [quizAttemptKey, setQuizAttemptKey] = useState(0);
 
-  const lesson = getLessonById(lessonId);
-  const nextLesson = getNextLesson(lessonId);
-  const prevLesson = getPreviousLesson(lessonId);
+  const [districtData, setDistrictData] = useState<DistrictProfile | null>(null);
+  const [provinceData, setProvinceData] = useState<ProvinceProfile | null>(null);
 
-  // Exercises State
-  const [selectedAnswers, setSelectedAnswers] = useState<Record<string, string>>({});
-  const [exerciseChecked, setExerciseChecked] = useState<Record<string, boolean>>({});
+  const districtId = activeProfile?.districtId ?? null;
+  const provinceId = activeProfile?.provinceId ?? null;
+  const currentId = `${lessonId ?? ''}:${reloadNonce}`;
+  const loadingLesson = loadedId !== currentId;
 
-  if (!lesson) {
+  useEffect(() => {
+    let active = true;
+    async function loadCurrent() {
+      try {
+        const found = lessonId ? await loadLessonById(lessonId) : undefined;
+        if (active) {
+          setLesson(found);
+          setLoadFailed(false);
+          setLoadedId(currentId);
+          setStep('objective');
+          setQuizScores({});
+          setQuizFinalized(false);
+        }
+      } catch {
+        if (active) {
+          setLesson(undefined);
+          setLoadFailed(true);
+          setLoadedId(currentId);
+        }
+      }
+    }
+    void loadCurrent();
+    return () => {
+      active = false;
+    };
+  }, [lessonId, currentId]);
+
+  useEffect(() => {
+    let active = true;
+    async function loadGeo() {
+      const [d, p] = await Promise.all([
+        districtId ? loadDistrictProfile(districtId) : Promise.resolve(null),
+        provinceId ? loadProvinceProfile(provinceId) : Promise.resolve(null),
+      ]);
+      if (active) {
+        setDistrictData(d);
+        setProvinceData(p);
+      }
+    }
+    void loadGeo();
+    return () => {
+      active = false;
+    };
+  }, [districtId, provinceId]);
+
+  if (loadingLesson) {
     return (
-      <div className="p-8 text-center">
-        <p>Lesson not found.</p>
-        <button onClick={onBackToSyllabus} className="mt-4 px-4 py-2 bg-teal-700 text-white rounded-xl">
-          Back
-        </button>
+      <div className="max-w-3xl mx-auto px-4 py-12 text-center text-sm text-stone-500">
+        {t('common:loading')}
       </div>
     );
   }
 
-  const subject = SUBJECTS_MAP[lesson.subjectId];
-  const alreadyCompleted = isLessonCompleted(lesson.id);
+  if (loadFailed) {
+    return (
+      <div
+        role="alert"
+        data-testid="lesson-load-error"
+        className="max-w-lg mx-auto px-4 py-12 text-center space-y-4"
+      >
+        <p className="text-sm font-bold text-rose-900 bg-rose-50 border border-rose-200 rounded-xl p-4">
+          {t('errors:lessonLoadFailed')}
+        </p>
+        <div className="flex flex-wrap items-center justify-center gap-3">
+          <button
+            type="button"
+            data-testid="lesson-retry-load-btn"
+            onClick={() => setReloadNonce((n) => n + 1)}
+            className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-teal-900 hover:bg-teal-950 text-white text-xs font-bold min-h-[44px]"
+          >
+            <RotateCcw className="w-4 h-4" />
+            <span>{t('errors:retryLoad')}</span>
+          </button>
+          <Link
+            to="/lessons"
+            className="inline-flex items-center gap-2 px-5 py-3 rounded-xl border border-stone-300 bg-white text-stone-800 text-xs font-bold min-h-[44px]"
+          >
+            <span>{t('lessons:backToCurriculum')}</span>
+          </Link>
+        </div>
+      </div>
+    );
+  }
 
-  // Audio Speech Handler
-  const speakLessonConcept = () => {
-    const textToRead = `${lesson.title[lang]}. ${lesson.content.introduction[lang]}. ${lesson.content.keyConcepts
-      .map((k) => `${k.title[lang]}: ${k.description[lang]}`)
-      .join(' ')}`;
-    tts.speak(textToRead, lang);
+  if (!lesson) {
+    return (
+      <div className="max-w-3xl mx-auto px-4 py-12 text-center space-y-4">
+        <p className="text-base font-bold text-stone-900">{t('lessons:lessonNotFound')}</p>
+        <Link
+          to="/lessons"
+          className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-teal-900 text-white text-xs font-bold min-h-[44px]"
+        >
+          <ArrowLeft className="w-4 h-4 rtl:rotate-180" />
+          <span>{t('lessons:backToCurriculum')}</span>
+        </Link>
+      </div>
+    );
+  }
+
+  const subjectLessons = getLessonSummariesBySubject(lesson.subject);
+  const currentIdx = subjectLessons.findIndex((l) => l.id === lesson.id);
+  const nextLesson = currentIdx >= 0 ? subjectLessons[currentIdx + 1] : undefined;
+
+  const titleText = resolveLocalized(lesson.title, lang, missingLabel);
+  const objectiveText = resolveLocalized(lesson.objective, lang, missingLabel);
+  const guidedItem = lesson.practice[0];
+  const independentItems = lesson.practice.slice(1);
+
+  const stepIndex = STEPS.indexOf(step);
+  const stepLabels: Record<LessonStep, string> = {
+    objective: t('lessons:step1Objective'),
+    explain: t('lessons:step2Explain'),
+    worked: t('lessons:step3Worked'),
+    guided: t('lessons:step4Guided'),
+    independent: t('lessons:step5Independent'),
+    quiz: t('lessons:step6Quiz'),
   };
 
-  const handleSelectOption = (exerciseId: string, optionId: string) => {
-    setSelectedAnswers((prev) => ({ ...prev, [exerciseId]: optionId }));
-    setExerciseChecked((prev) => ({ ...prev, [exerciseId]: false }));
-  };
+  const answeredQuizCount = Object.keys(quizScores).length;
+  const quizCorrectCount = Object.values(quizScores).filter(Boolean).length;
+  const quizOutcome = evaluateMastery(quizCorrectCount, lesson.quiz.length);
 
-  const handleCheckExercises = () => {
-    const checkedMap: Record<string, boolean> = {};
-    let correctCount = 0;
+  const handleFinalizeQuiz = () => {
+    setQuizFinalized(true);
+    if (!activeProfile) return;
 
-    lesson.exercises.forEach((ex) => {
-      checkedMap[ex.id] = true;
-      if (selectedAnswers[ex.id] === ex.correctAnswer) {
-        correctCount++;
-      }
+    const existingMastery = activeProfile.lessonMastery?.[lesson.id];
+    const updatedMastery = {
+      ...(activeProfile.lessonMastery ?? {}),
+      [lesson.id]: {
+        lessonId: lesson.id,
+        scorePct: quizOutcome.scorePct,
+        correctCount: quizCorrectCount,
+        totalCount: lesson.quiz.length,
+        passed: quizOutcome.passed || Boolean(existingMastery?.passed),
+        attempts: (existingMastery?.attempts ?? 0) + 1,
+        lastAttemptAt: new Date().toISOString(),
+      },
+    };
+
+    const existingQueue = activeProfile.reviewQueue ?? [];
+    const skill = lesson.skills[0] ?? lesson.id;
+    const prevReview = existingQueue.find((r) => r.lessonId === lesson.id);
+    const nextReview = scheduleReviewItem(prevReview, lesson.id, skill, quizOutcome.passed);
+    const updatedQueue = [
+      ...existingQueue.filter((r) => r.lessonId !== lesson.id),
+      nextReview,
+    ];
+
+    const streak = computeNextStreak(
+      activeProfile.lastStudiedDate,
+      activeProfile.gentleStreakDays ?? 0,
+    );
+
+    updateActiveProfile({
+      lessonMastery: updatedMastery,
+      reviewQueue: updatedQueue,
+      stars: activeProfile.stars + (quizOutcome.passed ? 10 : 2),
+      gentleStreakDays: streak.gentleStreakDays,
+      lastStudiedDate: streak.lastStudiedDate,
     });
-
-    setExerciseChecked(checkedMap);
-
-    if (correctCount === lesson.exercises.length) {
-      markLessonCompleted(lesson.id, 100);
-      try {
-        confetti({ particleCount: 40, spread: 60, origin: { y: 0.6 } });
-      } catch {}
-      const praise = isSindhi
-        ? 'شاباس! سڀ جواب صحيح آهن.'
-        : isUrdu
-        ? 'شاباش! تمام سوالات کے درست جوابات۔'
-        : 'Excellent! All exercise answers are correct.';
-      tts.speak(praise, lang);
-      setActiveTab('completion');
-    } else {
-      const retryMsg = isSindhi
-        ? 'ڪجهه جواب غلط آهن، مهرباني ڪري استاد جي سمجهاڻي ڏسي وري ڪوشش ڪريو.'
-        : isUrdu
-        ? 'کچھ جوابات غلط ہیں، استاد کی وضاحت دیکھ کر دوبارہ کوشش کریں۔'
-        : 'Some answers are incorrect. Review the teacher explanation and try again.';
-      tts.speak(retryMsg, lang);
-    }
   };
 
-  const handleManualComplete = () => {
-    markLessonCompleted(lesson.id, 100);
-    try {
-      confetti({ particleCount: 50, spread: 70, origin: { y: 0.5 } });
-    } catch {}
-    setActiveTab('completion');
+  const handleRetryQuiz = () => {
+    setQuizScores({});
+    setQuizFinalized(false);
+    setQuizAttemptKey((k) => k + 1);
   };
+
+  const renderDistrictFactCard = (
+    category: 'crops' | 'livestock' | 'demographics',
+    introText: string,
+  ) => {
+    const pickFacts = (profile: DistrictProfile | ProvinceProfile | null) =>
+      profile
+        ? profile.facts.filter((f) => f.category === category && f.value !== null).slice(0, 3)
+        : [];
+
+    const districtFacts = pickFacts(districtData);
+    const useDistrict = districtFacts.length > 0 && districtData !== null;
+    const chosenFacts = useDistrict ? districtFacts : pickFacts(provinceData);
+    const placeName = useDistrict
+      ? districtData.name[lang]
+      : provinceData
+      ? provinceData.name[lang]
+      : t('common:dataPending');
+
+    const factLines = chosenFacts.map((f) => ({
+      label: f.label[lang],
+      value: `${(f.value ?? 0).toLocaleString()} ${f.unit}`,
+      source: f.source_ref,
+      year: f.year,
+    }));
+
+    return (
+      <div
+        data-testid="lesson-district-fact"
+        className="p-4 rounded-xl bg-teal-50/70 border border-teal-200 space-y-2.5"
+      >
+        <p className="text-xs font-bold text-teal-950">{introText}</p>
+        {factLines.length > 0 ? (
+          <div className="space-y-1.5">
+            {factLines.map((f, i) => (
+              <div
+                key={i}
+                className="flex flex-wrap items-center justify-between gap-2 bg-white border border-teal-100 rounded-lg px-3 py-2 text-xs"
+              >
+                <span className="font-bold text-stone-900">
+                  {placeName} · {f.label}
+                </span>
+                <span className="font-bold text-teal-900">{f.value}</span>
+              </div>
+            ))}
+            <p className="text-[11px] text-teal-800">
+              {t('lessons:districtFactSource', {
+                source: factLines[0].source,
+                year: factLines[0].year,
+              })}
+            </p>
+          </div>
+        ) : (
+          <p className="text-xs text-amber-900 bg-amber-50 border border-amber-200 rounded-lg p-3">
+            {t('lessons:districtFactPending')}
+          </p>
+        )}
+      </div>
+    );
+  };
+
+  const progressPct = Math.round(((stepIndex + 1) / STEPS.length) * 100);
 
   return (
-    <div className="max-w-4xl mx-auto p-4 sm:p-6 space-y-6 animate-in fade-in duration-200">
-      {/* Top Header & Breadcrumbs */}
-      <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 border-b border-slate-200/80 pb-3">
-        <div className="flex items-center gap-2 text-xs font-bold text-slate-500">
-          <button
-            onClick={onBackToSyllabus}
-            className="hover:text-teal-800 transition-colors inline-flex items-center gap-1.5"
-          >
-            <ArrowLeft className="w-3.5 h-3.5 rtl:rotate-180" />
-            <span>{subject?.title[lang]}</span>
-          </button>
-          <ChevronRight className="w-3.5 h-3.5 rtl:-scale-x-100" />
-          <span className="text-teal-900 font-black truncate max-w-[200px] sm:max-w-xs">
-            {lesson.title[lang]}
-          </span>
-        </div>
+    <div className="max-w-[720px] mx-auto px-4 py-6 sm:py-8 space-y-6">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <Link
+          to={`/curriculum/${lesson.subject}`}
+          className="inline-flex items-center gap-1.5 text-sm font-semibold text-stone-700 hover:text-teal-900 min-h-[44px]"
+        >
+          <ArrowLeft className="w-4 h-4 rtl:rotate-180" />
+          <span>{t('lessons:backToCurriculum')}</span>
+        </Link>
 
-        {alreadyCompleted && (
-          <span className="inline-flex items-center gap-1.5 text-xs font-black text-emerald-800 bg-emerald-100/80 px-2.5 py-1 rounded-full border border-emerald-300">
-            <CheckCircle2 className="w-3.5 h-3.5 text-emerald-700" />
-            <span>{t('completed')}</span>
+        {lesson.illustrativeCurrencyNote && (
+          <span className="px-2.5 py-1 rounded-lg bg-stone-100 border border-stone-300 text-stone-700 text-xs font-semibold">
+            {t('lessons:illustrativeCurrencyBadge')}
           </span>
         )}
       </div>
 
-      {/* Main Lesson Title Card */}
-      <div className="bg-white rounded-3xl border border-slate-200/90 p-5 sm:p-6 shadow-xs space-y-3">
-        <div className="flex items-start justify-between gap-4">
-          <div>
-            <div className="flex items-center gap-2 mb-1">
-              <span className="text-xs font-black text-teal-800 bg-teal-50 px-2.5 py-0.5 rounded-md border border-teal-200">
-                {t('chapter')} {lesson.chapterNumber} • {t('lesson')} {lesson.lessonNumber}
-              </span>
-              <span className="text-[11px] font-semibold text-slate-500">
-                {lesson.topic[lang]}
-              </span>
-            </div>
-            <h2
-              className={`text-xl sm:text-2xl font-black text-slate-900 ${
-                isUrdu ? 'font-urdu' : isSindhi ? 'font-sindhi' : ''
-              }`}
-            >
-              {lesson.title[lang]}
-            </h2>
-          </div>
-
-          <button
-            onClick={speakLessonConcept}
-            className="p-3 rounded-2xl bg-teal-50 hover:bg-teal-100 text-teal-900 border border-teal-200 transition-all shrink-0 active:scale-95 shadow-2xs"
-            title={t('listenExplanation')}
-          >
-            <Volume2 className="w-5 h-5 text-teal-800" />
-          </button>
-        </div>
-
-        {/* 4 Navigation Tabs */}
+      {/* Focus-mode Progress Bar */}
+      <div
+        className="w-full h-2 rounded-full bg-stone-200 overflow-hidden"
+        role="progressbar"
+        aria-label={titleText}
+        aria-valuenow={progressPct}
+        aria-valuemin={0}
+        aria-valuemax={100}
+      >
         <div
-          role="tablist"
-          className="grid grid-cols-3 sm:grid-cols-4 gap-2 pt-2 border-t border-slate-100"
-        >
-          <button
-            role="tab"
-            aria-selected={activeTab === 'concept'}
-            onClick={() => setActiveTab('concept')}
-            className={`py-2 px-3 rounded-xl text-xs font-black flex items-center justify-center gap-1.5 transition-all ${
-              activeTab === 'concept'
-                ? 'bg-teal-700 text-white shadow-xs'
-                : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
-            }`}
-          >
-            <BookOpen className="w-4 h-4" />
-            <span className="truncate">{t('conceptAndTheory')}</span>
-          </button>
-
-          <button
-            role="tab"
-            aria-selected={activeTab === 'lab'}
-            onClick={() => setActiveTab('lab')}
-            className={`py-2 px-3 rounded-xl text-xs font-black flex items-center justify-center gap-1.5 transition-all ${
-              activeTab === 'lab'
-                ? 'bg-teal-700 text-white shadow-xs'
-                : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
-            }`}
-          >
-            <FlaskConical className="w-4 h-4" />
-            <span className="truncate">{t('interactiveLab')}</span>
-          </button>
-
-          <button
-            role="tab"
-            aria-selected={activeTab === 'exercises'}
-            onClick={() => setActiveTab('exercises')}
-            className={`py-2 px-3 rounded-xl text-xs font-black flex items-center justify-center gap-1.5 transition-all ${
-              activeTab === 'exercises'
-                ? 'bg-teal-700 text-white shadow-xs'
-                : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
-            }`}
-          >
-            <HelpCircle className="w-4 h-4" />
-            <span className="truncate">{t('exercises')}</span>
-          </button>
-
-          <button
-            role="tab"
-            aria-selected={activeTab === 'completion'}
-            onClick={() => setActiveTab('completion')}
-            className={`hidden sm:flex py-2 px-3 rounded-xl text-xs font-black items-center justify-center gap-1.5 transition-all ${
-              activeTab === 'completion'
-                ? 'bg-teal-700 text-white shadow-xs'
-                : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
-            }`}
-          >
-            <Trophy className="w-4 h-4" />
-            <span className="truncate">{t('lessonCompleted')}</span>
-          </button>
-        </div>
+          className="h-full bg-teal-800 transition-all"
+          style={{ width: `${progressPct}%` }}
+        />
       </div>
 
-      {/* ========================================================= */}
-      {/* TAB 1: CONCEPT & THEORY */}
-      {/* ========================================================= */}
-      {activeTab === 'concept' && (
-        <div className="space-y-6">
-          {/* Learning Objectives */}
-          {lesson.learningObjectives?.[lang] && (
-            <div className="bg-white rounded-3xl border border-slate-200/90 p-5 sm:p-6 shadow-xs space-y-3">
-              <h3 className="text-sm font-black text-teal-950 flex items-center gap-2">
-                <Sparkles className="w-4 h-4 text-amber-500" />
-                <span>{t('learningObjectives')}</span>
-              </h3>
-              <ul className="space-y-2 text-xs sm:text-sm text-slate-700">
-                {lesson.learningObjectives[lang].map((obj, i) => (
-                  <li key={i} className="flex items-start gap-2.5">
-                    <span className="w-5 h-5 rounded-full bg-teal-50 text-teal-800 text-[11px] font-black flex items-center justify-center shrink-0 mt-0.5">
-                      {i + 1}
-                    </span>
-                    <span className="leading-relaxed">{obj}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
+      {/* Header card */}
+      <header className="bg-white border border-stone-200 rounded-2xl p-6 space-y-4">
+        <div className="flex flex-wrap items-start justify-between gap-3">
+          <div className="space-y-1">
+            <span className="text-xs font-bold text-teal-900 uppercase tracking-wide">
+              {t('lessons:levelLabel', { level: lesson.level })}
+            </span>
+            <h1 data-testid="lesson-title" className="text-xl sm:text-2xl font-bold text-stone-950">
+              {titleText}
+            </h1>
+          </div>
+          <ListenButton
+            text={`${titleText}. ${objectiveText}`}
+            speechHint={lesson.speech}
+            testId="lesson-listen-btn"
+          />
+        </div>
 
-          {/* Lesson Introduction & Key Concepts */}
-          <div className="bg-white rounded-3xl border border-slate-200/90 p-5 sm:p-6 shadow-xs space-y-5">
-            <div>
-              <span className="text-[10px] font-bold uppercase tracking-wider text-teal-700 block mb-1">
-                {t('conceptAndTheory')}
-              </span>
-              <p
-                className={`text-sm sm:text-base text-slate-800 leading-relaxed font-medium ${
-                  isUrdu ? 'font-urdu' : isSindhi ? 'font-sindhi' : ''
+        {/* 6-step navigation pills */}
+        <nav aria-label={titleText} className="flex flex-wrap gap-2 pt-2">
+          {STEPS.map((s) => {
+            const active = s === step;
+            return (
+              <button
+                key={s}
+                type="button"
+                data-testid={`lesson-step-tab-${s}`}
+                onClick={() => setStep(s)}
+                className={`px-3 py-2 rounded-xl text-xs font-semibold min-h-[44px] border transition-colors ${
+                  active
+                    ? 'bg-teal-900 text-white border-teal-900'
+                    : 'bg-stone-50 text-stone-700 border-stone-200 hover:border-teal-700'
                 }`}
               >
-                {lesson.content.introduction[lang]}
-              </p>
-            </div>
+                {stepLabels[s]}
+              </button>
+            );
+          })}
+        </nav>
+      </header>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
-              {lesson.content.keyConcepts.map((concept, idx) => (
-                <div
-                  key={idx}
-                  className="bg-slate-50/80 p-4 rounded-2xl border border-slate-200 space-y-1.5"
-                >
-                  <h4
-                    className={`text-sm font-black text-slate-900 ${
-                      isUrdu ? 'font-urdu' : isSindhi ? 'font-sindhi' : ''
-                    }`}
-                  >
-                    {concept.title[lang]}
-                  </h4>
-                  <p
-                    className={`text-xs text-slate-600 leading-relaxed ${
-                      isUrdu ? 'font-urdu' : isSindhi ? 'font-sindhi' : ''
-                    }`}
-                  >
-                    {concept.description[lang]}
+      {/* STEP 1: OBJECTIVE */}
+      {step === 'objective' && (
+        <section className="bg-white border border-stone-200 rounded-2xl p-6 space-y-4">
+          <h2 className="text-lg font-bold text-stone-950 flex items-center gap-2">
+            <BookOpen className="w-5 h-5 text-teal-800" />
+            <span>{stepLabels.objective}</span>
+          </h2>
+          <p className="text-base text-stone-800 leading-relaxed">{objectiveText}</p>
+          {lesson.sources.length > 0 && (
+            <p className="text-xs text-stone-500 pt-2 border-t border-stone-100">
+              <strong>{t('lessons:sourcesLabel')}:</strong> {lesson.sources.join(' · ')}
+            </p>
+          )}
+        </section>
+      )}
+
+      {/* STEP 2: EXPLAIN */}
+      {step === 'explain' && (
+        <section className="space-y-4">
+          {lesson.explain.map((block, idx) => (
+            <div key={idx} className="bg-white border border-stone-200 rounded-2xl p-6 space-y-3">
+              <h2 className="text-base sm:text-lg font-bold text-stone-950">
+                {resolveLocalized(block.heading, lang, missingLabel)}
+              </h2>
+              {block.type === 'text' && (
+                <p className="text-sm sm:text-base text-stone-700 leading-relaxed">
+                  {resolveLocalized(block.body, lang, missingLabel)}
+                </p>
+              )}
+              {block.type === 'diagram' && (
+                <div className="space-y-2">
+                  <div className="p-4 rounded-xl bg-stone-50 border border-stone-200 text-center text-base sm:text-lg font-bold text-teal-950">
+                    {block.visual}
+                  </div>
+                  <p className="text-xs sm:text-sm text-stone-600">
+                    {resolveLocalized(block.caption, lang, missingLabel)}
                   </p>
                 </div>
-              ))}
+              )}
+              {block.type === 'district_fact' &&
+                renderDistrictFactCard(
+                  block.factCategory,
+                  resolveLocalized(block.intro, lang, missingLabel),
+                )}
             </div>
-          </div>
-
-          {/* Everyday Practical Example */}
-          <div className="bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-200/80 rounded-3xl p-5 sm:p-6 shadow-xs space-y-2">
-            <span className="text-xs font-black text-amber-900 block">
-              💡 {t('practicalExample')}: {lesson.content.practicalExample.title[lang]}
-            </span>
-            <p
-              className={`text-xs sm:text-sm text-slate-800 leading-relaxed ${
-                isUrdu ? 'font-urdu' : isSindhi ? 'font-sindhi' : ''
-              }`}
-            >
-              {lesson.content.practicalExample.scenario[lang]}
-            </p>
-            <div className="text-[11px] font-bold text-amber-950 pt-1">
-              ✨ Key Takeaway: {lesson.content.practicalExample.takeaway[lang]}
-            </div>
-          </div>
-
-          {/* Bottom Next Action */}
-          <div className="flex justify-end pt-2">
-            <button
-              onClick={() => setActiveTab('lab')}
-              className="inline-flex items-center gap-2 px-6 py-3 bg-teal-700 hover:bg-teal-800 text-white rounded-2xl text-xs font-black shadow-md transition-all active:scale-95"
-            >
-              <span>{t('interactiveLab')}</span>
-              <ArrowRight className="w-4 h-4 rtl:-scale-x-100" />
-            </button>
-          </div>
-        </div>
+          ))}
+        </section>
       )}
 
-      {/* ========================================================= */}
-      {/* TAB 2: INTERACTIVE PRACTICE LAB */}
-      {/* ========================================================= */}
-      {activeTab === 'lab' && (
-        <div className="space-y-6">
-          {lesson.content.interactiveTool === 'tracing' && <TracingCanvasTool />}
-          {lesson.content.interactiveTool === 'pulley_lever' && <PulleyLeverSimulatorTool />}
-          {lesson.content.interactiveTool === 'cash_register' && <CashRegisterTool />}
-          {lesson.content.interactiveTool === 'water_purifier' && <WaterPurifierTool />}
-          {lesson.content.interactiveTool === 'farm_calculator' && <FarmProfitCalculatorTool />}
-          {lesson.content.interactiveTool === 'health_triage' && <HealthTriageTool />}
-
-          {!lesson.content.interactiveTool && (
-            <div className="bg-white rounded-3xl border border-slate-200 p-8 text-center space-y-3">
-              <div className="text-5xl">{lesson.content.visualEmoji}</div>
-              <h4 className="text-base font-black text-slate-900">
-                {lesson.title[lang]}
-              </h4>
-              <p className="text-xs text-slate-600 max-w-md mx-auto leading-relaxed">
-                {lesson.content.introduction[lang]}
-              </p>
-              <button
-                onClick={speakLessonConcept}
-                className="inline-flex items-center gap-2 px-4 py-2 bg-teal-50 text-teal-900 font-bold text-xs rounded-xl border border-teal-200"
+      {/* STEP 3: WORKED EXAMPLE */}
+      {step === 'worked' && (
+        <section className="bg-white border border-stone-200 rounded-2xl p-6 space-y-4">
+          <h2 className="text-lg font-bold text-stone-950">
+            {resolveLocalized(lesson.workedExample.title, lang, missingLabel)}
+          </h2>
+          <div className="space-y-3">
+            {lesson.workedExample.steps.map((st, idx) => (
+              <div
+                key={idx}
+                className="p-4 rounded-xl bg-stone-50 border border-stone-200 space-y-1.5"
               >
-                <Volume2 className="w-4 h-4 text-teal-800" />
-                <span>{t('listenExplanation')}</span>
+                <span className="text-xs font-bold text-teal-800">
+                  {t('lessons:workedStepLabel', { num: idx + 1 })}
+                </span>
+                <p className="text-sm font-bold text-stone-900">
+                  {resolveLocalized(st.prompt, lang, missingLabel)}
+                </p>
+                <p className="text-xs sm:text-sm text-stone-700">
+                  {resolveLocalized(st.calculationOrNote, lang, missingLabel)}
+                </p>
+                <p className="text-sm font-bold text-teal-950">
+                  {resolveLocalized(st.result, lang, missingLabel)}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* STEP 4: GUIDED PRACTICE */}
+      {step === 'guided' && guidedItem && (
+        <section className="space-y-4">
+          <div className="p-4 rounded-xl bg-amber-50 border border-amber-200 text-xs sm:text-sm text-amber-950 font-semibold">
+            {t('lessons:guidedIntro')}
+          </div>
+          <ExerciseRenderer
+            key={`guided-${guidedItem.id}`}
+            item={guidedItem}
+            showHints
+            testIdPrefix="guided"
+          />
+        </section>
+      )}
+
+      {/* STEP 5: INDEPENDENT PRACTICE */}
+      {step === 'independent' && (
+        <section className="space-y-4">
+          {independentItems.map((item) => (
+            <ExerciseRenderer
+              key={`ind-${item.id}`}
+              item={item}
+              showHints
+              testIdPrefix="independent"
+            />
+          ))}
+        </section>
+      )}
+
+      {/* STEP 6: 5-ITEM MASTERY QUIZ */}
+      {step === 'quiz' && (
+        <section className="space-y-4">
+          <div className="p-4 rounded-xl bg-teal-50 border border-teal-200 text-xs sm:text-sm text-teal-950 font-semibold">
+            {t('lessons:quizIntro')}
+          </div>
+
+          {lesson.quiz.map((qItem, idx) => (
+            <div key={`quiz-${quizAttemptKey}-${qItem.id}`} className="space-y-1.5">
+              <span className="text-xs font-bold text-stone-500">
+                {t('lessons:quizQuestionCounter', { current: idx + 1, total: lesson.quiz.length })}
+              </span>
+              <ExerciseRenderer
+                item={qItem}
+                showHints={false}
+                testIdPrefix={`quiz-q${idx + 1}`}
+                onResult={(right) => {
+                  setQuizScores((prev) => ({ ...prev, [qItem.id]: right }));
+                }}
+              />
+            </div>
+          ))}
+
+          {!quizFinalized && (
+            <div className="flex justify-end">
+              <button
+                type="button"
+                data-testid="submit-quiz-btn"
+                disabled={answeredQuizCount < lesson.quiz.length}
+                onClick={handleFinalizeQuiz}
+                className="px-6 py-3 rounded-xl bg-teal-900 hover:bg-teal-950 disabled:opacity-40 text-white text-sm font-bold min-h-[48px]"
+              >
+                {t('lessons:submitQuiz')}
               </button>
             </div>
           )}
 
-          {/* Tab Navigation Controls */}
-          <div className="flex items-center justify-between pt-2">
-            <button
-              onClick={() => setActiveTab('concept')}
-              className="inline-flex items-center gap-2 px-4 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl text-xs font-bold transition-all"
+          {quizFinalized && (
+            <div
+              data-testid="quiz-result-card"
+              className={`rounded-2xl border p-6 space-y-4 ${
+                quizOutcome.passed
+                  ? 'bg-emerald-50 border-emerald-200 text-emerald-950'
+                  : 'bg-amber-50 border-amber-300 text-amber-950'
+              }`}
             >
-              <ArrowLeft className="w-4 h-4 rtl:rotate-180" />
-              <span>{t('conceptAndTheory')}</span>
-            </button>
-
-            <button
-              onClick={() => setActiveTab('exercises')}
-              className="inline-flex items-center gap-2 px-6 py-3 bg-teal-700 hover:bg-teal-800 text-white rounded-2xl text-xs font-black shadow-md transition-all active:scale-95"
-            >
-              <span>{t('exercises')}</span>
-              <ArrowRight className="w-4 h-4 rtl:-scale-x-100" />
-            </button>
-          </div>
-        </div>
-      )}
-
-      {/* ========================================================= */}
-      {/* TAB 3: PRACTICE EXERCISES */}
-      {/* ========================================================= */}
-      {activeTab === 'exercises' && (
-        <div className="space-y-6">
-          <div className="space-y-5">
-            {lesson.exercises.map((ex, idx) => {
-              const selectedOpt = selectedAnswers[ex.id];
-              const isChecked = exerciseChecked[ex.id];
-              const isCorrect = selectedOpt === ex.correctAnswer;
-
-              return (
-                <div
-                  key={ex.id}
-                  className="bg-white rounded-3xl border border-slate-200/90 p-5 sm:p-6 shadow-xs space-y-4"
-                >
-                  <div className="flex items-start justify-between gap-3">
-                    <div className="flex items-center gap-2">
-                      <span className="w-6 h-6 rounded-lg bg-teal-100 text-teal-900 text-xs font-black flex items-center justify-center shrink-0">
-                        {idx + 1}
-                      </span>
-                      <h4
-                        className={`text-sm sm:text-base font-black text-slate-900 ${
-                          isUrdu ? 'font-urdu' : isSindhi ? 'font-sindhi' : ''
-                        }`}
-                      >
-                        {ex.question[lang]}
-                      </h4>
-                    </div>
-
-                    <button
-                      onClick={() => tts.speak(ex.question[lang], lang)}
-                      className="p-2 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-700 transition-colors shrink-0"
-                    >
-                      <Volume2 className="w-4 h-4 text-teal-700" />
-                    </button>
-                  </div>
-
-                  {/* Options List */}
-                  <div className="space-y-2">
-                    {ex.options.map((opt) => {
-                      const isChosen = selectedOpt === opt.id;
-                      return (
-                        <button
-                          key={opt.id}
-                          type="button"
-                          onClick={() => handleSelectOption(ex.id, opt.id)}
-                          className={`w-full p-3.5 rounded-2xl border-2 text-start text-xs sm:text-sm font-bold transition-all flex items-center justify-between ${
-                            isChosen
-                              ? 'border-teal-700 bg-teal-50/70 text-teal-950 shadow-2xs'
-                              : 'border-slate-200 bg-white hover:border-slate-300 text-slate-700'
-                          }`}
-                        >
-                          <span className={isUrdu ? 'font-urdu' : isSindhi ? 'font-sindhi' : ''}>
-                            {opt.text[lang]}
-                          </span>
-                          <span
-                            className={`w-4 h-4 rounded-full border-2 flex items-center justify-center shrink-0 ${
-                              isChosen
-                                ? 'border-teal-700 bg-teal-700 text-white'
-                                : 'border-slate-300'
-                            }`}
-                          >
-                            {isChosen && <span className="w-1.5 h-1.5 rounded-full bg-white" />}
-                          </span>
-                        </button>
-                      );
-                    })}
-                  </div>
-
-                  {/* Teacher Feedback Banner */}
-                  {isChecked && (
-                    <div
-                      className={`p-4 rounded-2xl border text-xs leading-relaxed space-y-1 ${
-                        isCorrect
-                          ? 'bg-emerald-50 border-emerald-200 text-emerald-950'
-                          : 'bg-rose-50 border-rose-200 text-rose-950'
-                      }`}
-                    >
-                      <div className="flex items-center gap-1.5 font-black text-sm">
-                        {isCorrect ? (
-                          <>
-                            <CheckCircle2 className="w-4 h-4 text-emerald-700" />
-                            <span>{t('correct')}</span>
-                          </>
-                        ) : (
-                          <>
-                            <XCircle className="w-4 h-4 text-rose-700" />
-                            <span>{t('tryAgain')}</span>
-                          </>
-                        )}
-                      </div>
-                      <p className={isUrdu ? 'font-urdu' : isSindhi ? 'font-sindhi' : ''}>
-                        {ex.explanation[lang]}
-                      </p>
-                    </div>
-                  )}
+              <div className="flex items-start gap-3">
+                {quizOutcome.passed ? (
+                  <CheckCircle2 className="w-6 h-6 text-emerald-700 shrink-0 mt-0.5" />
+                ) : (
+                  <AlertTriangle className="w-6 h-6 text-amber-700 shrink-0 mt-0.5" />
+                )}
+                <div className="space-y-1">
+                  <h3 className="text-lg font-bold">
+                    {quizOutcome.passed
+                      ? t('lessons:quizPassedTitle')
+                      : t('lessons:quizNeedsRemediationTitle')}
+                  </h3>
+                  <p className="text-sm">
+                    {quizOutcome.passed
+                      ? t('lessons:quizPassedBody', {
+                          correct: quizCorrectCount,
+                          total: lesson.quiz.length,
+                          pct: quizOutcome.scorePct,
+                        })
+                      : t('lessons:quizNeedsRemediationBody', {
+                          correct: quizCorrectCount,
+                          total: lesson.quiz.length,
+                          pct: quizOutcome.scorePct,
+                        })}
+                  </p>
                 </div>
-              );
-            })}
-          </div>
+              </div>
 
-          {/* Check / Submit Action */}
-          <div className="flex items-center justify-between pt-2">
-            <button
-              onClick={() => setActiveTab('lab')}
-              className="inline-flex items-center gap-2 px-4 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl text-xs font-bold transition-all"
-            >
-              <ArrowLeft className="w-4 h-4 rtl:rotate-180" />
-              <span>{t('interactiveLab')}</span>
-            </button>
+              {quizOutcome.needsRemediation && (
+                <div
+                  data-testid="remediation-box"
+                  className="bg-white border border-amber-200 rounded-xl p-4 space-y-2 text-stone-900"
+                >
+                  <h4 className="text-sm font-bold flex items-center gap-1.5 text-amber-950">
+                    <Sparkles className="w-4 h-4 text-amber-700" />
+                    <span>{resolveLocalized(lesson.remediation.title, lang, missingLabel)}</span>
+                  </h4>
+                  <p className="text-xs sm:text-sm text-stone-700">
+                    {resolveLocalized(lesson.remediation.explanation, lang, missingLabel)}
+                  </p>
+                  <div className="p-3 rounded-lg bg-stone-50 border border-stone-200 text-xs">
+                    <span className="font-bold me-1.5">{t('lessons:remediationExampleLabel')}:</span>
+                    <span>{resolveLocalized(lesson.remediation.example, lang, missingLabel)}</span>
+                  </div>
+                </div>
+              )}
 
-            <button
-              onClick={handleCheckExercises}
-              className="inline-flex items-center gap-2 px-6 py-3 bg-teal-700 hover:bg-teal-800 text-white rounded-2xl text-xs font-black shadow-md transition-all active:scale-95"
-            >
-              <span>{t('checkAnswer')}</span>
-              <CheckCircle2 className="w-4 h-4" />
-            </button>
-          </div>
-        </div>
+              <div className="flex flex-wrap items-center gap-3">
+                {quizOutcome.needsRemediation && (
+                  <button
+                    type="button"
+                    data-testid="retry-quiz-btn"
+                    onClick={handleRetryQuiz}
+                    className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-amber-900 hover:bg-amber-950 text-white text-xs font-bold min-h-[44px]"
+                  >
+                    <RotateCcw className="w-4 h-4" />
+                    <span>{t('lessons:retryQuiz')}</span>
+                  </button>
+                )}
+
+                {quizOutcome.passed && nextLesson && (
+                  <button
+                    type="button"
+                    data-testid="next-lesson-btn"
+                    onClick={() => navigate(`/lesson/${nextLesson.id}`)}
+                    className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-teal-900 hover:bg-teal-950 text-white text-xs font-bold min-h-[44px]"
+                  >
+                    <span>{t('lessons:nextLessonBtn')}</span>
+                    <ArrowRight className="w-4 h-4 rtl:-scale-x-100" />
+                  </button>
+                )}
+
+                <Link
+                  to={`/curriculum/${lesson.subject}`}
+                  className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white border border-stone-300 text-stone-800 text-xs font-bold min-h-[44px]"
+                >
+                  <span>{t('lessons:backToCurriculum')}</span>
+                </Link>
+              </div>
+            </div>
+          )}
+        </section>
       )}
 
-      {/* ========================================================= */}
-      {/* TAB 4: COMPLETION CELEBRATION */}
-      {/* ========================================================= */}
-      {activeTab === 'completion' && (
-        <div className="bg-white rounded-3xl border border-slate-200 p-8 sm:p-10 text-center space-y-6 shadow-sm">
-          <div className="w-20 h-20 rounded-3xl bg-emerald-100 text-emerald-800 flex items-center justify-center text-5xl mx-auto shadow-inner ring-4 ring-emerald-500/20">
-            🏆
-          </div>
-
-          <div className="space-y-2">
-            <h3
-              className={`text-2xl sm:text-3xl font-black text-slate-900 ${
-                isUrdu ? 'font-urdu' : isSindhi ? 'font-sindhi' : ''
-              }`}
-            >
-              {t('congratulations')}
-            </h3>
-            <p className="text-xs sm:text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
-              {lang === 'sd'
-                ? `اوهان هي سبق ڪاميابيءَ سان مڪمل ڪري ورتو آهي. ۳ نوان ستارا اوهان جي اڪائونٽ ۾ جمع ٿي ويا آهن.`
-                : lang === 'ur'
-                ? `آپ نے یہ سبق کامیابی سے مکمل کر لیا ہے۔ ۳ نئے ستارے آپ کے کھاتے میں جمع ہو چکے ہیں۔`
-                : `You have successfully completed this lesson. 3 stars have been awarded to your profile.`}
-            </p>
-          </div>
-
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-amber-100 text-amber-950 font-black text-sm border border-amber-300">
-            <Sparkles className="w-4 h-4 text-amber-600" />
-            <span>+3 Stars Earned ⭐⭐⭐</span>
-          </div>
-
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-4">
-            <button
-              onClick={onBackToSyllabus}
-              className="w-full sm:w-auto px-5 py-3 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition-all"
-            >
-              {t('backToSyllabus')}
-            </button>
-
-            {nextLesson && (
-              <button
-                onClick={() => onNavigateLesson(nextLesson.id)}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-2xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-black shadow-md transition-all active:scale-95"
-              >
-                <span>{t('nextLesson')}</span>
-                <ArrowRight className="w-4 h-4 rtl:-scale-x-100" />
-              </button>
-            )}
-          </div>
-        </div>
+      {/* Required "When to get professional help" box for Health & Safety lessons */}
+      {lesson.helpBox && (
+        <aside
+          data-testid="lesson-help-box"
+          className="rounded-2xl bg-rose-50 border border-rose-200 p-5 space-y-2 text-rose-950"
+        >
+          <h3 className="text-sm font-bold flex items-center gap-2">
+            <ShieldAlert className="w-4 h-4 text-rose-700 shrink-0" />
+            <span>{resolveLocalized(lesson.helpBox.title, lang, missingLabel)}</span>
+          </h3>
+          <p className="text-xs sm:text-sm leading-relaxed">
+            {resolveLocalized(lesson.helpBox.body, lang, missingLabel)}
+          </p>
+          <p className="text-xs font-bold text-rose-900">
+            {resolveLocalized(lesson.helpBox.referral, lang, missingLabel)}
+          </p>
+        </aside>
       )}
 
-      {/* Prev / Next Lesson Navigation Footer */}
-      <div className="flex items-center justify-between border-t border-slate-200/80 pt-4 text-xs font-bold text-slate-500">
-        <div>
-          {prevLesson ? (
-            <button
-              onClick={() => onNavigateLesson(prevLesson.id)}
-              className="inline-flex items-center gap-1.5 hover:text-teal-800 transition-colors"
-            >
-              <ArrowLeft className="w-4 h-4 rtl:rotate-180" />
-              <span>{t('prevLesson')}</span>
-            </button>
-          ) : (
-            <span className="opacity-40">{t('prevLesson')}</span>
-          )}
-        </div>
+      {/* Footer Prev / Next Step controls */}
+      <footer className="flex items-center justify-between gap-3 pt-2 border-t border-stone-200">
+        <button
+          type="button"
+          disabled={stepIndex <= 0}
+          onClick={() => setStep(STEPS[stepIndex - 1])}
+          className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl border border-stone-300 bg-white hover:bg-stone-50 disabled:opacity-40 text-stone-800 text-xs font-bold min-h-[44px]"
+        >
+          <ArrowLeft className="w-4 h-4 rtl:rotate-180" />
+          <span>{t('common:back')}</span>
+        </button>
 
-        <div>
-          {nextLesson && isLessonUnlocked(nextLesson.id) ? (
-            <button
-              onClick={() => onNavigateLesson(nextLesson.id)}
-              className="inline-flex items-center gap-1.5 text-teal-800 font-black hover:text-teal-950 transition-colors"
-            >
-              <span>{t('nextLesson')}</span>
-              <ArrowRight className="w-4 h-4 rtl:-scale-x-100" />
-            </button>
-          ) : (
-            <button
-              onClick={handleManualComplete}
-              className="inline-flex items-center gap-1.5 text-emerald-700 font-black hover:text-emerald-900"
-            >
-              <span>{t('completed')}</span>
-              <CheckCircle2 className="w-4 h-4" />
-            </button>
-          )}
-        </div>
-      </div>
+        {stepIndex < STEPS.length - 1 && (
+          <button
+            type="button"
+            data-testid="lesson-next-step-btn"
+            onClick={() => setStep(STEPS[stepIndex + 1])}
+            className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl bg-teal-900 hover:bg-teal-950 text-white text-xs font-bold min-h-[44px]"
+          >
+            <span>{t('common:next')}</span>
+            <ArrowRight className="w-4 h-4 rtl:-scale-x-100" />
+          </button>
+        )}
+      </footer>
     </div>
   );
 };

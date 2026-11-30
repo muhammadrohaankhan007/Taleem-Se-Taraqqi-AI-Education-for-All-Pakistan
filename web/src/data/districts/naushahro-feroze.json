@@ -1,0 +1,658 @@
+{
+  "id": "naushahro-feroze",
+  "province_id": "sindh",
+  "name": {
+    "en": "Naushahro Feroze",
+    "ur": "نوشہرو فیروز",
+    "sd": "نوشهرو فيروز"
+  },
+  "tier": "tier_a",
+  "review_status": "ai_draft",
+  "retrieved_on": "2026-11-28",
+  "facts": [
+    {
+      "id": "sindh.naushahro-feroze.demographics.population",
+      "category": "demographics",
+      "label": {
+        "en": "Population (Census 2023)",
+        "ur": "آبادی (مردم شماری 2023)",
+        "sd": "آبادي (مردم شماري 2023)"
+      },
+      "value": 1777082,
+      "unit": "persons",
+      "original_value": 1777082,
+      "original_unit": "persons",
+      "season": "n/a",
+      "year": "2023",
+      "source_id": "pbs-census-2023-sindh",
+      "source_ref": "Table 1, page 6",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.demographics.area",
+      "category": "demographics",
+      "label": {
+        "en": "Land Area (sq km)",
+        "ur": "کل رقبہ (مربع کلومیٹر)",
+        "sd": "ڪل ايراضي (چورس ڪلوميٽر)"
+      },
+      "value": 2946,
+      "unit": "sq km",
+      "original_value": 2946,
+      "original_unit": "sq km",
+      "season": "n/a",
+      "year": "2023",
+      "source_id": "pbs-census-2023-sindh",
+      "source_ref": "Table 1, page 6",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.demographics.urban_pct",
+      "category": "demographics",
+      "label": {
+        "en": "Urban Share (%)",
+        "ur": "شہری آبادی کا تناسب (%)",
+        "sd": "شهري آبادي جو سيڪڙو (%)"
+      },
+      "value": 28.54,
+      "unit": "%",
+      "original_value": 28.54,
+      "original_unit": "%",
+      "season": "n/a",
+      "year": "2023",
+      "source_id": "pbs-census-2023-sindh",
+      "source_ref": "Table 1, page 6",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.crops.wheat.area",
+      "category": "crops",
+      "label": {
+        "en": "Wheat area",
+        "ur": "گندم کا رقبہ",
+        "sd": "ڪڻڪ جي ايراضي"
+      },
+      "value": 287012.5,
+      "unit": "acres",
+      "original_value": 116.15,
+      "original_unit": "000 hectares",
+      "season": "rabi",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 1, page 21",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.crops.wheat.production",
+      "category": "crops",
+      "label": {
+        "en": "Wheat production",
+        "ur": "گندم کی پیداوار",
+        "sd": "ڪڻڪ جي پيداوار"
+      },
+      "value": 335460.0,
+      "unit": "tonnes",
+      "original_value": 335.46,
+      "original_unit": "000 tonnes",
+      "season": "rabi",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 1, page 21",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.crops.rice.area",
+      "category": "crops",
+      "label": {
+        "en": "Rice area",
+        "ur": "چاول / دھان کا رقبہ",
+        "sd": "چانور / ساريون جي ايراضي"
+      },
+      "value": 74650.4,
+      "unit": "acres",
+      "original_value": 30.21,
+      "original_unit": "000 hectares",
+      "season": "kharif",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 2, page 24",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.crops.rice.production",
+      "category": "crops",
+      "label": {
+        "en": "Rice production",
+        "ur": "چاول / دھان کی پیداوار",
+        "sd": "چانور / ساريون جي پيداوار"
+      },
+      "value": 97190.0,
+      "unit": "tonnes",
+      "original_value": 97.19,
+      "original_unit": "000 tonnes",
+      "season": "kharif",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 2, page 24",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.crops.maize.area",
+      "category": "crops",
+      "label": {
+        "en": "Maize area",
+        "ur": "مکئی کا رقبہ",
+        "sd": "مڪئي جي ايراضي"
+      },
+      "value": 518.9,
+      "unit": "acres",
+      "original_value": 0.21,
+      "original_unit": "000 hectares",
+      "season": "kharif",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 3, page 27",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.crops.maize.production",
+      "category": "crops",
+      "label": {
+        "en": "Maize production",
+        "ur": "مکئی کی پیداوار",
+        "sd": "مڪئي جي پيداوار"
+      },
+      "value": 170.0,
+      "unit": "tonnes",
+      "original_value": 0.17,
+      "original_unit": "000 tonnes",
+      "season": "kharif",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 3, page 27",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.crops.sugarcane.area",
+      "category": "crops",
+      "label": {
+        "en": "Sugarcane area",
+        "ur": "گنا کا رقبہ",
+        "sd": "ڪمند جي ايراضي"
+      },
+      "value": 51274.3,
+      "unit": "acres",
+      "original_value": 20.75,
+      "original_unit": "000 hectares",
+      "season": "kharif",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 7, page 39",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.crops.sugarcane.production",
+      "category": "crops",
+      "label": {
+        "en": "Sugarcane production",
+        "ur": "گنا کی پیداوار",
+        "sd": "ڪمند جي پيداوار"
+      },
+      "value": 1250720.0,
+      "unit": "tonnes",
+      "original_value": 1250.72,
+      "original_unit": "000 tonnes",
+      "season": "kharif",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 7, page 39",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.crops.cotton.area",
+      "category": "crops",
+      "label": {
+        "en": "Cotton area",
+        "ur": "کپاس کا رقبہ",
+        "sd": "ڪپهه جي ايراضي"
+      },
+      "value": 80160.9,
+      "unit": "acres",
+      "original_value": 32.44,
+      "original_unit": "000 hectares",
+      "season": "kharif",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 8, page 42",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.crops.cotton.production",
+      "category": "crops",
+      "label": {
+        "en": "Cotton production",
+        "ur": "کپاس کی پیداوار",
+        "sd": "ڪپهه جي پيداوار"
+      },
+      "value": 158630.0,
+      "unit": "bales",
+      "original_value": 158.63,
+      "original_unit": "000 bales",
+      "season": "kharif",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 8, page 42",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.crops.gram.area",
+      "category": "crops",
+      "label": {
+        "en": "Gram area",
+        "ur": "چنا کا رقبہ",
+        "sd": "چڻا جي ايراضي"
+      },
+      "value": 518.9,
+      "unit": "acres",
+      "original_value": 0.21,
+      "original_unit": "000 hectares",
+      "season": "rabi",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 13, page 55",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.crops.gram.production",
+      "category": "crops",
+      "label": {
+        "en": "Gram production",
+        "ur": "چنا کی پیداوار",
+        "sd": "چڻا جي پيداوار"
+      },
+      "value": 180.0,
+      "unit": "tonnes",
+      "original_value": 0.18,
+      "original_unit": "000 tonnes",
+      "season": "rabi",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 13, page 55",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.fruits_vegetables.potato.area",
+      "category": "fruits_vegetables",
+      "label": {
+        "en": "Potato area",
+        "ur": "آلو کا رقبہ",
+        "sd": "پٽاٽا جي ايراضي"
+      },
+      "value": 54.4,
+      "unit": "acres",
+      "original_value": 22.0,
+      "original_unit": "hectares",
+      "season": "rabi",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 34, page 110",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.fruits_vegetables.potato.production",
+      "category": "fruits_vegetables",
+      "label": {
+        "en": "Potato production",
+        "ur": "آلو کی پیداوار",
+        "sd": "پٽاٽا جي پيداوار"
+      },
+      "value": 202.0,
+      "unit": "tonnes",
+      "original_value": 202.0,
+      "original_unit": "tonnes",
+      "season": "rabi",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 34, page 110",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.fruits_vegetables.citrus.area",
+      "category": "fruits_vegetables",
+      "label": {
+        "en": "Citrus area",
+        "ur": "کینو / ترشاوہ پھل کا رقبہ",
+        "sd": "ڪينو / ليمون جي ايراضي"
+      },
+      "value": 5159.6,
+      "unit": "acres",
+      "original_value": 2088.0,
+      "original_unit": "hectares",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 38, page 122",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.fruits_vegetables.citrus.production",
+      "category": "fruits_vegetables",
+      "label": {
+        "en": "Citrus production",
+        "ur": "کینو / ترشاوہ پھل کی پیداوار",
+        "sd": "ڪينو / ليمون جي پيداوار"
+      },
+      "value": 12705.0,
+      "unit": "tonnes",
+      "original_value": 12705.0,
+      "original_unit": "tonnes",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 38, page 122",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.fruits_vegetables.mango.area",
+      "category": "fruits_vegetables",
+      "label": {
+        "en": "Mango area",
+        "ur": "آم کا رقبہ",
+        "sd": "انب جي ايراضي"
+      },
+      "value": 6335.8,
+      "unit": "acres",
+      "original_value": 2564.0,
+      "original_unit": "hectares",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 39, page 125",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.fruits_vegetables.mango.production",
+      "category": "fruits_vegetables",
+      "label": {
+        "en": "Mango production",
+        "ur": "آم کی پیداوار",
+        "sd": "انب جي پيداوار"
+      },
+      "value": 18113.0,
+      "unit": "tonnes",
+      "original_value": 18113.0,
+      "original_unit": "tonnes",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 39, page 125",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.fruits_vegetables.banana.area",
+      "category": "fruits_vegetables",
+      "label": {
+        "en": "Banana area",
+        "ur": "کیلا کا رقبہ",
+        "sd": "ڪيلو جي ايراضي"
+      },
+      "value": 10724.4,
+      "unit": "acres",
+      "original_value": 4340.0,
+      "original_unit": "hectares",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 40, page 128",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.fruits_vegetables.banana.production",
+      "category": "fruits_vegetables",
+      "label": {
+        "en": "Banana production",
+        "ur": "کیلا کی پیداوار",
+        "sd": "ڪيلو جي پيداوار"
+      },
+      "value": 26597.0,
+      "unit": "tonnes",
+      "original_value": 26597.0,
+      "original_unit": "tonnes",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 40, page 128",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.livestock.cattle",
+      "category": "livestock",
+      "label": {
+        "en": "Cattle population",
+        "ur": "گائے بیل کی تعداد",
+        "sd": "ڳئون ۽ ڍڳن جو انگ"
+      },
+      "value": 386089,
+      "unit": "head",
+      "original_value": 386089,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-sindh",
+      "source_ref": "Table 7.1, page 136",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.livestock.buffaloes",
+      "category": "livestock",
+      "label": {
+        "en": "Buffalo population",
+        "ur": "بھینسوں کی تعداد",
+        "sd": "مينهن جو انگ"
+      },
+      "value": 560814,
+      "unit": "head",
+      "original_value": 560814,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-sindh",
+      "source_ref": "Table 7.1, page 136",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.livestock.sheep",
+      "category": "livestock",
+      "label": {
+        "en": "Sheep population",
+        "ur": "بھیڑوں کی تعداد",
+        "sd": "رڍن جو انگ"
+      },
+      "value": 51773,
+      "unit": "head",
+      "original_value": 51773,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-sindh",
+      "source_ref": "Table 7.1, page 136",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.livestock.goats",
+      "category": "livestock",
+      "label": {
+        "en": "Goat population",
+        "ur": "بکریوں کی تعداد",
+        "sd": "ٻڪرين جو انگ"
+      },
+      "value": 930071,
+      "unit": "head",
+      "original_value": 930071,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-sindh",
+      "source_ref": "Table 7.1, page 136",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "sindh.naushahro-feroze.livestock.camels",
+      "category": "livestock",
+      "label": {
+        "en": "Camel population",
+        "ur": "اونٹوں کی تعداد",
+        "sd": "اٺن جو انگ"
+      },
+      "value": 2837,
+      "unit": "head",
+      "original_value": 2837,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-sindh",
+      "source_ref": "Table 7.1, page 136",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    }
+  ],
+  "derived": {
+    "top_crops_by_area": [
+      {
+        "crop_key": "wheat",
+        "label": {
+          "en": "Wheat",
+          "ur": "گندم",
+          "sd": "ڪڻڪ"
+        },
+        "area_acres": 287012.5,
+        "production_value": 335460.0,
+        "production_unit": "tonnes",
+        "season": "rabi",
+        "year": "2024-25",
+        "source_id": "mnfsr-cap-2024-25",
+        "confidence": "derived",
+        "notes": "Derived by sorting official MNFSR CAP 2024-25 crop area facts descending."
+      },
+      {
+        "crop_key": "cotton",
+        "label": {
+          "en": "Cotton",
+          "ur": "کپاس",
+          "sd": "ڪپهه"
+        },
+        "area_acres": 80160.9,
+        "production_value": 158630.0,
+        "production_unit": "bales",
+        "season": "kharif",
+        "year": "2024-25",
+        "source_id": "mnfsr-cap-2024-25",
+        "confidence": "derived",
+        "notes": "Derived by sorting official MNFSR CAP 2024-25 crop area facts descending."
+      },
+      {
+        "crop_key": "rice",
+        "label": {
+          "en": "Rice",
+          "ur": "چاول / دھان",
+          "sd": "چانور / ساريون"
+        },
+        "area_acres": 74650.4,
+        "production_value": 97190.0,
+        "production_unit": "tonnes",
+        "season": "kharif",
+        "year": "2024-25",
+        "source_id": "mnfsr-cap-2024-25",
+        "confidence": "derived",
+        "notes": "Derived by sorting official MNFSR CAP 2024-25 crop area facts descending."
+      },
+      {
+        "crop_key": "sugarcane",
+        "label": {
+          "en": "Sugarcane",
+          "ur": "گنا",
+          "sd": "ڪمند"
+        },
+        "area_acres": 51274.3,
+        "production_value": 1250720.0,
+        "production_unit": "tonnes",
+        "season": "kharif",
+        "year": "2024-25",
+        "source_id": "mnfsr-cap-2024-25",
+        "confidence": "derived",
+        "notes": "Derived by sorting official MNFSR CAP 2024-25 crop area facts descending."
+      },
+      {
+        "crop_key": "banana",
+        "label": {
+          "en": "Banana",
+          "ur": "کیلا",
+          "sd": "ڪيلو"
+        },
+        "area_acres": 10724.4,
+        "production_value": 26597.0,
+        "production_unit": "tonnes",
+        "season": "annual",
+        "year": "2024-25",
+        "source_id": "mnfsr-cap-2024-25",
+        "confidence": "derived",
+        "notes": "Derived by sorting official MNFSR CAP 2024-25 crop area facts descending."
+      }
+    ]
+  }
+}

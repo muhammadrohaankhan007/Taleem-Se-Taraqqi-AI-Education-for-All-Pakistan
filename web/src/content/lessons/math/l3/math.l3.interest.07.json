@@ -1,0 +1,607 @@
+{
+  "id": "math.l3.interest.07",
+  "subject": "math",
+  "level": "L3",
+  "order": 7,
+  "prerequisites": [
+    "math.l3.percentages.04"
+  ],
+  "skills": [
+    "math.finance.simple_interest"
+  ],
+  "title": {
+    "en": "Simple Interest & Credit Markup Awareness",
+    "ur": "سادہ مارک اپ اور قرض کے اضافی خرچ کا حساب",
+    "sd": "سادو وياج ۽ قرض جي اضافي خرچ جو حساب"
+  },
+  "objective": {
+    "en": "Compute simple annual markup (Principal × Rate × Time) to compare cash vs. credit.",
+    "ur": "نقد اور ادھار کا موازنہ کرنے کے لیے سالانہ مارک اپ نکالنا۔",
+    "sd": "روڪ ۽ اوڌر جي ڀيٽ لاءِ سالانو وياج ڪڍڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Simple Interest & Credit Markup Awareness",
+        "ur": "سادہ مارک اپ اور قرض کے اضافی خرچ کا حساب",
+        "sd": "سادو وياج ۽ قرض جي اضافي خرچ جو حساب"
+      },
+      "body": {
+        "en": "Simple Markup = Principal × (Rate ÷ 100) × Years. Understanding markup helps families compare bank credit vs. informal dealer credit.",
+        "ur": "سادہ مارک اپ = اصل رقم × (شرح ÷ ۱۰۰) × سال۔ اس سے نقد اور ادھار کے فرق کا درست اندازہ ہوتا ہے۔",
+        "sd": "سادو وياج = اصل رقم × (ريٽ ÷ ۱۰۰) × سال."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Visual Guide",
+        "ur": "تصویری رہنمائی",
+        "sd": "تصويري رهنمائي"
+      },
+      "visual": "PKR 50,000 × 10% × 1 year = PKR 5,000 markup",
+      "caption": {
+        "en": "Always ask for the total repayment amount before signing any loan.",
+        "ur": "قرض لینے سے پہلے کل واپسی کی رقم ضرور گنیں۔",
+        "sd": "قرض وٺڻ کان اڳ ڪل واپسيءَ جي رقم ضرور ڳڻيو."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: PKR 40,000 at 12% for 1 Year",
+      "ur": "مثال: ۴۰,۰۰۰ روپے پر ۱۲٪ سالانہ مارک اپ",
+      "sd": "مثال: ۴۰,۰۰۰ رپين تي ۱۲٪ سالانو ريٽ"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Find 1% first",
+          "ur": "پہلے ۱٪ نکالیں",
+          "sd": "پهرين ۱٪ ڪڍو"
+        },
+        "calculationOrNote": {
+          "en": "40,000 ÷ 100 = 400",
+          "ur": "۴۰,۰۰۰ ÷ ۱۰۰ = ۴۰۰",
+          "sd": "400"
+        },
+        "result": {
+          "en": "PKR 400",
+          "ur": "۴۰۰ روپے",
+          "sd": "PKR 400"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Multiply by 12",
+          "ur": "۱۲ سے ضرب دیں",
+          "sd": "۱۲ سان ضرب ڏيو"
+        },
+        "calculationOrNote": {
+          "en": "400 × 12 = 4,800",
+          "ur": "۴۰۰ × ۱۲ = ۴,۸۰۰",
+          "sd": "4,800"
+        },
+        "result": {
+          "en": "PKR 4,800 markup",
+          "ur": "۴,۸۰۰ مارک اپ",
+          "sd": "PKR 4,800"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "math.l3.interest.07.item.1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Markup on PKR 50,000 at 10% for 1 year?",
+        "ur": "۵۰,۰۰۰ روپے پر ۱۰٪ سالانہ ایک سال کا مارک اپ؟",
+        "sd": "۵۰,۰۰۰ تي ۱۰٪ هڪ سال جو وياج؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "500",
+            "ur": "500",
+            "sd": "500"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "2500",
+            "ur": "2500",
+            "sd": "2500"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "5000",
+            "ur": "5000",
+            "sd": "5000"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "10000",
+            "ur": "10000",
+            "sd": "10000"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 50,000 × 10% = 5,000.",
+        "ur": "شاباش! ۵۰,۰۰۰ کا ۱۰ فیصد ۵,۰۰۰ روپے ہے۔",
+        "sd": "شاباس! ۵۰,۰۰۰ جو ۱۰ سيڪڙو ۵,۰۰۰ رپيا آهي."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 50,000 × 10% = 5,000.",
+        "ur": "دوبارہ دیکھیں۔ ۵۰,۰۰۰ کا ۱۰ فیصد ۵,۰۰۰ روپے ہے۔",
+        "sd": "وري ڏسو. ۵۰,۰۰۰ جو ۱۰ سيڪڙو ۵,۰۰۰ رپيا آهي."
+      }
+    },
+    {
+      "id": "math.l3.interest.07.item.2",
+      "type": "numeric",
+      "prompt": {
+        "en": "Markup on PKR 20,000 at 10% for 2 years?",
+        "ur": "۲۰,۰۰۰ روپے پر ۱۰٪ سالانہ ۲ سال کا مارک اپ؟",
+        "sd": "۲۰,۰۰۰ تي ۱۰٪ ۲ سالن جو وياج؟"
+      },
+      "answer": 4000,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 2,000/yr × 2 yrs = 4,000.",
+        "ur": "بہترین! ۲,۰۰۰ × ۲ سال = ۴,۰۰۰ روپے۔",
+        "sd": "تمام بهترين! ۲,۰۰۰ × ۲ سال = ۴,۰۰۰ رپيا."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 2,000/yr × 2 yrs = 4,000.",
+        "ur": "طریقہ دیکھیں: ۲,۰۰۰ × ۲ سال = ۴,۰۰۰ روپے۔",
+        "sd": "طريقو ڏسو: ۲,۰۰۰ × ۲ سال = ۴,۰۰۰ رپيا."
+      }
+    },
+    {
+      "id": "math.l3.interest.07.item.3",
+      "type": "ordering",
+      "prompt": {
+        "en": "Arrange these values from smallest to largest:",
+        "ur": "ان اعداد کو سب سے چھوٹے سے بڑے کی ترتیب میں رکھیں:",
+        "sd": "هنن انگن کي ننڍي کان وڏي ترتيب ۾ رکو:"
+      },
+      "items": [
+        {
+          "id": "n2",
+          "label": {
+            "en": "5000",
+            "ur": "5000",
+            "sd": "5000"
+          }
+        },
+        {
+          "id": "n3",
+          "label": {
+            "en": "11500",
+            "ur": "11500",
+            "sd": "11500"
+          }
+        },
+        {
+          "id": "n1",
+          "label": {
+            "en": "4000",
+            "ur": "4000",
+            "sd": "4000"
+          }
+        }
+      ],
+      "correctOrder": [
+        "n1",
+        "n2",
+        "n3"
+      ],
+      "hints": [
+        {
+          "en": "Start by finding the smallest number.",
+          "ur": "سب سے پہلے سب سے چھوٹا عدد تلاش کریں۔",
+          "sd": "سڀ کان اڳ ننڍو انگ ڳوليو."
+        },
+        {
+          "en": "4000 is smaller than 5000, which is smaller than 11500.",
+          "ur": "4000 عدد 5000 سے چھوٹا ہے اور 5000 عدد 11500 سے چھوٹا ہے۔",
+          "sd": "4000 انگ 5000 کان ننڍو آهي ۽ 5000 انگ 11500 کان ننڍو آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct ascending order: 4000 < 5000 < 11500.",
+        "ur": "درست ترتیب: 4000 < 5000 < 11500۔",
+        "sd": "صحيح ترتيب: 4000 < 5000 < 11500."
+      },
+      "explanationWrong": {
+        "en": "Smallest to largest is 4000, then 5000, then 11500.",
+        "ur": "چھوٹے سے بڑے کی درست ترتیب 4000، 5000، 11500 ہے۔",
+        "sd": "ننڍي کان وڏي ترتيب 4000، 5000، 11500 آهي."
+      }
+    },
+    {
+      "id": "math.l3.interest.07.item.4",
+      "type": "matching",
+      "prompt": {
+        "en": "Match each question with its correct answer:",
+        "ur": "ہر سوال کو اس کے درست جواب سے ملائیں:",
+        "sd": "هر سوال کي ان جي صحيح جواب سان ملايو:"
+      },
+      "pairs": [
+        {
+          "id": "m1",
+          "left": {
+            "en": "Total repayment for PKR 10,000 loan + PKR 1,500 markup?",
+            "ur": "۱۰,۰۰۰ قرض اور ۱,۵۰۰ مارک اپ: کل واپسی؟",
+            "sd": "۱۰,۰۰۰ قرض ۽ ۱,۵۰۰ وياج: ڪل واپسي؟"
+          },
+          "right": {
+            "en": "11500",
+            "ur": "11500",
+            "sd": "11500"
+          }
+        },
+        {
+          "id": "m2",
+          "left": {
+            "en": "Cash bag is PKR 3,000; dealer credit price is PKR 3,600. Extra charge?",
+            "ur": "نقد قیمت ۳,۰۰۰، ادھار ۳,۶۰۰۔ اضافی رقم؟",
+            "sd": "روڪ ۳,۰۰۰، اوڌر ۳,۶۰۰. اضافي پئسا؟"
+          },
+          "right": {
+            "en": "600",
+            "ur": "600",
+            "sd": "600"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "en": "Solve the first expression, then match it.",
+          "ur": "پہلی عبارت حل کریں اور جواب سے ملائیں۔",
+          "sd": "پهريون سوال حل ڪري جواب سان ملايو."
+        },
+        {
+          "en": "10,000 + 1,500 = 11,500.",
+          "ur": "۱۰,۰۰۰ + ۱,۵۰۰ = ۱۱,۵۰۰ روپے۔",
+          "sd": "۱۰,۰۰۰ + ۱,۵۰۰ = ۱۱,۵۰۰ رپيا."
+        }
+      ],
+      "explanationRight": {
+        "en": "Great matching! Both pairs are accurate.",
+        "ur": "شاباش! دونوں جوڑے بالکل درست ہیں۔",
+        "sd": "شاباس! ٻئي جوڙا بلڪل صحيح آهن."
+      },
+      "explanationWrong": {
+        "en": "Review: 10,000 + 1,500 = 11,500. | 3,600 − 3,000 = 600.",
+        "ur": "جائزہ لیں: ۱۰,۰۰۰ + ۱,۵۰۰ = ۱۱,۵۰۰ روپے۔ | ۳۶۰۰ - ۳۰۰۰ = ۶۰۰ روپے اضافی۔",
+        "sd": "جائزو وٺو: ۱۰,۰۰۰ + ۱,۵۰۰ = ۱۱,۵۰۰ رپيا. | ۳۶۰۰ - ۳۰۰۰ = ۶۰۰ رپيا وڌيڪ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "math.l3.interest.07.item.101",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Markup on PKR 50,000 at 10% for 1 year?",
+        "ur": "۵۰,۰۰۰ روپے پر ۱۰٪ سالانہ ایک سال کا مارک اپ؟",
+        "sd": "۵۰,۰۰۰ تي ۱۰٪ هڪ سال جو وياج؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "500",
+            "ur": "500",
+            "sd": "500"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "2500",
+            "ur": "2500",
+            "sd": "2500"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "5000",
+            "ur": "5000",
+            "sd": "5000"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "10000",
+            "ur": "10000",
+            "sd": "10000"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 50,000 × 10% = 5,000.",
+        "ur": "شاباش! ۵۰,۰۰۰ کا ۱۰ فیصد ۵,۰۰۰ روپے ہے۔",
+        "sd": "شاباس! ۵۰,۰۰۰ جو ۱۰ سيڪڙو ۵,۰۰۰ رپيا آهي."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 50,000 × 10% = 5,000.",
+        "ur": "دوبارہ دیکھیں۔ ۵۰,۰۰۰ کا ۱۰ فیصد ۵,۰۰۰ روپے ہے۔",
+        "sd": "وري ڏسو. ۵۰,۰۰۰ جو ۱۰ سيڪڙو ۵,۰۰۰ رپيا آهي."
+      }
+    },
+    {
+      "id": "math.l3.interest.07.item.102",
+      "type": "numeric",
+      "prompt": {
+        "en": "Markup on PKR 20,000 at 10% for 2 years?",
+        "ur": "۲۰,۰۰۰ روپے پر ۱۰٪ سالانہ ۲ سال کا مارک اپ؟",
+        "sd": "۲۰,۰۰۰ تي ۱۰٪ ۲ سالن جو وياج؟"
+      },
+      "answer": 4000,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 2,000/yr × 2 yrs = 4,000.",
+        "ur": "بہترین! ۲,۰۰۰ × ۲ سال = ۴,۰۰۰ روپے۔",
+        "sd": "تمام بهترين! ۲,۰۰۰ × ۲ سال = ۴,۰۰۰ رپيا."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 2,000/yr × 2 yrs = 4,000.",
+        "ur": "طریقہ دیکھیں: ۲,۰۰۰ × ۲ سال = ۴,۰۰۰ روپے۔",
+        "sd": "طريقو ڏسو: ۲,۰۰۰ × ۲ سال = ۴,۰۰۰ رپيا."
+      }
+    },
+    {
+      "id": "math.l3.interest.07.item.103",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Total repayment for PKR 10,000 loan + PKR 1,500 markup?",
+        "ur": "۱۰,۰۰۰ قرض اور ۱,۵۰۰ مارک اپ: کل واپسی؟",
+        "sd": "۱۰,۰۰۰ قرض ۽ ۱,۵۰۰ وياج: ڪل واپسي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "10500",
+            "ur": "10500",
+            "sd": "10500"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "11000",
+            "ur": "11000",
+            "sd": "11000"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "11500",
+            "ur": "11500",
+            "sd": "11500"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "12000",
+            "ur": "12000",
+            "sd": "12000"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 10,000 + 1,500 = 11,500.",
+        "ur": "شاباش! ۱۰,۰۰۰ + ۱,۵۰۰ = ۱۱,۵۰۰ روپے۔",
+        "sd": "شاباس! ۱۰,۰۰۰ + ۱,۵۰۰ = ۱۱,۵۰۰ رپيا."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 10,000 + 1,500 = 11,500.",
+        "ur": "دوبارہ دیکھیں۔ ۱۰,۰۰۰ + ۱,۵۰۰ = ۱۱,۵۰۰ روپے۔",
+        "sd": "وري ڏسو. ۱۰,۰۰۰ + ۱,۵۰۰ = ۱۱,۵۰۰ رپيا."
+      }
+    },
+    {
+      "id": "math.l3.interest.07.item.104",
+      "type": "numeric",
+      "prompt": {
+        "en": "Cash bag is PKR 3,000; dealer credit price is PKR 3,600. Extra charge?",
+        "ur": "نقد قیمت ۳,۰۰۰، ادھار ۳,۶۰۰۔ اضافی رقم؟",
+        "sd": "روڪ ۳,۰۰۰، اوڌر ۳,۶۰۰. اضافي پئسا؟"
+      },
+      "answer": 600,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 3,600 − 3,000 = 600.",
+        "ur": "بہترین! ۳۶۰۰ - ۳۰۰۰ = ۶۰۰ روپے اضافی۔",
+        "sd": "تمام بهترين! ۳۶۰۰ - ۳۰۰۰ = ۶۰۰ رپيا وڌيڪ."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 3,600 − 3,000 = 600.",
+        "ur": "طریقہ دیکھیں: ۳۶۰۰ - ۳۰۰۰ = ۶۰۰ روپے اضافی۔",
+        "sd": "طريقو ڏسو: ۳۶۰۰ - ۳۰۰۰ = ۶۰۰ رپيا وڌيڪ."
+      }
+    },
+    {
+      "id": "math.l3.interest.07.item.105",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Markup on PKR 100,000 at 15% for 1 year?",
+        "ur": "۱۰۰,۰۰۰ روپے پر ۱۵٪ سالانہ ایک سال کا مارک اپ؟",
+        "sd": "۱۰۰,۰۰۰ تي ۱۵٪ هڪ سال جو وياج؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "1500",
+            "ur": "1500",
+            "sd": "1500"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "10000",
+            "ur": "10000",
+            "sd": "10000"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "15000",
+            "ur": "15000",
+            "sd": "15000"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "20000",
+            "ur": "20000",
+            "sd": "20000"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 100,000 × 15% = 15,000.",
+        "ur": "شاباش! ۱۰۰,۰۰۰ کا ۱۵ فیصد ۱۵,۰۰۰ روپے ہے۔",
+        "sd": "شاباس! ۱۰۰,۰۰۰ جو ۱۵ سيڪڙو ۱۵,۰۰۰ رپيا آهي."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 100,000 × 15% = 15,000.",
+        "ur": "دوبارہ دیکھیں۔ ۱۰۰,۰۰۰ کا ۱۵ فیصد ۱۵,۰۰۰ روپے ہے۔",
+        "sd": "وري ڏسو. ۱۰۰,۰۰۰ جو ۱۵ سيڪڙو ۱۵,۰۰۰ رپيا آهي."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review This Step Simply",
+      "ur": "آئیے اس تصور کو سادہ انداز میں دہرائیں",
+      "sd": "اچو ته هن تصور کي سادي طريقي سان دهرايون"
+    },
+    "explanation": {
+      "en": "Simple Markup = Principal × (Rate ÷ 100) × Years. Understanding markup helps families compare bank credit vs. informal dealer credit.",
+      "ur": "سادہ مارک اپ = اصل رقم × (شرح ÷ ۱۰۰) × سال۔ اس سے نقد اور ادھار کے فرق کا درست اندازہ ہوتا ہے۔",
+      "sd": "سادو وياج = اصل رقم × (ريٽ ÷ ۱۰۰) × سال."
+    },
+    "example": {
+      "en": "50,000 × 10% = 5,000.",
+      "ur": "۵۰,۰۰۰ کا ۱۰ فیصد ۵,۰۰۰ روپے ہے۔",
+      "sd": "۵۰,۰۰۰ جو ۱۰ سيڪڙو ۵,۰۰۰ رپيا آهي."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": []
+}

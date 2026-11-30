@@ -1,0 +1,631 @@
+{
+  "id": "sci.l1.plants.02",
+  "subject": "science",
+  "level": "L1",
+  "order": 2,
+  "prerequisites": [
+    "sci.l1.living.01"
+  ],
+  "skills": [
+    "science.plant_needs"
+  ],
+  "title": {
+    "en": "Plants and What They Need to Grow",
+    "ur": "پودے اور ان کی نشوونما کی ضروریات",
+    "sd": "ٻوٽا ۽ انهن جي واڌ جون ضرورتون"
+  },
+  "objective": {
+    "en": "Identify the four core needs of green plants: sunlight, water, air, and soil nutrients.",
+    "ur": "سبز پودوں کی چار بنیادی ضروریات (دھوپ، پانی، ہوا اور مٹی کی غذائیت) پہچاننا۔",
+    "sd": "سائي ٻوٽن جون چار بنيادي ضرورتون (اس، پاڻي، هوا ۽ مٽيءَ جي غذائيت) سڃاڻڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Plants and What They Need to Grow",
+        "ur": "پودے اور ان کی نشوونما کی ضروریات",
+        "sd": "ٻوٽا ۽ انهن جي واڌ جون ضرورتون"
+      },
+      "body": {
+        "en": "Green plants make their own food inside their leaves using sunlight, air, and water pulled up through roots. Without sunlight a plant turns pale and weak; without water its leaves wilt.",
+        "ur": "سبز پودے دھوپ، ہوا اور جڑوں سے حاصل کیے گئے پانی کی مدد سے پتوں میں اپنی خوراک خود بناتے ہیں۔ دھوپ نہ ملے تو پودا پیلا اور کمزور پڑ جاتا ہے اور پانی کے بغیر مرجھا جاتا ہے۔",
+        "sd": "ساوا ٻوٽا سج جي روشني، هوا ۽ پاڙن ذريعي ورتل پاڻيءَ سان پنن ۾ پنهنجي خوراڪ پاڻ ٺاهين ٿا. سج بنا ٻوٽو پيلو ۽ ڪمزور ٿي وڃي ٿو."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Key Visual Summary",
+        "ur": "اہم تصویری خلاصہ",
+        "sd": "اهم تصويري خلاصو"
+      },
+      "visual": "☀️ Sunlight + 💧 Water + 🌬️ Air + 🟤 Soil Nutrients → 🌱 Healthy Plant",
+      "caption": {
+        "en": "Leaves capture sunlight; roots drink water and minerals from soil.",
+        "ur": "پتے دھوپ جذب کرتے ہیں اور جڑیں مٹی سے پانی اور نمکیات کھینچتی ہیں۔",
+        "sd": "پن اس جذب ڪن ٿا ۽ پاڙون مٽيءَ مان پاڻي وٺن ٿيون."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Why Did a Potted Plant Wilt?",
+      "ur": "مثال: گملے کا پودا کیوں مرجھا گیا؟",
+      "sd": "مثال: گملي جو ٻوٽو ڇو سڪي ويو؟"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Check soil moisture",
+          "ur": "مٹی کی نمی چیک کریں",
+          "sd": "مٽيءَ جي آلاڻ ڏسو"
+        },
+        "calculationOrNote": {
+          "en": "The soil is completely dry and dusty.",
+          "ur": "مٹی بالکل خشک ہے۔",
+          "sd": "مٽي بلڪل خشڪ آهي."
+        },
+        "result": {
+          "en": "Needs water",
+          "ur": "پانی کی کمی ہے",
+          "sd": "پاڻي گهرجي"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Check light location",
+          "ur": "دھوپ کی جگہ دیکھیں",
+          "sd": "اس جي جاءِ ڏسو"
+        },
+        "calculationOrNote": {
+          "en": "It was kept inside a dark cupboard.",
+          "ur": "اسے اندھیری الماری میں رکھا گیا تھا۔",
+          "sd": "اهو اوندهه ڪٻٽ ۾ رکيل هو."
+        },
+        "result": {
+          "en": "Move to gentle sunlight",
+          "ur": "روشنی میں رکھیں",
+          "sd": "روشنيءَ ۾ رکو"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "sci.l1.plants.02.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which part of a plant pulls water up from the soil?",
+        "ur": "پودے کا کون سا حصہ مٹی سے پانی کھینچتا ہے؟",
+        "sd": "ٻوٽي جو ڪهڙو حصو مٽيءَ مان پاڻي ڇڪي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Roots",
+            "ur": "جڑیں",
+            "sd": "پاڙون"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Petals",
+            "ur": "پھول کی پتیاں",
+            "sd": "گل جون پتيون"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Seeds",
+            "ur": "بیج",
+            "sd": "ٻج"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "They grow underground.",
+          "ur": "یہ زمین کے اندر ہوتی ہیں۔",
+          "sd": "اهي زمين اندر هونديون آهن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Roots absorb water and minerals from the soil.",
+        "ur": "جڑیں مٹی سے پانی جذب کرتی ہیں۔",
+        "sd": "پاڙون مٽيءَ مان پاڻي جذب ڪن ٿيون."
+      },
+      "explanationWrong": {
+        "en": "Roots absorb water and minerals from the soil.",
+        "ur": "جڑیں مٹی سے پانی جذب کرتی ہیں۔",
+        "sd": "پاڙون مٽيءَ مان پاڻي جذب ڪن ٿيون."
+      }
+    },
+    {
+      "id": "sci.l1.plants.02.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why do green plants need sunlight?",
+        "ur": "سبز پودوں کو دھوپ کیوں چاہیے؟",
+        "sd": "سائي ٻوٽن کي اس ڇو گهرجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "To stay dry",
+            "ur": "خشک رہنے کے لیے",
+            "sd": "سڪل رهڻ لاءِ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "To make food in their leaves",
+            "ur": "پتوں میں خوراک بنانے کے لیے",
+            "sd": "پنن ۾ خوراڪ ٺاهڻ لاءِ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "To turn brown",
+            "ur": "بھورا ہونے کے لیے",
+            "sd": "ڀورو ٿيڻ لاءِ"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Leaves use light energy.",
+          "ur": "پتے روشنی سے خوراک بناتے ہیں۔",
+          "sd": "پن روشنيءَ سان خوراڪ ٺاهين ٿا."
+        }
+      ],
+      "explanationRight": {
+        "en": "Plants use sunlight in their leaves to produce food.",
+        "ur": "پودے دھوپ سے پتوں میں خوراک بناتے ہیں۔",
+        "sd": "ٻوٽا اس سان پنن ۾ خوراڪ ٺاهين ٿا."
+      },
+      "explanationWrong": {
+        "en": "Plants use sunlight in their leaves to produce food.",
+        "ur": "پودے دھوپ سے پتوں میں خوراک بناتے ہیں۔",
+        "sd": "ٻوٽا اس سان پنن ۾ خوراڪ ٺاهين ٿا."
+      }
+    },
+    {
+      "id": "sci.l1.plants.02.p3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What happens if a plant is kept in complete darkness for two weeks?",
+        "ur": "اگر پودا دو ہفتے مکمل اندھیرے میں رہے تو کیا ہوگا؟",
+        "sd": "جيڪڏهن ٻوٽو ٻه هفتا اوندهه ۾ رهي ته ڇا ٿيندو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "It turns pale and weakens",
+            "ur": "یہ پیلا اور کمزور ہو جائے گا",
+            "sd": "اهو پيلو ۽ ڪمزور ٿي ويندو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "It grows twice as fast",
+            "ur": "یہ دگنا تیز بڑھے گا",
+            "sd": "اهو ٻيڻو تيز وڌندو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "It produces more fruit",
+            "ur": "زیادہ پھل دے گا",
+            "sd": "وڌيڪ ميوو ڏيندو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "No sunlight means no food making.",
+          "ur": "دھوپ کے بغیر خوراک نہیں بنتی۔",
+          "sd": "اس بنا خوراڪ نٿي ٺهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Without sunlight, leaves cannot make food and the plant weakens.",
+        "ur": "دھوپ کے بغیر پودا کمزور ہو جاتا ہے۔",
+        "sd": "اس بنا ٻوٽو ڪمزور ٿئي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Without sunlight, leaves cannot make food and the plant weakens.",
+        "ur": "دھوپ کے بغیر پودا کمزور ہو جاتا ہے۔",
+        "sd": "اس بنا ٻوٽو ڪمزور ٿئي ٿو."
+      }
+    },
+    {
+      "id": "sci.l1.plants.02.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort into 'Helps a plant grow' vs 'Harms a plant':",
+        "ur": "'پودے کی مدد کرنے والے' اور 'نقصان دہ' الگ کریں:",
+        "sd": "'ٻوٽي لاءِ مفيد' ۽ 'نقصانڪار' الڳ ڪريو:"
+      },
+      "buckets": [
+        {
+          "id": "helps",
+          "label": {
+            "en": "Helps plant grow",
+            "ur": "پودے کے لیے مفید",
+            "sd": "ٻوٽي لاءِ مفيد"
+          }
+        },
+        {
+          "id": "harms",
+          "label": {
+            "en": "Harms plant",
+            "ur": "پودے کے لیے نقصان دہ",
+            "sd": "ٻوٽي لاءِ نقصانڪار"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Gentle sunlight",
+            "ur": "مناسب دھوپ",
+            "sd": "مناسب اس"
+          },
+          "bucketId": "helps"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Clean water",
+            "ur": "صاف پانی",
+            "sd": "صاف پاڻي"
+          },
+          "bucketId": "helps"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "Total darkness",
+            "ur": "مکمل اندھیرا",
+            "sd": "مڪمل اوندهه"
+          },
+          "bucketId": "harms"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "Pouring engine oil on soil",
+            "ur": "مٹی میں انجن آئل ڈالنا",
+            "sd": "مٽيءَ ۾ انجن آئل وجهڻ"
+          },
+          "bucketId": "harms"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Think carefully about the main rule from the explanation.",
+          "ur": "وضاحت میں بیان کردہ بنیادی اصول یاد کریں۔",
+          "sd": "وضاحت ۾ ڏنل بنيادي اصول ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Sunlight and water help plants; total darkness and engine oil harm them.",
+        "ur": "دھوپ اور پانی مفید ہیں؛ اندھیرا اور انجن آئل نقصان دہ۔",
+        "sd": "اس ۽ پاڻي مفيد آهن؛ اوندهه ۽ انجن آئل نقصانڪار."
+      },
+      "explanationWrong": {
+        "en": "Sunlight and water help plants; total darkness and engine oil harm them.",
+        "ur": "دھوپ اور پانی مفید ہیں؛ اندھیرا اور انجن آئل نقصان دہ۔",
+        "sd": "اس ۽ پاڻي مفيد آهن؛ اوندهه ۽ انجن آئل نقصانڪار."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "sci.l1.plants.02.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why do green plants need sunlight?",
+        "ur": "سبز پودوں کو دھوپ کیوں چاہیے؟",
+        "sd": "سائي ٻوٽن کي اس ڇو گهرجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "To stay dry",
+            "ur": "خشک رہنے کے لیے",
+            "sd": "سڪل رهڻ لاءِ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "To make food in their leaves",
+            "ur": "پتوں میں خوراک بنانے کے لیے",
+            "sd": "پنن ۾ خوراڪ ٺاهڻ لاءِ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "To turn brown",
+            "ur": "بھورا ہونے کے لیے",
+            "sd": "ڀورو ٿيڻ لاءِ"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Leaves use light energy.",
+          "ur": "پتے روشنی سے خوراک بناتے ہیں۔",
+          "sd": "پن روشنيءَ سان خوراڪ ٺاهين ٿا."
+        }
+      ],
+      "explanationRight": {
+        "en": "Plants use sunlight in their leaves to produce food.",
+        "ur": "پودے دھوپ سے پتوں میں خوراک بناتے ہیں۔",
+        "sd": "ٻوٽا اس سان پنن ۾ خوراڪ ٺاهين ٿا."
+      },
+      "explanationWrong": {
+        "en": "Plants use sunlight in their leaves to produce food.",
+        "ur": "پودے دھوپ سے پتوں میں خوراک بناتے ہیں۔",
+        "sd": "ٻوٽا اس سان پنن ۾ خوراڪ ٺاهين ٿا."
+      }
+    },
+    {
+      "id": "sci.l1.plants.02.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What happens if a plant is kept in complete darkness for two weeks?",
+        "ur": "اگر پودا دو ہفتے مکمل اندھیرے میں رہے تو کیا ہوگا؟",
+        "sd": "جيڪڏهن ٻوٽو ٻه هفتا اوندهه ۾ رهي ته ڇا ٿيندو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "It turns pale and weakens",
+            "ur": "یہ پیلا اور کمزور ہو جائے گا",
+            "sd": "اهو پيلو ۽ ڪمزور ٿي ويندو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "It grows twice as fast",
+            "ur": "یہ دگنا تیز بڑھے گا",
+            "sd": "اهو ٻيڻو تيز وڌندو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "It produces more fruit",
+            "ur": "زیادہ پھل دے گا",
+            "sd": "وڌيڪ ميوو ڏيندو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "No sunlight means no food making.",
+          "ur": "دھوپ کے بغیر خوراک نہیں بنتی۔",
+          "sd": "اس بنا خوراڪ نٿي ٺهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Without sunlight, leaves cannot make food and the plant weakens.",
+        "ur": "دھوپ کے بغیر پودا کمزور ہو جاتا ہے۔",
+        "sd": "اس بنا ٻوٽو ڪمزور ٿئي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Without sunlight, leaves cannot make food and the plant weakens.",
+        "ur": "دھوپ کے بغیر پودا کمزور ہو جاتا ہے۔",
+        "sd": "اس بنا ٻوٽو ڪمزور ٿئي ٿو."
+      }
+    },
+    {
+      "id": "sci.l1.plants.02.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which four things do most green plants need?",
+        "ur": "زیادہ تر سبز پودوں کی چار بنیادی ضروریات کیا ہیں؟",
+        "sd": "گهڻن سائي ٻوٽن جون چار ضرورتون ڪهڙيون آهن؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Plastic, oil, stones, and shade",
+            "ur": "پلاسٹک، تیل، پتھر اور سایہ",
+            "sd": "پلاسٽڪ، تيل، پٿر ۽ ڇانو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Sunlight, water, air, and soil nutrients",
+            "ur": "دھوپ، پانی، ہوا اور مٹی کی غذائیت",
+            "sd": "اس، پاڻي، هوا ۽ مٽيءَ جي غذائيت"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Only darkness and sand",
+            "ur": "صرف اندھیرا اور ریت",
+            "sd": "رڳو اوندهه ۽ واري"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Check the diagram above.",
+          "ur": "اوپر دیا گیا خاکہ دیکھیں۔",
+          "sd": "مٿيون خاڪو ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Plants rely on sunlight, water, air, and soil nutrients.",
+        "ur": "دھوپ، پانی، ہوا اور مٹی کی غذائیت ضروری ہیں۔",
+        "sd": "اس، پاڻي، هوا ۽ مٽيءَ جي غذائيت ضروري آهن."
+      },
+      "explanationWrong": {
+        "en": "Plants rely on sunlight, water, air, and soil nutrients.",
+        "ur": "دھوپ، پانی، ہوا اور مٹی کی غذائیت ضروری ہیں۔",
+        "sd": "اس، پاڻي، هوا ۽ مٽيءَ جي غذائيت ضروري آهن."
+      }
+    },
+    {
+      "id": "sci.l1.plants.02.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What happens when soil is completely dry for many days?",
+        "ur": "مٹی کئی دن بالکل خشک رہے تو پودے پر کیا اثر ہوگا؟",
+        "sd": "مٽي ڪيترائي ڏينهن خشڪ رهي ته ٻوٽي تي ڇا اثر ٿيندو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Leaves wilt and droop",
+            "ur": "پتے مرجھا کر لٹک جائیں گے",
+            "sd": "پن سڪي ۽ ڪومائجي ويندا"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Leaves turn to metal",
+            "ur": "پتے دھات بن جائیں گے",
+            "sd": "پن ڌاتو بڻجي ويندا"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Nothing changes",
+            "ur": "کوئی فرق نہیں پڑتا",
+            "sd": "ڪو فرق نٿو پوي"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Water keeps stems firm.",
+          "ur": "پانی تنے کو سیدھا رکھتا ہے۔",
+          "sd": "پاڻي ٻوٽي کي تازو رکي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Without water, plants wilt quickly.",
+        "ur": "پانی کی کمی سے پودے مرجھا جاتے ہیں۔",
+        "sd": "پاڻيءَ جي گهٽتائيءَ سان ٻوٽا ڪومائجن ٿا."
+      },
+      "explanationWrong": {
+        "en": "Without water, plants wilt quickly.",
+        "ur": "پانی کی کمی سے پودے مرجھا جاتے ہیں۔",
+        "sd": "پاڻيءَ جي گهٽتائيءَ سان ٻوٽا ڪومائجن ٿا."
+      }
+    },
+    {
+      "id": "sci.l1.plants.02.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Where does a plant mostly take in air and sunlight?",
+        "ur": "پودا زیادہ تر ہوا اور دھوپ کس حصے سے لیتا ہے؟",
+        "sd": "ٻوٽو گهڻو ڪري هوا ۽ اس ڪهڙي حصي سان وٺي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Deep rocks",
+            "ur": "گہرے پتھر",
+            "sd": "پٿر"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Leaves",
+            "ur": "پتے",
+            "sd": "پن"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Dry bark only",
+            "ur": "صرف خشک چھال",
+            "sd": "رڳو سڪل کل"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Green flat surfaces catch light.",
+          "ur": "سبز پتے روشنی پکڑتے ہیں۔",
+          "sd": "ساوا پن روشني وٺن ٿا."
+        }
+      ],
+      "explanationRight": {
+        "en": "Green leaves capture sunlight and exchange air.",
+        "ur": "سبز پتے دھوپ اور ہوا جذب کرتے ہیں۔",
+        "sd": "ساوا پن اس ۽ هوا جذب ڪن ٿا."
+      },
+      "explanationWrong": {
+        "en": "Green leaves capture sunlight and exchange air.",
+        "ur": "سبز پتے دھوپ اور ہوا جذب کرتے ہیں۔",
+        "sd": "ساوا پن اس ۽ هوا جذب ڪن ٿا."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review the Core Idea",
+      "ur": "آئیے بنیادی بات دہرائیں",
+      "sd": "اچو ته بنيادي ڳالهه دهرايون"
+    },
+    "explanation": {
+      "en": "Green plants make their own food inside their leaves using sunlight, air, and water pulled up through roots. Without sunlight a plant turns pale and weak; without water its leaves wilt.",
+      "ur": "سبز پودے دھوپ، ہوا اور جڑوں سے حاصل کیے گئے پانی کی مدد سے پتوں میں اپنی خوراک خود بناتے ہیں۔ دھوپ نہ ملے تو پودا پیلا اور کمزور پڑ جاتا ہے اور پانی کے بغیر مرجھا جاتا ہے۔",
+      "sd": "ساوا ٻوٽا سج جي روشني، هوا ۽ پاڙن ذريعي ورتل پاڻيءَ سان پنن ۾ پنهنجي خوراڪ پاڻ ٺاهين ٿا. سج بنا ٻوٽو پيلو ۽ ڪمزور ٿي وڃي ٿو."
+    },
+    "example": {
+      "en": "Leaves capture sunlight; roots drink water and minerals from soil.",
+      "ur": "پتے دھوپ جذب کرتے ہیں اور جڑیں مٹی سے پانی اور نمکیات کھینچتی ہیں۔",
+      "sd": "پن اس جذب ڪن ٿا ۽ پاڙون مٽيءَ مان پاڻي وٺن ٿيون."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "Single National Curriculum (SNC) Pakistan — General Science Grade 4"
+  ]
+}

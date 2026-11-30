@@ -5,3 +5,11 @@ mobile/build/
 .dart_tool/
 .env
 ~$*
+
+data-pipeline/raw/*.pdf
+
+data-pipeline/raw/**/*.pdf
+data-pipeline/out/
+
+__pycache__/
+*.py[cod]

@@ -1,0 +1,650 @@
+{
+  "id": "health.l2.firstaid.05",
+  "subject": "health",
+  "level": "L2",
+  "order": 5,
+  "prerequisites": [
+    "health.l1.hazards.04"
+  ],
+  "skills": [
+    "health.first_aid_awareness"
+  ],
+  "title": {
+    "en": "First-Aid Awareness: What to Do First & Who to Call",
+    "ur": "ابتدائی طبی امداد کی آگاہی: پہلا قدم اور کسے بلائیں",
+    "sd": "ابتدائي طبي امداد جي آگاهي: پهريون قدم ۽ ڪنهن کي سڏجي"
+  },
+  "objective": {
+    "en": "Know calm first steps for minor burns, bleeding cuts, fainting, and snakebite while calling professional help — NO medicine dosing.",
+    "ur": "معمولی جلنے، خون بہنے، بے ہوشی اور سانپ کے کاٹنے پر محفوظ ابتدائی قدم اور پیشہ ور مدد بلانا — بغیر کسی دوا کی خوراک کے۔",
+    "sd": "معمولي سڙڻ، رت وهڻ، بيهوشي ۽ نانگ جي چڪ تي محفوظ ابتدائي قدم ۽ پيشيور مدد سڏڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "First-Aid Awareness: What to Do First & Who to Call",
+        "ur": "ابتدائی طبی امداد کی آگاہی: پہلا قدم اور کسے بلائیں",
+        "sd": "ابتدائي طبي امداد جي آگاهي: پهريون قدم ۽ ڪنهن کي سڏجي"
+      },
+      "body": {
+        "en": "First aid means keeping a person safe and preventing further harm until a doctor or Rescue 1122 arrives. For a minor burn: cool under clean running water for 10–20 minutes (never apply toothpaste, butter, or mud). For a bleeding cut: press firmly with a clean cloth. For a snakebite: keep the person completely calm and still and rush to a hospital with Anti-Snake Venom (never cut the wound or suck venom).",
+        "ur": "ابتدائی طبی امداد کا مطلب ڈاکٹر یا 1122 کے پہنچنے تک مریض کو مزید نقصان سے بچانا ہے۔ معمولی جلنے پر ۱۰ سے ۲۰ منٹ صاف ٹھنڈے پانی کے نیچے رکھیں (ٹوتھ پیسٹ، مکھن یا مٹی ہرگز نہ لگائیں)۔ خون بہنے پر صاف کپڑے سے دبائیں۔ سانپ کاٹنے پر مریض کو بالکل پرسکون رکھ کر فوراً اسپتال لے جائیں (زخم پر کٹ نہ لگائیں)۔",
+        "sd": "ابتدائي طبي امداد جو مطلب ڊاڪٽر يا 1122 اچڻ تائين مريض کي وڌيڪ نقصان کان بچائڻ آهي. معمولي سڙڻ تي ۱۰ کان ۲۰ منٽ صاف ٿڌو پاڻي هاريو (ٽوٿ پيسٽ يا مٽي نه لڳايو). رت وهڻ تي صاف ڪپڙي سان دٻايو. نانگ جي چڪ تي مريض کي سڪون ڏئي فوري اسپتال کڻي وڃو."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Key Visual Summary",
+        "ur": "اہم تصویری خلاصہ",
+        "sd": "اهم تصويري خلاصو"
+      },
+      "visual": "🔥 Minor Burn → Cool Clean Water  |  🩸 Bleeding → Firm Clean Cloth  |  🐍 Snakebite → Stay Still + Hospital",
+      "caption": {
+        "en": "Never give food, water, or medicine to an unconscious person — call Rescue 1122 immediately.",
+        "ur": "بے ہوش شخص کے منہ میں پانی، خوراک یا دوا ہرگز نہ ڈالیں — فوراً 1122 کو کال کریں۔",
+        "sd": "بيهوش ماڻهوءَ جي وات ۾ پاڻي، خوراڪ يا دوا هرگز نه وجھو — فوري 1122 کي ڪال ڪريو."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Hot Tea Spilled on a Child's Hand",
+      "ur": "مثال: بچے کے ہاتھ پر گرم چائے گر جانا",
+      "sd": "مثال: ٻار جي هٿ تي گرم چانهه ڪرڻ"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Cool immediately under clean cool (not icy) water",
+          "ur": "فوراً صاف ٹھنڈے (برف نہیں) پانی کے نیچے رکھیں",
+          "sd": "فوري صاف ٿڌي پاڻيءَ هيٺ رکو"
+        },
+        "calculationOrNote": {
+          "en": "Hold for 10–20 minutes to stop heat damage. Do NOT apply toothpaste or ghee.",
+          "ur": "۱۰ سے ۲۰ منٹ تک رکھیں؛ ٹوتھ پیسٹ یا گھی ہرگز نہ لگائیں۔",
+          "sd": "۱۰ کان ۲۰ منٽ رکو؛ ٽوٿ پيسٽ يا گيهه نه لڳايو."
+        },
+        "result": {
+          "en": "Pain and tissue damage reduced",
+          "ur": "جلن اور نقصان میں کمی",
+          "sd": "سڙڻ جو نقصان گهٽيو"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Check if blistered, large, or on face/hands",
+          "ur": "اگر چھالہ بڑا ہو یا چہرے/ہاتھ پر ہو",
+          "sd": "جيڪڏهن ڦوڪڻو وڏو هجي يا چهري/هٿ تي هجي"
+        },
+        "calculationOrNote": {
+          "en": "Cover loosely with clean cloth and visit a clinic/doctor.",
+          "ur": "صاف کپڑے سے ہلکا ڈھانپ کر ڈاکٹر کے پاس لے جائیں۔",
+          "sd": "صاف ڪپڙي سان ڍڪي ڊاڪٽر وٽ وٺي وڃو."
+        },
+        "result": {
+          "en": "Safe medical follow-up",
+          "ur": "محفوظ طبی معائنہ",
+          "sd": "محفوظ طبي معائنو"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "health.l2.firstaid.05.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What is the right first step for a minor kitchen burn?",
+        "ur": "باورچی خانے میں معمولی جلنے پر درست پہلا قدم کیا ہے؟",
+        "sd": "رڌڻي ۾ معمولي سڙڻ تي صحيح پهريون قدم ڇا آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Cool the burn under clean running water for 10–20 minutes",
+            "ur": "۱۰ سے ۲۰ منٹ صاف بہتے ٹھنڈے پانی کے نیچے رکھیں",
+            "sd": "۱۰ کان ۲۰ منٽ صاف وهندڙ ٿڌي پاڻيءَ هيٺ رکو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Rub toothpaste or butter on it",
+            "ur": "ٹوتھ پیسٹ یا مکھن لگائیں",
+            "sd": "ٽوٿ پيسٽ يا مکڻ لڳايو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Put mud on the skin",
+            "ur": "مٹی لگائیں",
+            "sd": "مٽي لڳايو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Toothpaste traps heat and causes infection.",
+          "ur": "ٹوتھ پیسٹ گرمی روک کر انفیکشن پھیلاتا ہے۔",
+          "sd": "ٽوٿ پيسٽ گرمي روڪي انفيڪشن پکيڙي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Clean cool running water safely removes heat from burned skin.",
+        "ur": "صاف ٹھنڈا پانی جلنے کی شدت کم کرتا ہے۔",
+        "sd": "صاف ٿڌو پاڻي سڙڻ جو نقصان گهٽائي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Clean cool running water safely removes heat from burned skin.",
+        "ur": "صاف ٹھنڈا پانی جلنے کی شدت کم کرتا ہے۔",
+        "sd": "صاف ٿڌو پاڻي سڙڻ جو نقصان گهٽائي ٿو."
+      }
+    },
+    {
+      "id": "health.l2.firstaid.05.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "How should you respond to a bleeding cut while arranging clinic care?",
+        "ur": "کلینک جانے سے پہلے بہتے خون کو کیسے روکیں؟",
+        "sd": "ڪلينڪ وڃڻ کان اڳ وهندڙ رت کي ڪيئن روڪجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Pack dirt into the cut",
+            "ur": "زخم میں مٹی بھریں",
+            "sd": "زخم ۾ مٽي ڀريو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Apply firm, steady pressure with a clean cloth or bandage",
+            "ur": "صاف کپڑے یا پٹی سے مضبوطی سے دبائے رکھیں",
+            "sd": "صاف ڪپڙي يا پٽيءَ سان مضبوطيءَ سان دٻائي رکو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Ignore heavy bleeding",
+            "ur": "بہتے خون کو نظر انداز کریں",
+            "sd": "رت وهڻ نظر انداز ڪريو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Direct pressure slows bleeding safely.",
+          "ur": "سیدھا دباؤ خون روکنے میں مدد دیتا ہے۔",
+          "sd": "سڌو دٻاءُ رت روڪڻ ۾ مدد ڪري ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Clean direct pressure controls bleeding until medical care.",
+        "ur": "صاف کپڑے کا دباؤ خون روکنے کا محفوظ طریقہ ہے۔",
+        "sd": "صاف ڪپڙي جو دٻاءُ محفوظ طريقو آهي."
+      },
+      "explanationWrong": {
+        "en": "Clean direct pressure controls bleeding until medical care.",
+        "ur": "صاف کپڑے کا دباؤ خون روکنے کا محفوظ طریقہ ہے۔",
+        "sd": "صاف ڪپڙي جو دٻاءُ محفوظ طريقو آهي."
+      }
+    },
+    {
+      "id": "health.l2.firstaid.05.p3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "If someone is bitten by a snake, what is the SAFEST action?",
+        "ur": "اگر کسی کو سانپ کاٹ لے تو محفوظ ترین عمل کیا ہے؟",
+        "sd": "جيڪڏهن ڪنهن کي نانگ چڪ هڻي ته محفوظ ترين عمل ڇا آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Keep the person calm and still and take them immediately to a hospital with Anti-Snake Venom",
+            "ur": "مریض کو پرسکون اور ساکت رکھیں اور فوراً اینٹی وینم والے اسپتال لے جائیں",
+            "sd": "مريض کي سڪون سان رکو ۽ فوري اسپتال کڻي وڃو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Cut the wound with a blade and suck venom",
+            "ur": "بلیڈ سے کاٹ کر زہر چوسیں",
+            "sd": "بليڊ سان ڪٽي زهر چوسيو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Make the person run fast",
+            "ur": "مریض کو تیز دوڑائیں",
+            "sd": "مريض کي تيز ڊوڙايو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Movement speeds venom spread; cutting causes infection and bleeding.",
+          "ur": "حرکت سے زہر تیزی سے پھیلتا ہے۔",
+          "sd": "چُرپر سان زهر تيزيءَ سان پکڙجي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Immobilise the limb gently and rush to a hospital stocking Anti-Snake Venom.",
+        "ur": "پرسکون رکھ کر فوراً اسپتال پہنچنا جان بچاتا ہے۔",
+        "sd": "سڪون سان فوري اسپتال پهچڻ جان بچائي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Immobilise the limb gently and rush to a hospital stocking Anti-Snake Venom.",
+        "ur": "پرسکون رکھ کر فوراً اسپتال پہنچنا جان بچاتا ہے۔",
+        "sd": "سڪون سان فوري اسپتال پهچڻ جان بچائي ٿو."
+      }
+    },
+    {
+      "id": "health.l2.firstaid.05.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort into 'Safe First-Aid Step' vs 'Harmful Myth':",
+        "ur": "'محفوظ ابتدائی امداد' اور 'نقصان دہ غلط فہمی' الگ کریں:",
+        "sd": "'محفوظ ابتدائي امداد' ۽ 'نقصانڪار غلط فهمي' الڳ ڪريو:"
+      },
+      "buckets": [
+        {
+          "id": "safe",
+          "label": {
+            "en": "Safe First Aid",
+            "ur": "محفوظ امداد",
+            "sd": "محفوظ امداد"
+          }
+        },
+        {
+          "id": "myth",
+          "label": {
+            "en": "Harmful Myth",
+            "ur": "نقصان دہ غلط فہمی",
+            "sd": "نقصانڪار غلط فهمي"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Cool minor burn with clean water",
+            "ur": "معمولی جلنے پر صاف ٹھنڈا پانی",
+            "sd": "معمولي سڙڻ تي صاف ٿڌو پاڻي"
+          },
+          "bucketId": "safe"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Firm clean cloth on bleeding cut",
+            "ur": "خون پر صاف کپڑے کا دباؤ",
+            "sd": "رت تي صاف ڪپڙي جو دٻاءُ"
+          },
+          "bucketId": "safe"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "Rubbing toothpaste on a burn",
+            "ur": "جلے پر ٹوتھ پیسٹ لگانا",
+            "sd": "سڙيل تي ٽوٿ پيسٽ لڳائڻ"
+          },
+          "bucketId": "myth"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "Cutting a snakebite with a blade",
+            "ur": "سانپ کے کاٹے پر بلیڈ سے کٹ",
+            "sd": "نانگ جي چڪ تي بليڊ هڻڻ"
+          },
+          "bucketId": "myth"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Think carefully about the main rule from the explanation.",
+          "ur": "وضاحت میں بیان کردہ بنیادی اصول یاد کریں۔",
+          "sd": "وضاحت ۾ ڏنل بنيادي اصول ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Clean water for minor burns and firm pressure for bleeding are safe; toothpaste on burns and cutting snakebites cause harm.",
+        "ur": "صاف پانی اور دباؤ محفوظ ہیں؛ ٹوتھ پیسٹ اور بلیڈ سے کٹ نقصان دہ۔",
+        "sd": "صاف پاڻي ۽ دٻاءُ محفوظ آهن؛ ٽوٿ پيسٽ ۽ بليڊ نقصانڪار."
+      },
+      "explanationWrong": {
+        "en": "Clean water for minor burns and firm pressure for bleeding are safe; toothpaste on burns and cutting snakebites cause harm.",
+        "ur": "صاف پانی اور دباؤ محفوظ ہیں؛ ٹوتھ پیسٹ اور بلیڈ سے کٹ نقصان دہ۔",
+        "sd": "صاف پاڻي ۽ دٻاءُ محفوظ آهن؛ ٽوٿ پيسٽ ۽ بليڊ نقصانڪار."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "health.l2.firstaid.05.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "How should you respond to a bleeding cut while arranging clinic care?",
+        "ur": "کلینک جانے سے پہلے بہتے خون کو کیسے روکیں؟",
+        "sd": "ڪلينڪ وڃڻ کان اڳ وهندڙ رت کي ڪيئن روڪجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Pack dirt into the cut",
+            "ur": "زخم میں مٹی بھریں",
+            "sd": "زخم ۾ مٽي ڀريو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Apply firm, steady pressure with a clean cloth or bandage",
+            "ur": "صاف کپڑے یا پٹی سے مضبوطی سے دبائے رکھیں",
+            "sd": "صاف ڪپڙي يا پٽيءَ سان مضبوطيءَ سان دٻائي رکو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Ignore heavy bleeding",
+            "ur": "بہتے خون کو نظر انداز کریں",
+            "sd": "رت وهڻ نظر انداز ڪريو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Direct pressure slows bleeding safely.",
+          "ur": "سیدھا دباؤ خون روکنے میں مدد دیتا ہے۔",
+          "sd": "سڌو دٻاءُ رت روڪڻ ۾ مدد ڪري ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Clean direct pressure controls bleeding until medical care.",
+        "ur": "صاف کپڑے کا دباؤ خون روکنے کا محفوظ طریقہ ہے۔",
+        "sd": "صاف ڪپڙي جو دٻاءُ محفوظ طريقو آهي."
+      },
+      "explanationWrong": {
+        "en": "Clean direct pressure controls bleeding until medical care.",
+        "ur": "صاف کپڑے کا دباؤ خون روکنے کا محفوظ طریقہ ہے۔",
+        "sd": "صاف ڪپڙي جو دٻاءُ محفوظ طريقو آهي."
+      }
+    },
+    {
+      "id": "health.l2.firstaid.05.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "If someone is bitten by a snake, what is the SAFEST action?",
+        "ur": "اگر کسی کو سانپ کاٹ لے تو محفوظ ترین عمل کیا ہے؟",
+        "sd": "جيڪڏهن ڪنهن کي نانگ چڪ هڻي ته محفوظ ترين عمل ڇا آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Keep the person calm and still and take them immediately to a hospital with Anti-Snake Venom",
+            "ur": "مریض کو پرسکون اور ساکت رکھیں اور فوراً اینٹی وینم والے اسپتال لے جائیں",
+            "sd": "مريض کي سڪون سان رکو ۽ فوري اسپتال کڻي وڃو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Cut the wound with a blade and suck venom",
+            "ur": "بلیڈ سے کاٹ کر زہر چوسیں",
+            "sd": "بليڊ سان ڪٽي زهر چوسيو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Make the person run fast",
+            "ur": "مریض کو تیز دوڑائیں",
+            "sd": "مريض کي تيز ڊوڙايو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Movement speeds venom spread; cutting causes infection and bleeding.",
+          "ur": "حرکت سے زہر تیزی سے پھیلتا ہے۔",
+          "sd": "چُرپر سان زهر تيزيءَ سان پکڙجي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Immobilise the limb gently and rush to a hospital stocking Anti-Snake Venom.",
+        "ur": "پرسکون رکھ کر فوراً اسپتال پہنچنا جان بچاتا ہے۔",
+        "sd": "سڪون سان فوري اسپتال پهچڻ جان بچائي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Immobilise the limb gently and rush to a hospital stocking Anti-Snake Venom.",
+        "ur": "پرسکون رکھ کر فوراً اسپتال پہنچنا جان بچاتا ہے۔",
+        "sd": "سڪون سان فوري اسپتال پهچڻ جان بچائي ٿو."
+      }
+    },
+    {
+      "id": "health.l2.firstaid.05.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What should you NEVER do if a person is unconscious or having a seizure?",
+        "ur": "اگر کوئی شخص بے ہوش ہو یا جھٹکے آ رہے ہوں تو کیا ہرگز نہیں کرنا چاہیے؟",
+        "sd": "جيڪڏهن ڪو بيهوش هجي يا جهٽڪا اچي رهيا هجن ته ڇا هرگز نه ڪجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Clear sharp objects away",
+            "ur": "نوکیلی چیزیں ہٹائیں",
+            "sd": "تيز شيون پري ڪريو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Never put water, spoons, fingers, or medicine into their mouth",
+            "ur": "منہ میں پانی، چمچ، انگلی یا دوا ہرگز نہ ڈالیں",
+            "sd": "وات ۾ پاڻي، چمچو، آڱر يا دوا هرگز نه وجھو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Call Rescue 1122",
+            "ur": "ریسکیو 1122 کو کال کریں",
+            "sd": "ريسڪيو 1122 کي ڪال ڪريو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Anything in the mouth can cause choking.",
+          "ur": "منہ میں کچھ ڈالنے سے سانس بند ہو سکتا ہے۔",
+          "sd": "وات ۾ ڪجهه وجهڻ سان ساهه بند ٿي سگهي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Keep the airway clear, turn onto side if breathing, and call 1122.",
+        "ur": "منہ میں کچھ نہ ڈالیں اور فوراً 1122 بلائیں۔",
+        "sd": "وات ۾ ڪجهه نه وجھو ۽ فوري 1122 سڏيو."
+      },
+      "explanationWrong": {
+        "en": "Keep the airway clear, turn onto side if breathing, and call 1122.",
+        "ur": "منہ میں کچھ نہ ڈالیں اور فوراً 1122 بلائیں۔",
+        "sd": "وات ۾ ڪجهه نه وجھو ۽ فوري 1122 سڏيو."
+      }
+    },
+    {
+      "id": "health.l2.firstaid.05.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What is the main goal of first aid?",
+        "ur": "ابتدائی طبی امداد کا اصل مقصد کیا ہے؟",
+        "sd": "ابتدائي طبي امداد جو اصل مقصد ڇا آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Keep the person safe and prevent worsening until trained medical help arrives",
+            "ur": "مستند طبی مدد پہنچنے تک مریض کو محفوظ رکھنا اور حالت بگڑنے سے بچانا",
+            "sd": "طبي مدد پهچڻ تائين مريض کي محفوظ رکڻ ۽ حالت بگڙڻ کان بچائڻ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Replace hospitals completely",
+            "ur": "اسپتال کی ضرورت ختم کرنا",
+            "sd": "اسپتال جي ضرورت ختم ڪرڻ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Prescribe strong medicines",
+            "ur": "تیز دوائیاں تجویز کرنا",
+            "sd": "تيز دوائون تجويز ڪرڻ"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "First aid bridges the time until a doctor or ambulance takes over.",
+          "ur": "یہ ڈاکٹر کے آنے تک فوری تحفظ ہے۔",
+          "sd": "هي ڊاڪٽر اچڻ تائين فوري تحفظ آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "First aid stabilises the person safely while professional help is called.",
+        "ur": "ابتدائی امداد پیشہ ور مدد آنے تک تحفظ دیتی ہے۔",
+        "sd": "ابتدائي امداد پيشيور مدد اچڻ تائين تحفظ ڏئي ٿي."
+      },
+      "explanationWrong": {
+        "en": "First aid stabilises the person safely while professional help is called.",
+        "ur": "ابتدائی امداد پیشہ ور مدد آنے تک تحفظ دیتی ہے۔",
+        "sd": "ابتدائي امداد پيشيور مدد اچڻ تائين تحفظ ڏئي ٿي."
+      }
+    },
+    {
+      "id": "health.l2.firstaid.05.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Before helping at a road crash or electrical incident, what must you check first?",
+        "ur": "سڑک حادثے یا بجلی کے واقعے میں مدد کرنے سے پہلے سب سے پہلے کیا دیکھنا چاہیے؟",
+        "sd": "روڊ حادثي يا بجليءَ جي واقعي ۾ مدد کان اڳ سڀ کان پهرين ڇا ڏسجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Touch fallen wires right away",
+            "ur": "گری ہوئی تار فوراً پکڑ لیں",
+            "sd": "ڪريل تار فوري پڪڙيو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Check that the scene is safe (no oncoming traffic or live wires)",
+            "ur": "یقینی بنائیں کہ جگہ محفوظ ہے (ٹریفک یا ننگی بجلی تار نہ ہو)",
+            "sd": "پڪ ڪريو ته جاءِ محفوظ آهي (ٽريفڪ يا ننگي تار نه هجي)"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Stand in fast traffic",
+            "ur": "تیز ٹریفک کے بیچ کھڑے ہوں",
+            "sd": "تيز ٽريفڪ ۾ بيهو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "You cannot help if you also become injured.",
+          "ur": "اگر آپ خود زخمی ہو گئے تو مدد نہیں کر سکیں گے۔",
+          "sd": "جي اوهان پاڻ زخمي ٿيا ته مدد نه ڪري سگهندا."
+        }
+      ],
+      "explanationRight": {
+        "en": "Scene safety always comes first in first aid.",
+        "ur": "سب سے پہلے اپنی اور مریض کی حفاظت یقینی بنائیں۔",
+        "sd": "سڀ کان اڳ پنهنجي ۽ مريض جي حفاظت پڪي ڪريو."
+      },
+      "explanationWrong": {
+        "en": "Scene safety always comes first in first aid.",
+        "ur": "سب سے پہلے اپنی اور مریض کی حفاظت یقینی بنائیں۔",
+        "sd": "سڀ کان اڳ پنهنجي ۽ مريض جي حفاظت پڪي ڪريو."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review the Core Idea",
+      "ur": "آئیے بنیادی بات دہرائیں",
+      "sd": "اچو ته بنيادي ڳالهه دهرايون"
+    },
+    "explanation": {
+      "en": "First aid means keeping a person safe and preventing further harm until a doctor or Rescue 1122 arrives. For a minor burn: cool under clean running water for 10–20 minutes (never apply toothpaste, butter, or mud). For a bleeding cut: press firmly with a clean cloth. For a snakebite: keep the person completely calm and still and rush to a hospital with Anti-Snake Venom (never cut the wound or suck venom).",
+      "ur": "ابتدائی طبی امداد کا مطلب ڈاکٹر یا 1122 کے پہنچنے تک مریض کو مزید نقصان سے بچانا ہے۔ معمولی جلنے پر ۱۰ سے ۲۰ منٹ صاف ٹھنڈے پانی کے نیچے رکھیں (ٹوتھ پیسٹ، مکھن یا مٹی ہرگز نہ لگائیں)۔ خون بہنے پر صاف کپڑے سے دبائیں۔ سانپ کاٹنے پر مریض کو بالکل پرسکون رکھ کر فوراً اسپتال لے جائیں (زخم پر کٹ نہ لگائیں)۔",
+      "sd": "ابتدائي طبي امداد جو مطلب ڊاڪٽر يا 1122 اچڻ تائين مريض کي وڌيڪ نقصان کان بچائڻ آهي. معمولي سڙڻ تي ۱۰ کان ۲۰ منٽ صاف ٿڌو پاڻي هاريو (ٽوٿ پيسٽ يا مٽي نه لڳايو). رت وهڻ تي صاف ڪپڙي سان دٻايو. نانگ جي چڪ تي مريض کي سڪون ڏئي فوري اسپتال کڻي وڃو."
+    },
+    "example": {
+      "en": "Never give food, water, or medicine to an unconscious person — call Rescue 1122 immediately.",
+      "ur": "بے ہوش شخص کے منہ میں پانی، خوراک یا دوا ہرگز نہ ڈالیں — فوراً 1122 کو کال کریں۔",
+      "sd": "بيهوش ماڻهوءَ جي وات ۾ پاڻي، خوراڪ يا دوا هرگز نه وجھو — فوري 1122 کي ڪال ڪريو."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "Pakistan Red Crescent Society (PRCS) First Aid Basics",
+    "WHO Snakebite & Burn First Aid Guidance",
+    "Rescue 1122"
+  ],
+  "helpBox": {
+    "title": {
+      "en": "When to Get Professional Help",
+      "ur": "پیشہ ورانہ طبی مدد کب لیں",
+      "sd": "پيشيور طبي مدد ڪڏهن وٺجي"
+    },
+    "body": {
+      "en": "This lesson is for educational awareness only — never medical diagnosis or medicine dosing. Go immediately to your nearest Basic Health Unit (BHU), Rural Health Center (RHC), or qualified doctor if anyone has high fever, trouble breathing, chest pain, severe dehydration, fainting, bleeding, or symptoms that worsen.",
+      "ur": "یہ سبق صرف تعلیمی آگاہی کے لیے ہے — طبی تشخیص یا دوا کی خوراک ہرگز نہیں۔ اگر کسی کو تیز بخار، سانس میں دشواری، سینے میں درد، شدید پانی کی کمی، بے ہوشی یا خون بہنے کی علامات ہوں تو فوراً قریبی بنیادی مرکز صحت (BHU)، دیہی ہیلتھ سنٹر (RHC) یا مستند ڈاکٹر سے رجوع کریں۔",
+      "sd": "هي سبق رڳو تعليمي آگاهي لاءِ آهي — طبي تشخيص يا دوا جي مقدار هرگز ناهي. جيڪڏهن تيز بخار، ساهه جي تڪليف، سيني جو سور، پاڻي جي سخت گهٽتائي، بيهوشي يا رت وهڻ هجي ته فوري طور ويجھي بنيادي صحت مرڪز (BHU)، آر ايڇ سي (RHC) يا مستند ڊاڪٽر وٽ وڃو."
+    },
+    "referral": {
+      "en": "Emergency: Rescue 1122 · Routine Care: Nearest BHU / RHC / Lady Health Worker (LHW)",
+      "ur": "ایمرجنسی: ریسکیو 1122 · معمول کا معائنہ: قریبی BHU / RHC / لیڈی ہیلتھ ورکر (LHW)",
+      "sd": "ايمرجنسي: ريسڪيو 1122 · معمول جو معائنو: ويجھو BHU / RHC / ليڊي هيلٿ ورڪر (LHW)"
+    }
+  }
+}

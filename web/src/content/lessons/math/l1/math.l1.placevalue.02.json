@@ -1,0 +1,607 @@
+{
+  "id": "math.l1.placevalue.02",
+  "subject": "math",
+  "level": "L1",
+  "order": 2,
+  "prerequisites": [
+    "math.l1.counting.01"
+  ],
+  "skills": [
+    "math.place_value.tens_ones"
+  ],
+  "title": {
+    "en": "Place Value: Ones & Tens (1 to 100)",
+    "ur": "مقامی قیمت: اکائی اور دہائی (۱ تا ۱۰۰)",
+    "sd": "مقامي قيمت: ايڪو ۽ ڏهاڪو (۱ کان ۱۰۰)"
+  },
+  "objective": {
+    "en": "Break two-digit numbers into Tens and Ones.",
+    "ur": "دو ہندسوں کے اعداد کو دہائی اور اکائی میں تقسیم کرنا۔",
+    "sd": "ٻن انگن وارن عددن کي ڏهاڪي ۽ ايڪي ۾ ورهائڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Place Value: Ones & Tens (1 to 100)",
+        "ur": "مقامی قیمت: اکائی اور دہائی (۱ تا ۱۰۰)",
+        "sd": "مقامي قيمت: ايڪو ۽ ڏهاڪو (۱ کان ۱۰۰)"
+      },
+      "body": {
+        "en": "In 47, the 4 is in the Tens place (40) and the 7 is in the Ones place (7). 40 + 7 = 47.",
+        "ur": "عدد ۴۷ میں ۴ دہائی کی جگہ (۴۰) اور ۷ اکائی کی جگہ (۷) پر ہے۔ ۴۰ + ۷ = ۴۷۔",
+        "sd": "عدد ۴۷ ۾ ۴ ڏهاڪي (۴۰) ۽ ۷ ايڪي (۷) جي جاءِ تي آهي."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Visual Guide",
+        "ur": "تصویری رہنمائی",
+        "sd": "تصويري رهنمائي"
+      },
+      "visual": "47  =  [10][10][10][10] (40)  +  7",
+      "caption": {
+        "en": "Every bundle of 10 ones makes 1 ten.",
+        "ur": "دس اکائیاں مل کر ایک دہائی بناتی ہیں۔",
+        "sd": "ڏهه ايڪا ملي هڪ ڏهاڪو ٺاهين ٿا."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Breaking 63",
+      "ur": "مثال: ۶۳ کی مقامی قیمت",
+      "sd": "مثال: ۶۳ جي مقامي قيمت"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Tens digit",
+          "ur": "دہائی کا ہندسہ",
+          "sd": "ڏهاڪي جو انگ"
+        },
+        "calculationOrNote": {
+          "en": "6 tens = 60",
+          "ur": "۶ دہائیاں = ۶۰",
+          "sd": "۶ ڏهاڪا = ۶۰"
+        },
+        "result": {
+          "en": "60",
+          "ur": "۶۰",
+          "sd": "60"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Ones digit",
+          "ur": "اکائی کا ہندسہ",
+          "sd": "ايڪي جو انگ"
+        },
+        "calculationOrNote": {
+          "en": "3 ones = 3",
+          "ur": "۳ اکائیاں = ۳",
+          "sd": "۳ ايڪا = ۳"
+        },
+        "result": {
+          "en": "60 + 3 = 63",
+          "ur": "۶۰ + ۳ = ۶۳",
+          "sd": "60 + 3 = 63"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "math.l1.placevalue.02.item.1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What is the value of 5 in 58?",
+        "ur": "۵۸ میں ہندسہ ۵ کی قیمت کیا ہے؟",
+        "sd": "۵۸ ۾ انگ ۵ جي قيمت ڇا آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "5",
+            "ur": "5",
+            "sd": "5"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "50",
+            "ur": "50",
+            "sd": "50"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "58",
+            "ur": "58",
+            "sd": "58"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "8",
+            "ur": "8",
+            "sd": "8"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 5 is in the tens place, so its value is 50.",
+        "ur": "شاباش! ۵ دہائی کی جگہ ہے اس لیے قیمت ۵۰ ہے۔",
+        "sd": "شاباس! ۵ ڏهاڪي تي آهي تنهنڪري ۵۰ آهي."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 5 is in the tens place, so its value is 50.",
+        "ur": "دوبارہ دیکھیں۔ ۵ دہائی کی جگہ ہے اس لیے قیمت ۵۰ ہے۔",
+        "sd": "وري ڏسو. ۵ ڏهاڪي تي آهي تنهنڪري ۵۰ آهي."
+      }
+    },
+    {
+      "id": "math.l1.placevalue.02.item.2",
+      "type": "numeric",
+      "prompt": {
+        "en": "Make the number: 3 tens and 9 ones =",
+        "ur": "۳ دہائیاں اور ۹ اکائیاں کون سا عدد بناتی ہیں؟",
+        "sd": "۳ ڏهاڪا ۽ ۹ ايڪا ڪهڙو عدد بڻائين ٿا؟"
+      },
+      "answer": 39,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 30 + 9 = 39.",
+        "ur": "بہترین! ۳۰ + ۹ = ۳۹۔",
+        "sd": "تمام بهترين! ۳۰ + ۹ = ۳۹."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 30 + 9 = 39.",
+        "ur": "طریقہ دیکھیں: ۳۰ + ۹ = ۳۹۔",
+        "sd": "طريقو ڏسو: ۳۰ + ۹ = ۳۹."
+      }
+    },
+    {
+      "id": "math.l1.placevalue.02.item.3",
+      "type": "ordering",
+      "prompt": {
+        "en": "Arrange these values from smallest to largest:",
+        "ur": "ان اعداد کو سب سے چھوٹے سے بڑے کی ترتیب میں رکھیں:",
+        "sd": "هنن انگن کي ننڍي کان وڏي ترتيب ۾ رکو:"
+      },
+      "items": [
+        {
+          "id": "n2",
+          "label": {
+            "en": "39",
+            "ur": "39",
+            "sd": "39"
+          }
+        },
+        {
+          "id": "n3",
+          "label": {
+            "en": "50",
+            "ur": "50",
+            "sd": "50"
+          }
+        },
+        {
+          "id": "n1",
+          "label": {
+            "en": "8",
+            "ur": "8",
+            "sd": "8"
+          }
+        }
+      ],
+      "correctOrder": [
+        "n1",
+        "n2",
+        "n3"
+      ],
+      "hints": [
+        {
+          "en": "Start by finding the smallest number.",
+          "ur": "سب سے پہلے سب سے چھوٹا عدد تلاش کریں۔",
+          "sd": "سڀ کان اڳ ننڍو انگ ڳوليو."
+        },
+        {
+          "en": "8 is smaller than 39, which is smaller than 50.",
+          "ur": "8 عدد 39 سے چھوٹا ہے اور 39 عدد 50 سے چھوٹا ہے۔",
+          "sd": "8 انگ 39 کان ننڍو آهي ۽ 39 انگ 50 کان ننڍو آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct ascending order: 8 < 39 < 50.",
+        "ur": "درست ترتیب: 8 < 39 < 50۔",
+        "sd": "صحيح ترتيب: 8 < 39 < 50."
+      },
+      "explanationWrong": {
+        "en": "Smallest to largest is 8, then 39, then 50.",
+        "ur": "چھوٹے سے بڑے کی درست ترتیب 8، 39، 50 ہے۔",
+        "sd": "ننڍي کان وڏي ترتيب 8، 39، 50 آهي."
+      }
+    },
+    {
+      "id": "math.l1.placevalue.02.item.4",
+      "type": "matching",
+      "prompt": {
+        "en": "Match each question with its correct answer:",
+        "ur": "ہر سوال کو اس کے درست جواب سے ملائیں:",
+        "sd": "هر سوال کي ان جي صحيح جواب سان ملايو:"
+      },
+      "pairs": [
+        {
+          "id": "m1",
+          "left": {
+            "en": "How many tens are in 80?",
+            "ur": "۸۰ میں کتنی دہائیاں ہوتی ہیں؟",
+            "sd": "۸۰ ۾ ڪيترا ڏهاڪا آهن؟"
+          },
+          "right": {
+            "en": "8",
+            "ur": "8",
+            "sd": "8"
+          }
+        },
+        {
+          "id": "m2",
+          "left": {
+            "en": "What is 70 + 4?",
+            "ur": "۷۰ اور ۴ مل کر کیا بنتا ہے؟",
+            "sd": "۷۰ ۽ ۴ ملي ڇا ٿين ٿا؟"
+          },
+          "right": {
+            "en": "74",
+            "ur": "74",
+            "sd": "74"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "en": "Solve the first expression, then match it.",
+          "ur": "پہلی عبارت حل کریں اور جواب سے ملائیں۔",
+          "sd": "پهريون سوال حل ڪري جواب سان ملايو."
+        },
+        {
+          "en": "80 = 8 tens.",
+          "ur": "۸۰ میں ۸ دہائیاں ہیں۔",
+          "sd": "۸۰ ۾ ۸ ڏهاڪا آهن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Great matching! Both pairs are accurate.",
+        "ur": "شاباش! دونوں جوڑے بالکل درست ہیں۔",
+        "sd": "شاباس! ٻئي جوڙا بلڪل صحيح آهن."
+      },
+      "explanationWrong": {
+        "en": "Review: 80 = 8 tens. | 70 + 4 = 74.",
+        "ur": "جائزہ لیں: ۸۰ میں ۸ دہائیاں ہیں۔ | ۷۰ + ۴ = ۷۴۔",
+        "sd": "جائزو وٺو: ۸۰ ۾ ۸ ڏهاڪا آهن. | ۷۰ + ۴ = ۷۴."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "math.l1.placevalue.02.item.101",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What is the value of 5 in 58?",
+        "ur": "۵۸ میں ہندسہ ۵ کی قیمت کیا ہے؟",
+        "sd": "۵۸ ۾ انگ ۵ جي قيمت ڇا آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "5",
+            "ur": "5",
+            "sd": "5"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "50",
+            "ur": "50",
+            "sd": "50"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "58",
+            "ur": "58",
+            "sd": "58"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "8",
+            "ur": "8",
+            "sd": "8"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 5 is in the tens place, so its value is 50.",
+        "ur": "شاباش! ۵ دہائی کی جگہ ہے اس لیے قیمت ۵۰ ہے۔",
+        "sd": "شاباس! ۵ ڏهاڪي تي آهي تنهنڪري ۵۰ آهي."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 5 is in the tens place, so its value is 50.",
+        "ur": "دوبارہ دیکھیں۔ ۵ دہائی کی جگہ ہے اس لیے قیمت ۵۰ ہے۔",
+        "sd": "وري ڏسو. ۵ ڏهاڪي تي آهي تنهنڪري ۵۰ آهي."
+      }
+    },
+    {
+      "id": "math.l1.placevalue.02.item.102",
+      "type": "numeric",
+      "prompt": {
+        "en": "Make the number: 3 tens and 9 ones =",
+        "ur": "۳ دہائیاں اور ۹ اکائیاں کون سا عدد بناتی ہیں؟",
+        "sd": "۳ ڏهاڪا ۽ ۹ ايڪا ڪهڙو عدد بڻائين ٿا؟"
+      },
+      "answer": 39,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 30 + 9 = 39.",
+        "ur": "بہترین! ۳۰ + ۹ = ۳۹۔",
+        "sd": "تمام بهترين! ۳۰ + ۹ = ۳۹."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 30 + 9 = 39.",
+        "ur": "طریقہ دیکھیں: ۳۰ + ۹ = ۳۹۔",
+        "sd": "طريقو ڏسو: ۳۰ + ۹ = ۳۹."
+      }
+    },
+    {
+      "id": "math.l1.placevalue.02.item.103",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "How many tens are in 80?",
+        "ur": "۸۰ میں کتنی دہائیاں ہوتی ہیں؟",
+        "sd": "۸۰ ۾ ڪيترا ڏهاڪا آهن؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "0",
+            "ur": "0",
+            "sd": "0"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "8",
+            "ur": "8",
+            "sd": "8"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "10",
+            "ur": "10",
+            "sd": "10"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "80",
+            "ur": "80",
+            "sd": "80"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 80 = 8 tens.",
+        "ur": "شاباش! ۸۰ میں ۸ دہائیاں ہیں۔",
+        "sd": "شاباس! ۸۰ ۾ ۸ ڏهاڪا آهن."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 80 = 8 tens.",
+        "ur": "دوبارہ دیکھیں۔ ۸۰ میں ۸ دہائیاں ہیں۔",
+        "sd": "وري ڏسو. ۸۰ ۾ ۸ ڏهاڪا آهن."
+      }
+    },
+    {
+      "id": "math.l1.placevalue.02.item.104",
+      "type": "numeric",
+      "prompt": {
+        "en": "What is 70 + 4?",
+        "ur": "۷۰ اور ۴ مل کر کیا بنتا ہے؟",
+        "sd": "۷۰ ۽ ۴ ملي ڇا ٿين ٿا؟"
+      },
+      "answer": 74,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 70 + 4 = 74.",
+        "ur": "بہترین! ۷۰ + ۴ = ۷۴۔",
+        "sd": "تمام بهترين! ۷۰ + ۴ = ۷۴."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 70 + 4 = 74.",
+        "ur": "طریقہ دیکھیں: ۷۰ + ۴ = ۷۴۔",
+        "sd": "طريقو ڏسو: ۷۰ + ۴ = ۷۴."
+      }
+    },
+    {
+      "id": "math.l1.placevalue.02.item.105",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What is the ones digit of 92?",
+        "ur": "۹۲ میں اکائی کا ہندسہ کون سا ہے؟",
+        "sd": "۹۲ ۾ ايڪي جو انگ ڪهڙو آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "2",
+            "ur": "2",
+            "sd": "2"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "9",
+            "ur": "9",
+            "sd": "9"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "20",
+            "ur": "20",
+            "sd": "20"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "90",
+            "ur": "90",
+            "sd": "90"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! The ones digit on the right is 2.",
+        "ur": "شاباش! اکائی کا ہندسہ ۲ ہے۔",
+        "sd": "شاباس! ايڪي جو انگ ۲ آهي."
+      },
+      "explanationWrong": {
+        "en": "Not quite. The ones digit on the right is 2.",
+        "ur": "دوبارہ دیکھیں۔ اکائی کا ہندسہ ۲ ہے۔",
+        "sd": "وري ڏسو. ايڪي جو انگ ۲ آهي."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review This Step Simply",
+      "ur": "آئیے اس تصور کو سادہ انداز میں دہرائیں",
+      "sd": "اچو ته هن تصور کي سادي طريقي سان دهرايون"
+    },
+    "explanation": {
+      "en": "In 47, the 4 is in the Tens place (40) and the 7 is in the Ones place (7). 40 + 7 = 47.",
+      "ur": "عدد ۴۷ میں ۴ دہائی کی جگہ (۴۰) اور ۷ اکائی کی جگہ (۷) پر ہے۔ ۴۰ + ۷ = ۴۷۔",
+      "sd": "عدد ۴۷ ۾ ۴ ڏهاڪي (۴۰) ۽ ۷ ايڪي (۷) جي جاءِ تي آهي."
+    },
+    "example": {
+      "en": "5 is in the tens place, so its value is 50.",
+      "ur": "۵ دہائی کی جگہ ہے اس لیے قیمت ۵۰ ہے۔",
+      "sd": "۵ ڏهاڪي تي آهي تنهنڪري ۵۰ آهي."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": []
+}

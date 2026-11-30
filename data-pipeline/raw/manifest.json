@@ -1,0 +1,137 @@
+{
+  "retrieved_on": "2026-11-27",
+  "sources": [
+    {
+      "source_id": "pbs-census-2023-punjab",
+      "title": "Pakistan Bureau of Statistics — 7th Population & Housing Census 2023, Table 1 (Punjab Districts)",
+      "year": "2023",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_1_punjab_districts.pdf",
+      "filename": "table_1_punjab_districts.pdf",
+      "local_path": "pbs-census-2023-punjab/table_1_punjab_districts.pdf",
+      "sha256": "a6d71fcdff9e766bf679b0f084600c2d255028b7be659b048c29351d1731650d",
+      "bytes": 571387,
+      "retrieved_on": "2026-11-27",
+      "http_status": 200
+    },
+    {
+      "source_id": "pbs-census-2023-sindh",
+      "title": "Pakistan Bureau of Statistics — 7th Population & Housing Census 2023, Table 1 (Sindh Districts)",
+      "year": "2023",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_1_sindh_districts.pdf",
+      "filename": "table_1_sindh_districts.pdf",
+      "local_path": "pbs-census-2023-sindh/table_1_sindh_districts.pdf",
+      "sha256": "765b0627293a312e6a68ba9a602e55c3af57e459b5fd9fc8a04fcabff4b63f58",
+      "bytes": 517605,
+      "retrieved_on": "2026-11-27",
+      "http_status": 200
+    },
+    {
+      "source_id": "pbs-census-2023-kp",
+      "title": "Pakistan Bureau of Statistics — 7th Population & Housing Census 2023, Table 1 (Khyber Pakhtunkhwa Districts)",
+      "year": "2023",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_1_kp_districts.pdf",
+      "filename": "table_1_kp_districts.pdf",
+      "local_path": "pbs-census-2023-kp/table_1_kp_districts.pdf",
+      "sha256": "6005edb53117b1f319471ea15646b58ee3b99e0b0e18070766928cdbf79404a5",
+      "bytes": 562894,
+      "retrieved_on": "2026-11-27",
+      "http_status": 200
+    },
+    {
+      "source_id": "pbs-census-2023-balochistan",
+      "title": "Pakistan Bureau of Statistics — 7th Population & Housing Census 2023, Table 1 (Balochistan Districts)",
+      "year": "2023",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_1_balochistan_districts.pdf",
+      "filename": "table_1_balochistan_districts.pdf",
+      "local_path": "pbs-census-2023-balochistan/table_1_balochistan_districts.pdf",
+      "sha256": "e119ee4fab9ab5371101fcbc7613b2914eddef959184c67f3471ce18f3d1a269",
+      "bytes": 592795,
+      "retrieved_on": "2026-11-27",
+      "http_status": 200
+    },
+    {
+      "source_id": "pbs-census-2023-ict",
+      "title": "Pakistan Bureau of Statistics — 7th Population & Housing Census 2023, Table 1 (Islamabad Capital Territory)",
+      "year": "2023",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/census_tables/tables/table_1_islamabad.pdf",
+      "filename": "table_1_islamabad.pdf",
+      "local_path": "pbs-census-2023-ict/table_1_islamabad.pdf",
+      "sha256": "8deb2282dd70fc564a863c26c7a0adbd7651379aade08dbcc7f8279426423da3",
+      "bytes": 17456,
+      "retrieved_on": "2026-11-27",
+      "http_status": 200
+    },
+    {
+      "source_id": "mnfsr-cap-2024-25",
+      "title": "Ministry of National Food Security & Research (MNFSR) — Crops Area & Production (District Wise) 2024-25",
+      "year": "2024-25",
+      "url": "https://mnfsr.gov.pk/SiteImage/Publication/CAP%202024-25.pdf",
+      "filename": "CAP_2024-25.pdf",
+      "local_path": "mnfsr-cap-2024-25/CAP_2024-25.pdf",
+      "sha256": "22c73861c13b8762823b6d006d326e3ca195fbde824391c90abe5432d42064db",
+      "bytes": 3874049,
+      "retrieved_on": "2026-11-27",
+      "http_status": 200
+    },
+    {
+      "source_id": "pbs-ag-census-2024-country",
+      "title": "Pakistan Bureau of Statistics — 7th Integrated Agricultural Census 2024-25 (Country Report, June 2026)",
+      "year": "2024-25",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/IAC-Country-Report-02-06-2026-2.pdf",
+      "filename": "IAC-Country-Report-2026.pdf",
+      "local_path": "pbs-ag-census-2024-country/IAC-Country-Report-2026.pdf",
+      "sha256": "4cf1c3a23cb11acde4bb7bc20d05435d193500bee384576e17742e3cc686c902",
+      "bytes": 6344155,
+      "retrieved_on": "2026-11-27",
+      "http_status": 200
+    },
+    {
+      "source_id": "pbs-ag-census-2024-punjab",
+      "title": "Pakistan Bureau of Statistics — 7th Integrated Agricultural Census 2024-25 (Punjab Report, May 2026)",
+      "year": "2024-25",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/IAC-Punjab-Report-25-05-2026-1-1.pdf",
+      "filename": "IAC-Punjab-Report-2026.pdf",
+      "local_path": "pbs-ag-census-2024-punjab/IAC-Punjab-Report-2026.pdf",
+      "sha256": "de8fba7e391648be2904ce8a78ab935e147ce1f80293db74bb727771a51aaa09",
+      "bytes": 20808891,
+      "retrieved_on": "2026-11-27",
+      "http_status": 200
+    },
+    {
+      "source_id": "pbs-ag-census-2024-sindh",
+      "title": "Pakistan Bureau of Statistics — 7th Integrated Agricultural Census 2024-25 (Sindh Report, May 2026)",
+      "year": "2024-25",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/IAC-Sindh-Report-25-05-2026-1-1.pdf",
+      "filename": "IAC-Sindh-Report-2026.pdf",
+      "local_path": "pbs-ag-census-2024-sindh/IAC-Sindh-Report-2026.pdf",
+      "sha256": "5d12865af695e084b01c0c3cd4220e6cff59b10c243ab0877443e7f63d5f2120",
+      "bytes": 5495778,
+      "retrieved_on": "2026-11-27",
+      "http_status": 200
+    },
+    {
+      "source_id": "pbs-ag-census-2024-kp",
+      "title": "Pakistan Bureau of Statistics — 7th Integrated Agricultural Census 2024-25 (KP Report, August 2026)",
+      "year": "2024-25",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/KP-Report-31-08-2026-Final.pdf",
+      "filename": "IAC-KP-Report-2026.pdf",
+      "local_path": "pbs-ag-census-2024-kp/IAC-KP-Report-2026.pdf",
+      "sha256": "cfbd5d716c597c17e61fa3dc1ae638932ecb9391cebb7ac106eb8e1f25da6795",
+      "bytes": 5758605,
+      "retrieved_on": "2026-11-27",
+      "http_status": 200
+    },
+    {
+      "source_id": "pbs-ag-census-2024-balochistan",
+      "title": "Pakistan Bureau of Statistics — 7th Integrated Agricultural Census 2024-25 (Balochistan Report, August 2026)",
+      "year": "2024-25",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/Balochistan-Report-31-08-2026-Final.pdf",
+      "filename": "IAC-Balochistan-Report-2026.pdf",
+      "local_path": "pbs-ag-census-2024-balochistan/IAC-Balochistan-Report-2026.pdf",
+      "sha256": "dafaed3737cfbdb2aa1a69f3efd4ba65e58db5fb417da48d34b207476d9c5fd8",
+      "bytes": 6679436,
+      "retrieved_on": "2026-11-27",
+      "http_status": 200
+    }
+  ]
+}

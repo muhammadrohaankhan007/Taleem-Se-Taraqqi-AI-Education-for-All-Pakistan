@@ -1,0 +1,631 @@
+{
+  "id": "sci.l2.watercycle.05",
+  "subject": "science",
+  "level": "L2",
+  "order": 5,
+  "prerequisites": [
+    "sci.l1.seasons.04"
+  ],
+  "skills": [
+    "science.water_cycle"
+  ],
+  "title": {
+    "en": "The Water Cycle: Evaporation, Clouds & Rain",
+    "ur": "پانی کا چکر: تبخیر، بادل اور بارش",
+    "sd": "پاڻيءَ جو چڪر: بخار، ڪڪر ۽ مينهن"
+  },
+  "objective": {
+    "en": "Explain how water moves continuously through evaporation, condensation, precipitation, and collection.",
+    "ur": "تبخیر، تکثیف (بادل بننا)، بارش اور زمین میں پانی جمع ہونے کے چکر کو سمجھنا۔",
+    "sd": "بخار بڻجڻ، ڪڪر ٺهڻ، مينهن پوڻ ۽ پاڻي گڏ ٿيڻ جي چڪر کي سمجهڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "The Water Cycle: Evaporation, Clouds & Rain",
+        "ur": "پانی کا چکر: تبخیر، بادل اور بارش",
+        "sd": "پاڻيءَ جو چڪر: بخار، ڪڪر ۽ مينهن"
+      },
+      "body": {
+        "en": "The sun warms water in rivers, canals, and seas so it rises into the air as invisible water vapour (evaporation). High in the cool sky, vapour cools into tiny droplets forming clouds (condensation). When droplets grow heavy, they fall as rain or snow (precipitation) and flow back into rivers and groundwater.",
+        "ur": "سورج کی گرمی سے دریاؤں، نہروں اور سمندر کا پانی بھاپ بن کر اوپر اٹھتا ہے (تبخیر)۔ اوپر ٹھنڈی ہوا میں یہ بھاپ ننھے قطروں میں بدل کر بادل بناتی ہے (تکثیف)۔ پھر یہی پانی بارش یا برف بن کر زمین، دریاؤں اور زیرِ زمین پانی میں واپس آتا ہے۔",
+        "sd": "سج جي گرميءَ سان درياهن ۽ سمنڊ جو پاڻي بخار بڻجي مٿي چڙهي ٿو. مٿي ٿڌي هوا ۾ ڪڪر ٺهن ٿا ۽ پوءِ مينهن يا برف بڻجي زمين ۽ درياهن ۾ واپس اچي ٿو."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Key Visual Summary",
+        "ur": "اہم تصویری خلاصہ",
+        "sd": "اهم تصويري خلاصو"
+      },
+      "visual": "🌊 River/Sea → ☀️ Evaporation → ☁️ Condensation (Clouds) → 🌧️ Rain → 🏞️ Rivers & Groundwater",
+      "caption": {
+        "en": "The same water cycles endlessly — protecting rivers and groundwater protects everyone.",
+        "ur": "وہی پانی بار بار گردش کرتا ہے؛ دریاؤں اور زیرِ زمین پانی کی حفاظت سب کی حفاظت ہے۔",
+        "sd": "اهو ئي پاڻي بار بار ڦري ٿو؛ درياهن ۽ زيرزمين پاڻيءَ جي حفاظت سڀني جي حفاظت آهي."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Why Wet Clothes Dry Faster in Sunlight",
+      "ur": "مثال: گیلے کپڑے دھوپ میں جلدی کیوں سوکھتے ہیں؟",
+      "sd": "مثال: آلا ڪپڙا اس ۾ جلدي ڇو سڪن ٿا؟"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Sun warms the wet cloth",
+          "ur": "دھوپ گیلے کپڑے کو گرم کرتی ہے",
+          "sd": "اس آلي ڪپڙي کي گرم ڪري ٿي"
+        },
+        "calculationOrNote": {
+          "en": "Liquid water turns into vapour.",
+          "ur": "مائع پانی بھاپ بن جاتا ہے۔",
+          "sd": "پاڻي بخار بڻجي هوا ۾ ملي وڃي ٿو."
+        },
+        "result": {
+          "en": "Evaporation",
+          "ur": "تبخیر",
+          "sd": "بخار بڻجڻ"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Breeze carries vapour away",
+          "ur": "ہوا بھاپ کو دور لے جاتی ہے",
+          "sd": "هوا بخار کي پري کڻي وڃي ٿي"
+        },
+        "calculationOrNote": {
+          "en": "Cloth becomes dry.",
+          "ur": "کپڑا خشک ہو جاتا ہے۔",
+          "sd": "ڪپڙو سڪي وڃي ٿو."
+        },
+        "result": {
+          "en": "Faster drying",
+          "ur": "جلدی سوکھنا",
+          "sd": "جلدي سڪڻ"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "sci.l2.watercycle.05.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What is it called when liquid water turns into water vapour in the sun?",
+        "ur": "دھوپ میں پانی کے بھاپ بن کر اڑنے کو کیا کہتے ہیں؟",
+        "sd": "اس ۾ پاڻيءَ جي بخار بڻجي اڏامڻ کي ڇا چئبو آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Evaporation",
+            "ur": "تبخیر (Evaporation)",
+            "sd": "بخار بڻجڻ (Evaporation)"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Freezing",
+            "ur": "جمنا",
+            "sd": "ڄمڻ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Digging",
+            "ur": "کھدائی",
+            "sd": "کوٽائي"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Think of wet clothes drying.",
+          "ur": "گیلے کپڑے سوکھنا یاد کریں۔",
+          "sd": "آلا ڪپڙا سڪڻ ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Evaporation turns liquid water into invisible vapour.",
+        "ur": "تبخیر میں پانی بھاپ بن کر ہوا میں شامل ہوتا ہے۔",
+        "sd": "بخار بڻجڻ ۾ پاڻي هوا ۾ شامل ٿئي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Evaporation turns liquid water into invisible vapour.",
+        "ur": "تبخیر میں پانی بھاپ بن کر ہوا میں شامل ہوتا ہے۔",
+        "sd": "بخار بڻجڻ ۾ پاڻي هوا ۾ شامل ٿئي ٿو."
+      }
+    },
+    {
+      "id": "sci.l2.watercycle.05.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "How do clouds form high in the sky?",
+        "ur": "آسمان کی بلندی پر بادل کیسے بنتے ہیں؟",
+        "sd": "آسمان ۾ مٿي ڪڪر ڪيئن ٺهن ٿا؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Dust turns into rocks",
+            "ur": "مٹی پتھر بن جاتی ہے",
+            "sd": "مٽي پٿر بڻجي ٿي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Warm vapour cools into tiny water droplets (condensation)",
+            "ur": "بھاپ ٹھنڈی ہو کر ننھے قطروں میں بدلتی ہے (تکثیف)",
+            "sd": "بخار ٿڌو ٿي ننڍن قطرن ۾ بدلجي ٿو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Trees push water up",
+            "ur": "درخت پانی پھینکتے ہیں",
+            "sd": "وڻ پاڻي اڇلائين ٿا"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Cool air turns steam back into drops.",
+          "ur": "ٹھنڈی ہوا بھاپ کو قطرے بناتی ہے۔",
+          "sd": "ٿڌي هوا بخار کي قطرا بڻائي ٿي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Condensation cools water vapour into cloud droplets.",
+        "ur": "تکثیف سے بادل بنتے ہیں۔",
+        "sd": "بخار ٿڌو ٿيڻ سان ڪڪر ٺهن ٿا."
+      },
+      "explanationWrong": {
+        "en": "Condensation cools water vapour into cloud droplets.",
+        "ur": "تکثیف سے بادل بنتے ہیں۔",
+        "sd": "بخار ٿڌو ٿيڻ سان ڪڪر ٺهن ٿا."
+      }
+    },
+    {
+      "id": "sci.l2.watercycle.05.p3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What powers the water cycle?",
+        "ur": "پانی کے چکر کو کون سی توانائی چلاتی ہے؟",
+        "sd": "پاڻيءَ جي چڪر کي ڪهڙي توانائي هلائي ٿي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Energy from the Sun",
+            "ur": "سورج کی گرمی / توانائی",
+            "sd": "سج جي گرمي / توانائي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Car engines",
+            "ur": "گاڑیوں کے انجن",
+            "sd": "گاڏين جا انجن"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Street lights",
+            "ur": "اسٹریٹ لائٹس",
+            "sd": "اسٽريٽ لائيٽس"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "What warms seas and rivers?",
+          "ur": "دریا اور سمندر کو کون گرم کرتا ہے؟",
+          "sd": "درياهن ۽ سمنڊ کي ڪير گرم ڪري ٿو؟"
+        }
+      ],
+      "explanationRight": {
+        "en": "Solar heat drives evaporation across oceans and rivers.",
+        "ur": "سورج کی گرمی تبخیر کی اصل طاقت ہے۔",
+        "sd": "سج جي گرمي بخار پيدا ڪري ٿي."
+      },
+      "explanationWrong": {
+        "en": "Solar heat drives evaporation across oceans and rivers.",
+        "ur": "سورج کی گرمی تبخیر کی اصل طاقت ہے۔",
+        "sd": "سج جي گرمي بخار پيدا ڪري ٿي."
+      }
+    },
+    {
+      "id": "sci.l2.watercycle.05.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort into 'Water rising (Evaporation)' vs 'Water falling/cooling':",
+        "ur": "'پانی اوپر جانا (تبخیر)' اور 'ٹھنڈا ہو کر نیچے آنا' الگ کریں:",
+        "sd": "'پاڻي مٿي وڃڻ (بخار)' ۽ 'ٿڌو ٿي هيٺ اچڻ' الڳ ڪريو:"
+      },
+      "buckets": [
+        {
+          "id": "up",
+          "label": {
+            "en": "Evaporation (rising)",
+            "ur": "تبخیر (اوپر جانا)",
+            "sd": "بخار (مٿي وڃڻ)"
+          }
+        },
+        {
+          "id": "down",
+          "label": {
+            "en": "Condensation / Rain",
+            "ur": "بادل / بارش",
+            "sd": "ڪڪر / مينهن"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Puddle drying in the sun",
+            "ur": "دھوپ میں جوہڑ سوکھنا",
+            "sd": "اس ۾ پاڻي سڪڻ"
+          },
+          "bucketId": "up"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Steam rising from boiling pot",
+            "ur": "ابلتے برتن سے بھاپ اٹھنا",
+            "sd": "ٽهڪندڙ ديڳڙي مان ٻاڦ"
+          },
+          "bucketId": "up"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "Monsoon rain falling",
+            "ur": "مون سون کی بارش",
+            "sd": "مون سون مينهن"
+          },
+          "bucketId": "down"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "Morning dew on grass",
+            "ur": "گھاس پر صبح کی شبنم",
+            "sd": "گھاهه تي صبح جي ماڪ"
+          },
+          "bucketId": "down"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Think carefully about the main rule from the explanation.",
+          "ur": "وضاحت میں بیان کردہ بنیادی اصول یاد کریں۔",
+          "sd": "وضاحت ۾ ڏنل بنيادي اصول ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Drying puddles and steam are evaporation; rain and dew are condensation/precipitation.",
+        "ur": "جوہڑ سوکھنا اور بھاپ تبخیر ہیں؛ بارش اور شبنم تکثیف و برسات۔",
+        "sd": "پاڻي سڪڻ ۽ ٻاڦ بخار آهن؛ مينهن ۽ ماڪ ٿڌو ٿيڻ."
+      },
+      "explanationWrong": {
+        "en": "Drying puddles and steam are evaporation; rain and dew are condensation/precipitation.",
+        "ur": "جوہڑ سوکھنا اور بھاپ تبخیر ہیں؛ بارش اور شبنم تکثیف و برسات۔",
+        "sd": "پاڻي سڪڻ ۽ ٻاڦ بخار آهن؛ مينهن ۽ ماڪ ٿڌو ٿيڻ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "sci.l2.watercycle.05.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "How do clouds form high in the sky?",
+        "ur": "آسمان کی بلندی پر بادل کیسے بنتے ہیں؟",
+        "sd": "آسمان ۾ مٿي ڪڪر ڪيئن ٺهن ٿا؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Dust turns into rocks",
+            "ur": "مٹی پتھر بن جاتی ہے",
+            "sd": "مٽي پٿر بڻجي ٿي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Warm vapour cools into tiny water droplets (condensation)",
+            "ur": "بھاپ ٹھنڈی ہو کر ننھے قطروں میں بدلتی ہے (تکثیف)",
+            "sd": "بخار ٿڌو ٿي ننڍن قطرن ۾ بدلجي ٿو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Trees push water up",
+            "ur": "درخت پانی پھینکتے ہیں",
+            "sd": "وڻ پاڻي اڇلائين ٿا"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Cool air turns steam back into drops.",
+          "ur": "ٹھنڈی ہوا بھاپ کو قطرے بناتی ہے۔",
+          "sd": "ٿڌي هوا بخار کي قطرا بڻائي ٿي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Condensation cools water vapour into cloud droplets.",
+        "ur": "تکثیف سے بادل بنتے ہیں۔",
+        "sd": "بخار ٿڌو ٿيڻ سان ڪڪر ٺهن ٿا."
+      },
+      "explanationWrong": {
+        "en": "Condensation cools water vapour into cloud droplets.",
+        "ur": "تکثیف سے بادل بنتے ہیں۔",
+        "sd": "بخار ٿڌو ٿيڻ سان ڪڪر ٺهن ٿا."
+      }
+    },
+    {
+      "id": "sci.l2.watercycle.05.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What powers the water cycle?",
+        "ur": "پانی کے چکر کو کون سی توانائی چلاتی ہے؟",
+        "sd": "پاڻيءَ جي چڪر کي ڪهڙي توانائي هلائي ٿي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Energy from the Sun",
+            "ur": "سورج کی گرمی / توانائی",
+            "sd": "سج جي گرمي / توانائي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Car engines",
+            "ur": "گاڑیوں کے انجن",
+            "sd": "گاڏين جا انجن"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Street lights",
+            "ur": "اسٹریٹ لائٹس",
+            "sd": "اسٽريٽ لائيٽس"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "What warms seas and rivers?",
+          "ur": "دریا اور سمندر کو کون گرم کرتا ہے؟",
+          "sd": "درياهن ۽ سمنڊ کي ڪير گرم ڪري ٿو؟"
+        }
+      ],
+      "explanationRight": {
+        "en": "Solar heat drives evaporation across oceans and rivers.",
+        "ur": "سورج کی گرمی تبخیر کی اصل طاقت ہے۔",
+        "sd": "سج جي گرمي بخار پيدا ڪري ٿي."
+      },
+      "explanationWrong": {
+        "en": "Solar heat drives evaporation across oceans and rivers.",
+        "ur": "سورج کی گرمی تبخیر کی اصل طاقت ہے۔",
+        "sd": "سج جي گرمي بخار پيدا ڪري ٿي."
+      }
+    },
+    {
+      "id": "sci.l2.watercycle.05.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Where does rainwater go after hitting the ground?",
+        "ur": "بارش کا پانی زمین پر گرنے کے بعد کہاں جاتا ہے؟",
+        "sd": "مينهن جو پاڻي زمين تي پوڻ کان پوءِ ڪٿي وڃي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "It vanishes forever",
+            "ur": "ہمیشہ کے لیے غائب ہو جاتا ہے",
+            "sd": "هميشه لاءِ غائب ٿي وڃي ٿو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Into streams, rivers, soil, and underground aquifers",
+            "ur": "نالوں، دریاؤں، مٹی اور زیرِ زمین ذخائر میں",
+            "sd": "ندين، درياهن، مٽي ۽ زيرزمين ذخيرن ۾"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "It turns into metal",
+            "ur": "دھات بن جاتا ہے",
+            "sd": "ڌاتو بڻجي وڃي ٿو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Water is conserved in the cycle.",
+          "ur": "پانی زمین اور دریاؤں میں جمع ہوتا ہے۔",
+          "sd": "پاڻي زمين ۽ درياهن ۾ گڏ ٿئي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Rain refills surface water and groundwater.",
+        "ur": "بارش دریاؤں اور زیرِ زمین پانی کو بھرتی ہے۔",
+        "sd": "مينهن درياهن ۽ زيرزمين پاڻي ڀري ٿو."
+      },
+      "explanationWrong": {
+        "en": "Rain refills surface water and groundwater.",
+        "ur": "بارش دریاؤں اور زیرِ زمین پانی کو بھرتی ہے۔",
+        "sd": "مينهن درياهن ۽ زيرزمين پاڻي ڀري ٿو."
+      }
+    },
+    {
+      "id": "sci.l2.watercycle.05.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why do water droplets appear on the outside of a cold steel glass in summer?",
+        "ur": "گرمیوں میں ٹھنڈے گلاس کے باہر پانی کے قطرے کیوں جم جاتے ہیں؟",
+        "sd": "اونهاري ۾ ٿڌي گلاس جي ٻاهر پاڻيءَ جا قطرا ڇو ڄمي وڃن ٿا؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Water vapour in warm air condenses on the cold glass",
+            "ur": "ہوا میں موجود بھاپ ٹھنڈے گلاس سے لگ کر قطرے بنتی ہے",
+            "sd": "هوا ۾ موجود بخار ٿڌي گلاس تي لڳي قطرا بڻجن ٿا"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "The steel glass is leaking",
+            "ur": "گلاس میں سوراخ ہے",
+            "sd": "گلاس ۾ سوراخ آهي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Water jumps over the rim",
+            "ur": "پانی کنارے سے اچھلتا ہے",
+            "sd": "پاڻي ڪناري تان ٽپي ٿو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "This is condensation in action.",
+          "ur": "یہ تکثیف کی سادہ مثال ہے۔",
+          "sd": "هي بخار ٿڌو ٿي قطرا بڻجڻ جو مثال آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Humid air cools against the glass and condenses into droplets.",
+        "ur": "ہوا کی نمی ٹھنڈی سطح پر قطرے بناتی ہے۔",
+        "sd": "هوا جي آلاڻ ٿڌي گلاس تي قطرا بڻائي ٿي."
+      },
+      "explanationWrong": {
+        "en": "Humid air cools against the glass and condenses into droplets.",
+        "ur": "ہوا کی نمی ٹھنڈی سطح پر قطرے بناتی ہے۔",
+        "sd": "هوا جي آلاڻ ٿڌي گلاس تي قطرا بڻائي ٿي."
+      }
+    },
+    {
+      "id": "sci.l2.watercycle.05.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "How can farmers reduce water lost to evaporation in summer?",
+        "ur": "کسان گرمیوں میں تبخیر سے پانی کا ضیاع کیسے کم کر سکتے ہیں؟",
+        "sd": "هاري اونهاري ۾ بخار ذريعي پاڻيءَ جو ضايع ٿيڻ ڪيئن گهٽائي سگهن ٿا؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Irrigate only at hot midday",
+            "ur": "صرف تیز دوپہر میں پانی دیں",
+            "sd": "رڳو تيز منجهند ۾ پاڻي ڏيو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Irrigate early morning or evening and use mulch",
+            "ur": "صبح یا شام کو آبپاشی کریں اور ملچنگ استعمال کریں",
+            "sd": "صبح يا شام جو پاڻي ڏيو ۽ ملچنگ استعمال ڪريو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Leave broken channels leaking",
+            "ur": "ٹوٹی نالیاں کھلی چھوڑ دیں",
+            "sd": "ٽٽل ناليون کليل ڇڏيو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Less midday sun means less evaporation.",
+          "ur": "کم دھوپ میں پانی کم اڑتا ہے۔",
+          "sd": "گهٽ اس ۾ پاڻي گهٽ اڏامي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Irrigating in cooler hours saves substantial water.",
+        "ur": "ٹھنڈے اوقات میں آبپاشی سے پانی بچتا ہے۔",
+        "sd": "ٿڌي وقت ۾ پاڻي ڏيڻ سان پاڻي بچي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Irrigating in cooler hours saves substantial water.",
+        "ur": "ٹھنڈے اوقات میں آبپاشی سے پانی بچتا ہے۔",
+        "sd": "ٿڌي وقت ۾ پاڻي ڏيڻ سان پاڻي بچي ٿو."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review the Core Idea",
+      "ur": "آئیے بنیادی بات دہرائیں",
+      "sd": "اچو ته بنيادي ڳالهه دهرايون"
+    },
+    "explanation": {
+      "en": "The sun warms water in rivers, canals, and seas so it rises into the air as invisible water vapour (evaporation). High in the cool sky, vapour cools into tiny droplets forming clouds (condensation). When droplets grow heavy, they fall as rain or snow (precipitation) and flow back into rivers and groundwater.",
+      "ur": "سورج کی گرمی سے دریاؤں، نہروں اور سمندر کا پانی بھاپ بن کر اوپر اٹھتا ہے (تبخیر)۔ اوپر ٹھنڈی ہوا میں یہ بھاپ ننھے قطروں میں بدل کر بادل بناتی ہے (تکثیف)۔ پھر یہی پانی بارش یا برف بن کر زمین، دریاؤں اور زیرِ زمین پانی میں واپس آتا ہے۔",
+      "sd": "سج جي گرميءَ سان درياهن ۽ سمنڊ جو پاڻي بخار بڻجي مٿي چڙهي ٿو. مٿي ٿڌي هوا ۾ ڪڪر ٺهن ٿا ۽ پوءِ مينهن يا برف بڻجي زمين ۽ درياهن ۾ واپس اچي ٿو."
+    },
+    "example": {
+      "en": "The same water cycles endlessly — protecting rivers and groundwater protects everyone.",
+      "ur": "وہی پانی بار بار گردش کرتا ہے؛ دریاؤں اور زیرِ زمین پانی کی حفاظت سب کی حفاظت ہے۔",
+      "sd": "اهو ئي پاڻي بار بار ڦري ٿو؛ درياهن ۽ زيرزمين پاڻيءَ جي حفاظت سڀني جي حفاظت آهي."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "Single National Curriculum (SNC) Pakistan — General Science Grade 5"
+  ]
+}

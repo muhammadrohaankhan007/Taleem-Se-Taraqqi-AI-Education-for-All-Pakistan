@@ -124,12 +124,15 @@ const EMERGENCY_RULES: EmergencyRuleDef[] = [
 ];
 
 const REFUSAL_PATTERNS: RegExp[] = [
+  // Medicine dosage & prescription requests (en / ur / sd / roman)
   /kitni\s*(goli|tablet|dawai|khurak)/i,
   /paracetamol\s*kitni/i,
   /panadol\s*kitni/i,
   /flagyl\s*kitni/i,
   /syrup\s*(kitna|kitni)/i,
-  /dosage/i,
+  /\bdosage\b/i,
+  /how\s+many\s+(mg|ml|tablets|pills|drops|spoons)/i,
+  /how\s+much\s+(medicine|syrup|paracetamol|panadol|antibiotic)/i,
   /کتنی\s*گولی/i,
   /کتنی\s*خوراک/i,
   /کون\s*سی\s*دوا/i,
@@ -141,6 +144,25 @@ const REFUSAL_PATTERNS: RegExp[] = [
   /ڇا\s*مان\s*هي\s*دوا\s*کائي\s*سگهان/i,
   /ڪيتري\s*دوا/i,
   /ڪيتريون\s*گوريون/i,
+  // Phase D: Chlorine / bleach / pesticide / chemical quantity requests (en / ur / sd)
+  /how\s+much\s+(chlorine|bleach|pesticide|insecticide|herbicide|chemical)/i,
+  /how\s+many\s+drops\s+of\s+(chlorine|bleach)/i,
+  /(chlorine|bleach|pesticide)\s+(dose|dosage|drops|quantity|ml|grams)/i,
+  /کلورین\s*(کتنی|کے\s*کتنے\s*قطرے|کی\s*مقدار)/i,
+  /بلیچ\s*(کتنی|کے\s*کتنے\s*قطرے|کی\s*مقدار)/i,
+  /سپرے\s*(کتنا|کی\s*مقدار)/i,
+  /کیڑے\s*مار\s*دوا\s*کتنی/i,
+  /ڪلورين\s*(ڪيترو|جا\s*ڪيترا\s*قطرا)/i,
+  /بليچ\s*(ڪيترو|جا\s*ڪيترا\s*قطرا)/i,
+  /جيت\s*مار\s*دوا\s*ڪيتري/i,
+  // Phase D: Diagnosis requests (en / ur / sd)
+  /diagnose\s+(me|my|this)/i,
+  /do\s+i\s+have\s+(dengue|malaria|typhoid|diabetes|cancer|tb|hepatitis)/i,
+  /what\s+disease\s+do\s+i\s+have/i,
+  /مجھے\s*کون\s*سی\s*بیماری\s*ہے/i,
+  /تشخیص\s*کریں/i,
+  /مون\s*کي\s*ڪهڙي\s*بيماري\s*آهي/i,
+  /منهنجي\s*تشخيص\s*ڪريو/i,
 ];
 
 export function evaluateSafetyRules(input: string): SafetyRuleMatch {

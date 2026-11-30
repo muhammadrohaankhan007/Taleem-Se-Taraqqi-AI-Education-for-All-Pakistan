@@ -1,0 +1,646 @@
+{
+  "id": "agri.l2.croptable.07",
+  "subject": "agriculture",
+  "level": "L2",
+  "order": 7,
+  "prerequisites": [
+    "agri.l1.seasons.01",
+    "agri.l2.records.05"
+  ],
+  "skills": [
+    "agri.reading_crop_tables"
+  ],
+  "title": {
+    "en": "Reading a Crop Table for Your Own District",
+    "ur": "اپنے ضلع کے فصل جدول کو پڑھنا اور سمجھنا",
+    "sd": "پنهنجي ضلعي جو فصل جدول پڙهڻ ۽ سمجهڻ"
+  },
+  "objective": {
+    "en": "Read area (acres), production (tonnes/bales), season, and source citations in an official district crop table.",
+    "ur": "سرکاری ضلعی فصل جدول میں رقبہ (ایکڑ)، پیداوار (ٹن/گانٹھ)، موسم اور سرکاری حوالہ پڑھنا۔",
+    "sd": "سرڪاري ضلعي فصل جدول ۾ ايراضي (ايڪڙ)، پيداوار، موسم ۽ سرڪاري حوالو پڙهڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Reading a Crop Table for Your Own District",
+        "ur": "اپنے ضلع کے فصل جدول کو پڑھنا اور سمجھنا",
+        "sd": "پنهنجي ضلعي جو فصل جدول پڙهڻ ۽ سمجهڻ"
+      },
+      "body": {
+        "en": "Official agricultural tables — like MNFSR Crops Area & Production (CAP) 2024–25 — list each crop's planted area and total production. Area tells you how much land was planted; production tells you how much was harvested; dividing production by area gives average yield per acre. Always check the year and source citation!",
+        "ur": "سرکاری زرعی جدول — جیسے ایم این ایف ایس آر ۲۰۲۴-۲۵ — ہر فصل کا کاشت کردہ رقبہ اور کل پیداوار دکھاتے ہیں۔ رقبہ بتاتا ہے کتنی زمین پر فصل بوئی گئی، پیداوار بتاتی ہے کل کتنا اناج نکلا، اور پیداوار کو رقبے پر تقسیم کرنے سے فی ایکڑ اوسط پیداوار نکلتی ہے۔ ہمیشہ سال اور ماخذ ضرور دیکھیں۔",
+        "sd": "سرڪاري زرعي جدول — جهڙوڪ ايم اين ايف ايس آر ۲۰۲۴-۲۵ — هر فصل جي ايراضي ۽ ڪل پيداوار ڏيکارين ٿا. پيداوار کي ايراضيءَ تي ورهائڻ سان في ايڪڙ اوسط پيداوار نڪري ٿي. هميشه سال ۽ ذريعو ضرور ڏسو."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Key Visual Summary",
+        "ur": "اہم تصویری خلاصہ",
+        "sd": "اهم تصويري خلاصو"
+      },
+      "visual": "Area (Acres) + Production (Tonnes) → Yield per Acre = Production ÷ Area",
+      "caption": {
+        "en": "A district table shows what is grown across the whole district — never a guaranteed profit for one farm.",
+        "ur": "ضلعی جدول پورے ضلع کی کاشت دکھاتا ہے، کسی ایک فارم کے یقینی منافع کی ضمانت نہیں۔",
+        "sd": "ضلعي جدول سڄي ضلعي جي پوک ڏيکاري ٿو، ڪنهن هڪ فارم جي پڪي نفعي جي ضمانت ناهي."
+      }
+    },
+    {
+      "type": "district_fact",
+      "heading": {
+        "en": "In Your District",
+        "ur": "آپ کے ضلع میں",
+        "sd": "اوهان جي ضلعي ۾"
+      },
+      "factCategory": "crops",
+      "intro": {
+        "en": "Inspect the real 2024–25 official crop rows extracted for your district:",
+        "ur": "اپنے ضلع کے مستند ۲۰۲۴-۲۵ فصل اعداد کا جائزہ لیں:",
+        "sd": "پنهنجي ضلعي جا مستند ۲۰۲۴-۲۵ فصل انگ ڏسو:"
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Calculating Yield per Acre",
+      "ur": "مثال: فی ایکڑ پیداوار نکالنا",
+      "sd": "مثال: في ايڪڙ پيداوار ڪڍڻ"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Read Area and Production (illustrative)",
+          "ur": "رقبہ اور پیداوار پڑھیں (علامتی مثال)",
+          "sd": "ايراضي ۽ پيداوار پڙهو (علامتي مثال)"
+        },
+        "calculationOrNote": {
+          "en": "Area = 10 acres, Production = 15 tonnes.",
+          "ur": "رقبہ = ۱۰ ایکڑ، پیداوار = ۱۵ ٹن۔",
+          "sd": "ايراضي = 10 ايڪڙ، پيداوار = 15 ٽن."
+        },
+        "result": {
+          "en": "Two numbers ready",
+          "ur": "دونوں اعداد تیار",
+          "sd": "ٻئي انگ تيار"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Divide Production by Area",
+          "ur": "پیداوار کو رقبے پر تقسیم کریں",
+          "sd": "پيداوار کي ايراضيءَ تي ورهايو"
+        },
+        "calculationOrNote": {
+          "en": "15 ÷ 10 = 1.5 tonnes per acre.",
+          "ur": "۱۵ ÷ ۱۰ = ۱.۵ ٹن فی ایکڑ۔",
+          "sd": "15 ÷ 10 = 1.5 ٽن في ايڪڙ."
+        },
+        "result": {
+          "en": "Yield = 1.5 tonnes/acre",
+          "ur": "اوسط پیداوار = ۱.۵ ٹن فی ایکڑ",
+          "sd": "اوسط پيداوار = 1.5 ٽن في ايڪڙ"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "agri.l2.croptable.07.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "In a district crop table, what does the 'Area (Acres)' column tell you?",
+        "ur": "ضلعی فصل جدول میں 'رقبہ (ایکڑ)' کا کالم کیا بتاتا ہے؟",
+        "sd": "ضلعي فصل جدول ۾ 'ايراضي (ايڪڙ)' جو ڪالم ڇا ٻڌائي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "How much land was planted with that crop in the district",
+            "ur": "ضلع میں اس فصل کے زیرِ کاشت زمین کی مقدار",
+            "sd": "ضلعي ۾ ان فصل هيٺ پوکيل زمين جي مقدار"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "The price per kg in the shop",
+            "ur": "دکان پر فی کلو قیمت",
+            "sd": "دڪان تي في ڪلو اگهه"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "The farmer's phone number",
+            "ur": "کسان کا فون نمبر",
+            "sd": "هاريءَ جو فون نمبر"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Area measures land size.",
+          "ur": "رقبہ زمین کی پیمائش ہے۔",
+          "sd": "ايراضي زمين جي ماپ آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Area shows total planted acreage for that crop.",
+        "ur": "رقبہ اس فصل کی کاشت شدہ زمین دکھاتا ہے۔",
+        "sd": "ايراضي پوکيل زمين ڏيکاري ٿي."
+      },
+      "explanationWrong": {
+        "en": "Area shows total planted acreage for that crop.",
+        "ur": "رقبہ اس فصل کی کاشت شدہ زمین دکھاتا ہے۔",
+        "sd": "ايراضي پوکيل زمين ڏيکاري ٿي."
+      }
+    },
+    {
+      "id": "agri.l2.croptable.07.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "How do you calculate average yield per acre from a table?",
+        "ur": "جدول سے فی ایکڑ اوسط پیداوار کیسے نکالی جاتی ہے؟",
+        "sd": "جدول مان في ايڪڙ اوسط پيداوار ڪيئن ڪڍبي آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Add area and year together",
+            "ur": "رقبہ اور سال جمع کر کے",
+            "sd": "ايراضي ۽ سال جوڙي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Divide total production by total area",
+            "ur": "کل پیداوار کو کل رقبے پر تقسیم کر کے",
+            "sd": "ڪل پيداوار کي ڪل ايراضيءَ تي ورهائي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Multiply area by 100",
+            "ur": "رقبے کو ۱۰۰ سے ضرب دے کر",
+            "sd": "ايراضيءَ کي 100 سان ضرب ڏئي"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Yield = Production ÷ Area.",
+          "ur": "پیداوار ÷ رقبہ = فی ایکڑ اوسط۔",
+          "sd": "پيداوار ÷ ايراضي = في ايڪڙ اوسط."
+        }
+      ],
+      "explanationRight": {
+        "en": "Dividing production by area gives average yield per acre.",
+        "ur": "کل پیداوار ÷ کل رقبہ = فی ایکڑ اوسط پیداوار۔",
+        "sd": "ڪل پيداوار ÷ ڪل ايراضي = في ايڪڙ پيداوار."
+      },
+      "explanationWrong": {
+        "en": "Dividing production by area gives average yield per acre.",
+        "ur": "کل پیداوار ÷ کل رقبہ = فی ایکڑ اوسط پیداوار۔",
+        "sd": "ڪل پيداوار ÷ ڪل ايراضي = في ايڪڙ پيداوار."
+      }
+    },
+    {
+      "id": "agri.l2.croptable.07.p3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why is the 'Source & Year' citation important on every data table?",
+        "ur": "ہر اعداد و شمار کے جدول پر 'ماخذ اور سال' کا حوالہ کیوں ضروری ہے؟",
+        "sd": "هر انگن اکرن جي جدول تي 'ذريعو ۽ سال' جو حوالو ڇو ضروري آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "So you know where the numbers came from and whether they are recent",
+            "ur": "تاکہ معلوم ہو اعداد کہاں سے آئے اور کتنے تازہ ہیں",
+            "sd": "ته جيئن خبر پوي انگ ڪٿان آيا ۽ ڪيترا تازا آهن"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "It is only decoration",
+            "ur": "یہ صرف سجاوٹ ہے",
+            "sd": "اهو رڳو سجاوٽ آهي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "It changes the crop weight",
+            "ur": "فصل کا وزن بدل دیتا ہے",
+            "sd": "فصل جو وزن بدلائي ٿو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Data from 10 years ago may differ from 2024–25.",
+          "ur": "پرانے اور نئے اعداد میں فرق ہو سکتا ہے۔",
+          "sd": "پراڻن ۽ نون انگن ۾ فرق هوندو آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Citations let learners and facilitators verify accuracy and freshness.",
+        "ur": "حوالہ اعداد کی تصدیق اور تازگی جانچنے میں مدد دیتا ہے۔",
+        "sd": "حوالو انگن جي تصديق ۾ مدد ڪري ٿو."
+      },
+      "explanationWrong": {
+        "en": "Citations let learners and facilitators verify accuracy and freshness.",
+        "ur": "حوالہ اعداد کی تصدیق اور تازگی جانچنے میں مدد دیتا ہے۔",
+        "sd": "حوالو انگن جي تصديق ۾ مدد ڪري ٿو."
+      }
+    },
+    {
+      "id": "agri.l2.croptable.07.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort into 'Found in Official District Crop Table' vs 'Check Locally (Not in Table)':",
+        "ur": "'سرکاری فصل جدول میں موجود' اور 'مقامی طور پر معلوم کریں' الگ کریں:",
+        "sd": "'سرڪاري فصل جدول ۾ موجود' ۽ 'مقامي طور پڇو' الڳ ڪريو:"
+      },
+      "buckets": [
+        {
+          "id": "table",
+          "label": {
+            "en": "In Official Table",
+            "ur": "سرکاری جدول میں",
+            "sd": "سرڪاري جدول ۾"
+          }
+        },
+        {
+          "id": "local",
+          "label": {
+            "en": "Check Locally",
+            "ur": "مقامی طور پر معلوم کریں",
+            "sd": "مقامي طور پڇو"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "District planted acres (2024–25)",
+            "ur": "ضلع کا کاشت رقبہ",
+            "sd": "ضلعي جي پوکيل ايراضي"
+          },
+          "bucketId": "table"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Official MNFSR citation",
+            "ur": "سرکاری حوالہ",
+            "sd": "سرڪاري حوالو"
+          },
+          "bucketId": "table"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "Today's live mandi rate",
+            "ur": "آج کا منڈی ریٹ",
+            "sd": "اڄ جو منڊي اگهه"
+          },
+          "bucketId": "local"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "Your own tractor rent",
+            "ur": "آپ کے ٹریکٹر کا کرایہ",
+            "sd": "اوهان جي ٽريڪٽر جو ڀاڙو"
+          },
+          "bucketId": "local"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Think carefully about the main rule from the explanation.",
+          "ur": "وضاحت میں بیان کردہ بنیادی اصول یاد کریں۔",
+          "sd": "وضاحت ۾ ڏنل بنيادي اصول ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Planted acres and citations come from official tables; today's prices and your own costs must be checked locally.",
+        "ur": "رقبہ اور حوالہ سرکاری جدول میں؛ آج کا نرخ اور اپنے اخراجات مقامی طور پر معلوم کریں۔",
+        "sd": "ايراضي ۽ حوالو جدول ۾؛ اڄ جو اگهه ۽ پنهنجا خرچ مقامي طور چيڪ ڪريو."
+      },
+      "explanationWrong": {
+        "en": "Planted acres and citations come from official tables; today's prices and your own costs must be checked locally.",
+        "ur": "رقبہ اور حوالہ سرکاری جدول میں؛ آج کا نرخ اور اپنے اخراجات مقامی طور پر معلوم کریں۔",
+        "sd": "ايراضي ۽ حوالو جدول ۾؛ اڄ جو اگهه ۽ پنهنجا خرچ مقامي طور چيڪ ڪريو."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "agri.l2.croptable.07.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "How do you calculate average yield per acre from a table?",
+        "ur": "جدول سے فی ایکڑ اوسط پیداوار کیسے نکالی جاتی ہے؟",
+        "sd": "جدول مان في ايڪڙ اوسط پيداوار ڪيئن ڪڍبي آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Add area and year together",
+            "ur": "رقبہ اور سال جمع کر کے",
+            "sd": "ايراضي ۽ سال جوڙي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Divide total production by total area",
+            "ur": "کل پیداوار کو کل رقبے پر تقسیم کر کے",
+            "sd": "ڪل پيداوار کي ڪل ايراضيءَ تي ورهائي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Multiply area by 100",
+            "ur": "رقبے کو ۱۰۰ سے ضرب دے کر",
+            "sd": "ايراضيءَ کي 100 سان ضرب ڏئي"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Yield = Production ÷ Area.",
+          "ur": "پیداوار ÷ رقبہ = فی ایکڑ اوسط۔",
+          "sd": "پيداوار ÷ ايراضي = في ايڪڙ اوسط."
+        }
+      ],
+      "explanationRight": {
+        "en": "Dividing production by area gives average yield per acre.",
+        "ur": "کل پیداوار ÷ کل رقبہ = فی ایکڑ اوسط پیداوار۔",
+        "sd": "ڪل پيداوار ÷ ڪل ايراضي = في ايڪڙ پيداوار."
+      },
+      "explanationWrong": {
+        "en": "Dividing production by area gives average yield per acre.",
+        "ur": "کل پیداوار ÷ کل رقبہ = فی ایکڑ اوسط پیداوار۔",
+        "sd": "ڪل پيداوار ÷ ڪل ايراضي = في ايڪڙ پيداوار."
+      }
+    },
+    {
+      "id": "agri.l2.croptable.07.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why is the 'Source & Year' citation important on every data table?",
+        "ur": "ہر اعداد و شمار کے جدول پر 'ماخذ اور سال' کا حوالہ کیوں ضروری ہے؟",
+        "sd": "هر انگن اکرن جي جدول تي 'ذريعو ۽ سال' جو حوالو ڇو ضروري آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "So you know where the numbers came from and whether they are recent",
+            "ur": "تاکہ معلوم ہو اعداد کہاں سے آئے اور کتنے تازہ ہیں",
+            "sd": "ته جيئن خبر پوي انگ ڪٿان آيا ۽ ڪيترا تازا آهن"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "It is only decoration",
+            "ur": "یہ صرف سجاوٹ ہے",
+            "sd": "اهو رڳو سجاوٽ آهي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "It changes the crop weight",
+            "ur": "فصل کا وزن بدل دیتا ہے",
+            "sd": "فصل جو وزن بدلائي ٿو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Data from 10 years ago may differ from 2024–25.",
+          "ur": "پرانے اور نئے اعداد میں فرق ہو سکتا ہے۔",
+          "sd": "پراڻن ۽ نون انگن ۾ فرق هوندو آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Citations let learners and facilitators verify accuracy and freshness.",
+        "ur": "حوالہ اعداد کی تصدیق اور تازگی جانچنے میں مدد دیتا ہے۔",
+        "sd": "حوالو انگن جي تصديق ۾ مدد ڪري ٿو."
+      },
+      "explanationWrong": {
+        "en": "Citations let learners and facilitators verify accuracy and freshness.",
+        "ur": "حوالہ اعداد کی تصدیق اور تازگی جانچنے میں مدد دیتا ہے۔",
+        "sd": "حوالو انگن جي تصديق ۾ مدد ڪري ٿو."
+      }
+    },
+    {
+      "id": "agri.l2.croptable.07.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "If a district shows 'Data pending' for crops, what does that mean?",
+        "ur": "اگر کسی ضلع کی فصلوں پر 'اعداد و شمار زیرِ تکمیل' لکھا ہو تو اس کا کیا مطلب ہے؟",
+        "sd": "جيڪڏهن ڪنهن ضلعي جي فصلن تي 'انگ اکر تيار ٿي رهيا آهن' لکيل هجي ته ڇا مطلب آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Zero food is eaten in that district",
+            "ur": "وہاں کوئی خوراک نہیں",
+            "sd": "اتي ڪا خوراڪ ناهي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "The official PDF did not list separate crop rows for that district, so no numbers were invented",
+            "ur": "سرکاری فائل میں اس ضلع کی الگ قطار موجود نہیں تھی اس لیے کوئی عدد گھڑا نہیں گیا",
+            "sd": "سرڪاري فائيل ۾ هن ضلعي جي الڳ قطار نه هئي تنهنڪري ڪو انگ ٺاهيو ناهي ويو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "The phone is broken",
+            "ur": "فون خراب ہے",
+            "sd": "فون خراب آهي"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Honesty beats guessing.",
+          "ur": "ایمانداری سے 'زیرِ تکمیل' لکھنا اندازے سے بہتر ہے۔",
+          "sd": "ايمانداريءَ سان ٻڌائڻ اندازي کان بهتر آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "'Data pending' means official district rows were unavailable; provincial context is shown instead.",
+        "ur": "'اعداد و شمار زیرِ تکمیل' کا مطلب کوئی عدد فرض نہیں کیا گیا۔",
+        "sd": "'انگ اکر تيار ٿي رهيا آهن' معنيٰ ڪو انگ گهڙيو ناهي ويو."
+      },
+      "explanationWrong": {
+        "en": "'Data pending' means official district rows were unavailable; provincial context is shown instead.",
+        "ur": "'اعداد و شمار زیرِ تکمیل' کا مطلب کوئی عدد فرض نہیں کیا گیا۔",
+        "sd": "'انگ اکر تيار ٿي رهيا آهن' معنيٰ ڪو انگ گهڙيو ناهي ويو."
+      }
+    },
+    {
+      "id": "agri.l2.croptable.07.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Does a large crop acreage in your district automatically guarantee profit?",
+        "ur": "کیا ضلع میں کسی فصل کا زیادہ رقبہ خود بخود منافع کی ضمانت ہے؟",
+        "sd": "ڇا ضلعي ۾ ڪنهن فصل جي وڌيڪ ايراضي پاڻمرادو نفعي جي ضمانت آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "No — profit depends on your own costs, yield, water, and local market prices",
+            "ur": "نہیں — منافع آپ کے اخراجات، پیداوار، پانی اور منڈی کے نرخ پر منحصر ہے",
+            "sd": "نه — نفعو اوهان جي خرچن، پيداوار ۽ منڊيءَ جي اگهه تي ٻڌل آهي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Yes, always 100% guaranteed",
+            "ur": "ہاں، ہمیشہ ۱۰۰ فیصد یقینی",
+            "sd": "ها، هميشه پڪو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Costs do not matter",
+            "ur": "اخراجات کی کوئی اہمیت نہیں",
+            "sd": "خرچن جي ڪا اهميت ناهي"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "District production is context, not a guarantee.",
+          "ur": "ضلعی اعداد صرف تناظر ہیں، منافع کی ضمانت نہیں۔",
+          "sd": "ضلعي انگ رڳو تناظر آهن، ضمانت ناهن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Always calculate your own costs and check local market conditions.",
+        "ur": "ہمیشہ اپنے اخراجات اور مقامی منڈی کا حساب لگائیں۔",
+        "sd": "هميشه پنهنجا خرچ ۽ مقامي منڊي چيڪ ڪريو."
+      },
+      "explanationWrong": {
+        "en": "Always calculate your own costs and check local market conditions.",
+        "ur": "ہمیشہ اپنے اخراجات اور مقامی منڈی کا حساب لگائیں۔",
+        "sd": "هميشه پنهنجا خرچ ۽ مقامي منڊي چيڪ ڪريو."
+      }
+    },
+    {
+      "id": "agri.l2.croptable.07.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "In MNFSR tables, 1 hectare equals roughly how many acres?",
+        "ur": "ایم این ایف ایس آر جدول میں ۱ ہیکٹر تقریباً کتنے ایکڑ کے برابر ہے؟",
+        "sd": "ايم اين ايف ايس آر جدول ۾ ۱ هيڪٽر تقريبن ڪيترن ايڪڙن جي برابر آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "10 acres",
+            "ur": "۱۰ ایکڑ",
+            "sd": "10 ايڪڙ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "2.47 acres",
+            "ur": "۲.۴۷ ایکڑ",
+            "sd": "2.47 ايڪڙ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "0.5 acres",
+            "ur": "۰.۵ ایکڑ",
+            "sd": "0.5 ايڪڙ"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "1 ha = 2.47105 acres.",
+          "ur": "۱ ہیکٹر = ۲.۴۷۱۰۵ ایکڑ۔",
+          "sd": "1 هيڪٽر = 2.47105 ايڪڙ."
+        }
+      ],
+      "explanationRight": {
+        "en": "1 hectare = 2.47105 acres (about 2.47 acres).",
+        "ur": "۱ ہیکٹر تقریباً ۲.۴۷ ایکڑ کے برابر ہے۔",
+        "sd": "1 هيڪٽر تقريبن 2.47 ايڪڙ آهي."
+      },
+      "explanationWrong": {
+        "en": "1 hectare = 2.47105 acres (about 2.47 acres).",
+        "ur": "۱ ہیکٹر تقریباً ۲.۴۷ ایکڑ کے برابر ہے۔",
+        "sd": "1 هيڪٽر تقريبن 2.47 ايڪڙ آهي."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review the Core Idea",
+      "ur": "آئیے بنیادی بات دہرائیں",
+      "sd": "اچو ته بنيادي ڳالهه دهرايون"
+    },
+    "explanation": {
+      "en": "Official agricultural tables — like MNFSR Crops Area & Production (CAP) 2024–25 — list each crop's planted area and total production. Area tells you how much land was planted; production tells you how much was harvested; dividing production by area gives average yield per acre. Always check the year and source citation!",
+      "ur": "سرکاری زرعی جدول — جیسے ایم این ایف ایس آر ۲۰۲۴-۲۵ — ہر فصل کا کاشت کردہ رقبہ اور کل پیداوار دکھاتے ہیں۔ رقبہ بتاتا ہے کتنی زمین پر فصل بوئی گئی، پیداوار بتاتی ہے کل کتنا اناج نکلا، اور پیداوار کو رقبے پر تقسیم کرنے سے فی ایکڑ اوسط پیداوار نکلتی ہے۔ ہمیشہ سال اور ماخذ ضرور دیکھیں۔",
+      "sd": "سرڪاري زرعي جدول — جهڙوڪ ايم اين ايف ايس آر ۲۰۲۴-۲۵ — هر فصل جي ايراضي ۽ ڪل پيداوار ڏيکارين ٿا. پيداوار کي ايراضيءَ تي ورهائڻ سان في ايڪڙ اوسط پيداوار نڪري ٿي. هميشه سال ۽ ذريعو ضرور ڏسو."
+    },
+    "example": {
+      "en": "A district table shows what is grown across the whole district — never a guaranteed profit for one farm.",
+      "ur": "ضلعی جدول پورے ضلع کی کاشت دکھاتا ہے، کسی ایک فارم کے یقینی منافع کی ضمانت نہیں۔",
+      "sd": "ضلعي جدول سڄي ضلعي جي پوک ڏيکاري ٿو، ڪنهن هڪ فارم جي پڪي نفعي جي ضمانت ناهي."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "crops"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "mnfsr-cap-2024-25"
+  ]
+}

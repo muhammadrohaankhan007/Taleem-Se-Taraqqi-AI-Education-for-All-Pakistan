@@ -1,0 +1,276 @@
+{
+  "id": "math.l1.counting.01",
+  "subject": "math",
+  "level": "L1",
+  "order": 1,
+  "prerequisites": [],
+  "skills": ["math.counting.1_to_20"],
+  "title": {
+    "en": "Counting 1 to 20 with Everyday Objects",
+    "ur": "۱ سے ۲۰ تک روزمرہ اشیاء کی گنتی",
+    "sd": "۱ کان ۲۰ تائين عام شين جي ڳڻپ"
+  },
+  "objective": {
+    "en": "Count everyday objects from 1 to 20 accurately using groups of 5 and 10, and compare small quantities.",
+    "ur": "۵ اور ۱۰ کے گروپ بنا کر ۱ سے ۲۰ تک اشیاء درست گننا اور کم و زیادہ مقدار کا موازنہ کرنا۔",
+    "sd": "۵ ۽ ۱۰ جا گروپ ٺاهي ۱ کان ۲۰ تائين شيون صحيح ڳڻڻ ۽ مقدار جو مقابلو ڪرڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "One Object, One Number — Then Group by Fives",
+        "ur": "ایک چیز، ایک ہندسہ — پھر پانچ پانچ کے گروپ",
+        "sd": "هڪ شيءِ، هڪ انگ — پوءِ پنج پنج جا گروپ"
+      },
+      "body": {
+        "en": "When you count eggs in a basket, goats returning to a pen, or sacks on a cart, touch or point to each item once as you say 1, 2, 3... Once you pass 5, grouping into bundles of 5 or 10 keeps you from losing track.",
+        "ur": "جب آپ ٹوکری میں انڈے، باڑے میں بکریاں یا ریڑھی پر بوریاں گنیں تو ہر چیز پر انگلی رکھ کر ۱، ۲، ۳ بولیں۔ ۵ سے زیادہ اشیاء کو ۵ یا ۱۰ کے گروپ میں رکھنے سے گنتی میں غلطی نہیں ہوتی۔",
+        "sd": "جڏهن اوهان ٽوڪريءَ ۾ آنا، واڙي ۾ ٻڪريون يا ڳوڻيون ڳڻيو ته هر شيءِ تي هٿ رکي ۱، ۲، ۳ ڳڻيو. ۵ کان وڌيڪ شين جا ۵ يا ۱۰ جا گروپ ٺاهڻ سان غلطي نٿي ٿئي."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Grouping in Fives",
+        "ur": "پانچ پانچ کے گروپ",
+        "sd": "پنج پنج جا گروپ"
+      },
+      "visual": "🍎🍎🍎🍎🍎 (5) + 🍎🍎🍎 (3) = 8",
+      "caption": {
+        "en": "Five apples in one row plus three more makes 8.",
+        "ur": "ایک قطار میں ۵ سیب اور ۳ مزید مل کر ۸ بنتے ہیں۔",
+        "sd": "هڪ قطار ۾ ۵ صوف ۽ ۳ وڌيڪ ملي ۸ ٿين ٿا."
+      }
+    },
+    {
+      "type": "district_fact",
+      "heading": {
+        "en": "In Your District",
+        "ur": "آپ کے ضلع میں",
+        "sd": "اوهان جي ضلعي ۾"
+      },
+      "factCategory": "livestock",
+      "intro": {
+        "en": "Every large livestock count in your district begins with careful one-by-one counting:",
+        "ur": "آپ کے ضلع کے بڑے مویشی اعداد بھی اسی طرح ایک ایک کر کے گنتی سے شروع ہوتے ہیں:",
+        "sd": "اوهان جي ضلعي جا وڏا مال مويشي انگ به اهڙيءَ ريت صحيح ڳڻپ سان گڏ ڪيا وڃن ٿا:"
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Counting Chickens Returning to the Coop",
+      "ur": "حل شدہ مثال: ڈربے میں مرغیاں گننا",
+      "sd": "حل ٿيل مثال: دڙٻي ۾ ڪڪڙيون ڳڻڻ"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Six hens are already inside the coop.",
+          "ur": "۶ مرغیاں پہلے سے ڈربے میں موجود ہیں۔",
+          "sd": "۶ ڪڪڙيون اڳ ئي دڙٻي ۾ موجود آهن."
+        },
+        "calculationOrNote": {
+          "en": "Start from 6 instead of recounting from 1.",
+          "ur": "۱ سے دوبارہ گننے کے بجائے ۶ سے آگے گنیں۔",
+          "sd": "۱ کان وري ڳڻڻ بدران ۶ کان اڳتي ڳڻيو."
+        },
+        "result": { "en": "Start = 6", "ur": "ابتدا = ۶", "sd": "شروعات = 6" }
+      },
+      {
+        "prompt": {
+          "en": "Four more hens walk in.",
+          "ur": "۴ مزید مرغیاں اندر آتی ہیں۔",
+          "sd": "۴ وڌيڪ ڪڪڙيون اندر اچن ٿيون."
+        },
+        "calculationOrNote": {
+          "en": "Count on four steps: 7, 8, 9, 10.",
+          "ur": "۴ قدم آگے گنیں: ۷، ۸، ۹، ۱۰۔",
+          "sd": "۴ قدم اڳتي ڳڻيو: ۷، ۸، ۹، ۱۰."
+        },
+        "result": { "en": "Total = 10 hens", "ur": "کل = ۱۰ مرغیاں", "sd": "ڪل = 10 ڪڪڙيون" }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "math.l1.counting.01.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "A farmer counts 14 clay pots. He places 1 more pot on the shelf. What number does he say next?",
+        "ur": "ایک کمہار ۱۴ مٹی کے برتن گنتا ہے اور ۱ مزید رکھتا ہے۔ اگلا عدد کیا ہوگا؟",
+        "sd": "هڪ ڪنڀار ۱۴ مٽيءَ جا ٿانو ڳڻي ٿو ۽ ۱ وڌيڪ رکي ٿو. اڳيون انگ ڪهڙو هوندو؟"
+      },
+      "options": [
+        { "id": "o0", "label": { "en": "13", "ur": "13", "sd": "13" } },
+        { "id": "o1", "label": { "en": "14", "ur": "14", "sd": "14" } },
+        { "id": "o2", "label": { "en": "15", "ur": "15", "sd": "15" } },
+        { "id": "o3", "label": { "en": "16", "ur": "16", "sd": "16" } }
+      ],
+      "answer": "o2",
+      "hints": [
+        { "en": "Count one step forward from 14.", "ur": "۱۴ سے ایک قدم آگے گنیں۔", "sd": "۱۴ کان هڪ قدم اڳتي ڳڻيو." },
+        { "en": "14 + 1 = 15.", "ur": "۱۴ + ۱ = ۱۵۔", "sd": "۱۴ + ۱ = ۱۵." }
+      ],
+      "explanationRight": { "en": "Correct! One step after 14 is 15.", "ur": "شاباش! ۱۴ کے بعد ۱۵ آتا ہے۔", "sd": "شاباس! ۱۴ کان پوءِ ۱۵ اچي ٿو." },
+      "explanationWrong": { "en": "Adding 1 to 14 gives 15.", "ur": "۱۴ میں ۱ ملانے سے ۱۵ بنتا ہے۔", "sd": "۱۴ ۾ ۱ ملائڻ سان ۱۵ ٿئي ٿو." }
+    },
+    {
+      "id": "math.l1.counting.01.p2",
+      "type": "numeric",
+      "prompt": {
+        "en": "There are 10 rotis on one plate and 4 rotis on another plate. How many rotis in total?",
+        "ur": "ایک تھال میں ۱۰ روٹیاں اور دوسرے میں ۴ روٹیاں ہیں۔ کل کتنی روٹیاں ہیں؟",
+        "sd": "هڪ ٿالهيءَ ۾ ۱۰ مانيون ۽ ٻيءَ ۾ ۴ مانيون آهن. ڪل ڪيتريون مانيون آهن؟"
+      },
+      "answer": 14,
+      "tolerance": 0,
+      "hints": [
+        { "en": "Start at 10 and count 4 more: 11, 12, 13, 14.", "ur": "۱۰ سے ۴ آگے گنیں: ۱۱، ۱۲، ۱۳، ۱۴۔", "sd": "۱۰ کان ۴ اڳتي ڳڻيو: ۱۱، ۱۲، ۱۳، ۱۴." }
+      ],
+      "explanationRight": { "en": "Well done! 10 + 4 = 14 rotis.", "ur": "بہترین! ۱۰ + ۴ = ۱۴ روٹیاں۔", "sd": "بهترين! ۱۰ + ۴ = ۱۴ مانيون." },
+      "explanationWrong": { "en": "Count on 4 from 10: 10 + 4 = 14.", "ur": "۱۰ میں ۴ جوڑنے سے ۱۴ بنتا ہے۔", "sd": "۱۰ ۾ ۴ جوڙڻ سان ۱۴ ٿئي ٿو." }
+    },
+    {
+      "id": "math.l1.counting.01.p3",
+      "type": "ordering",
+      "prompt": {
+        "en": "Order these basket counts from fewest to most:",
+        "ur": "ان ٹوکریوں کی گنتی کو کم سے زیادہ کی ترتیب میں رکھیں:",
+        "sd": "هنن ٽوڪرين جي ڳڻپ کي گهٽ کان وڌيڪ ترتيب ۾ رکو:"
+      },
+      "items": [
+        { "id": "b2", "label": { "en": "11 mangoes", "ur": "۱۱ آم", "sd": "۱۱ انب" } },
+        { "id": "b3", "label": { "en": "18 mangoes", "ur": "۱۸ آم", "sd": "۱۸ انب" } },
+        { "id": "b1", "label": { "en": "6 mangoes", "ur": "۶ آم", "sd": "۶ انب" } }
+      ],
+      "correctOrder": ["b1", "b2", "b3"],
+      "hints": [{ "en": "6 is smaller than 11, and 11 is smaller than 18.", "ur": "۶ سب سے چھوٹا اور ۱۸ سب سے بڑا ہے۔", "sd": "۶ سڀ کان ننڍو ۽ ۱۸ سڀ کان وڏو آهي." }],
+      "explanationRight": { "en": "Correct order: 6 < 11 < 18.", "ur": "درست ترتیب: ۶، ۱۱، ۱۸۔", "sd": "صحيح ترتيب: ۶، ۱۱، ۱۸." },
+      "explanationWrong": { "en": "From fewest to most: 6, then 11, then 18.", "ur": "کم سے زیادہ کی ترتیب ۶، ۱۱، ۱۸ ہے۔", "sd": "گهٽ کان وڌيڪ ترتيب ۶، ۱۱، ۱۸ آهي." }
+    },
+    {
+      "id": "math.l1.counting.01.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort these numbers into '10 or less' vs 'More than 10':",
+        "ur": "ان اعداد کو '۱۰ یا اس سے کم' اور '۱۰ سے زیادہ' میں الگ کریں:",
+        "sd": "هنن انگن کي '۱۰ يا گهٽ' ۽ '۱۰ کان وڌيڪ' ۾ ورهايو:"
+      },
+      "buckets": [
+        { "id": "le10", "label": { "en": "10 or less", "ur": "۱۰ یا کم", "sd": "۱۰ يا گهٽ" } },
+        { "id": "gt10", "label": { "en": "More than 10", "ur": "۱۰ سے زیادہ", "sd": "۱۰ کان وڌيڪ" } }
+      ],
+      "cards": [
+        { "id": "c1", "label": { "en": "7", "ur": "7", "sd": "7" }, "bucketId": "le10" },
+        { "id": "c2", "label": { "en": "10", "ur": "10", "sd": "10" }, "bucketId": "le10" },
+        { "id": "c3", "label": { "en": "13", "ur": "13", "sd": "13" }, "bucketId": "gt10" },
+        { "id": "c4", "label": { "en": "19", "ur": "19", "sd": "19" }, "bucketId": "gt10" }
+      ],
+      "hints": [{ "en": "10 belongs in '10 or less'.", "ur": "۱۰ کو '۱۰ یا کم' میں رکھیں۔", "sd": "۱۰ کي '۱۰ يا گهٽ' ۾ رکو." }],
+      "explanationRight": { "en": "Great! 7 and 10 are 10 or less; 13 and 19 are more than 10.", "ur": "شاباش! آپ نے درست تقسیم کی۔", "sd": "شاباس! اوهان صحيح ورهايو." },
+      "explanationWrong": { "en": "7 and 10 go in '10 or less'; 13 and 19 go in 'More than 10'.", "ur": "۷ اور ۱۰ کم والے خانے میں اور ۱۳، ۱۹ زیادہ والے خانے میں۔", "sd": "۷ ۽ ۱۰ گهٽ واري گروپ ۾ ۽ ۱۳، ۱۹ وڌيڪ واري گروپ ۾." }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "math.l1.counting.01.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which number comes immediately after 14?",
+        "ur": "۱۴ کے فوراً بعد کون سا عدد آتا ہے؟",
+        "sd": "۱۴ کان فوري پوءِ ڪهڙو عدد اچي ٿو؟"
+      },
+      "options": [
+        { "id": "o0", "label": { "en": "13", "ur": "13", "sd": "13" } },
+        { "id": "o1", "label": { "en": "14", "ur": "14", "sd": "14" } },
+        { "id": "o2", "label": { "en": "15", "ur": "15", "sd": "15" } },
+        { "id": "o3", "label": { "en": "16", "ur": "16", "sd": "16" } }
+      ],
+      "answer": "o2",
+      "hints": [{ "en": "14 + 1.", "ur": "۱۴ + ۱۔", "sd": "۱۴ + ۱." }],
+      "explanationRight": { "en": "Correct! 14 + 1 = 15.", "ur": "شاباش! ۱۴ کے بعد ۱۵ آتا ہے۔", "sd": "شاباس! ۱۴ کان پوءِ ۱۵ اچي ٿو." },
+      "explanationWrong": { "en": "15 comes immediately after 14.", "ur": "۱۴ کے بعد ۱۵ آتا ہے۔", "sd": "۱۴ کان پوءِ ۱۵ اچي ٿو." }
+    },
+    {
+      "id": "math.l1.counting.01.q2",
+      "type": "numeric",
+      "prompt": {
+        "en": "7 apples in a bowl plus 2 apples in your hand equals how many apples?",
+        "ur": "پیالے میں ۷ سیب اور ہاتھ میں ۲ سیب کل کتنے سیب ہوئے؟",
+        "sd": "پيالي ۾ ۷ صوف ۽ هٿ ۾ ۲ صوف ڪل ڪيترا ٿيا؟"
+      },
+      "answer": 9,
+      "tolerance": 0,
+      "hints": [{ "en": "Count on 2 from 7: 8, 9.", "ur": "۷ سے آگے ۲ گنیں: ۸، ۹۔", "sd": "۷ کان ۲ اڳتي ڳڻيو: ۸، ۹." }],
+      "explanationRight": { "en": "Well done! 7 + 2 = 9.", "ur": "بہترین! ۷ + ۲ = ۹۔", "sd": "بهترين! ۷ + ۲ = ۹." },
+      "explanationWrong": { "en": "7 + 2 = 9.", "ur": "۷ اور ۲ مل کر ۹ بنتے ہیں۔", "sd": "۷ ۽ ۲ ملي ۹ ٿين ٿا." }
+    },
+    {
+      "id": "math.l1.counting.01.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "If 1 goat leaves a herd of 20 goats, how many remain?",
+        "ur": "۲۰ بکریوں کے ریوڑ میں سے ۱ بکری باہر نکل جائے تو کتنی باقی رہیں؟",
+        "sd": "۲۰ ٻڪرين مان ۱ ٻڪري ٻاهر وڃي ته ڪيتريون باقي رهيون؟"
+      },
+      "options": [
+        { "id": "o0", "label": { "en": "18", "ur": "18", "sd": "18" } },
+        { "id": "o1", "label": { "en": "19", "ur": "19", "sd": "19" } },
+        { "id": "o2", "label": { "en": "20", "ur": "20", "sd": "20" } },
+        { "id": "o3", "label": { "en": "21", "ur": "21", "sd": "21" } }
+      ],
+      "answer": "o1",
+      "hints": [{ "en": "Count one step back from 20.", "ur": "۲۰ سے ایک قدم پیچھے گنیں۔", "sd": "۲۰ کان هڪ قدم پوئتي ڳڻيو." }],
+      "explanationRight": { "en": "Correct! 20 - 1 = 19.", "ur": "شاباش! ۲۰ سے پہلے ۱۹ آتا ہے۔", "sd": "شاباس! ۲۰ مان ۱ وڃي ته ۱۹ بچن ٿا." },
+      "explanationWrong": { "en": "One less than 20 is 19.", "ur": "۲۰ میں سے ۱ کم کریں تو ۱۹ بچتے ہیں۔", "sd": "۲۰ مان ۱ گهٽائجي ته ۱۹ ٿين ٿا." }
+    },
+    {
+      "id": "math.l1.counting.01.q4",
+      "type": "numeric",
+      "prompt": {
+        "en": "A tray holds 12 eggs and you collect 5 fresh eggs from the hens. Total eggs?",
+        "ur": "ٹرے میں ۱۲ انڈے ہیں اور آپ ۵ تازہ انڈے مزید رکھتے ہیں۔ کل انڈے کتنے؟",
+        "sd": "ٽري ۾ ۱۲ آنا آهن ۽ اوهان ۵ تازا آنا وڌيڪ رکو ٿا. ڪل آنا ڪيترا؟"
+      },
+      "answer": 17,
+      "tolerance": 0,
+      "hints": [{ "en": "Count 5 up from 12: 13, 14, 15, 16, 17.", "ur": "۱۲ سے ۵ آگے گنیں۔", "sd": "۱۲ کان ۵ اڳتي ڳڻيو." }],
+      "explanationRight": { "en": "Exact! 12 + 5 = 17.", "ur": "بہترین! ۱۲ + ۵ = ۱۷۔", "sd": "بهترين! ۱۲ + ۵ = ۱۷." },
+      "explanationWrong": { "en": "12 + 5 = 17 eggs.", "ur": "۱۲ اور ۵ مل کر ۱۷ بنتے ہیں۔", "sd": "۱۲ ۽ ۵ ملي ۱۷ ٿين ٿا." }
+    },
+    {
+      "id": "math.l1.counting.01.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Two rows of 6 clay cups each make how many cups (one dozen)?",
+        "ur": "۶، ۶ پیالیوں کی دو قطاریں مل کر کتنی پیالیاں (ایک درجن) بناتی ہیں؟",
+        "sd": "۶، ۶ پيالن جون ٻه قطارون ملي ڪيترا پيالا (هڪ درجن) ٺاهين ٿيون؟"
+      },
+      "options": [
+        { "id": "o0", "label": { "en": "10", "ur": "10", "sd": "10" } },
+        { "id": "o1", "label": { "en": "11", "ur": "11", "sd": "11" } },
+        { "id": "o2", "label": { "en": "12", "ur": "12", "sd": "12" } },
+        { "id": "o3", "label": { "en": "13", "ur": "13", "sd": "13" } }
+      ],
+      "answer": "o2",
+      "hints": [{ "en": "6 + 6.", "ur": "۶ + ۶۔", "sd": "۶ + ۶." }],
+      "explanationRight": { "en": "Correct! 6 + 6 = 12 (one dozen).", "ur": "شاباش! ۶ + ۶ = ۱۲ (ایک درجن)۔", "sd": "شاباس! ۶ + ۶ = ۱۲ (هڪ درجن)." },
+      "explanationWrong": { "en": "6 + 6 = 12.", "ur": "۶ اور ۶ مل کر ۱۲ ہوتے ہیں۔", "sd": "۶ ۽ ۶ ملي ۱۲ ٿين ٿا." }
+    }
+  ],
+  "remediation": {
+    "title": { "en": "Count On Without Starting Over", "ur": "بغیر شروع سے گنے آگے بڑھنا", "sd": "شروع کان وري ڳڻڻ بنا اڳتي وڌڻ" },
+    "explanation": {
+      "en": "Hold the bigger number in your head (for example 12), then raise one finger per added item (13, 14, 15, 16, 17).",
+      "ur": "بڑا عدد ذہن میں رکھیں (مثلاً ۱۲)، پھر ہر نئی چیز پر ایک انگلی کھول کر آگے گنیں (۱۳، ۱۴، ۱۵، ۱۶، ۱۷)۔",
+      "sd": "وڏو انگ ذهن ۾ رکو (جيئن ۱۲)، پوءِ هر نئين شيءِ تي هڪ آڱر کولي اڳتي ڳڻيو (۱۳، ۱۴، ۱۵، ۱۶، ۱۷)."
+    },
+    "example": { "en": "12 + 5 → 13, 14, 15, 16, 17.", "ur": "۱۲ + ۵ ← ۱۳، ۱۴، ۱۵، ۱۶، ۱۷۔", "sd": "۱۲ + ۵ ← ۱۳، ۱۴، ۱۵، ۱۶، ۱۷." }
+  },
+  "districtContext": { "uses": ["livestock"] },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": ["pbs-ag-census-2024-country"]
+}

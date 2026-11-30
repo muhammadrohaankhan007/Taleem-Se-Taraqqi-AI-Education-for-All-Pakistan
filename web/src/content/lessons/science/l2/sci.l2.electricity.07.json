@@ -1,0 +1,632 @@
+{
+  "id": "sci.l2.electricity.07",
+  "subject": "science",
+  "level": "L2",
+  "order": 7,
+  "prerequisites": [
+    "sci.l1.materials.03"
+  ],
+  "skills": [
+    "science.electricity_safety"
+  ],
+  "title": {
+    "en": "Electricity Safety Basics at Home & Outdoors",
+    "ur": "گھر اور باہر بجلی سے حفاظت کے بنیادی اصول",
+    "sd": "گهر ۽ ٻاهر بجليءَ کان حفاظت جا بنيادي اصول"
+  },
+  "objective": {
+    "en": "Follow essential electrical safety rules: dry hands, intact insulation, avoiding fallen wires in rain.",
+    "ur": "بجلی سے حفاظت کے لازمی اصول (خشک ہاتھ، محفوظ تاریں، بارش میں گری تاروں سے دوری) اپنانا۔",
+    "sd": "بجليءَ کان حفاظت جا لازمي اصول (سڪل هٿ، محفوظ تارون، مينهن ۾ ڪريل تارن کان پري رهڻ) اختيار ڪرڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Electricity Safety Basics at Home & Outdoors",
+        "ur": "گھر اور باہر بجلی سے حفاظت کے بنیادی اصول",
+        "sd": "گهر ۽ ٻاهر بجليءَ کان حفاظت جا بنيادي اصول"
+      },
+      "body": {
+        "en": "Electricity travels easily through metal and water — and through the human body. Always dry your hands before touching switches, never poke metal into sockets, keep cords away from water, and stay far away from poles or fallen wires during monsoon rain.",
+        "ur": "بجلی دھات، پانی اور انسانی جسم سے آسانی سے گزر سکتی ہے۔ سوئچ چھونے سے پہلے ہاتھ خشک کریں، ساکٹ میں دھات ہرگز نہ ڈالیں، خراب تار نہ چھوئیں اور بارش میں بجلی کے کھمبوں اور گری ہوئی تاروں سے دور رہیں۔",
+        "sd": "بجلي ڌاتو، پاڻي ۽ انساني جسم مان آسانيءَ سان گذري ٿي. سوئچ ڇهڻ کان اڳ هٿ سڪايو، ساڪٽ ۾ ڌاتو نه وجھو ۽ مينهن ۾ بجليءَ جي ٿنڀن ۽ ڪريل تارن کان پري رهو."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Key Visual Summary",
+        "ur": "اہم تصویری خلاصہ",
+        "sd": "اهم تصويري خلاصو"
+      },
+      "visual": "✅ Dry Hands · Intact Cords · Switch Off First   |   ❌ Wet Hands · Bare Wires · Rain Poles",
+      "caption": {
+        "en": "During rain or flooding, treat every fallen wire as live and call your electric utility or 1122.",
+        "ur": "بارش یا سیلاب میں ہر گری ہوئی تار کو کرنٹ والی سمجھیں اور متعلقہ ادارے یا 1122 کو اطلاع دیں۔",
+        "sd": "مينهن يا ٻوڏ ۾ هر ڪريل تار کي خطرناڪ سمجهو ۽ 1122 يا بجلي کاتي کي اطلاع ڏيو."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: A Frayed Fan Wire",
+      "ur": "مثال: پنکھے کی کٹی ہوئی تار",
+      "sd": "مثال: پکي جي ڦاٽل تار"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Switch off power at the wall first",
+          "ur": "پہلے دیوار سے سوئچ بند کریں",
+          "sd": "پهرين ڀت تان سوئچ بند ڪريو"
+        },
+        "calculationOrNote": {
+          "en": "Never touch bare copper while plugged in.",
+          "ur": "پلگ لگے ہونے پر ننگی تار ہرگز نہ چھوئیں۔",
+          "sd": "پلگ لڳل هجي ته ننگي تار نه ڇهو."
+        },
+        "result": {
+          "en": "Power isolated",
+          "ur": "بجلی منقطع",
+          "sd": "بجلي بند"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Have a trained electrician replace the cord",
+          "ur": "ماہر الیکٹریشن سے تار بدلوائیں",
+          "sd": "ماهر اليڪٽريشن کان تار بدلايو"
+        },
+        "calculationOrNote": {
+          "en": "Improper tape can come loose.",
+          "ur": "کچی مرمت دوبارہ خطرہ بن سکتی ہے۔",
+          "sd": "ڪچي مرمت وري خطرو بڻجي سگهي ٿي."
+        },
+        "result": {
+          "en": "Safe repair",
+          "ur": "محفوظ مرمت",
+          "sd": "محفوظ مرمت"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "sci.l2.electricity.07.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why must your hands be completely dry before touching an electric switch?",
+        "ur": "بجلی کا سوئچ چھونے سے پہلے ہاتھ خشک ہونا کیوں ضروری ہے؟",
+        "sd": "بجليءَ جو سوئچ ڇهڻ کان اڳ هٿ سڪل هئڻ ڇو ضروري آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Water conducts electricity and increases shock risk",
+            "ur": "پانی سے بجلی گزرتی ہے جس سے کرنٹ لگنے کا خطرہ بڑھتا ہے",
+            "sd": "پاڻي مان بجلي گذري ٿي جنهن سان ڪرنٽ جو خطرو وڌي ٿو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Switches rust in 1 second",
+            "ur": "سوئچ ایک سیکنڈ میں زنگ لگ جاتا ہے",
+            "sd": "سوئچ هڪ سيڪنڊ ۾ زنگجي ٿو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Lights turn dimmer",
+            "ur": "روشنی مدھم ہو جاتی ہے",
+            "sd": "روشني گهٽ ٿئي ٿي"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Water is a conductor.",
+          "ur": "پانی بجلی کا موصل ہے۔",
+          "sd": "پاڻي بجليءَ جو موصل آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Wet skin lowers resistance and makes electric shock much more dangerous.",
+        "ur": "گیلے ہاتھوں سے کرنٹ لگنے کا خطرہ بہت زیادہ ہوتا ہے۔",
+        "sd": "آلي هٿن سان ڪرنٽ جو خطرو تمام وڌيڪ هوندو آهي."
+      },
+      "explanationWrong": {
+        "en": "Wet skin lowers resistance and makes electric shock much more dangerous.",
+        "ur": "گیلے ہاتھوں سے کرنٹ لگنے کا خطرہ بہت زیادہ ہوتا ہے۔",
+        "sd": "آلي هٿن سان ڪرنٽ جو خطرو تمام وڌيڪ هوندو آهي."
+      }
+    },
+    {
+      "id": "sci.l2.electricity.07.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What should you do if you see a fallen electric wire on a wet street?",
+        "ur": "گیلی گلی میں بجلی کی گری ہوئی تار دیکھیں تو کیا کریں؟",
+        "sd": "آلي گهٽيءَ ۾ بجليءَ جي ڪريل تار ڏسو ته ڇا ڪريو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Pick it up with a wet stick",
+            "ur": "گیلی لکڑی سے اٹھا لیں",
+            "sd": "آلي ڪاٺيءَ سان کڻو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Stay far away, warn others, and report it to the utility or 1122",
+            "ur": "دور رہیں، دوسروں کو روکیں اور بجلی کمپنی یا 1122 کو اطلاع دیں",
+            "sd": "پري رهو، ٻين کي روڪيو ۽ بجلي کاتي يا 1122 کي اطلاع ڏيو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Step over it quickly",
+            "ur": "تیزی سے اوپر سے گزر جائیں",
+            "sd": "تيزيءَ سان مٿان لنگهي وڃو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Puddles near fallen wires can carry electricity.",
+          "ur": "گری تار کے آس پاس پانی میں کرنٹ ہو سکتا ہے۔",
+          "sd": "ڪريل تار ويجهو پاڻيءَ ۾ ڪرنٽ هوندو آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Keep everyone far away and alert authorities immediately.",
+        "ur": "سب کو دور رکھیں اور فوراً اطلاع دیں۔",
+        "sd": "سڀني کي پري رکو ۽ فوري اطلاع ڏيو."
+      },
+      "explanationWrong": {
+        "en": "Keep everyone far away and alert authorities immediately.",
+        "ur": "سب کو دور رکھیں اور فوراً اطلاع دیں۔",
+        "sd": "سڀني کي پري رکو ۽ فوري اطلاع ڏيو."
+      }
+    },
+    {
+      "id": "sci.l2.electricity.07.p3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which material is used to cover electric wires because it blocks electricity?",
+        "ur": "بجلی کی تاروں پر کون سا مادہ چڑھایا جاتا ہے جو کرنٹ روکتا ہے؟",
+        "sd": "بجليءَ جي تارن تي ڪهڙو مادو چاڙهيو ويندو آهي جيڪو ڪرنٽ روڪي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Rubber or plastic insulation",
+            "ur": "ربڑ یا پلاسٹک کی تہہ",
+            "sd": "ربڙ يا پلاسٽڪ جو غلاف"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Wet cloth",
+            "ur": "گیلا کپڑا",
+            "sd": "آلو ڪپڙو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Bare iron",
+            "ur": "ننگا لوہا",
+            "sd": "ننگو لوهه"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Insulators stop current from reaching your hand.",
+          "ur": "انسولیٹر کرنٹ کو روکتے ہیں۔",
+          "sd": "انسوليٽر ڪرنٽ روڪين ٿا."
+        }
+      ],
+      "explanationRight": {
+        "en": "Plastic and rubber are electrical insulators.",
+        "ur": "پلاسٹک اور ربڑ بجلی روکتے ہیں۔",
+        "sd": "پلاسٽڪ ۽ ربڙ بجلي روڪين ٿا."
+      },
+      "explanationWrong": {
+        "en": "Plastic and rubber are electrical insulators.",
+        "ur": "پلاسٹک اور ربڑ بجلی روکتے ہیں۔",
+        "sd": "پلاسٽڪ ۽ ربڙ بجلي روڪين ٿا."
+      }
+    },
+    {
+      "id": "sci.l2.electricity.07.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort into 'Safe Electrical Habit' vs 'Dangerous Habit':",
+        "ur": "'محفوظ عادت' اور 'خطرناک عادت' الگ کریں:",
+        "sd": "'محفوظ عادت' ۽ 'خطرناڪ عادت' الڳ ڪريو:"
+      },
+      "buckets": [
+        {
+          "id": "safe",
+          "label": {
+            "en": "Safe Habit",
+            "ur": "محفوظ عادت",
+            "sd": "محفوظ عادت"
+          }
+        },
+        {
+          "id": "danger",
+          "label": {
+            "en": "Dangerous",
+            "ur": "خطرناک",
+            "sd": "خطرناڪ"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Dry hands before touching switch",
+            "ur": "سوئچ سے پہلے ہاتھ خشک کرنا",
+            "sd": "سوئچ کان اڳ هٿ سڪائڻ"
+          },
+          "bucketId": "safe"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Call electrician for damaged cord",
+            "ur": "خراب تار کے لیے الیکٹریشن بلانا",
+            "sd": "خراب تار لاءِ اليڪٽريشن سڏڻ"
+          },
+          "bucketId": "safe"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "Touching a fallen wire in rain",
+            "ur": "بارش میں گری تار چھونا",
+            "sd": "مينهن ۾ ڪريل تار ڇهڻ"
+          },
+          "bucketId": "danger"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "Poking a nail into a socket",
+            "ur": "ساکٹ میں کیل ڈالنا",
+            "sd": "ساڪٽ ۾ ڪوڪو وجھڻ"
+          },
+          "bucketId": "danger"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Think carefully about the main rule from the explanation.",
+          "ur": "وضاحت میں بیان کردہ بنیادی اصول یاد کریں۔",
+          "sd": "وضاحت ۾ ڏنل بنيادي اصول ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Dry hands and qualified repair keep everyone safe; fallen wires and metal in sockets are deadly.",
+        "ur": "خشک ہاتھ اور ماہر مرمت محفوظ ہیں؛ گری تار اور ساکٹ میں دھات جان لیوا۔",
+        "sd": "سڪل هٿ محفوظ آهن؛ ڪريل تار ۽ ساڪٽ ۾ لوهه جان ليوا."
+      },
+      "explanationWrong": {
+        "en": "Dry hands and qualified repair keep everyone safe; fallen wires and metal in sockets are deadly.",
+        "ur": "خشک ہاتھ اور ماہر مرمت محفوظ ہیں؛ گری تار اور ساکٹ میں دھات جان لیوا۔",
+        "sd": "سڪل هٿ محفوظ آهن؛ ڪريل تار ۽ ساڪٽ ۾ لوهه جان ليوا."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "sci.l2.electricity.07.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What should you do if you see a fallen electric wire on a wet street?",
+        "ur": "گیلی گلی میں بجلی کی گری ہوئی تار دیکھیں تو کیا کریں؟",
+        "sd": "آلي گهٽيءَ ۾ بجليءَ جي ڪريل تار ڏسو ته ڇا ڪريو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Pick it up with a wet stick",
+            "ur": "گیلی لکڑی سے اٹھا لیں",
+            "sd": "آلي ڪاٺيءَ سان کڻو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Stay far away, warn others, and report it to the utility or 1122",
+            "ur": "دور رہیں، دوسروں کو روکیں اور بجلی کمپنی یا 1122 کو اطلاع دیں",
+            "sd": "پري رهو، ٻين کي روڪيو ۽ بجلي کاتي يا 1122 کي اطلاع ڏيو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Step over it quickly",
+            "ur": "تیزی سے اوپر سے گزر جائیں",
+            "sd": "تيزيءَ سان مٿان لنگهي وڃو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Puddles near fallen wires can carry electricity.",
+          "ur": "گری تار کے آس پاس پانی میں کرنٹ ہو سکتا ہے۔",
+          "sd": "ڪريل تار ويجهو پاڻيءَ ۾ ڪرنٽ هوندو آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Keep everyone far away and alert authorities immediately.",
+        "ur": "سب کو دور رکھیں اور فوراً اطلاع دیں۔",
+        "sd": "سڀني کي پري رکو ۽ فوري اطلاع ڏيو."
+      },
+      "explanationWrong": {
+        "en": "Keep everyone far away and alert authorities immediately.",
+        "ur": "سب کو دور رکھیں اور فوراً اطلاع دیں۔",
+        "sd": "سڀني کي پري رکو ۽ فوري اطلاع ڏيو."
+      }
+    },
+    {
+      "id": "sci.l2.electricity.07.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which material is used to cover electric wires because it blocks electricity?",
+        "ur": "بجلی کی تاروں پر کون سا مادہ چڑھایا جاتا ہے جو کرنٹ روکتا ہے؟",
+        "sd": "بجليءَ جي تارن تي ڪهڙو مادو چاڙهيو ويندو آهي جيڪو ڪرنٽ روڪي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Rubber or plastic insulation",
+            "ur": "ربڑ یا پلاسٹک کی تہہ",
+            "sd": "ربڙ يا پلاسٽڪ جو غلاف"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Wet cloth",
+            "ur": "گیلا کپڑا",
+            "sd": "آلو ڪپڙو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Bare iron",
+            "ur": "ننگا لوہا",
+            "sd": "ننگو لوهه"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Insulators stop current from reaching your hand.",
+          "ur": "انسولیٹر کرنٹ کو روکتے ہیں۔",
+          "sd": "انسوليٽر ڪرنٽ روڪين ٿا."
+        }
+      ],
+      "explanationRight": {
+        "en": "Plastic and rubber are electrical insulators.",
+        "ur": "پلاسٹک اور ربڑ بجلی روکتے ہیں۔",
+        "sd": "پلاسٽڪ ۽ ربڙ بجلي روڪين ٿا."
+      },
+      "explanationWrong": {
+        "en": "Plastic and rubber are electrical insulators.",
+        "ur": "پلاسٹک اور ربڑ بجلی روکتے ہیں۔",
+        "sd": "پلاسٽڪ ۽ ربڙ بجلي روڪين ٿا."
+      }
+    },
+    {
+      "id": "sci.l2.electricity.07.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Where should children NEVER poke keys, pins, or metal wires?",
+        "ur": "بچوں کو چابیاں، پن یا دھاتی تاریں کہاں ہرگز نہیں ڈالنی چاہئیں؟",
+        "sd": "ٻارن کي چاٻيون، پن يا تارون ڪٿي هرگز نه وجھڻ گهرجن؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Pencil boxes",
+            "ur": "پنسل باکس میں",
+            "sd": "پينسل باڪس ۾"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Wall power sockets",
+            "ur": "دیوار کے بجلی ساکٹ میں",
+            "sd": "ڀت جي بجلي ساڪٽ ۾"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "School bags",
+            "ur": "اسکول بیگ میں",
+            "sd": "اسڪول بيگ ۾"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Metal conducts electricity straight into the hand.",
+          "ur": "دھات کرنٹ سیدھا ہاتھ تک پہنچاتی ہے۔",
+          "sd": "ڌاتو ڪرنٽ سڌو هٿ تائين پهچائي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Never insert any object except a proper plug into a wall socket.",
+        "ur": "ساکٹ میں پلگ کے سوا کچھ نہ ڈالیں۔",
+        "sd": "ساڪٽ ۾ پلگ کان سواءِ ڪجهه نه وجھو."
+      },
+      "explanationWrong": {
+        "en": "Never insert any object except a proper plug into a wall socket.",
+        "ur": "ساکٹ میں پلگ کے سوا کچھ نہ ڈالیں۔",
+        "sd": "ساڪٽ ۾ پلگ کان سواءِ ڪجهه نه وجھو."
+      }
+    },
+    {
+      "id": "sci.l2.electricity.07.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "During monsoon rain, why should you avoid leaning on metal electric poles?",
+        "ur": "مون سون بارش میں بجلی کے کھمبوں کے ساتھ کیوں نہیں لگنا چاہیے؟",
+        "sd": "مون سون مينهن ۾ بجليءَ جي ٿنڀن سان ڇو نه لڳڻ گهرجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Leaking current on wet metal poles can cause fatal shock",
+            "ur": "گیلے کھمبوں میں کرنٹ اترنے سے جان لیوا جھٹکا لگ سکتا ہے",
+            "sd": "آلي ٿنڀن ۾ ڪرنٽ لهڻ سان جاني خطرو ٿي سگهي ٿو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Poles are too cold",
+            "ur": "کھمبے ٹھنڈے ہوتے ہیں",
+            "sd": "ٿنڀا ٿڌا هوندا آهن"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Poles block the wind",
+            "ur": "کھمبے ہوا روکتے ہیں",
+            "sd": "ٿنڀا هوا روڪين ٿا"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Rain + damaged wiring = energized pole.",
+          "ur": "بارش میں کھمبے میں کرنٹ اتر سکتا ہے۔",
+          "sd": "مينهن ۾ ٿنڀي ۾ ڪرنٽ لهي سگهي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Always keep a safe distance from poles and transformers in rain.",
+        "ur": "بارش میں کھمبوں اور ٹرانسفارمرز سے دور رہیں۔",
+        "sd": "مينهن ۾ ٿنڀن ۽ ٽرانسفارمرن کان پري رهو."
+      },
+      "explanationWrong": {
+        "en": "Always keep a safe distance from poles and transformers in rain.",
+        "ur": "بارش میں کھمبوں اور ٹرانسفارمرز سے دور رہیں۔",
+        "sd": "مينهن ۾ ٿنڀن ۽ ٽرانسفارمرن کان پري رهو."
+      }
+    },
+    {
+      "id": "sci.l2.electricity.07.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Before unplugging an iron or fan, what is the safest first step?",
+        "ur": "استری یا پنکھے کا پلگ نکالنے سے پہلے محفوظ ترین پہلا قدم کیا ہے؟",
+        "sd": "استري يا پکي جو پلگ ڪڍڻ کان اڳ محفوظ پهريون قدم ڇا آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Yank the thin wire from across the room",
+            "ur": "دور سے تار کھینچ لیں",
+            "sd": "پري کان تار ڇڪي ڪڍو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Turn the wall switch OFF, then pull the plug — not the cord",
+            "ur": "پہلے دیوار کا سوئچ بند کریں، پھر پلگ پکڑ کر نکالیں",
+            "sd": "پهرين سوئچ بند ڪريو، پوءِ پلگ پڪڙي ڪڍو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Splash water on the socket",
+            "ur": "ساکٹ پر پانی چھڑکیں",
+            "sd": "ساڪٽ تي پاڻي هاريو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Pulling cords damages insulation.",
+          "ur": "تار کھینچنے سے تار کٹ سکتی ہے۔",
+          "sd": "تار ڇڪڻ سان غلاف ڦاٽي سگهي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Switch off first and grip the plastic plug body.",
+        "ur": "سوئچ بند کر کے پلگ سے پکڑ کر نکالیں۔",
+        "sd": "سوئچ بند ڪري پلگ پڪڙي ڪڍو."
+      },
+      "explanationWrong": {
+        "en": "Switch off first and grip the plastic plug body.",
+        "ur": "سوئچ بند کر کے پلگ سے پکڑ کر نکالیں۔",
+        "sd": "سوئچ بند ڪري پلگ پڪڙي ڪڍو."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review the Core Idea",
+      "ur": "آئیے بنیادی بات دہرائیں",
+      "sd": "اچو ته بنيادي ڳالهه دهرايون"
+    },
+    "explanation": {
+      "en": "Electricity travels easily through metal and water — and through the human body. Always dry your hands before touching switches, never poke metal into sockets, keep cords away from water, and stay far away from poles or fallen wires during monsoon rain.",
+      "ur": "بجلی دھات، پانی اور انسانی جسم سے آسانی سے گزر سکتی ہے۔ سوئچ چھونے سے پہلے ہاتھ خشک کریں، ساکٹ میں دھات ہرگز نہ ڈالیں، خراب تار نہ چھوئیں اور بارش میں بجلی کے کھمبوں اور گری ہوئی تاروں سے دور رہیں۔",
+      "sd": "بجلي ڌاتو، پاڻي ۽ انساني جسم مان آسانيءَ سان گذري ٿي. سوئچ ڇهڻ کان اڳ هٿ سڪايو، ساڪٽ ۾ ڌاتو نه وجھو ۽ مينهن ۾ بجليءَ جي ٿنڀن ۽ ڪريل تارن کان پري رهو."
+    },
+    "example": {
+      "en": "During rain or flooding, treat every fallen wire as live and call your electric utility or 1122.",
+      "ur": "بارش یا سیلاب میں ہر گری ہوئی تار کو کرنٹ والی سمجھیں اور متعلقہ ادارے یا 1122 کو اطلاع دیں۔",
+      "sd": "مينهن يا ٻوڏ ۾ هر ڪريل تار کي خطرناڪ سمجهو ۽ 1122 يا بجلي کاتي کي اطلاع ڏيو."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "NEPRA / DISCO Public Electrical Safety Guidelines (Pakistan)",
+    "NDMA Monsoon Safety Advisory"
+  ]
+}

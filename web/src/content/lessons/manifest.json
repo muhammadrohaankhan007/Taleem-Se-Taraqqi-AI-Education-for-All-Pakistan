@@ -1,0 +1,1789 @@
+[
+  {
+    "id": "agri.l1.seasons.01",
+    "subject": "agriculture",
+    "level": "L1",
+    "order": 1,
+    "prerequisites": [],
+    "skills": [
+      "agri.kharif_rabi"
+    ],
+    "title": {
+      "en": "Kharif & Rabi Crop Seasons in Pakistan",
+      "ur": "پاکستان کے زرعی موسم: خریف اور ربیع",
+      "sd": "پاڪستان جون زرعي موسمون: خريف ۽ ربيع"
+    },
+    "objective": {
+      "en": "Distinguish Kharif (summer/monsoon) and Rabi (winter) cropping seasons using official MNFSR crop data.",
+      "ur": "ایم این ایف ایس آر کے مستند اعداد کی مدد سے خریف (گرمی/مون سون) اور ربیع (سردی) کی فصلوں میں فرق کرنا۔",
+      "sd": "ايم اين ايف ايس آر جي مستند انگن جي مدد سان خريف ۽ ربيع جي فصلن ۾ فرق ڪرڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "crops"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./agriculture/l1/agri.l1.seasons.01.json"
+  },
+  {
+    "id": "agri.l1.plantparts.02",
+    "subject": "agriculture",
+    "level": "L1",
+    "order": 2,
+    "prerequisites": [
+      "agri.l1.seasons.01"
+    ],
+    "skills": [
+      "agri.plant_parts"
+    ],
+    "title": {
+      "en": "Parts of a Plant & Their Roles on the Farm",
+      "ur": "پودے کے حصے اور کھیت میں ان کا کردار",
+      "sd": "ٻوٽي جا حصا ۽ ٻنيءَ ۾ انهن جو ڪردار"
+    },
+    "objective": {
+      "en": "Match roots, stems, leaves, flowers, and seeds to their jobs in crop growth.",
+      "ur": "جڑ، تنے، پتے، پھول اور بیج کے کام کو فصل کی نشوونما سے جوڑنا۔",
+      "sd": "پاڙن، ٿڙ، پنن، گلن ۽ ٻجن جي ڪم کي فصل جي واڌ سان ڳنڍڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./agriculture/l1/agri.l1.plantparts.02.json"
+  },
+  {
+    "id": "agri.l1.soil.03",
+    "subject": "agriculture",
+    "level": "L1",
+    "order": 3,
+    "prerequisites": [
+      "agri.l1.plantparts.02"
+    ],
+    "skills": [
+      "agri.soil_basics"
+    ],
+    "title": {
+      "en": "Soil Basics: Clay, Loam, Sand & Organic Matter",
+      "ur": "مٹی کی بنیادی اقسام: چکنی، میرا، ریتلی اور کھاد",
+      "sd": "مٽيءَ جا بنيادي قسم: چيڪي، لٽ، وارياسي ۽ نامياتي ڀاڻ"
+    },
+    "objective": {
+      "en": "Compare sandy, clay, and loamy soils and understand how compost improves soil health.",
+      "ur": "ریتلی، چکنی اور میرا مٹی کا موازنہ کرنا اور دیسی کھاد (کمپوسٹ) کے فوائد سمجھنا۔",
+      "sd": "وارياسي، چيڪي ۽ لٽ مٽيءَ جو مقابلو ڪرڻ ۽ ديسي ڀاڻ جا فائدا سمجهڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./agriculture/l1/agri.l1.soil.03.json"
+  },
+  {
+    "id": "agri.l1.livestock.04",
+    "subject": "agriculture",
+    "level": "L1",
+    "order": 4,
+    "prerequisites": [
+      "agri.l1.seasons.01"
+    ],
+    "skills": [
+      "agri.livestock_care"
+    ],
+    "title": {
+      "en": "Livestock Care Basics: Feed, Water, Shade & Calling a Vet",
+      "ur": "مویشیوں کی بنیادی دیکھ بھال: چارہ، صاف پانی، سایہ اور ویٹ ڈاکٹر",
+      "sd": "مال مويشين جي سار سنڀال: چارو، صاف پاڻي، ڇانو ۽ ويٽ ڊاڪٽر"
+    },
+    "objective": {
+      "en": "Apply daily care fundamentals (clean water, shade, balanced fodder, hygiene) and recognise when to call a Veterinary Officer — without ever guessing drug dosages.",
+      "ur": "مویشیوں کے لیے صاف پانی، سایہ، متوازن چارہ اور صفائی کے اصول اپنانا اور جاننا کہ ویٹرنری ڈاکٹر کو کب بلانا ہے — بغیر خود سے دوا کی مقدار بتائے۔",
+      "sd": "مال مويشين لاءِ صاف پاڻي، ڇانو، متوازن چارو ۽ صفائيءَ جا اصول سکڻ ۽ ڄاڻڻ ته ويٽرنري ڊاڪٽر کي ڪڏهن سڏجي."
+    },
+    "districtContext": {
+      "uses": [
+        "livestock"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./agriculture/l1/agri.l1.livestock.04.json"
+  },
+  {
+    "id": "agri.l2.records.05",
+    "subject": "agriculture",
+    "level": "L2",
+    "order": 5,
+    "prerequisites": [
+      "agri.l1.seasons.01"
+    ],
+    "skills": [
+      "agri.farm_records"
+    ],
+    "title": {
+      "en": "Simple Record-Keeping for a Small Farm",
+      "ur": "چھوٹے فارم کا سادہ حساب کتاب اور ریکارڈ",
+      "sd": "ننڍي فارم جو سادو حساب ڪتاب ۽ رڪارڊ"
+    },
+    "objective": {
+      "en": "Write down dates, input expenses, irrigation turns, and harvest weights in a simple farm notebook.",
+      "ur": "سادہ کھاتے میں بوائی کی تاریخ، اخراجات، پانی کی باری اور پیداوار کا وزن درج کرنا۔",
+      "sd": "سادي کاتي ۾ پوکائيءَ جي تاريخ، خرچ، پاڻيءَ جي واري ۽ پيداوار جو وزن لکڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./agriculture/l2/agri.l2.records.05.json"
+  },
+  {
+    "id": "agri.l2.storage.06",
+    "subject": "agriculture",
+    "level": "L2",
+    "order": 6,
+    "prerequisites": [
+      "agri.l1.seasons.01"
+    ],
+    "skills": [
+      "agri.post_harvest"
+    ],
+    "title": {
+      "en": "Post-Harvest Storage & Reducing Grain Waste",
+      "ur": "کٹائی کے بعد محفوظ ذخیرہ اور نقصان میں کمی",
+      "sd": "لاباري کان پوءِ محفوظ ذخيرو ۽ نقصان گهٽائڻ"
+    },
+    "objective": {
+      "en": "Protect harvested grain from moisture, rodents, and mould using clean, dry, elevated storage practices — without guessing chemical fumigants.",
+      "ur": "کٹائی کے بعد اناج کو نمی، چوہوں اور پھپھوندی سے بچانے کے محفوظ طریقے سیکھنا — بغیر خود سے کیمیکل کی مقدار تجویز کیے۔",
+      "sd": "لاباري کان پوءِ اناج کي آلاڻ، ڪوئن ۽ فنگس کان بچائڻ جا محفوظ طريقا سکڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./agriculture/l2/agri.l2.storage.06.json"
+  },
+  {
+    "id": "agri.l2.croptable.07",
+    "subject": "agriculture",
+    "level": "L2",
+    "order": 7,
+    "prerequisites": [
+      "agri.l1.seasons.01",
+      "agri.l2.records.05"
+    ],
+    "skills": [
+      "agri.reading_crop_tables"
+    ],
+    "title": {
+      "en": "Reading a Crop Table for Your Own District",
+      "ur": "اپنے ضلع کے فصل جدول کو پڑھنا اور سمجھنا",
+      "sd": "پنهنجي ضلعي جو فصل جدول پڙهڻ ۽ سمجهڻ"
+    },
+    "objective": {
+      "en": "Read area (acres), production (tonnes/bales), season, and source citations in an official district crop table.",
+      "ur": "سرکاری ضلعی فصل جدول میں رقبہ (ایکڑ)، پیداوار (ٹن/گانٹھ)، موسم اور سرکاری حوالہ پڑھنا۔",
+      "sd": "سرڪاري ضلعي فصل جدول ۾ ايراضي (ايڪڙ)، پيداوار، موسم ۽ سرڪاري حوالو پڙهڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "crops"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./agriculture/l2/agri.l2.croptable.07.json"
+  },
+  {
+    "id": "ent.l2.needswants.01",
+    "subject": "enterprise",
+    "level": "L2",
+    "order": 1,
+    "prerequisites": [],
+    "skills": [
+      "enterprise.needs_wants"
+    ],
+    "title": {
+      "en": "Needs vs. Wants in Family & Business Spending",
+      "ur": "خاندان اور کاروبار میں ضروریات بمقابلہ خواہشات",
+      "sd": "خاندان ۽ ڪاروبار ۾ ضرورتون بمقابله خواهشون"
+    },
+    "objective": {
+      "en": "Separate essential needs from optional wants before spending household or shop money.",
+      "ur": "گھریلو یا دکان کی رقم خرچ کرنے سے پہلے بنیادی ضروریات اور غیر ضروری خواہشات میں فرق کرنا۔",
+      "sd": "گهر يا دڪان جا پئسا خرچ ڪرڻ کان اڳ بنيادي ضرورتن ۽ خواهشن ۾ فرق ڪرڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./enterprise/l2/ent.l2.needswants.01.json"
+  },
+  {
+    "id": "ent.l2.costprice.02",
+    "subject": "enterprise",
+    "level": "L2",
+    "order": 2,
+    "prerequisites": [
+      "ent.l2.needswants.01"
+    ],
+    "skills": [
+      "enterprise.cost_price"
+    ],
+    "title": {
+      "en": "Cost vs. Selling Price (Using Your Own Numbers)",
+      "ur": "لاگت بمقابلہ فروخت کی قیمت (اپنے اعداد کے ساتھ)",
+      "sd": "لاڳت بمقابله وڪري جو اگهه (پنهنجي انگن سان)"
+    },
+    "objective": {
+      "en": "Distinguish total unit cost (materials + transport + packaging) from selling price.",
+      "ur": "کل لاگت (سامان + کرایہ + پیکنگ) اور فروخت کی قیمت کا فرق سمجھنا۔",
+      "sd": "ڪل لاڳت (سامان + ڀاڙو + پيڪنگ) ۽ وڪري جي اگهه جو فرق سمجهڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./enterprise/l2/ent.l2.costprice.02.json"
+  },
+  {
+    "id": "ent.l2.profitloss.03",
+    "subject": "enterprise",
+    "level": "L2",
+    "order": 3,
+    "prerequisites": [
+      "ent.l2.costprice.02"
+    ],
+    "skills": [
+      "enterprise.profit_loss"
+    ],
+    "title": {
+      "en": "Profit & Loss Basics",
+      "ur": "نفع اور نقصان کے بنیادی اصول",
+      "sd": "نفعي ۽ نقصان جا بنيادي اصول"
+    },
+    "objective": {
+      "en": "Calculate profit or loss from your own sales revenue and total costs.",
+      "ur": "اپنی فروخت اور کل لاگت سے نفع یا نقصان کا درست حساب لگانا۔",
+      "sd": "پنهنجي وڪري ۽ ڪل لاڳت مان نفعي يا نقصان جو صحيح حساب لڳائڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./enterprise/l2/ent.l2.profitloss.03.json"
+  },
+  {
+    "id": "ent.l2.recordbook.04",
+    "subject": "enterprise",
+    "level": "L2",
+    "order": 4,
+    "prerequisites": [
+      "ent.l2.profitloss.03"
+    ],
+    "skills": [
+      "enterprise.record_book"
+    ],
+    "title": {
+      "en": "Keeping a Simple Daily Business Record Book",
+      "ur": "سادہ روزانہ کاروباری کھاتہ رکھنا",
+      "sd": "سادو روزانو ڪاروباري کاتو رکڻ"
+    },
+    "objective": {
+      "en": "Separate business cash from household cash and record every daily sale and expense.",
+      "ur": "کاروبار کی رقم کو گھریلو خرچ سے الگ رکھنا اور روزانہ کی آمدنی و خرچ درج کرنا۔",
+      "sd": "ڪاروبار جا پئسا گهريلو خرچ کان الڳ رکڻ ۽ روزانو آمدني ۽ خرچ لکڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./enterprise/l2/ent.l2.recordbook.04.json"
+  },
+  {
+    "id": "ent.l2.saving.05",
+    "subject": "enterprise",
+    "level": "L2",
+    "order": 5,
+    "prerequisites": [
+      "ent.l2.recordbook.04"
+    ],
+    "skills": [
+      "enterprise.saving"
+    ],
+    "title": {
+      "en": "Regular Saving & Emergency Reserve",
+      "ur": "باقاعدہ بچت اور ہنگامی فنڈ",
+      "sd": "باقاعدي بچت ۽ ايمرجنسي فنڊ"
+    },
+    "objective": {
+      "en": "Set aside a small fixed share of surplus regularly to handle lean months and emergencies without high-interest debt.",
+      "ur": "مشکل وقت اور ہنگامی اخراجات کے لیے آمدنی سے تھوڑی سی بچت الگ رکھنے کی عادت بنانا۔",
+      "sd": "مشڪل وقت ۽ ايمرجنسي خرچن لاءِ آمدنيءَ مان ٿوري بچت الڳ رکڻ جي عادت ٺاهڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./enterprise/l2/ent.l2.saving.05.json"
+  },
+  {
+    "id": "ent.l3.breakeven.06",
+    "subject": "enterprise",
+    "level": "L3",
+    "order": 6,
+    "prerequisites": [
+      "ent.l2.profitloss.03"
+    ],
+    "skills": [
+      "enterprise.breakeven"
+    ],
+    "title": {
+      "en": "Understanding Break-Even Before You Start",
+      "ur": "شروع کرنے سے پہلے بریک ایون (لاگت پوری ہونے) کا حساب",
+      "sd": "شروع ڪرڻ کان اڳ بريڪ ايون (لاڳت پوري ٿيڻ) جو حساب"
+    },
+    "objective": {
+      "en": "Compute how many units you must sell to cover fixed costs using the break-even formula.",
+      "ur": "بریک ایون فارمولے سے معلوم کرنا کہ مقررہ اخراجات پورے کرنے کے لیے کتنی اشیاء بیچنا ضروری ہیں۔",
+      "sd": "بريڪ ايون فارمولي سان ڄاڻڻ ته مقرر خرچ پورا ڪرڻ لاءِ ڪيتريون شيون وڪڻڻيون پونديون."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./enterprise/l3/ent.l3.breakeven.06.json"
+  },
+  {
+    "id": "ent.l3.localproduct.07",
+    "subject": "enterprise",
+    "level": "L3",
+    "order": 7,
+    "prerequisites": [
+      "ent.l3.breakeven.06"
+    ],
+    "skills": [
+      "enterprise.local_product"
+    ],
+    "title": {
+      "en": "Choosing a Practical Product from Local Produce",
+      "ur": "مقامی پیداوار سے عملی مصنوعات کا انتخاب",
+      "sd": "مقامي پيداوار مان عملي شين جي چونڊ"
+    },
+    "objective": {
+      "en": "Inspect your district's official crop/livestock profile to brainstorm value-added ideas — while verifying real local buyers first.",
+      "ur": "اپنے ضلع کے مستند فصل اور مویشی اعداد دیکھ کر مقامی کاروباری خیالات پر غور کرنا اور پہلے اصل خریداروں کی تصدیق کرنا۔",
+      "sd": "پنهنجي ضلعي جا مستند انگ ڏسي مقامي ڪاروباري خيالن تي غور ڪرڻ ۽ پهرين اصل خريدارن جي تصديق ڪرڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "crops",
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./enterprise/l3/ent.l3.localproduct.07.json"
+  },
+  {
+    "id": "ent.l3.market.08",
+    "subject": "enterprise",
+    "level": "L3",
+    "order": 8,
+    "prerequisites": [
+      "ent.l3.localproduct.07"
+    ],
+    "skills": [
+      "enterprise.local_market"
+    ],
+    "title": {
+      "en": "Selling Fairly & Clearly at a Local Market",
+      "ur": "مقامی بازار میں دیانتداری اور واضح انداز سے فروخت",
+      "sd": "مقامي بازار ۾ ايمانداري ۽ صاف طريقي سان وڪرو"
+    },
+    "objective": {
+      "en": "Build repeat customers through honest weights, clean display, polite service, and checking real local market rates.",
+      "ur": "درست تول، صفائی، خوش اخلاقی اور مقامی منڈی کے حقیقی نرخ جان کر مستقل گاہک بنانا۔",
+      "sd": "صحيح تور، صفائي، سٺي اخلاق ۽ مقامي منڊيءَ جا اصل اگهه ڄاڻي مستقل گراهڪ ٺاهڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./enterprise/l3/ent.l3.market.08.json"
+  },
+  {
+    "id": "ent.l3.safemoney.09",
+    "subject": "enterprise",
+    "level": "L3",
+    "order": 9,
+    "prerequisites": [
+      "ent.l2.recordbook.04"
+    ],
+    "skills": [
+      "enterprise.safe_money"
+    ],
+    "title": {
+      "en": "Safe Handling of Cash, Mobile Wallets & Avoiding Scams",
+      "ur": "نقدی، موبائل والٹ کی حفاظت اور فراڈ سے بچاؤ",
+      "sd": "پئسن، موبائيل والٽ جي حفاظت ۽ فراڊ کان بچاءُ"
+    },
+    "objective": {
+      "en": "Protect cash and mobile wallet accounts (PIN/OTP secrecy, counting change, verifying receipts) against common scams.",
+      "ur": "نقدی اور موبائل والٹ کی حفاظت (پن اور او ٹی پی خفیہ رکھنا، رسید چیک کرنا) اور عام فراڈ سے بچنا۔",
+      "sd": "پئسن ۽ موبائيل والٽ جي حفاظت (پن ۽ او ٽي پي ڳجهو رکڻ، رسيد چيڪ ڪرڻ) ۽ عام فراڊ کان بچڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./enterprise/l3/ent.l3.safemoney.09.json"
+  },
+  {
+    "id": "health.l1.handwashing.01",
+    "subject": "health",
+    "level": "L1",
+    "order": 1,
+    "prerequisites": [],
+    "skills": [
+      "health.handwashing"
+    ],
+    "title": {
+      "en": "Handwashing with Soap: Stopping Germs Early",
+      "ur": "صابن سے ہاتھ دھونا: جراثیم سے بچاؤ کا آسان طریقہ",
+      "sd": "صابڻ سان هٿ ڌوئڻ: جراثيم کان بچاءُ جو سولو طريقو"
+    },
+    "objective": {
+      "en": "Follow WHO/UNICEF handwashing steps (soap + clean running water for 20 seconds) at critical daily times.",
+      "ur": "ڈبلیو ایچ او اور یونیسیف کے مطابق اہم اوقات میں صابن اور صاف بہتے پانی سے ۲۰ سیکنڈ ہاتھ دھونا۔",
+      "sd": "ڊبليو ايڇ او ۽ يونيسيف موجب اهم وقتن تي صابڻ ۽ صاف وهندڙ پاڻيءَ سان ۲۰ سيڪنڊ هٿ ڌوئڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./health/l1/health.l1.handwashing.01.json"
+  },
+  {
+    "id": "health.l1.safewater.02",
+    "subject": "health",
+    "level": "L1",
+    "order": 2,
+    "prerequisites": [
+      "health.l1.handwashing.01"
+    ],
+    "skills": [
+      "health.safe_water"
+    ],
+    "title": {
+      "en": "Safe Drinking Water Awareness (Boiling & Clean Storage)",
+      "ur": "محفوظ پینے کے پانی کی آگاہی (ابالنا اور صاف ذخیرہ)",
+      "sd": "محفوظ پيئڻ جي پاڻيءَ جي آگاهي (اٻارڻ ۽ صاف ذخيرو)"
+    },
+    "objective": {
+      "en": "Keep household drinking water safe by boiling when water safety is uncertain, using clean covered containers, and consulting local health workers — with NO chemical quantities.",
+      "ur": "جب پانی کے محفوظ ہونے پر شک ہو تو ابال کر، صاف ڈھکے برتن میں محفوظ رکھنا اور مقامی ہیلتھ ورکر سے رہنمائی لینا — بغیر کسی کیمیکل مقدار کے۔",
+      "sd": "جڏهن پاڻيءَ جي صفائيءَ تي شڪ هجي ته اٻاري صاف ڍڪيل ٿانو ۾ رکڻ ۽ مقامي هيلٿ ورڪر کان مشورو وٺڻ — بنا ڪنهن ڪيميڪل مقدار جي."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./health/l1/health.l1.safewater.02.json"
+  },
+  {
+    "id": "health.l1.nutrition.03",
+    "subject": "health",
+    "level": "L1",
+    "order": 3,
+    "prerequisites": [
+      "health.l1.handwashing.01"
+    ],
+    "skills": [
+      "health.nutrition"
+    ],
+    "title": {
+      "en": "Everyday Nutrition Basics for Pakistani Families",
+      "ur": "پاکستانی خاندانوں کے لیے متوازن خوراک کی بنیادی باتیں",
+      "sd": "پاڪستاني خاندانن لاءِ متوازن خوراڪ جون بنيادي ڳالهيون"
+    },
+    "objective": {
+      "en": "Recognise balanced local food groups (grains, lentils/eggs/milk, seasonal vegetables & fruits) and safe hygiene.",
+      "ur": "مقامی متوازن خوراک (اناج، دالیں/انڈے/دودھ، موسمی سبزیاں و پھل) کے گروپ پہچاننا۔",
+      "sd": "مقامي متوازن خوراڪ (اناج، داليون/آنا/کير، موسمي ڀاڄيون ۽ ميوا) جا گروپ سڃاڻڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./health/l1/health.l1.nutrition.03.json"
+  },
+  {
+    "id": "health.l1.hazards.04",
+    "subject": "health",
+    "level": "L1",
+    "order": 4,
+    "prerequisites": [
+      "health.l1.handwashing.01"
+    ],
+    "skills": [
+      "health.hazards_safety"
+    ],
+    "title": {
+      "en": "Heat, Flood, Road & Fire Safety Basics",
+      "ur": "گرمی، سیلاب، سڑک اور آگ سے حفاظت کے اصول",
+      "sd": "گرمي، ٻوڏ، روڊ ۽ باهه کان حفاظت جا اصول"
+    },
+    "objective": {
+      "en": "Follow NDMA/Rescue 1122 preparedness actions for heatwaves, floods, rural roads, and kitchen fires.",
+      "ur": "این ڈی ایم اے اور ریسکیو 1122 کے مطابق لو، سیلاب، سڑک اور باورچی خانے کی آگ سے بچاؤ کے اصول اپنانا۔",
+      "sd": "اين ڊي ايم اي ۽ ريسڪيو 1122 موجب گرمي، ٻوڏ، روڊ ۽ باهه کان بچاءُ جا اصول سکڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./health/l1/health.l1.hazards.04.json"
+  },
+  {
+    "id": "health.l2.firstaid.05",
+    "subject": "health",
+    "level": "L2",
+    "order": 5,
+    "prerequisites": [
+      "health.l1.hazards.04"
+    ],
+    "skills": [
+      "health.first_aid_awareness"
+    ],
+    "title": {
+      "en": "First-Aid Awareness: What to Do First & Who to Call",
+      "ur": "ابتدائی طبی امداد کی آگاہی: پہلا قدم اور کسے بلائیں",
+      "sd": "ابتدائي طبي امداد جي آگاهي: پهريون قدم ۽ ڪنهن کي سڏجي"
+    },
+    "objective": {
+      "en": "Know calm first steps for minor burns, bleeding cuts, fainting, and snakebite while calling professional help — NO medicine dosing.",
+      "ur": "معمولی جلنے، خون بہنے، بے ہوشی اور سانپ کے کاٹنے پر محفوظ ابتدائی قدم اور پیشہ ور مدد بلانا — بغیر کسی دوا کی خوراک کے۔",
+      "sd": "معمولي سڙڻ، رت وهڻ، بيهوشي ۽ نانگ جي چڪ تي محفوظ ابتدائي قدم ۽ پيشيور مدد سڏڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./health/l2/health.l2.firstaid.05.json"
+  },
+  {
+    "id": "health.l2.clinic.06",
+    "subject": "health",
+    "level": "L2",
+    "order": 6,
+    "prerequisites": [
+      "health.l1.handwashing.01"
+    ],
+    "skills": [
+      "health.when_to_visit_clinic"
+    ],
+    "title": {
+      "en": "Recognising Danger Signs: When to Go to a Clinic",
+      "ur": "خطرے کی علامات پہچاننا: کلینک یا اسپتال کب جائیں",
+      "sd": "خطري جون نشانيون سڃاڻڻ: ڪلينڪ يا اسپتال ڪڏهن وڃجي"
+    },
+    "objective": {
+      "en": "Identify red-flag danger signs in children and adults that require prompt clinic or hospital care.",
+      "ur": "بچوں اور بڑوں میں خطرے کی وہ علامات پہچاننا جن پر فوری کلینک یا اسپتال جانا لازمی ہے۔",
+      "sd": "ٻارن ۽ وڏن ۾ خطري جون اهي نشانيون سڃاڻڻ جن تي فوري ڪلينڪ يا اسپتال وڃڻ لازمي آهي."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./health/l2/health.l2.clinic.06.json"
+  },
+  {
+    "id": "health.l2.maternal.07",
+    "subject": "health",
+    "level": "L2",
+    "order": 7,
+    "prerequisites": [
+      "health.l2.clinic.06"
+    ],
+    "skills": [
+      "health.maternal_child"
+    ],
+    "title": {
+      "en": "Mother & Child Health Awareness",
+      "ur": "ماں اور بچے کی صحت کی آگاہی",
+      "sd": "ماءُ ۽ ٻار جي صحت جي آگاهي"
+    },
+    "objective": {
+      "en": "Understand routine antenatal checkups, skilled birth attendance, early breastfeeding, and EPI routine vaccination awareness.",
+      "ur": "حمل کے دوران باقاعدہ معائنے، تربیت یافتہ دائی/ڈاکٹر کے پاس زچگی، ماں کے دودھ اور حفاظتی ٹیکوں (EPI) کی اہمیت سمجھنا۔",
+      "sd": "حمل دوران باقاعدي معائني، تربيت يافته عملي وٽ ڄم، ماءُ جي کير ۽ حفاظتي ٽڪن (EPI) جي اهميت سمجهڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./health/l2/health.l2.maternal.07.json"
+  },
+  {
+    "id": "lang.l0.urdu.01",
+    "subject": "languages",
+    "level": "L0",
+    "order": 1,
+    "prerequisites": [],
+    "skills": [
+      "lang.urdu.letters.alif_to_jeem"
+    ],
+    "title": {
+      "en": "Urdu Letters & Sounds: Alif to Jeem (ا، ب، پ، ت، ج)",
+      "ur": "اردو حروف اور آوازیں: الف سے جیم تک (ا، ب، پ، ت، ج)",
+      "sd": "اردو اکر ۽ آواز: الف کان جيم تائين (ا، ب، پ، ت، ج)"
+    },
+    "objective": {
+      "en": "Recognise the shapes, dot positions, and starting sounds of five foundational Urdu letters: ا، ب، پ، ت، ج.",
+      "ur": "پانچ بنیادی اردو حروف (ا، ب، پ، ت، ج) کی شکل، نقطوں کی جگہ اور ابتدائی آواز پہچاننا۔",
+      "sd": "پنجن بنيادي اردو اکرن (ا، ب، پ، ت، ج) جي شڪل، نقطن جي جاءِ ۽ شروعاتي آواز سڃاڻڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./languages/l0/lang.l0.urdu.01.json"
+  },
+  {
+    "id": "lang.l0.sindhi.01",
+    "subject": "languages",
+    "level": "L0",
+    "order": 2,
+    "prerequisites": [],
+    "skills": [
+      "lang.sindhi.letters.alif_to_bhe"
+    ],
+    "title": {
+      "en": "Sindhi Letters & Unique Sounds (ا، ب، ٻ، ڀ، ت)",
+      "ur": "سندھی حروف اور منفرد آوازیں (ا، ب، ٻ، ڀ، ت)",
+      "sd": "سنڌي اکر ۽ خاص آواز (ا، ب، ٻ، ڀ، ت)"
+    },
+    "objective": {
+      "en": "Recognise five core Sindhi letters (ا، ب، ٻ، ڀ، ت), including Sindhi's unique implosive ٻ and aspirated ڀ sounds.",
+      "ur": "پانچ بنیادی سندھی حروف (ا، ب، ٻ، ڀ، ت) بشمول سندھی کی خاص آوازیں 'ٻ' اور 'ڀ' پہچاننا۔",
+      "sd": "پنجن بنيادي سنڌي اکرن (ا، ب، ٻ، ڀ، ت) سميت سنڌيءَ جا خاص اکر 'ٻ' ۽ 'ڀ' سڃاڻڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "crops"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./languages/l0/lang.l0.sindhi.01.json"
+  },
+  {
+    "id": "lang.l0.english.01",
+    "subject": "languages",
+    "level": "L0",
+    "order": 3,
+    "prerequisites": [],
+    "skills": [
+      "english.alphabet.a_to_m"
+    ],
+    "title": {
+      "en": "English Letters & Phonics (A to M)",
+      "ur": "انگریزی حروف اور آوازیں (A تا M)",
+      "sd": "انگريزي اکر ۽ آواز (A کان M)"
+    },
+    "objective": {
+      "en": "Recognize uppercase and lowercase English letters A through M and their basic sounds.",
+      "ur": "انگریزی کے بڑے اور چھوٹے حروف A سے M تک اور ان کی آوازیں پہچانیں۔",
+      "sd": "انگريزي جا وڏا ۽ ننڍا اکر A کان M تائين ۽ انهن جا آواز سڃاڻو."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./languages/l0/lang.l0.english.01.json"
+  },
+  {
+    "id": "lang.l0.english.02",
+    "subject": "languages",
+    "level": "L0",
+    "order": 4,
+    "prerequisites": [
+      "lang.l0.english.01"
+    ],
+    "skills": [
+      "english.alphabet.n_to_z_vowels"
+    ],
+    "title": {
+      "en": "English Letters (N to Z) & Five Vowels",
+      "ur": "انگریزی حروف (N تا Z) اور پانچ حروفِ علت",
+      "sd": "انگريزي اکر (N کان Z) ۽ پنج حرف علت"
+    },
+    "objective": {
+      "en": "Recognize letters N to Z and distinguish the five English vowels (A, E, I, O, U).",
+      "ur": "حروف N سے Z تک پہچانیں اور انگریزی کے پانچ حروفِ علت (A, E, I, O, U) کی شناخت کریں۔",
+      "sd": "اکر N کان Z تائين سڃاڻو ۽ انگريزي جا پنج حرف علت (A, E, I, O, U) ياد ڪريو."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./languages/l0/lang.l0.english.02.json"
+  },
+  {
+    "id": "lang.l1.urdu.01",
+    "subject": "languages",
+    "level": "L1",
+    "order": 1,
+    "prerequisites": [
+      "lang.l0.urdu.01"
+    ],
+    "skills": [
+      "lang.urdu.reading.community_signs"
+    ],
+    "title": {
+      "en": "Reading Urdu Community & Clinic Signs",
+      "ur": "اردو میں بازار، بس اور کلینک کے بورڈ پڑھنا",
+      "sd": "اردو ۾ بازار، بس ۽ ڪلينڪ جا بورڊ پڙهڻ"
+    },
+    "objective": {
+      "en": "Read common public signs in Urdu (clinic, open/closed, water, school, stop) to navigate town and market safely.",
+      "ur": "شہر اور بازار میں عام اردو بورڈ (اسپتال، کھلا/بند، پینے کا پانی، اسکول، داخلہ بند) آسانی سے پڑھنا۔",
+      "sd": "شهر ۽ بازار ۾ عام اردو بورڊ (اسپتال، کليل/بند، پيئڻ جو پاڻي، اسڪول) آسانيءَ سان پڙهڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./languages/l1/lang.l1.urdu.01.json"
+  },
+  {
+    "id": "lang.l1.urdu.02",
+    "subject": "languages",
+    "level": "L1",
+    "order": 2,
+    "prerequisites": [
+      "lang.l1.urdu.01"
+    ],
+    "skills": [
+      "urdu.sentences.short"
+    ],
+    "title": {
+      "en": "Reading Short Urdu Sentences & Everyday Signs",
+      "ur": "مختصر اردو جملے اور روزمرہ تختیاں پڑھنا",
+      "sd": "مختصر اردو جملا ۽ روزمره جا بورڊ پڙهڻ"
+    },
+    "objective": {
+      "en": "Read short everyday Urdu sentences and identify key information on signs.",
+      "ur": "روزمرہ کے مختصر اردو جملے پڑھنا اور ضروری ہدایات سمجھنا۔",
+      "sd": "روزمره جا مختصر اردو جملا پڙهڻ ۽ ضروري هدايتون سمجهڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./languages/l1/lang.l1.urdu.02.json"
+  },
+  {
+    "id": "lang.l1.sindhi.01",
+    "subject": "languages",
+    "level": "L1",
+    "order": 3,
+    "prerequisites": [
+      "lang.l0.sindhi.01"
+    ],
+    "skills": [
+      "lang.sindhi.reading.everyday_sentences"
+    ],
+    "title": {
+      "en": "Reading Everyday Sindhi Words & Short Sentences",
+      "ur": "سندھی میں روزمرہ الفاظ اور مختصر جملے پڑھنا",
+      "sd": "سنڌي ۾ روزمره جا لفظ ۽ مختصر جملا پڙهڻ"
+    },
+    "objective": {
+      "en": "Read and understand short Sindhi sentences about home, water, farming, and school.",
+      "ur": "گھر، پانی، کھیتی اور اسکول سے متعلق مختصر سندھی جملے پڑھنا اور سمجھنا۔",
+      "sd": "گهر، پاڻي، زراعت ۽ اسڪول بابت مختصر سنڌي جملا پڙهڻ ۽ سمجهڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "crops"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./languages/l1/lang.l1.sindhi.01.json"
+  },
+  {
+    "id": "lang.l1.english.01",
+    "subject": "languages",
+    "level": "L1",
+    "order": 4,
+    "prerequisites": [
+      "lang.l0.english.02"
+    ],
+    "skills": [
+      "english.words.sentences"
+    ],
+    "title": {
+      "en": "Everyday English Words & Simple Sentences",
+      "ur": "روزمرہ انگریزی الفاظ اور سادہ جملے",
+      "sd": "روزمره انگريزي لفظ ۽ سادا جملا"
+    },
+    "objective": {
+      "en": "Read everyday 3–6 letter English words and understand simple Subject–Verb–Object sentences.",
+      "ur": "روزمرہ کے سادہ انگریزی الفاظ اور مختصر جملے پڑھنا اور سمجھنا۔",
+      "sd": "روزمره جا سادا انگريزي لفظ ۽ مختصر جملا پڙهڻ ۽ سمجهڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./languages/l1/lang.l1.english.01.json"
+  },
+  {
+    "id": "math.l1.counting.01",
+    "subject": "math",
+    "level": "L1",
+    "order": 1,
+    "prerequisites": [],
+    "skills": [
+      "math.counting.1_to_20"
+    ],
+    "title": {
+      "en": "Counting 1 to 20 with Everyday Objects",
+      "ur": "۱ سے ۲۰ تک روزمرہ اشیاء کی گنتی",
+      "sd": "۱ کان ۲۰ تائين عام شين جي ڳڻپ"
+    },
+    "objective": {
+      "en": "Count everyday objects from 1 to 20 accurately using groups of 5 and 10, and compare small quantities.",
+      "ur": "۵ اور ۱۰ کے گروپ بنا کر ۱ سے ۲۰ تک اشیاء درست گننا اور کم و زیادہ مقدار کا موازنہ کرنا۔",
+      "sd": "۵ ۽ ۱۰ جا گروپ ٺاهي ۱ کان ۲۰ تائين شيون صحيح ڳڻڻ ۽ مقدار جو مقابلو ڪرڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livestock"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./math/l1/math.l1.counting.01.json"
+  },
+  {
+    "id": "math.l1.placevalue.02",
+    "subject": "math",
+    "level": "L1",
+    "order": 2,
+    "prerequisites": [
+      "math.l1.counting.01"
+    ],
+    "skills": [
+      "math.place_value.tens_ones"
+    ],
+    "title": {
+      "en": "Place Value: Ones & Tens (1 to 100)",
+      "ur": "مقامی قیمت: اکائی اور دہائی (۱ تا ۱۰۰)",
+      "sd": "مقامي قيمت: ايڪو ۽ ڏهاڪو (۱ کان ۱۰۰)"
+    },
+    "objective": {
+      "en": "Break two-digit numbers into Tens and Ones.",
+      "ur": "دو ہندسوں کے اعداد کو دہائی اور اکائی میں تقسیم کرنا۔",
+      "sd": "ٻن انگن وارن عددن کي ڏهاڪي ۽ ايڪي ۾ ورهائڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./math/l1/math.l1.placevalue.02.json"
+  },
+  {
+    "id": "math.l1.addition.03",
+    "subject": "math",
+    "level": "L1",
+    "order": 3,
+    "prerequisites": [
+      "math.l1.placevalue.02"
+    ],
+    "skills": [
+      "math.addition.single_digit"
+    ],
+    "title": {
+      "en": "Single-Digit Addition",
+      "ur": "ایک ہندسے کی جمع",
+      "sd": "هڪ انگ وارو جوڙ"
+    },
+    "objective": {
+      "en": "Add single-digit numbers accurately up to 18.",
+      "ur": "ایک ہندسے کے اعداد کو درست جمع کرنا۔",
+      "sd": "هڪ انگ وارن عددن جو صحيح جوڙ ڪرڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./math/l1/math.l1.addition.03.json"
+  },
+  {
+    "id": "math.l1.addition.04",
+    "subject": "math",
+    "level": "L1",
+    "order": 4,
+    "prerequisites": [
+      "math.l1.addition.03"
+    ],
+    "skills": [
+      "math.addition.two_digit"
+    ],
+    "title": {
+      "en": "Two-Digit Addition (With Carry)",
+      "ur": "دو ہندسوں کی جمع (حاصل کے ساتھ)",
+      "sd": "ٻن انگن جو جوڙ (حاصل سان)"
+    },
+    "objective": {
+      "en": "Add two-digit numbers by lining up Ones and Tens and carrying when Ones reach 10.",
+      "ur": "اکائی اور دہائی کو ترتیب دے کر دو ہندسوں کے اعداد جمع کرنا۔",
+      "sd": "ايڪي ۽ ڏهاڪي کي ترتيب ڏئي ٻن انگن وارو جوڙ ڪرڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./math/l1/math.l1.addition.04.json"
+  },
+  {
+    "id": "math.l1.subtraction.05",
+    "subject": "math",
+    "level": "L1",
+    "order": 5,
+    "prerequisites": [
+      "math.l1.addition.03"
+    ],
+    "skills": [
+      "math.subtraction.basic"
+    ],
+    "title": {
+      "en": "Basic Subtraction (Taking Away)",
+      "ur": "بنیادی تفریق (گھٹانا)",
+      "sd": "بنيادي ڪٽ (گهٽائڻ)"
+    },
+    "objective": {
+      "en": "Subtract numbers up to 20 and check your result using addition.",
+      "ur": "۲۰ تک کے اعداد کی تفریق کرنا اور جمع کے ذریعے جانچنا۔",
+      "sd": "۲۰ تائين عددن جي ڪٽ ڪرڻ ۽ جوڙ سان چڪاسڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./math/l1/math.l1.subtraction.05.json"
+  },
+  {
+    "id": "math.l1.subtraction.06",
+    "subject": "math",
+    "level": "L1",
+    "order": 6,
+    "prerequisites": [
+      "math.l1.subtraction.05"
+    ],
+    "skills": [
+      "math.subtraction.two_digit"
+    ],
+    "title": {
+      "en": "Two-Digit Subtraction (With Borrowing)",
+      "ur": "دو ہندسوں کی تفریق (ادھار لے کر)",
+      "sd": "ٻن انگن جي ڪٽ (اوڌر سان)"
+    },
+    "objective": {
+      "en": "Subtract two-digit numbers accurately, including borrowing 1 ten when needed.",
+      "ur": "دو ہندسوں کے اعداد کی تفریق کرنا، بشمول دہائی سے ادھار لینا۔",
+      "sd": "ٻن انگن جي ڪٽ ڪرڻ، ڏهاڪي مان اوڌر وٺڻ سميت."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./math/l1/math.l1.subtraction.06.json"
+  },
+  {
+    "id": "math.l1.money.07",
+    "subject": "math",
+    "level": "L1",
+    "order": 7,
+    "prerequisites": [
+      "math.l1.addition.04"
+    ],
+    "skills": [
+      "math.money.pkr_notes"
+    ],
+    "title": {
+      "en": "Pakistani Rupee Notes & Totals (Illustrative)",
+      "ur": "پاکستانی روپے کے نوٹ اور کل رقم (علامتی)",
+      "sd": "پاڪستاني رپين جا نوٽ ۽ ڪل رقم (علامتي)"
+    },
+    "objective": {
+      "en": "Combine Pakistani Rupee (PKR) note values (10, 20, 50, 100, 500, 1000) to find totals.",
+      "ur": "پاکستانی کرنسی نوٹوں (۱۰، ۲۰، ۵۰، ۱۰۰، ۵۰۰، ۱۰۰۰) کو جمع کر کے کل رقم نکالنا۔",
+      "sd": "پاڪستاني نوٽن (۱۰، ۲۰، ۵۰، ۱۰۰، ۵۰۰، ۱۰۰۰) کي جوڙي ڪل رقم ڪڍڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./math/l1/math.l1.money.07.json"
+  },
+  {
+    "id": "math.l1.change.08",
+    "subject": "math",
+    "level": "L1",
+    "order": 8,
+    "prerequisites": [
+      "math.l1.subtraction.06",
+      "math.l1.money.07"
+    ],
+    "skills": [
+      "math.money.change_calculation"
+    ],
+    "title": {
+      "en": "Making Exact Change at the Shop",
+      "ur": "دکان پر درست بقایا رقم کا حساب",
+      "sd": "دڪان تي پوري بقايا رقم جو حساب"
+    },
+    "objective": {
+      "en": "Calculate exact change due when paying a shop bill with larger banknotes.",
+      "ur": "بل ادا کرتے وقت درست بقایا رقم نکالنا اور گننا۔",
+      "sd": "بل ڀريندي صحيح بقايا رقم ڪڍڻ ۽ ڳڻڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./math/l1/math.l1.change.08.json"
+  },
+  {
+    "id": "math.l2.multiplication.01",
+    "subject": "math",
+    "level": "L2",
+    "order": 1,
+    "prerequisites": [
+      "math.l1.addition.04"
+    ],
+    "skills": [
+      "math.multiplication.tables_2_5"
+    ],
+    "title": {
+      "en": "Multiplication as Equal Groups (2× to 5×)",
+      "ur": "ضرب بطور برابر گروپ (۲ تا ۵ کے پہاڑے)",
+      "sd": "ضرب برابر گروپن طور (۲ کان ۵ جا پهاڙا)"
+    },
+    "objective": {
+      "en": "Use multiplication (2× to 5×) to count equal groups rapidly.",
+      "ur": "برابر گروپوں کی تیز گنتی کے لیے ۲ سے ۵ تک کے پہاڑے استعمال کرنا۔",
+      "sd": "برابر گروپن جي تيز ڳڻپ لاءِ ۲ کان ۵ تائين پهاڙا استعمال ڪرڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "crops"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./math/l2/math.l2.multiplication.01.json"
+  },
+  {
+    "id": "math.l2.multiplication.02",
+    "subject": "math",
+    "level": "L2",
+    "order": 2,
+    "prerequisites": [
+      "math.l2.multiplication.01"
+    ],
+    "skills": [
+      "math.multiplication.tables_6_10"
+    ],
+    "title": {
+      "en": "Multiplication Tables (6× to 10×) & Wages",
+      "ur": "پہاڑے (۶ تا ۱۰) اور روزانہ اجرت کا حساب",
+      "sd": "پهاڙا (۶ کان ۱۰) ۽ مزدوريءَ جو حساب"
+    },
+    "objective": {
+      "en": "Master 6× to 10× multiplication tables and apply them to daily wages and crop stacks.",
+      "ur": "۶ سے ۱۰ تک کے پہاڑے سیکھنا اور مزدوری و بوریوں کا حساب لگانا۔",
+      "sd": "۶ کان ۱۰ تائين پهاڙا سکڻ ۽ مزدوريءَ جو حساب ڪرڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./math/l2/math.l2.multiplication.02.json"
+  },
+  {
+    "id": "math.l2.division.03",
+    "subject": "math",
+    "level": "L2",
+    "order": 3,
+    "prerequisites": [
+      "math.l2.multiplication.02"
+    ],
+    "skills": [
+      "math.division.equal_sharing"
+    ],
+    "title": {
+      "en": "Equal Sharing & Basic Division",
+      "ur": "مساوی تقسیم اور بنیادی تقسیم",
+      "sd": "برابر ورهاست ۽ بنيادي ونڊ"
+    },
+    "objective": {
+      "en": "Divide a total into equal groups and verify using multiplication.",
+      "ur": "کل مقدار کو برابر حصوں میں تقسیم کرنا اور ضرب سے جانچنا۔",
+      "sd": "ڪل مقدار کي برابر حصن ۾ ونڊڻ ۽ ضرب سان چڪاسڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./math/l2/math.l2.division.03.json"
+  },
+  {
+    "id": "math.l2.division.04",
+    "subject": "math",
+    "level": "L2",
+    "order": 4,
+    "prerequisites": [
+      "math.l2.division.03"
+    ],
+    "skills": [
+      "math.division.yield_per_acre"
+    ],
+    "title": {
+      "en": "Division with Remainders & Yield per Acre",
+      "ur": "باقی کے ساتھ تقسیم اور فی ایکڑ پیداوار",
+      "sd": "باقي سان ونڊ ۽ في ايڪڙ پيداوار"
+    },
+    "objective": {
+      "en": "Calculate per-unit averages (such as harvest yield per acre) and interpret remainders.",
+      "ur": "فی اکائی اوسط (جیسے فی ایکڑ پیداوار) نکالنا اور باقی کو سمجھنا۔",
+      "sd": "في ايڪڙ سراسري پيداوار ڪڍڻ ۽ باقي سمجهڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "crops"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./math/l2/math.l2.division.04.json"
+  },
+  {
+    "id": "math.l2.fractions.05",
+    "subject": "math",
+    "level": "L2",
+    "order": 5,
+    "prerequisites": [
+      "math.l2.division.03"
+    ],
+    "skills": [
+      "math.fractions.halves_quarters"
+    ],
+    "title": {
+      "en": "Practical Fractions: Half (1/2), Quarter (1/4), Three-Quarters (3/4)",
+      "ur": "عملی کسور: آدھا (1/2)، پاؤ (1/4) اور پونا (3/4)",
+      "sd": "عملي ڪسر: اڌ (1/2)، چوٿائي (1/4) ۽ ٽي چوٿائي (3/4)"
+    },
+    "objective": {
+      "en": "Calculate 1/2, 1/4, and 3/4 of everyday quantities such as milk, land kanals, and grain bags.",
+      "ur": "دودھ، زمین کے کنال اور اناج کی بوریوں کا آدھا (1/2)، چوتھائی (1/4) اور تین چوتھائی (3/4) نکالنا۔",
+      "sd": "کير، زمين جي ڪنالن ۽ اناج جي ڳوڻين جو اڌ (1/2)، چوٿائي (1/4) ۽ ٽي چوٿائي (3/4) ڪڍڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "crops"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./math/l2/math.l2.fractions.05.json"
+  },
+  {
+    "id": "math.l2.measurement.06",
+    "subject": "math",
+    "level": "L2",
+    "order": 6,
+    "prerequisites": [
+      "math.l2.multiplication.02"
+    ],
+    "skills": [
+      "math.measurement.units"
+    ],
+    "title": {
+      "en": "Length & Weight Units (m, km, kg, Maund)",
+      "ur": "لمبائی اور وزن کی اکائیاں (میٹر، کلو، من)",
+      "sd": "ڊيگهه ۽ وزن جون اڪائيون (ميٽر، ڪلو، مڻ)"
+    },
+    "objective": {
+      "en": "Convert between meters/kilometers and kilograms/maunds (1 maund = 40 kg).",
+      "ur": "میٹر/کلومیٹر اور کلوگرام/من (۱ من = ۴۰ کلو) میں تبادلہ کرنا۔",
+      "sd": "ميٽر/ڪلوميٽر ۽ ڪلوگرام/مڻ (۱ مڻ = ۴۰ ڪلو) ۾ تبديلي ڪرڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./math/l2/math.l2.measurement.06.json"
+  },
+  {
+    "id": "math.l2.time.07",
+    "subject": "math",
+    "level": "L2",
+    "order": 7,
+    "prerequisites": [
+      "math.l2.multiplication.01"
+    ],
+    "skills": [
+      "math.time.hours_minutes"
+    ],
+    "title": {
+      "en": "Reading Time, Hours & Irrigation Schedules",
+      "ur": "وقت کا حساب، گھنٹے اور آبپاشی کا شیڈول",
+      "sd": "وقت جو حساب، ڪلاڪ ۽ پاڻيءَ جي واري"
+    },
+    "objective": {
+      "en": "Convert between hours and minutes and calculate elapsed time.",
+      "ur": "گھنٹوں اور منٹوں کا تبادلہ کرنا اور گزرا ہوا وقت نکالنا۔",
+      "sd": "ڪلاڪن ۽ منٽن جي تبديلي ۽ گذريل وقت ڪڍڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./math/l2/math.l2.time.07.json"
+  },
+  {
+    "id": "math.l2.wordproblems.08",
+    "subject": "math",
+    "level": "L2",
+    "order": 8,
+    "prerequisites": [
+      "math.l2.division.04",
+      "math.l2.measurement.06"
+    ],
+    "skills": [
+      "math.word_problems.multi_step"
+    ],
+    "title": {
+      "en": "Multi-Step Market & Farm Word Problems",
+      "ur": "بازار اور کھیت کے دو مرحلہ حسابی مسائل",
+      "sd": "بازار ۽ ٻنيءَ جا ٻه مرحلا حسابي سوال"
+    },
+    "objective": {
+      "en": "Solve practical two-step word problems combining multiplication, addition, and subtraction.",
+      "ur": "ضرب، جمع اور تفریق کو ملا کر روزمرہ کے دو مرحلہ مسائل حل کرنا۔",
+      "sd": "ضرب، جوڙ ۽ ڪٽ ملائي عملي سوال حل ڪرڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "crops"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./math/l2/math.l2.wordproblems.08.json"
+  },
+  {
+    "id": "math.l3.decimals.01",
+    "subject": "math",
+    "level": "L3",
+    "order": 1,
+    "prerequisites": [
+      "math.l2.fractions.05"
+    ],
+    "skills": [
+      "math.decimals.place_value"
+    ],
+    "title": {
+      "en": "Understanding Decimals (Tenths & Hundredths)",
+      "ur": "اعشاریہ کا تصور (دسواں اور سوواں حصہ)",
+      "sd": "ڏهائيءَ جو تصور (ڏهون ۽ سئوون حصو)"
+    },
+    "objective": {
+      "en": "Read and compare decimal numbers such as 0.5, 1.25, and 2.75.",
+      "ur": "اعشاری اعداد جیسے ۰.۵، ۱.۲۵ اور ۲.۷۵ کو پڑھنا اور موازنہ کرنا۔",
+      "sd": "ڏهائي وارن انگن جهڙوڪ ۰.۵، ۱.۲۵ ۽ ۲.۷۵ کي پڙهڻ ۽ ڀيٽڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./math/l3/math.l3.decimals.01.json"
+  },
+  {
+    "id": "math.l3.decimals.02",
+    "subject": "math",
+    "level": "L3",
+    "order": 2,
+    "prerequisites": [
+      "math.l3.decimals.01"
+    ],
+    "skills": [
+      "math.decimals.add_sub"
+    ],
+    "title": {
+      "en": "Adding & Subtracting Decimals in Weights & Bills",
+      "ur": "وزن اور بلوں میں اعشاری اعداد کی جمع و تفریق",
+      "sd": "وزن ۽ بلن ۾ ڏهائي وارو جوڙ ۽ ڪٽ"
+    },
+    "objective": {
+      "en": "Line up decimal points to add and subtract decimal weights and measurements.",
+      "ur": "اعشاری نقطہ ایک سیدھ میں رکھ کر وزن اور پیمائش جمع و تفریق کرنا۔",
+      "sd": "ڏهائيءَ جو نقطو هڪ سڌ ۾ رکي وزن ۽ ماپ جوڙڻ ۽ ڪٽڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./math/l3/math.l3.decimals.02.json"
+  },
+  {
+    "id": "math.l3.percentages.03",
+    "subject": "math",
+    "level": "L3",
+    "order": 3,
+    "prerequisites": [
+      "math.l3.decimals.01"
+    ],
+    "skills": [
+      "math.percentages.basics"
+    ],
+    "title": {
+      "en": "Introduction to Percentages (%)",
+      "ur": "فیصد (%) کا بنیادی تصور",
+      "sd": "سيڪڙو (%) جو بنيادي تصور"
+    },
+    "objective": {
+      "en": "Calculate 10%, 25%, and 50% of any round number.",
+      "ur": "کسی بھی عدد کا ۱۰٪، ۲۵٪ اور ۵۰٪ نکالنا۔",
+      "sd": "ڪنهن به عدد جو ۱۰٪، ۲۵٪ ۽ ۵۰٪ ڪڍڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "demographics"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./math/l3/math.l3.percentages.03.json"
+  },
+  {
+    "id": "math.l3.percentages.04",
+    "subject": "math",
+    "level": "L3",
+    "order": 4,
+    "prerequisites": [
+      "math.l3.percentages.03"
+    ],
+    "skills": [
+      "math.percentages.discounts_commission"
+    ],
+    "title": {
+      "en": "Discounts, Mandi Commission & Price Drops (%)",
+      "ur": "رعایت، منڈی کمیشن اور قیمت میں کمی (٪)",
+      "sd": "رعايت، منڊي ڪميشن ۽ اگهه ۾ گهٽتائي (٪)"
+    },
+    "objective": {
+      "en": "Apply percentage decreases and commissions to real selling prices.",
+      "ur": "فروخت کی قیمت پر فیصد رعایت اور منڈی کمیشن کا حساب لگانا۔",
+      "sd": "وڪري جي قيمت تي سيڪڙو رعايت ۽ منڊي ڪميشن جو حساب ڪرڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "crops"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./math/l3/math.l3.percentages.04.json"
+  },
+  {
+    "id": "math.l3.ratios.05",
+    "subject": "math",
+    "level": "L3",
+    "order": 5,
+    "prerequisites": [
+      "math.l2.division.03"
+    ],
+    "skills": [
+      "math.ratios.proportions"
+    ],
+    "title": {
+      "en": "Ratios & Proportions in Daily Life",
+      "ur": "تناسب اور نسبت کا روزمرہ استعمال",
+      "sd": "تناسب ۽ نسبت جو روزمره استعمال"
+    },
+    "objective": {
+      "en": "Scale recipes, cement/sand mixes, and feed ratios proportionally.",
+      "ur": "نسبت کے مطابق اشیاء کی مقدار کو دگنا یا تگنا کرنا۔",
+      "sd": "نسبت موجب شين جي مقدار کي ٻيڻو يا ٽيڻو ڪرڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livestock"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./math/l3/math.l3.ratios.05.json"
+  },
+  {
+    "id": "math.l3.area.06",
+    "subject": "math",
+    "level": "L3",
+    "order": 6,
+    "prerequisites": [
+      "math.l2.multiplication.02"
+    ],
+    "skills": [
+      "math.geometry.area_perimeter"
+    ],
+    "title": {
+      "en": "Perimeter & Area of Rectangular Plots",
+      "ur": "مستطیل کھیت کا احاطہ اور رقبہ",
+      "sd": "چورس ۽ مستطيل ٻنيءَ جو گهيرو ۽ ايراضي"
+    },
+    "objective": {
+      "en": "Calculate perimeter (fencing length) and area (surface size) of rectangular fields.",
+      "ur": "مستطیل کھیت یا کمرے کا احاطہ (باڑ کی لمبائی) اور رقبہ نکالنا۔",
+      "sd": "مستطيل ٻنيءَ يا ڪمري جو گهيرو ۽ ايراضي ڪڍڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./math/l3/math.l3.area.06.json"
+  },
+  {
+    "id": "math.l3.interest.07",
+    "subject": "math",
+    "level": "L3",
+    "order": 7,
+    "prerequisites": [
+      "math.l3.percentages.04"
+    ],
+    "skills": [
+      "math.finance.simple_interest"
+    ],
+    "title": {
+      "en": "Simple Interest & Credit Markup Awareness",
+      "ur": "سادہ مارک اپ اور قرض کے اضافی خرچ کا حساب",
+      "sd": "سادو وياج ۽ قرض جي اضافي خرچ جو حساب"
+    },
+    "objective": {
+      "en": "Compute simple annual markup (Principal × Rate × Time) to compare cash vs. credit.",
+      "ur": "نقد اور ادھار کا موازنہ کرنے کے لیے سالانہ مارک اپ نکالنا۔",
+      "sd": "روڪ ۽ اوڌر جي ڀيٽ لاءِ سالانو وياج ڪڍڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./math/l3/math.l3.interest.07.json"
+  },
+  {
+    "id": "math.l3.accounts.08",
+    "subject": "math",
+    "level": "L3",
+    "order": 8,
+    "prerequisites": [
+      "math.l3.interest.07",
+      "math.l2.wordproblems.08"
+    ],
+    "skills": [
+      "math.accounts.household_farm_ledger"
+    ],
+    "title": {
+      "en": "Household & Farm Income-Expense Ledger",
+      "ur": "گھریلو اور زرعی آمدنی و اخراجات کا کھاتہ",
+      "sd": "گھريلو ۽ ٻنيءَ جي آمدني ۽ خرچ جو کاتو"
+    },
+    "objective": {
+      "en": "Record income and expenses in a simple ledger to find true monthly savings or net profit.",
+      "ur": "سادہ کھاتے میں آمدنی اور اخراجات لکھ کر اصل ماہانہ بچت یا خالص منافع نکالنا۔",
+      "sd": "سادي کاتي ۾ آمدني ۽ خرچ لکي پڪي بچت يا منافعو ڪڍڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "crops"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./math/l3/math.l3.accounts.08.json"
+  },
+  {
+    "id": "sci.l1.living.01",
+    "subject": "science",
+    "level": "L1",
+    "order": 1,
+    "prerequisites": [],
+    "skills": [
+      "science.living_nonliving"
+    ],
+    "title": {
+      "en": "Living & Non-Living Things",
+      "ur": "جاندار اور بے جان اشیاء",
+      "sd": "جاندار ۽ بي جان شيون"
+    },
+    "objective": {
+      "en": "Distinguish living things (grow, breathe, need food/water) from non-living objects in daily surroundings.",
+      "ur": "اپنے اردگرد جاندار (بڑھنے، سانس لینے اور خوراک لینے والی) اور بے جان اشیاء میں فرق کرنا۔",
+      "sd": "پنهنجي چوڌاري جاندار (وڌندڙ، ساهه کڻندڙ) ۽ بي جان شين ۾ فرق ڪرڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./science/l1/sci.l1.living.01.json"
+  },
+  {
+    "id": "sci.l1.plants.02",
+    "subject": "science",
+    "level": "L1",
+    "order": 2,
+    "prerequisites": [
+      "sci.l1.living.01"
+    ],
+    "skills": [
+      "science.plant_needs"
+    ],
+    "title": {
+      "en": "Plants and What They Need to Grow",
+      "ur": "پودے اور ان کی نشوونما کی ضروریات",
+      "sd": "ٻوٽا ۽ انهن جي واڌ جون ضرورتون"
+    },
+    "objective": {
+      "en": "Identify the four core needs of green plants: sunlight, water, air, and soil nutrients.",
+      "ur": "سبز پودوں کی چار بنیادی ضروریات (دھوپ، پانی، ہوا اور مٹی کی غذائیت) پہچاننا۔",
+      "sd": "سائي ٻوٽن جون چار بنيادي ضرورتون (اس، پاڻي، هوا ۽ مٽيءَ جي غذائيت) سڃاڻڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./science/l1/sci.l1.plants.02.json"
+  },
+  {
+    "id": "sci.l1.materials.03",
+    "subject": "science",
+    "level": "L1",
+    "order": 3,
+    "prerequisites": [
+      "sci.l1.living.01"
+    ],
+    "skills": [
+      "science.materials"
+    ],
+    "title": {
+      "en": "Materials: What Everyday Things Are Made Of",
+      "ur": "مادے: روزمرہ اشیاء کس چیز سے بنتی ہیں",
+      "sd": "مادا: روزمره جون شيون ڪهڙي شيءِ مان ٺهن ٿيون"
+    },
+    "objective": {
+      "en": "Identify wood, clay, metal, cloth, and plastic and match each material to its practical property.",
+      "ur": "لکڑی، مٹی، دھات، کپڑے اور پلاسٹک کی خصوصیات اور روزمرہ استعمال پہچاننا۔",
+      "sd": "ڪاٺ، مٽي، ڌاتو، ڪپڙي ۽ پلاسٽڪ جون خوبيون ۽ استعمال سڃاڻڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./science/l1/sci.l1.materials.03.json"
+  },
+  {
+    "id": "sci.l1.seasons.04",
+    "subject": "science",
+    "level": "L1",
+    "order": 4,
+    "prerequisites": [
+      "sci.l1.plants.02"
+    ],
+    "skills": [
+      "science.seasons_pakistan"
+    ],
+    "title": {
+      "en": "Seasons and Weather in Pakistan",
+      "ur": "پاکستان کے موسم اور آب و ہوا",
+      "sd": "پاڪستان جون موسمون ۽ آبهوا"
+    },
+    "objective": {
+      "en": "Identify Pakistan's four seasons plus the monsoon rains, and link weather patterns to daily life and farming.",
+      "ur": "پاکستان کے چار موسم اور مون سون بارشیں پہچاننا اور انہیں روزمرہ زندگی و زراعت سے جوڑنا۔",
+      "sd": "پاڪستان جون چار موسمون ۽ مون سون مينهن سڃاڻڻ ۽ انهن کي زراعت سان ڳنڍڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./science/l1/sci.l1.seasons.04.json"
+  },
+  {
+    "id": "sci.l2.watercycle.05",
+    "subject": "science",
+    "level": "L2",
+    "order": 5,
+    "prerequisites": [
+      "sci.l1.seasons.04"
+    ],
+    "skills": [
+      "science.water_cycle"
+    ],
+    "title": {
+      "en": "The Water Cycle: Evaporation, Clouds & Rain",
+      "ur": "پانی کا چکر: تبخیر، بادل اور بارش",
+      "sd": "پاڻيءَ جو چڪر: بخار، ڪڪر ۽ مينهن"
+    },
+    "objective": {
+      "en": "Explain how water moves continuously through evaporation, condensation, precipitation, and collection.",
+      "ur": "تبخیر، تکثیف (بادل بننا)، بارش اور زمین میں پانی جمع ہونے کے چکر کو سمجھنا۔",
+      "sd": "بخار بڻجڻ، ڪڪر ٺهڻ، مينهن پوڻ ۽ پاڻي گڏ ٿيڻ جي چڪر کي سمجهڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./science/l2/sci.l2.watercycle.05.json"
+  },
+  {
+    "id": "sci.l2.machines.06",
+    "subject": "science",
+    "level": "L2",
+    "order": 6,
+    "prerequisites": [
+      "sci.l1.materials.03"
+    ],
+    "skills": [
+      "science.simple_machines"
+    ],
+    "title": {
+      "en": "Simple Machines in Everyday Life",
+      "ur": "روزمرہ زندگی میں سادہ مشینیں",
+      "sd": "روزمره جي زندگيءَ ۾ ساديون مشينون"
+    },
+    "objective": {
+      "en": "Recognise levers, pulleys, ramps (inclined planes), and wheels in village and household tools.",
+      "ur": "گاؤں اور گھر کے اوزاروں میں لیور، چرخی، ڈھلوان اور پہیے کی شناخت کرنا۔",
+      "sd": "ڳوٺ ۽ گهر جي اوزارن ۾ ليور، چرخي، ڍلوان ۽ ڦيٿي جي سڃاڻپ ڪرڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./science/l2/sci.l2.machines.06.json"
+  },
+  {
+    "id": "sci.l2.electricity.07",
+    "subject": "science",
+    "level": "L2",
+    "order": 7,
+    "prerequisites": [
+      "sci.l1.materials.03"
+    ],
+    "skills": [
+      "science.electricity_safety"
+    ],
+    "title": {
+      "en": "Electricity Safety Basics at Home & Outdoors",
+      "ur": "گھر اور باہر بجلی سے حفاظت کے بنیادی اصول",
+      "sd": "گهر ۽ ٻاهر بجليءَ کان حفاظت جا بنيادي اصول"
+    },
+    "objective": {
+      "en": "Follow essential electrical safety rules: dry hands, intact insulation, avoiding fallen wires in rain.",
+      "ur": "بجلی سے حفاظت کے لازمی اصول (خشک ہاتھ، محفوظ تاریں، بارش میں گری تاروں سے دوری) اپنانا۔",
+      "sd": "بجليءَ کان حفاظت جا لازمي اصول (سڪل هٿ، محفوظ تارون، مينهن ۾ ڪريل تارن کان پري رهڻ) اختيار ڪرڻ."
+    },
+    "districtContext": {
+      "uses": [
+        "livelihoods"
+      ]
+    },
+    "review_status": "ai_draft",
+    "path": "./science/l2/sci.l2.electricity.07.json"
+  }
+]

@@ -1,0 +1,632 @@
+{
+  "id": "sci.l1.seasons.04",
+  "subject": "science",
+  "level": "L1",
+  "order": 4,
+  "prerequisites": [
+    "sci.l1.plants.02"
+  ],
+  "skills": [
+    "science.seasons_pakistan"
+  ],
+  "title": {
+    "en": "Seasons and Weather in Pakistan",
+    "ur": "پاکستان کے موسم اور آب و ہوا",
+    "sd": "پاڪستان جون موسمون ۽ آبهوا"
+  },
+  "objective": {
+    "en": "Identify Pakistan's four seasons plus the monsoon rains, and link weather patterns to daily life and farming.",
+    "ur": "پاکستان کے چار موسم اور مون سون بارشیں پہچاننا اور انہیں روزمرہ زندگی و زراعت سے جوڑنا۔",
+    "sd": "پاڪستان جون چار موسمون ۽ مون سون مينهن سڃاڻڻ ۽ انهن کي زراعت سان ڳنڍڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Seasons and Weather in Pakistan",
+        "ur": "پاکستان کے موسم اور آب و ہوا",
+        "sd": "پاڪستان جون موسمون ۽ آبهوا"
+      },
+      "body": {
+        "en": "Pakistan experiences hot summers (May–June), monsoon rains (July–September), mild autumn (October–November), cool winters (December–February), and pleasant spring (March–April). Weather shapes what we wear, how we store water, and when crops are sown.",
+        "ur": "پاکستان میں شدید گرمی (مئی تا جون)، مون سون بارشیں (جولائی تا ستمبر)، خزاں (اکتوبر تا نومبر)، سردی (دسمبر تا فروری) اور بہار (مارچ تا اپریل) کے موسم آتے ہیں۔ موسم ہمارے لباس اور فصلوں کی بوائی طے کرتا ہے۔",
+        "sd": "پاڪستان ۾ سخت گرمي (مئي–جون)، مون سون برساتون (جولاءِ–سيپٽمبر)، خزان، سيارو ۽ بهار جون موسمون اچن ٿيون. موسم اسان جي لباس ۽ فصلن جي پوکائي طئي ڪري ٿي."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Key Visual Summary",
+        "ur": "اہم تصویری خلاصہ",
+        "sd": "اهم تصويري خلاصو"
+      },
+      "visual": "Winter (Dec–Feb) → Spring (Mar–Apr) → Summer (May–Jun) → Monsoon (Jul–Sep) → Autumn (Oct–Nov)",
+      "caption": {
+        "en": "Monsoon rains refill rivers and reservoirs but can also bring flash floods.",
+        "ur": "مون سون بارشیں دریا اور ڈیم بھرتی ہیں مگر سیلاب کا خطرہ بھی لا سکتی ہیں۔",
+        "sd": "مون سون برساتون درياهه ڀرين ٿيون پر ٻوڏ جو خطرو به آڻي سگهن ٿيون."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Preparing for July Monsoon",
+      "ur": "مثال: جولائی کے مون سون کی تیاری",
+      "sd": "مثال: جولاءِ جي مون سون جي تياري"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Check roof and courtyard drains",
+          "ur": "چھت اور صحن کی نالیاں چیک کریں",
+          "sd": "ڇت ۽ اڱڻ جون ناليون چيڪ ڪريو"
+        },
+        "calculationOrNote": {
+          "en": "Clear leaves and mud before heavy rain.",
+          "ur": "تیز بارش سے پہلے نالیاں صاف کریں۔",
+          "sd": "تيز مينهن کان اڳ ناليون صاف ڪريو."
+        },
+        "result": {
+          "en": "Prevents standing water",
+          "ur": "پانی جمع نہیں ہوتا",
+          "sd": "پاڻي بيهي نٿو"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Cover stored grain",
+          "ur": "ذخیرہ شدہ اناج ڈھانپیں",
+          "sd": "رکيل اناج ڍڪيو"
+        },
+        "calculationOrNote": {
+          "en": "Moisture spoils grain in storage.",
+          "ur": "نمی سے اناج خراب ہو جاتا ہے۔",
+          "sd": "آلاڻ سان اناج خراب ٿئي ٿو."
+        },
+        "result": {
+          "en": "Keeps harvest dry",
+          "ur": "فصل خشک رہتی ہے",
+          "sd": "فصل سڪل رهي ٿي"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "sci.l1.seasons.04.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "When do monsoon rains typically arrive in Pakistan?",
+        "ur": "پاکستان میں مون سون کی بارشیں عموماً کب آتی ہیں؟",
+        "sd": "پاڪستان ۾ مون سون جون برساتون عام طور ڪڏهن پون ٿيون؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "July to September",
+            "ur": "جولائی تا ستمبر",
+            "sd": "جولاءِ کان سيپٽمبر"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "January to February",
+            "ur": "جنوری تا فروری",
+            "sd": "جنوري کان فيبروري"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "November to December",
+            "ur": "نومبر تا دسمبر",
+            "sd": "نومبر کان ڊسمبر"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "They follow the peak summer heat.",
+          "ur": "یہ شدید گرمی کے بعد آتی ہیں۔",
+          "sd": "اهي سخت گرميءَ کان پوءِ اچن ٿيون."
+        }
+      ],
+      "explanationRight": {
+        "en": "Monsoon rains usually fall between July and September.",
+        "ur": "مون سون جولائی سے ستمبر تک ہوتا ہے۔",
+        "sd": "مون سون جولاءِ کان سيپٽمبر تائين هوندو آهي."
+      },
+      "explanationWrong": {
+        "en": "Monsoon rains usually fall between July and September.",
+        "ur": "مون سون جولائی سے ستمبر تک ہوتا ہے۔",
+        "sd": "مون سون جولاءِ کان سيپٽمبر تائين هوندو آهي."
+      }
+    },
+    {
+      "id": "sci.l1.seasons.04.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which months are usually the coldest in most of Pakistan?",
+        "ur": "پاکستان کے بیشتر علاقوں میں سب سے زیادہ سردی کن مہینوں میں ہوتی ہے؟",
+        "sd": "پاڪستان جي گهڻن علائقن ۾ سڀ کان وڌيڪ سيءُ ڪهڙن مهينن ۾ پوي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "May and June",
+            "ur": "مئی اور جون",
+            "sd": "مئي ۽ جون"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "December and January",
+            "ur": "دسمبر اور جنوری",
+            "sd": "ڊسمبر ۽ جنوري"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "July and August",
+            "ur": "جولائی اور اگست",
+            "sd": "جولاءِ ۽ آگسٽ"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Think of winter nights.",
+          "ur": "سردی کی راتیں یاد کریں۔",
+          "sd": "سياري جون راتيون ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "December and January are the coldest winter months.",
+        "ur": "دسمبر اور جنوری سرد ترین مہینے ہیں۔",
+        "sd": "ڊسمبر ۽ جنوري سڀ کان ٿڌا مهينا آهن."
+      },
+      "explanationWrong": {
+        "en": "December and January are the coldest winter months.",
+        "ur": "دسمبر اور جنوری سرد ترین مہینے ہیں۔",
+        "sd": "ڊسمبر ۽ جنوري سڀ کان ٿڌا مهينا آهن."
+      }
+    },
+    {
+      "id": "sci.l1.seasons.04.p3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why is checking Pakistan Meteorological Department (PMD) weather alerts helpful?",
+        "ur": "محکمہ موسمیات (PMD) کی پیش گوئی سننا کیوں مفید ہے؟",
+        "sd": "موسميات کاتي (PMD) جون اڳڪٿيون ٻڌڻ ڇو مفيد آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Families can protect crops and prepare for heatwaves or floods",
+            "ur": "خاندان فصل بچا سکتے ہیں اور گرمی یا سیلاب کی تیاری کر سکتے ہیں",
+            "sd": "خاندان فصل بچائي سگهن ٿا ۽ گرمي يا ٻوڏ جي تياري ڪري سگهن ٿا"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "It changes the sun's path",
+            "ur": "یہ سورج کا راستہ بدل دیتی ہے",
+            "sd": "اهو سج جو رستو بدلائي ٿو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "It makes rain stop immediately",
+            "ur": "بارش فوراً رک جاتی ہے",
+            "sd": "مينهن فوري بند ٿي وڃي ٿو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Early warning gives time to act.",
+          "ur": "پیشگی اطلاع سے تیاری کا وقت ملتا ہے۔",
+          "sd": "اڳواٽ اطلاع سان تياريءَ جو وقت ملي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Forecasts help families and farmers plan safely.",
+        "ur": "پیش گوئی سے خاندان اور کسان محفوظ منصوبہ بندی کرتے ہیں۔",
+        "sd": "اڳڪٿي سان محفوظ تياري ممڪن آهي."
+      },
+      "explanationWrong": {
+        "en": "Forecasts help families and farmers plan safely.",
+        "ur": "پیش گوئی سے خاندان اور کسان محفوظ منصوبہ بندی کرتے ہیں۔",
+        "sd": "اڳڪٿي سان محفوظ تياري ممڪن آهي."
+      }
+    },
+    {
+      "id": "sci.l1.seasons.04.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort into 'Summer / Monsoon habits' vs 'Winter habits':",
+        "ur": "'گرمی / مون سون' اور 'سردی' کی عادات الگ کریں:",
+        "sd": "'اونهاري / مون سون' ۽ 'سياري' جون عادتون الڳ ڪريو:"
+      },
+      "buckets": [
+        {
+          "id": "summer",
+          "label": {
+            "en": "Summer / Monsoon",
+            "ur": "گرمی / مون سون",
+            "sd": "اونهارو / مون سون"
+          }
+        },
+        {
+          "id": "winter",
+          "label": {
+            "en": "Winter",
+            "ur": "سردی",
+            "sd": "سيارو"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Wear light cotton clothes",
+            "ur": "ہلکے سوتی کپڑے پہننا",
+            "sd": "هلڪا سوتي ڪپڙا پائڻ"
+          },
+          "bucketId": "summer"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Clear rainwater drains",
+            "ur": "بارش کی نالیاں صاف کرنا",
+            "sd": "مينهن جون ناليون صاف ڪرڻ"
+          },
+          "bucketId": "summer"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "Wear warm wool shawl",
+            "ur": "گرم اونی شال اوڑھنا",
+            "sd": "گرم شال پائڻ"
+          },
+          "bucketId": "winter"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "Protect seedlings from frost",
+            "ur": "پودوں کو کہر سے بچانا",
+            "sd": "ٻوٽن کي پارو کان بچائڻ"
+          },
+          "bucketId": "winter"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Think carefully about the main rule from the explanation.",
+          "ur": "وضاحت میں بیان کردہ بنیادی اصول یاد کریں۔",
+          "sd": "وضاحت ۾ ڏنل بنيادي اصول ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Cotton and drain clearing fit summer/monsoon; warm wool and frost protection fit winter.",
+        "ur": "سوتی کپڑے گرمی کے لیے اور گرم شال سردی کے لیے۔",
+        "sd": "سوتي ڪپڙا اونهاري لاءِ ۽ گرم شال سياري لاءِ."
+      },
+      "explanationWrong": {
+        "en": "Cotton and drain clearing fit summer/monsoon; warm wool and frost protection fit winter.",
+        "ur": "سوتی کپڑے گرمی کے لیے اور گرم شال سردی کے لیے۔",
+        "sd": "سوتي ڪپڙا اونهاري لاءِ ۽ گرم شال سياري لاءِ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "sci.l1.seasons.04.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which months are usually the coldest in most of Pakistan?",
+        "ur": "پاکستان کے بیشتر علاقوں میں سب سے زیادہ سردی کن مہینوں میں ہوتی ہے؟",
+        "sd": "پاڪستان جي گهڻن علائقن ۾ سڀ کان وڌيڪ سيءُ ڪهڙن مهينن ۾ پوي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "May and June",
+            "ur": "مئی اور جون",
+            "sd": "مئي ۽ جون"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "December and January",
+            "ur": "دسمبر اور جنوری",
+            "sd": "ڊسمبر ۽ جنوري"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "July and August",
+            "ur": "جولائی اور اگست",
+            "sd": "جولاءِ ۽ آگسٽ"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Think of winter nights.",
+          "ur": "سردی کی راتیں یاد کریں۔",
+          "sd": "سياري جون راتيون ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "December and January are the coldest winter months.",
+        "ur": "دسمبر اور جنوری سرد ترین مہینے ہیں۔",
+        "sd": "ڊسمبر ۽ جنوري سڀ کان ٿڌا مهينا آهن."
+      },
+      "explanationWrong": {
+        "en": "December and January are the coldest winter months.",
+        "ur": "دسمبر اور جنوری سرد ترین مہینے ہیں۔",
+        "sd": "ڊسمبر ۽ جنوري سڀ کان ٿڌا مهينا آهن."
+      }
+    },
+    {
+      "id": "sci.l1.seasons.04.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why is checking Pakistan Meteorological Department (PMD) weather alerts helpful?",
+        "ur": "محکمہ موسمیات (PMD) کی پیش گوئی سننا کیوں مفید ہے؟",
+        "sd": "موسميات کاتي (PMD) جون اڳڪٿيون ٻڌڻ ڇو مفيد آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Families can protect crops and prepare for heatwaves or floods",
+            "ur": "خاندان فصل بچا سکتے ہیں اور گرمی یا سیلاب کی تیاری کر سکتے ہیں",
+            "sd": "خاندان فصل بچائي سگهن ٿا ۽ گرمي يا ٻوڏ جي تياري ڪري سگهن ٿا"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "It changes the sun's path",
+            "ur": "یہ سورج کا راستہ بدل دیتی ہے",
+            "sd": "اهو سج جو رستو بدلائي ٿو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "It makes rain stop immediately",
+            "ur": "بارش فوراً رک جاتی ہے",
+            "sd": "مينهن فوري بند ٿي وڃي ٿو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Early warning gives time to act.",
+          "ur": "پیشگی اطلاع سے تیاری کا وقت ملتا ہے۔",
+          "sd": "اڳواٽ اطلاع سان تياريءَ جو وقت ملي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Forecasts help families and farmers plan safely.",
+        "ur": "پیش گوئی سے خاندان اور کسان محفوظ منصوبہ بندی کرتے ہیں۔",
+        "sd": "اڳڪٿي سان محفوظ تياري ممڪن آهي."
+      },
+      "explanationWrong": {
+        "en": "Forecasts help families and farmers plan safely.",
+        "ur": "پیش گوئی سے خاندان اور کسان محفوظ منصوبہ بندی کرتے ہیں۔",
+        "sd": "اڳڪٿي سان محفوظ تياري ممڪن آهي."
+      }
+    },
+    {
+      "id": "sci.l1.seasons.04.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What is the main difference between weather and season?",
+        "ur": "روزانہ موسم (Weather) اور رُت (Season) میں کیا فرق ہے؟",
+        "sd": "روزاني موسم ۽ رُت (Season) ۾ ڇا فرق آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "They are always identical",
+            "ur": "دونوں بالکل ایک ہیں",
+            "sd": "ٻئي هڪ جهڙا آهن"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Weather can change daily; seasons last several months",
+            "ur": "موسم روز بدل سکتا ہے جبکہ رُت کئی مہینے رہتی ہے",
+            "sd": "موسم روز بدلجي سگهي ٿي؛ رُت ڪيترائي مهينا رهي ٿي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Seasons change every hour",
+            "ur": "رُت ہر گھنٹے بدلتی ہے",
+            "sd": "رُت هر ڪلاڪ بدلجي ٿي"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "A rainy day can happen inside a dry month.",
+          "ur": "خشک مہینے میں ایک دن بارش ہو سکتی ہے۔",
+          "sd": "هڪ ڏينهن مينهن پئجي سگهي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Weather describes day-to-day conditions; seasons are multi-month patterns.",
+        "ur": "موسم روزمرہ کیفیت ہے اور رُت طویل دورانیہ۔",
+        "sd": "موسم روزاني حالت آهي ۽ رُت گهڻن مهينن جو دور آهي."
+      },
+      "explanationWrong": {
+        "en": "Weather describes day-to-day conditions; seasons are multi-month patterns.",
+        "ur": "موسم روزمرہ کیفیت ہے اور رُت طویل دورانیہ۔",
+        "sd": "موسم روزاني حالت آهي ۽ رُت گهڻن مهينن جو دور آهي."
+      }
+    },
+    {
+      "id": "sci.l1.seasons.04.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which season immediately follows winter in Pakistan?",
+        "ur": "پاکستان میں سردی کے فوراً بعد کون سا موسم آتا ہے؟",
+        "sd": "پاڪستان ۾ سياري کان فوري پوءِ ڪهڙي موسم اچي ٿي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Spring (March–April)",
+            "ur": "بہار (مارچ تا اپریل)",
+            "sd": "بهار (مارچ–اپريل)"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Monsoon",
+            "ur": "مون سون",
+            "sd": "مون سون"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Autumn",
+            "ur": "خزاں",
+            "sd": "خزان"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Flowers bloom and wheat ripens.",
+          "ur": "پھول کھلتے ہیں اور گندم پکتی ہے۔",
+          "sd": "گل ٽڙن ٿا ۽ ڪڻڪ پچي ٿي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Spring arrives in March–April right after winter.",
+        "ur": "سردی کے بعد بہار آتی ہے۔",
+        "sd": "سياري کان پوءِ بهار اچي ٿي."
+      },
+      "explanationWrong": {
+        "en": "Spring arrives in March–April right after winter.",
+        "ur": "سردی کے بعد بہار آتی ہے۔",
+        "sd": "سياري کان پوءِ بهار اچي ٿي."
+      }
+    },
+    {
+      "id": "sci.l1.seasons.04.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "During May–June heatwaves, when is it safest to do outdoor work?",
+        "ur": "مئی جون کی شدید گرمی میں باہر کام کرنے کا محفوظ وقت کون سا ہے؟",
+        "sd": "مئي جون جي سخت گرميءَ ۾ ٻاهر ڪم ڪرڻ جو محفوظ وقت ڪهڙو آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "At 2:00 PM under direct sun",
+            "ur": "دوپہر ۲ بجے تیز دھوپ میں",
+            "sd": "منجهند ۲ وڳي تيز اس ۾"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Early morning or late afternoon",
+            "ur": "صبح سویرے یا شام کے وقت",
+            "sd": "صبح سوير يا شام جو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Without drinking any water",
+            "ur": "بغیر پانی پیے",
+            "sd": "پاڻي پيئڻ بنا"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Avoid peak midday sun.",
+          "ur": "دوپہر کی تیز دھوپ سے بچیں۔",
+          "sd": "منجهند جي تيز اس کان بچو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Working early morning or late afternoon reduces heatstroke risk.",
+        "ur": "صبح یا شام کو کام کرنے سے لو لگنے کا خطرہ کم ہوتا ہے۔",
+        "sd": "صبح يا شام ڪم ڪرڻ سان گرميءَ جو خطرو گهٽجي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Working early morning or late afternoon reduces heatstroke risk.",
+        "ur": "صبح یا شام کو کام کرنے سے لو لگنے کا خطرہ کم ہوتا ہے۔",
+        "sd": "صبح يا شام ڪم ڪرڻ سان گرميءَ جو خطرو گهٽجي ٿو."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review the Core Idea",
+      "ur": "آئیے بنیادی بات دہرائیں",
+      "sd": "اچو ته بنيادي ڳالهه دهرايون"
+    },
+    "explanation": {
+      "en": "Pakistan experiences hot summers (May–June), monsoon rains (July–September), mild autumn (October–November), cool winters (December–February), and pleasant spring (March–April). Weather shapes what we wear, how we store water, and when crops are sown.",
+      "ur": "پاکستان میں شدید گرمی (مئی تا جون)، مون سون بارشیں (جولائی تا ستمبر)، خزاں (اکتوبر تا نومبر)، سردی (دسمبر تا فروری) اور بہار (مارچ تا اپریل) کے موسم آتے ہیں۔ موسم ہمارے لباس اور فصلوں کی بوائی طے کرتا ہے۔",
+      "sd": "پاڪستان ۾ سخت گرمي (مئي–جون)، مون سون برساتون (جولاءِ–سيپٽمبر)، خزان، سيارو ۽ بهار جون موسمون اچن ٿيون. موسم اسان جي لباس ۽ فصلن جي پوکائي طئي ڪري ٿي."
+    },
+    "example": {
+      "en": "Monsoon rains refill rivers and reservoirs but can also bring flash floods.",
+      "ur": "مون سون بارشیں دریا اور ڈیم بھرتی ہیں مگر سیلاب کا خطرہ بھی لا سکتی ہیں۔",
+      "sd": "مون سون برساتون درياهه ڀرين ٿيون پر ٻوڏ جو خطرو به آڻي سگهن ٿيون."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "Pakistan Meteorological Department (PMD) Seasonal Overview",
+    "Single National Curriculum (SNC) General Science"
+  ]
+}
