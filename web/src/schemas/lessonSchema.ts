@@ -9,6 +9,13 @@ export const LocalizedStringSchema = z.object({
 
 export type LocalizedString = z.infer<typeof LocalizedStringSchema>;
 
+export const SpeechHintSchema = z.object({
+  hi: z.string().optional(),
+  en: z.string().optional(),
+});
+
+export type SpeechHint = z.infer<typeof SpeechHintSchema>;
+
 /**
  * Rule 3: Never silently fall back to English if ur or sd is missing.
  * Show an explicit "Not yet translated" marker instead.
@@ -70,6 +77,7 @@ export const WorkedExampleSchema = z.object({
 const BaseExerciseFields = {
   id: z.string().min(1),
   prompt: LocalizedStringSchema,
+  speech: SpeechHintSchema.optional(),
   hints: z.array(LocalizedStringSchema).min(1),
   explanationRight: LocalizedStringSchema,
   explanationWrong: LocalizedStringSchema,
@@ -166,6 +174,7 @@ export const LessonSchema = z.object({
   skills: z.array(z.string().min(1)).min(1),
   title: LocalizedStringSchema,
   objective: LocalizedStringSchema,
+  speech: SpeechHintSchema.optional(),
   explain: z.array(ExplainBlockSchema).min(2),
   workedExample: WorkedExampleSchema,
   practice: z.array(ExerciseItemSchema).min(4).max(6),

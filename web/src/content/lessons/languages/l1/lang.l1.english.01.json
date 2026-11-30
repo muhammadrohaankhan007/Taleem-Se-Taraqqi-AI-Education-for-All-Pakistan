@@ -667,5 +667,9 @@
     ]
   },
   "review_status": "ai_draft",
-  "sources": []
+  "sources": [],
+  "speech": {
+    "hi": "रोज़मर्रा के अंग्रेज़ी शब्द और साइन बोर्ड पढ़ना: ओपन, क्लोज़्ड, वाटर, हॉस्पिटल।",
+    "en": "Reading everyday English words and signs: Open, Closed, Water, Hospital."
+  }
 }

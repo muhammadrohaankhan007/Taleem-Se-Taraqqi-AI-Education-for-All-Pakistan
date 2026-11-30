@@ -1,8 +1,9 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { useLanguage } from '../context/LanguageContext';
 import { useAuth } from '../context/AuthContext';
+import { tts } from '../services/tts';
 import type { Language } from '../types';
 import { HelpCircle, Settings, LogIn } from 'lucide-react';
 
@@ -10,7 +11,11 @@ interface Props {
   onOpenLimits: () => void;
 }
 
-const LANG_OPTIONS: { code: Language; key: 'langNativeUr' | 'langNativeSd' | 'langNativeEn'; fontClass: string }[] = [
+const LANG_OPTIONS: {
+  code: Language;
+  key: 'langNativeUr' | 'langNativeSd' | 'langNativeEn';
+  fontClass: string;
+}[] = [
   { code: 'ur', key: 'langNativeUr', fontClass: 'font-urdu-naskh' },
   { code: 'sd', key: 'langNativeSd', fontClass: 'font-sindhi' },
   { code: 'en', key: 'langNativeEn', fontClass: 'font-sans' },
@@ -22,26 +27,30 @@ export const AppHeader: React.FC<Props> = ({ onOpenLimits }) => {
   const { user, activeProfile } = useAuth();
   const location = useLocation();
 
+  const isLessonFocus = location.pathname.startsWith('/lesson/');
+
+  useEffect(() => {
+    tts.setActiveProfileKey(activeProfile?.id);
+  }, [activeProfile?.id]);
+
   return (
     <header className="sticky top-0 z-40 bg-[#FAF8F4]/95 backdrop-blur-md border-b border-stone-200">
-      <div className="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div className="max-w-5xl mx-auto px-4 py-2.5 flex flex-wrap items-center justify-between gap-3">
         {/* Masthead Brand */}
         <Link
           to={user && activeProfile?.onboardingComplete ? '/home' : '/'}
-          className="flex items-center gap-2.5 text-stone-900 hover:text-teal-900 transition-colors min-h-[48px]"
+          className="flex items-center gap-2.5 text-stone-900 hover:text-teal-900 transition-colors min-h-[44px]"
         >
           <span
             aria-hidden="true"
-            className="w-9 h-9 rounded-lg bg-teal-900 text-stone-50 flex items-center justify-center font-serif font-bold text-lg"
+            className="w-8 h-8 rounded-lg bg-teal-900 text-stone-50 flex items-center justify-center font-serif font-bold text-base"
           >
             ت
           </span>
-          <span className="font-bold text-base sm:text-lg tracking-tight">
-            {t('appName')}
-          </span>
+          <span className="font-bold text-base tracking-tight">{t('appName')}</span>
         </Link>
 
-        {/* Global Language Switcher (always visible on every screen) */}
+        {/* Global Language Switcher */}
         <div
           role="group"
           aria-label={t('changeLanguage')}
@@ -58,9 +67,9 @@ export const AppHeader: React.FC<Props> = ({ onOpenLimits }) => {
                 data-testid={`lang-btn-${opt.code}`}
                 aria-pressed={active}
                 onClick={() => setLang(opt.code)}
-                className={`min-h-[40px] px-3 py-1.5 rounded-lg text-xs font-bold transition-colors ${opt.fontClass} ${
+                className={`min-h-[44px] px-3 py-1 rounded-lg text-sm font-bold transition-colors ${opt.fontClass} ${
                   active
-                    ? 'bg-teal-900 text-white shadow-xs'
+                    ? 'bg-teal-900 text-white'
                     : 'text-stone-700 hover:bg-white hover:text-stone-950'
                 }`}
               >
@@ -70,9 +79,9 @@ export const AppHeader: React.FC<Props> = ({ onOpenLimits }) => {
           })}
         </div>
 
-        {/* Right Controls */}
+        {/* Right Controls (hidden nav links in Lesson Focus Mode) */}
         <div className="flex items-center gap-2">
-          {user && activeProfile?.onboardingComplete && (
+          {!isLessonFocus && user && activeProfile?.onboardingComplete && (
             <nav aria-label={t('navHome')} className="hidden md:flex items-center gap-1">
               {[
                 { to: '/home', label: t('navHome') },
@@ -85,9 +94,9 @@ export const AppHeader: React.FC<Props> = ({ onOpenLimits }) => {
                   <Link
                     key={item.to}
                     to={item.to}
-                    className={`px-3 py-2 rounded-lg text-xs font-semibold transition-colors min-h-[40px] flex items-center ${
+                    className={`px-3 py-2 rounded-lg text-sm font-semibold transition-colors min-h-[44px] flex items-center ${
                       isActive
-                        ? 'bg-teal-50 text-teal-900 border border-teal-200'
+                        ? 'bg-teal-50 text-teal-950 border border-teal-200'
                         : 'text-stone-700 hover:bg-stone-100'
                     }`}
                   >
@@ -102,16 +111,18 @@ export const AppHeader: React.FC<Props> = ({ onOpenLimits }) => {
             <Link
               to="/settings"
               data-testid="nav-settings-link"
-              className="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-white border border-stone-200 hover:border-teal-700 text-stone-800 text-xs font-bold min-h-[44px]"
+              title={t('navSettings')}
+              className="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-white border border-stone-200 hover:border-teal-700 text-stone-800 text-sm font-semibold min-h-[44px]"
             >
               <Settings className="w-4 h-4 text-teal-800" />
               <span className="hidden sm:inline">{activeProfile?.name || user.displayName}</span>
+              <span className="sr-only">{t('navSettings')}</span>
             </Link>
           ) : (
             <Link
               to="/auth"
               data-testid="nav-signin-link"
-              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-teal-900 hover:bg-teal-950 text-white text-xs font-bold min-h-[44px]"
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-teal-900 hover:bg-teal-950 text-white text-sm font-semibold min-h-[44px]"
             >
               <LogIn className="w-4 h-4" />
               <span>{t('navSignIn')}</span>
@@ -131,15 +142,22 @@ export const AppHeader: React.FC<Props> = ({ onOpenLimits }) => {
         </div>
       </div>
 
-      {/* Section 9.8: Visible AI-draft badge on Urdu and Sindhi screens */}
-      {lang !== 'en' && (
-        <div
-          data-testid="ai-draft-banner"
-          className="bg-amber-50 border-t border-amber-200 px-4 py-1 text-center text-[11px] font-semibold text-amber-900"
-        >
-          {t('aiDraftBadge')}
+      {/* Single consolidated honesty & draft status line across the app */}
+      <div
+        data-testid="ai-draft-banner"
+        className="bg-stone-100 border-t border-stone-200 px-4 py-1.5 text-xs text-stone-700"
+      >
+        <div className="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-2">
+          <span>{t('statusBarDraft')}</span>
+          <button
+            type="button"
+            onClick={onOpenLimits}
+            className="text-teal-900 font-semibold underline hover:text-teal-950"
+          >
+            {t('statusBarDetails')}
+          </button>
         </div>
-      )}
+      </div>
     </header>
   );
 };

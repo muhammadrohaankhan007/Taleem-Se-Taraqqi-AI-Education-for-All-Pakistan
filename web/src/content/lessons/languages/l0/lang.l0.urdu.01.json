@@ -4,7 +4,9 @@
   "level": "L0",
   "order": 1,
   "prerequisites": [],
-  "skills": ["lang.urdu.letters.alif_to_jeem"],
+  "skills": [
+    "lang.urdu.letters.alif_to_jeem"
+  ],
   "title": {
     "en": "Urdu Letters & Sounds: Alif to Jeem (ا، ب، پ، ت، ج)",
     "ur": "اردو حروف اور آوازیں: الف سے جیم تک (ا، ب، پ، ت، ج)",
@@ -97,10 +99,38 @@
         "sd": "ڪهڙي اکر جي هيٺ ٽي نقطا هوندا آهن ۽ ان سان اردو لفظ 'پاني' شروع ٿئي ٿو؟"
       },
       "options": [
-        { "id": "a", "label": { "en": "ب", "ur": "ب", "sd": "ب" } },
-        { "id": "b", "label": { "en": "پ", "ur": "پ", "sd": "پ" } },
-        { "id": "c", "label": { "en": "ت", "ur": "ت", "sd": "ت" } },
-        { "id": "d", "label": { "en": "ج", "ur": "ج", "sd": "ج" } }
+        {
+          "id": "a",
+          "label": {
+            "en": "ب",
+            "ur": "ب",
+            "sd": "ب"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "پ",
+            "ur": "پ",
+            "sd": "پ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "ت",
+            "ur": "ت",
+            "sd": "ت"
+          }
+        },
+        {
+          "id": "d",
+          "label": {
+            "en": "ج",
+            "ur": "ج",
+            "sd": "ج"
+          }
+        }
       ],
       "answer": "b",
       "hints": [
@@ -124,6 +154,9 @@
         "en": "Check the dots: ب has 1 below, ت has 2 above, and پ has 3 below.",
         "ur": "نقطے دوبارہ دیکھیں: ب کے نیچے ۱، ت کے اوپر ۲ اور پ کے نیچے ۳ نقطے ہوتے ہیں۔",
         "sd": "نقطا وري ڏسو: ب هيٺ ۱، ت مٿي ۲ ۽ پ هيٺ ۳ نقطا هوندا آهن."
+      },
+      "speech": {
+        "hi": "किस हर्फ़ के नीचे तीन नुक़्ते होते हैं और इससे पानी शुरू होता है?"
       }
     },
     {
@@ -137,18 +170,42 @@
       "pairs": [
         {
           "id": "m1",
-          "left": { "en": "ب", "ur": "ب", "sd": "ب" },
-          "right": { "en": "بکری (goat)", "ur": "بکری", "sd": "بڪري (بکری)" }
+          "left": {
+            "en": "ب",
+            "ur": "ب",
+            "sd": "ب"
+          },
+          "right": {
+            "en": "بکری (goat)",
+            "ur": "بکری",
+            "sd": "بڪري (بکری)"
+          }
         },
         {
           "id": "m2",
-          "left": { "en": "ت", "ur": "ت", "sd": "ت" },
-          "right": { "en": "تالا (lock)", "ur": "تالا", "sd": "تالو (تالا)" }
+          "left": {
+            "en": "ت",
+            "ur": "ت",
+            "sd": "ت"
+          },
+          "right": {
+            "en": "تالا (lock)",
+            "ur": "تالا",
+            "sd": "تالو (تالا)"
+          }
         },
         {
           "id": "m3",
-          "left": { "en": "ج", "ur": "ج", "sd": "ج" },
-          "right": { "en": "جوتا (shoe)", "ur": "جوتا", "sd": "جوتو (جوتا)" }
+          "left": {
+            "en": "ج",
+            "ur": "ج",
+            "sd": "ج"
+          },
+          "right": {
+            "en": "جوتا (shoe)",
+            "ur": "جوتا",
+            "sd": "جوتو (جوتا)"
+          }
         }
       ],
       "hints": [
@@ -167,6 +224,9 @@
         "en": "Listen to the first letter on the right: بکری starts with ب، تالا with ت، جوتا with ج.",
         "ur": "ہر لفظ کا پہلا حرف دیکھیں: بکری (ب)، تالا (ت)، جوتا (ج)۔",
         "sd": "هر لفظ جو پهريون اکر ڏسو: بکری (ب)، تالا (ت)، جوتا (ج)."
+      },
+      "speech": {
+        "hi": "हर उर्दू हर्फ़ को उसके लफ़्ज़ से मिलाएँ: बकरी, ताला, जूता।"
       }
     },
     {
@@ -178,14 +238,60 @@
         "sd": "هنن اکرن کي نقطن جي جاءِ موجب الڳ ڪريو:"
       },
       "buckets": [
-        { "id": "below", "label": { "en": "Dots below", "ur": "نقطے نیچے", "sd": "نقطا هيٺ" } },
-        { "id": "above_or_none", "label": { "en": "Dots above or no dot", "ur": "نقطے اوپر یا بغیر نقطہ", "sd": "نقطا مٿي يا بنا نقطي" } }
+        {
+          "id": "below",
+          "label": {
+            "en": "Dots below",
+            "ur": "نقطے نیچے",
+            "sd": "نقطا هيٺ"
+          }
+        },
+        {
+          "id": "above_or_none",
+          "label": {
+            "en": "Dots above or no dot",
+            "ur": "نقطے اوپر یا بغیر نقطہ",
+            "sd": "نقطا مٿي يا بنا نقطي"
+          }
+        }
       ],
       "cards": [
-        { "id": "c1", "label": { "en": "ب", "ur": "ب", "sd": "ب" }, "bucketId": "below" },
-        { "id": "c2", "label": { "en": "پ", "ur": "پ", "sd": "پ" }, "bucketId": "below" },
-        { "id": "c3", "label": { "en": "ت", "ur": "ت", "sd": "ت" }, "bucketId": "above_or_none" },
-        { "id": "c4", "label": { "en": "ا", "ur": "ا", "sd": "ا" }, "bucketId": "above_or_none" }
+        {
+          "id": "c1",
+          "label": {
+            "en": "ب",
+            "ur": "ب",
+            "sd": "ب"
+          },
+          "bucketId": "below"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "پ",
+            "ur": "پ",
+            "sd": "پ"
+          },
+          "bucketId": "below"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "ت",
+            "ur": "ت",
+            "sd": "ت"
+          },
+          "bucketId": "above_or_none"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "ا",
+            "ur": "ا",
+            "sd": "ا"
+          },
+          "bucketId": "above_or_none"
+        }
       ],
       "hints": [
         {
@@ -203,6 +309,9 @@
         "en": "Check carefully: ب (1 below) and پ (3 below) go in 'Dots below'; ت and ا go in the other group.",
         "ur": "دوبارہ دیکھیں: ب اور پ کے نقطے نیچے ہیں، جبکہ ت اور الف دوسرے خانے میں آئیں گے۔",
         "sd": "وري ڏسو: ب ۽ پ هيٺ نقطن واري گروپ ۾ ۽ ت ۽ الف ٻئي گروپ ۾."
+      },
+      "speech": {
+        "hi": "इन हुरूफ़ को नुक़्तों की जगह के मुताबिक़ अलग करें।"
       }
     },
     {
@@ -214,12 +323,45 @@
         "sd": "هنن چئن اردو اکرن کي صحيح الفابيٽ ترتيب ۾ رکو:"
       },
       "items": [
-        { "id": "i3", "label": { "en": "پ", "ur": "پ", "sd": "پ" } },
-        { "id": "i1", "label": { "en": "ا", "ur": "ا", "sd": "ا" } },
-        { "id": "i4", "label": { "en": "ت", "ur": "ت", "sd": "ت" } },
-        { "id": "i2", "label": { "en": "ب", "ur": "ب", "sd": "ب" } }
+        {
+          "id": "i3",
+          "label": {
+            "en": "پ",
+            "ur": "پ",
+            "sd": "پ"
+          }
+        },
+        {
+          "id": "i1",
+          "label": {
+            "en": "ا",
+            "ur": "ا",
+            "sd": "ا"
+          }
+        },
+        {
+          "id": "i4",
+          "label": {
+            "en": "ت",
+            "ur": "ت",
+            "sd": "ت"
+          }
+        },
+        {
+          "id": "i2",
+          "label": {
+            "en": "ب",
+            "ur": "ب",
+            "sd": "ب"
+          }
+        }
       ],
-      "correctOrder": ["i1", "i2", "i3", "i4"],
+      "correctOrder": [
+        "i1",
+        "i2",
+        "i3",
+        "i4"
+      ],
       "hints": [
         {
           "en": "The Urdu alphabet always begins with ا, followed by ب.",
@@ -236,6 +378,9 @@
         "en": "Remember the sequence: ا comes first, then ب (1 dot), پ (3 dots), ت (2 dots above).",
         "ur": "درست ترتیب یاد رکھیں: ا، ب، پ، ت۔",
         "sd": "صحيح ترتيب ياد رکو: ا، ب، پ، ت."
+      },
+      "speech": {
+        "hi": "अलिफ़, बे, पे, ते को सही तरतीब में लगाएँ।"
       }
     }
   ],
@@ -249,14 +394,49 @@
         "sd": "ڪهڙو اکر سڌي ليڪ جهڙو آهي ۽ ان تي ڪو نقطو ناهي؟"
       },
       "options": [
-        { "id": "a", "label": { "en": "ا", "ur": "ا", "sd": "ا" } },
-        { "id": "b", "label": { "en": "ب", "ur": "ب", "sd": "ب" } },
-        { "id": "c", "label": { "en": "ت", "ur": "ت", "sd": "ت" } }
+        {
+          "id": "a",
+          "label": {
+            "en": "ا",
+            "ur": "ا",
+            "sd": "ا"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "ب",
+            "ur": "ب",
+            "sd": "ب"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "ت",
+            "ur": "ت",
+            "sd": "ت"
+          }
+        }
       ],
       "answer": "a",
-      "hints": [{ "en": "It is the very first letter of the Urdu alphabet.", "ur": "یہ اردو کا سب سے پہلا حرف ہے۔", "sd": "هي اردو جو پهريون اکر آهي." }],
-      "explanationRight": { "en": "Correct! Alif (ا) is a straight vertical line with no dots.", "ur": "درست! الف (ا) سیدھا ہوتا ہے اور بغیر نقطے کے۔", "sd": "صحيح! الف (ا) سڌو ۽ بنا نقطي آهي." },
-      "explanationWrong": { "en": "Alif (ا) is the straight letter without dots.", "ur": "الف (ا) بغیر نقطے والا سیدھا حرف ہے۔", "sd": "الف (ا) بنا نقطي سڌو اکر آهي." }
+      "hints": [
+        {
+          "en": "It is the very first letter of the Urdu alphabet.",
+          "ur": "یہ اردو کا سب سے پہلا حرف ہے۔",
+          "sd": "هي اردو جو پهريون اکر آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! Alif (ا) is a straight vertical line with no dots.",
+        "ur": "درست! الف (ا) سیدھا ہوتا ہے اور بغیر نقطے کے۔",
+        "sd": "صحيح! الف (ا) سڌو ۽ بنا نقطي آهي."
+      },
+      "explanationWrong": {
+        "en": "Alif (ا) is the straight letter without dots.",
+        "ur": "الف (ا) بغیر نقطے والا سیدھا حرف ہے۔",
+        "sd": "الف (ا) بنا نقطي سڌو اکر آهي."
+      }
     },
     {
       "id": "lang.l0.urdu.01.q2",
@@ -267,14 +447,49 @@
         "sd": "اردو لفظ 'جوتا' ڪهڙي اکر سان شروع ٿئي ٿو؟"
       },
       "options": [
-        { "id": "a", "label": { "en": "ب", "ur": "ب", "sd": "ب" } },
-        { "id": "b", "label": { "en": "ج", "ur": "ج", "sd": "ج" } },
-        { "id": "c", "label": { "en": "پ", "ur": "پ", "sd": "پ" } }
+        {
+          "id": "a",
+          "label": {
+            "en": "ب",
+            "ur": "ب",
+            "sd": "ب"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "ج",
+            "ur": "ج",
+            "sd": "ج"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "پ",
+            "ur": "پ",
+            "sd": "پ"
+          }
+        }
       ],
       "answer": "b",
-      "hints": [{ "en": "Listen for the 'j' sound.", "ur": "'ج' کی آواز پہچانیں۔", "sd": "'ج' جو آواز سڃاڻو." }],
-      "explanationRight": { "en": "Yes! ج makes the 'j' sound in جوتا.", "ur": "شاباش! جوتا 'ج' سے شروع ہوتا ہے۔", "sd": "شاباس! جوتا 'ج' سان شروع ٿئي ٿو." },
-      "explanationWrong": { "en": "جوتا starts with ج ('j'), not ب or پ.", "ur": "جوتا 'ج' سے شروع ہوتا ہے۔", "sd": "جوتا 'ج' سان شروع ٿئي ٿو." }
+      "hints": [
+        {
+          "en": "Listen for the 'j' sound.",
+          "ur": "'ج' کی آواز پہچانیں۔",
+          "sd": "'ج' جو آواز سڃاڻو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Yes! ج makes the 'j' sound in جوتا.",
+        "ur": "شاباش! جوتا 'ج' سے شروع ہوتا ہے۔",
+        "sd": "شاباس! جوتا 'ج' سان شروع ٿئي ٿو."
+      },
+      "explanationWrong": {
+        "en": "جوتا starts with ج ('j'), not ب or پ.",
+        "ur": "جوتا 'ج' سے شروع ہوتا ہے۔",
+        "sd": "جوتا 'ج' سان شروع ٿئي ٿو."
+      }
     },
     {
       "id": "lang.l0.urdu.01.q3",
@@ -285,14 +500,49 @@
         "sd": "اکر 'ت' جا ڪيترا نقطا هوندا آهن ۽ ڪٿي هوندا آهن؟"
       },
       "options": [
-        { "id": "a", "label": { "en": "Two dots above", "ur": "اوپر دو نقطے", "sd": "مٿي ٻه نقطا" } },
-        { "id": "b", "label": { "en": "One dot below", "ur": "نیچے ایک نقطہ", "sd": "هيٺ هڪ نقطو" } },
-        { "id": "c", "label": { "en": "Three dots below", "ur": "نیچے تین نقطے", "sd": "هيٺ ٽي نقطا" } }
+        {
+          "id": "a",
+          "label": {
+            "en": "Two dots above",
+            "ur": "اوپر دو نقطے",
+            "sd": "مٿي ٻه نقطا"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "One dot below",
+            "ur": "نیچے ایک نقطہ",
+            "sd": "هيٺ هڪ نقطو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Three dots below",
+            "ur": "نیچے تین نقطے",
+            "sd": "هيٺ ٽي نقطا"
+          }
+        }
       ],
       "answer": "a",
-      "hints": [{ "en": "Compare ب (below) with ت (above).", "ur": "ب اور ت کے نقطوں کی جگہ یاد کریں۔", "sd": "ب ۽ ت جي نقطن جي جاءِ ياد ڪريو." }],
-      "explanationRight": { "en": "Correct! ت always has two dots above.", "ur": "درست! ت کے اوپر دو نقطے ہوتے ہیں۔", "sd": "صحيح! ت جي مٿي ٻه نقطا هوندا آهن." },
-      "explanationWrong": { "en": "ت has two dots above; ب has one below and پ has three below.", "ur": "ت کے اوپر دو نقطے ہوتے ہیں۔", "sd": "ت جي مٿي ٻه نقطا هوندا آهن." }
+      "hints": [
+        {
+          "en": "Compare ب (below) with ت (above).",
+          "ur": "ب اور ت کے نقطوں کی جگہ یاد کریں۔",
+          "sd": "ب ۽ ت جي نقطن جي جاءِ ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! ت always has two dots above.",
+        "ur": "درست! ت کے اوپر دو نقطے ہوتے ہیں۔",
+        "sd": "صحيح! ت جي مٿي ٻه نقطا هوندا آهن."
+      },
+      "explanationWrong": {
+        "en": "ت has two dots above; ب has one below and پ has three below.",
+        "ur": "ت کے اوپر دو نقطے ہوتے ہیں۔",
+        "sd": "ت جي مٿي ٻه نقطا هوندا آهن."
+      }
     },
     {
       "id": "lang.l0.urdu.01.q4",
@@ -303,14 +553,49 @@
         "sd": "جيڪڏهن هڪ شڪل جي هيٺ رڳو هڪ نقطو هجي ته اهو ڪهڙو اکر آهي؟"
       },
       "options": [
-        { "id": "a", "label": { "en": "پ", "ur": "پ", "sd": "پ" } },
-        { "id": "b", "label": { "en": "ب", "ur": "ب", "sd": "ب" } },
-        { "id": "c", "label": { "en": "ت", "ur": "ت", "sd": "ت" } }
+        {
+          "id": "a",
+          "label": {
+            "en": "پ",
+            "ur": "پ",
+            "sd": "پ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "ب",
+            "ur": "ب",
+            "sd": "ب"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "ت",
+            "ur": "ت",
+            "sd": "ت"
+          }
+        }
       ],
       "answer": "b",
-      "hints": [{ "en": "Think of بکری (goat).", "ur": "لفظ 'بکری' یاد کریں۔", "sd": "لفظ 'بڪري' ياد ڪريو." }],
-      "explanationRight": { "en": "Right! One dot below is ب.", "ur": "شاباش! نیچے ایک نقطے والا حرف 'ب' ہے۔", "sd": "شاباس! هيٺ هڪ نقطي وارو اکر 'ب' آهي." },
-      "explanationWrong": { "en": "One dot below is ب (b).", "ur": "نیچے ایک نقطہ 'ب' کی پہچان ہے۔", "sd": "هيٺ هڪ نقطو 'ب' جي سڃاڻپ آهي." }
+      "hints": [
+        {
+          "en": "Think of بکری (goat).",
+          "ur": "لفظ 'بکری' یاد کریں۔",
+          "sd": "لفظ 'بڪري' ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Right! One dot below is ب.",
+        "ur": "شاباش! نیچے ایک نقطے والا حرف 'ب' ہے۔",
+        "sd": "شاباس! هيٺ هڪ نقطي وارو اکر 'ب' آهي."
+      },
+      "explanationWrong": {
+        "en": "One dot below is ب (b).",
+        "ur": "نیچے ایک نقطہ 'ب' کی پہچان ہے۔",
+        "sd": "هيٺ هڪ نقطو 'ب' جي سڃاڻپ آهي."
+      }
     },
     {
       "id": "lang.l0.urdu.01.q5",
@@ -321,14 +606,49 @@
         "sd": "ڪهڙو روزمره لفظ 'پ' سان شروع ٿئي ٿو؟"
       },
       "options": [
-        { "id": "a", "label": { "en": "پانی (water)", "ur": "پانی", "sd": "پاني (پانی)" } },
-        { "id": "b", "label": { "en": "تالا (lock)", "ur": "تالا", "sd": "تالو (تالا)" } },
-        { "id": "c", "label": { "en": "بکری (goat)", "ur": "بکری", "sd": "بڪري (بکری)" } }
+        {
+          "id": "a",
+          "label": {
+            "en": "پانی (water)",
+            "ur": "پانی",
+            "sd": "پاني (پانی)"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "تالا (lock)",
+            "ur": "تالا",
+            "sd": "تالو (تالا)"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "بکری (goat)",
+            "ur": "بکری",
+            "sd": "بڪري (بکری)"
+          }
+        }
       ],
       "answer": "a",
-      "hints": [{ "en": "Look for three dots below the first letter on the right.", "ur": "دائیں طرف پہلے حرف کے نیچے تین نقطے تلاش کریں۔", "sd": "ساڄي پاسي پهرين اکر جي هيٺ ٽي نقطا ڏسو." }],
-      "explanationRight": { "en": "Excellent! پانی starts with پ.", "ur": "بہترین! 'پانی' حرف 'پ' سے شروع ہوتا ہے۔", "sd": "بهترين! 'پاني' اکر 'پ' سان شروع ٿئي ٿو." },
-      "explanationWrong": { "en": "پانی starts with پ; تالا starts with ت and بکری starts with ب.", "ur": "'پانی' حرف 'پ' سے شروع ہوتا ہے۔", "sd": "'پاني' اکر 'پ' سان شروع ٿئي ٿو." }
+      "hints": [
+        {
+          "en": "Look for three dots below the first letter on the right.",
+          "ur": "دائیں طرف پہلے حرف کے نیچے تین نقطے تلاش کریں۔",
+          "sd": "ساڄي پاسي پهرين اکر جي هيٺ ٽي نقطا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Excellent! پانی starts with پ.",
+        "ur": "بہترین! 'پانی' حرف 'پ' سے شروع ہوتا ہے۔",
+        "sd": "بهترين! 'پاني' اکر 'پ' سان شروع ٿئي ٿو."
+      },
+      "explanationWrong": {
+        "en": "پانی starts with پ; تالا starts with ت and بکری starts with ب.",
+        "ur": "'پانی' حرف 'پ' سے شروع ہوتا ہے۔",
+        "sd": "'پاني' اکر 'پ' سان شروع ٿئي ٿو."
+      }
     }
   ],
   "remediation": {
@@ -348,8 +668,17 @@
       "sd": "پاني = پ (هيٺ ۳ نقطا)، تالو = ت (مٿي ۲ نقطا)."
     }
   },
-  "districtContext": { "uses": ["livelihoods"] },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
   "illustrativeCurrencyNote": false,
   "review_status": "ai_draft",
-  "sources": ["PCTB Primary Urdu Qaida Curriculum (General Phonetics)"]
+  "sources": [
+    "PCTB Primary Urdu Qaida Curriculum (General Phonetics)"
+  ],
+  "speech": {
+    "hi": "उर्दू हुरूफ़ और आवाज़ें: अलिफ़, बे, पे, ते, जीम। आम, बकरी, पानी, ताला, जूता।"
+  }
 }

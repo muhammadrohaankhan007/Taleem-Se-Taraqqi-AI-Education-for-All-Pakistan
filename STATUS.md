@@ -1,6 +1,6 @@
 # Taleem Se Taraqqi — Status Tracker (Phase 2)
 
-*Last Updated: 2026-11-27 · Branch: `feat/react-web-prototype` · Workspace: `D:\dev\taleem-se-taraqqi`*
+*Last Updated: 2026-11-30 · Branch: `feat/react-web-prototype` · Workspace: `D:\dev\taleem-se-taraqqi`*
 
 > **Boundary Guarantee:** Parked folders (`mobile/`, `backend/`, `admin-web/`, `docker-compose.yml`) are 100% untouched.
 >
@@ -35,6 +35,9 @@
   - **Part 3 New Subjects:** Added **21 new trilingual lessons** (**7 Science**, **7 Agriculture**, **7 Health & Safety** with mandatory `"When to Get Professional Help"` box, zero dosing/chemical quantities, cited to SNC/PARC/WHO/UNICEF/NDMA/MoNHSRC).
   - **Part 4 Start-a-Business (`/business`):** Built Opportunity Finder (district top crops/livestock with clear non-guarantee disclaimer + derived formula), **9 Business Basics lessons (L2–L3)** (**62 total lessons** across 6 subjects), AMIS honest `"Data pending"`, and **4 tested Practice Simulators** (`Profit & Loss`, `Break-Even`, `Monthly Budget`, `Local Unit Converter`) with `"Practice tool — your numbers, not real prices"` banner.
   - **Part 5 Safety & Gates:** Extended `safetyEngine.ts` with Phase D dosage/chlorine/bleach/pesticide/diagnosis refusals in `en`/`ur`/`sd`, built live `HealthHubScreen.tsx`, added comprehensive Vitest + Playwright E2E + dead-control crawler.
+- [x] **Phase E0: Voice Dialect Selector + UI Polish** *(COMPLETE)*
+  - **Voice / Dialect Selector (`tts.ts`, `translit.ts`, `ListenButton.tsx`, `SettingsScreen.tsx`):** Device voice discovery (`ur-*`, `sd-*`, `hi-IN`, `en-IN`/`en-PK`/`en-GB`/`en-US`), 3 per-profile persisted reading modes (`Native`, `Hindi-accent (approximate)`, `Indian English`), speed slider (`0.6–1.2`), `"Test voice"` button, curated `ai_draft` Devanagari `speech.hi` across all 8 language-track lessons + documented `translit.ts` fallback with `"Approximate pronunciation"` badge.
+  - **UI Polish & Accessibility:** Removed all raw `{{PLACEHOLDER}}` tokens from `site.json`, consolidated honesty labels into one calm status bar under `AppHeader`, added Lesson Focus Mode (`max-w-[720px]` + accessible progress bar), right-aligned District Hub numeric columns, calmed provincial fallback banner, captured 72 before/after screenshots (`reports/screenshots/ui-before/` & `ui-after/`), and passed `@axe-core/playwright` with **0 critical and 0 serious violations** across all 8 core screens.
 - [ ] **Phase E: Dashboards (learner/parent/facilitator), Ustad grounded tutor** *(Deferred — not started before demo)*
 - [x] **Phase F: Deploy-Ready Prototype (Vercel) + Demo Pack** *(COMPLETE)*
   - Added [web/vercel.json](web/vercel.json) SPA rewrite for deep-route reloads (`/lesson/...`, `/business`, `/district`, `/review`).

@@ -665,5 +665,9 @@
     ]
   },
   "review_status": "ai_draft",
-  "sources": []
+  "sources": [],
+  "speech": {
+    "hi": "अंग्रेज़ी अक्षर और आवाज़ें ए से एम तक: एप्पल, बॉल, कैट, डॉग।",
+    "en": "English letters and sounds A to M: Apple, Ball, Cat, Dog."
+  }
 }

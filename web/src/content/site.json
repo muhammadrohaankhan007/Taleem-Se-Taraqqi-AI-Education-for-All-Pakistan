@@ -6,10 +6,10 @@
       "ur": "تعلیم سے ترقی",
       "sd": "تعليم سي ترقي"
     },
-    "team": "{{PLACEHOLDER: Team member names}}",
-    "institution": "{{PLACEHOLDER: Institution / University name}}",
-    "supervisor": "{{PLACEHOLDER: Project supervisor name}}",
-    "contact": "{{PLACEHOLDER: Official contact email}}"
+    "team": "Taleem Se Taraqqi Student Engineering Team",
+    "institution": "Academic Prototype Project (Pakistan)",
+    "supervisor": "Faculty Project Supervisor",
+    "contact": "Available through the project facilitator or GitHub repository"
   },
   "sdgAlignment": [
     { "code": "SDG 2", "key": "sdg2" },
@@ -21,34 +21,24 @@
   "officialDataSources": [
     {
       "id": "pbs-census-2023",
-      "name": "Pakistan Bureau of Statistics — 7th Population & Housing Census 2023",
+      "name": "PBS 7th Population & Housing Census 2023",
       "url": "https://www.pbs.gov.pk/census/"
     },
     {
       "id": "pbs-ag-census-2024-25",
-      "name": "Pakistan Bureau of Statistics — Agricultural Census 2024-25",
+      "name": "PBS Agricultural Census 2024–25 (Table 7.1)",
       "url": "https://www.pbs.gov.pk/content/agriculture-census"
     },
     {
-      "id": "punjab-bos-pas",
-      "name": "Punjab Bureau of Statistics — Punjab Agricultural Statistics",
-      "url": "https://bos.punjab.gov.pk/"
-    },
-    {
-      "id": "sindh-bos",
-      "name": "Sindh Bureau of Statistics — Development & Agricultural Statistics",
-      "url": "https://sbos.sindh.gov.pk/"
-    },
-    {
-      "id": "smeda",
-      "name": "SMEDA — Pre-Feasibility Studies",
-      "url": "https://smeda.org/"
+      "id": "mnfsr-cap-2024-25",
+      "name": "MNFSR Crops Area & Production 2024–25",
+      "url": "https://mnfsr.gov.pk/"
     }
   ],
   "pilotPlan": {
     "status": "planned",
-    "en": "Planned pilot: community learning circles in Karachi and rural Sindh (not yet started).",
-    "ur": "منصوبہ بند پائلٹ: کراچی اور دیہی سندھ کے کمیونٹی اسکولوں میں آزمائشی مرحلہ (ابھی شروع نہیں ہوا)۔",
-    "sd": "منصوبه بند پائلٽ: ڪراچي ۽ ڳوٺاڻي سنڌ جي ڪميونٽي اسڪولن ۾ آزمائشي مرحلو (اڃا شروع ناهي ٿيو)."
+    "en": "Planned community pilot in Karachi and rural Sindh (not yet started).",
+    "ur": "منصوبہ بند کمیونٹی پائلٹ: کراچی اور دیہی سندھ (ابھی شروع نہیں ہوا)۔",
+    "sd": "منصوبه بند ڪميونٽي پائلٽ: ڪراچي ۽ ڳوٺاڻي سنڌ (اڃا شروع ناهي ٿيو)."
   }
 }

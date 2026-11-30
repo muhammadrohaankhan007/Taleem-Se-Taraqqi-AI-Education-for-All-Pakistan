@@ -18,7 +18,7 @@ import {
   type LessonSubject,
   type LessonSummary,
 } from '../schemas/lessonSchema';
-import { tts } from '../services/tts';
+import { ListenButton } from '../components/ListenButton';
 import {
   ArrowLeft,
   ArrowRight,
@@ -26,7 +26,6 @@ import {
   CheckCircle2,
   Lock,
   PlayCircle,
-  Volume2,
   RefreshCw,
   Compass,
 } from 'lucide-react';
@@ -128,7 +127,7 @@ export const SubjectCurriculumScreen: React.FC = () => {
           <Link
             to="/placement"
             data-testid="curriculum-placement-link"
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-stone-300 bg-white hover:border-teal-700 text-stone-800 text-xs font-bold min-h-[40px]"
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-stone-300 bg-white hover:border-teal-700 text-stone-800 text-xs font-bold min-h-[44px]"
           >
             <Compass className="w-4 h-4 text-teal-800" />
             <span>{t('lessons:takePlacement')}</span>
@@ -136,7 +135,7 @@ export const SubjectCurriculumScreen: React.FC = () => {
           <Link
             to="/review"
             data-testid="curriculum-review-link"
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-teal-50 hover:bg-teal-100 border border-teal-200 text-teal-950 text-xs font-bold min-h-[40px]"
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-teal-50 hover:bg-teal-100 border border-teal-200 text-teal-950 text-xs font-bold min-h-[44px]"
           >
             <RefreshCw className="w-4 h-4" />
             <span>{t('lessons:openReviewQueue', { count: dueReviews.length })}</span>
@@ -146,18 +145,13 @@ export const SubjectCurriculumScreen: React.FC = () => {
 
       {/* Header */}
       <section className="bg-white border border-stone-200 rounded-2xl p-6 space-y-3">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <h1
-            data-testid="curriculum-heading"
-            className="text-2xl font-bold text-stone-950 flex items-center gap-2"
-          >
-            <BookOpen className="w-5 h-5 text-teal-800" />
-            <span>{t('lessons:title')}</span>
-          </h1>
-          <span className="px-2.5 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-900 text-[11px] font-bold">
-            {t('common:aiDraftBadge')}
-          </span>
-        </div>
+        <h1
+          data-testid="curriculum-heading"
+          className="text-2xl font-bold text-stone-950 flex items-center gap-2"
+        >
+          <BookOpen className="w-5 h-5 text-teal-800" />
+          <span>{t('lessons:title')}</span>
+        </h1>
         <p className="text-sm text-stone-600">{t('lessons:subtitle')}</p>
 
         {/* All 6 Subject Tabs */}
@@ -199,19 +193,11 @@ export const SubjectCurriculumScreen: React.FC = () => {
             <p className="text-xs sm:text-sm text-stone-700">{recReasonText}</p>
           </div>
           <div className="flex flex-wrap items-center gap-2">
-            <button
-              type="button"
-              onClick={() =>
-                tts.speak(
-                  `${resolveLocalized(recommended.lesson.title, lang, missingLabel)}. ${recReasonText}`,
-                  lang,
-                )
-              }
-              className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-white border border-teal-300 text-teal-950 text-xs font-bold min-h-[44px]"
-            >
-              <Volume2 className="w-4 h-4" />
-              <span>{t('lessons:listenReason')}</span>
-            </button>
+            <ListenButton
+              compact
+              testId="recommended-listen-btn"
+              text={`${resolveLocalized(recommended.lesson.title, lang, missingLabel)}. ${recReasonText}`}
+            />
             <Link
               to={`/lesson/${recommended.lesson.id}`}
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-teal-900 hover:bg-teal-950 text-white text-xs font-bold min-h-[44px]"
@@ -247,19 +233,19 @@ export const SubjectCurriculumScreen: React.FC = () => {
                     <div
                       key={lesson.id}
                       data-testid={`lesson-card-${lesson.id}`}
-                      className="bg-stone-50 border border-stone-200 rounded-2xl p-5 space-y-2 opacity-75"
+                      className="bg-stone-50 border border-stone-200 rounded-2xl p-5 space-y-2"
                     >
                       <div className="flex items-center justify-between gap-2">
-                        <span className="text-xs font-bold text-stone-500">
+                        <span className="text-xs font-bold text-stone-700">
                           {lesson.level} · #{lesson.order}
                         </span>
-                        <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-stone-200 text-stone-700 text-[11px] font-bold">
+                        <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-stone-200 text-stone-800 text-[11px] font-bold">
                           <Lock className="w-3 h-3" />
                           <span>{t('lessons:statusLocked')}</span>
                         </span>
                       </div>
-                      <h3 className="text-sm sm:text-base font-bold text-stone-700">{title}</h3>
-                      <p className="text-xs text-stone-500">
+                      <h3 className="text-sm sm:text-base font-bold text-stone-800">{title}</h3>
+                      <p className="text-xs text-stone-700">
                         {t('lessons:prerequisiteLabel', { title: getPrereqTitle(lesson) })}
                       </p>
                     </div>

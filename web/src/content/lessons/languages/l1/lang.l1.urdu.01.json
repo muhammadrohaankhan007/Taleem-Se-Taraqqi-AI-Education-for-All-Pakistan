@@ -3,8 +3,12 @@
   "subject": "languages",
   "level": "L1",
   "order": 1,
-  "prerequisites": ["lang.l0.urdu.01"],
-  "skills": ["lang.urdu.reading.community_signs"],
+  "prerequisites": [
+    "lang.l0.urdu.01"
+  ],
+  "skills": [
+    "lang.urdu.reading.community_signs"
+  ],
   "title": {
     "en": "Reading Urdu Community & Clinic Signs",
     "ur": "اردو میں بازار، بس اور کلینک کے بورڈ پڑھنا",
@@ -97,14 +101,52 @@
         "sd": "اوهان دواخاني تي پهچو ٿا ۽ دروازي تي 'بند' لکيل ڏسو ٿا. هن جو ڇا مطلب آهي؟"
       },
       "options": [
-        { "id": "a", "label": { "en": "The shop is closed", "ur": "دکان بند ہے", "sd": "دڪان بند آهي" } },
-        { "id": "b", "label": { "en": "The shop is open", "ur": "دکان کھلی ہے", "sd": "دڪان کليل آهي" } },
-        { "id": "c", "label": { "en": "Drinking water is free", "ur": "پینے کا پانی مفت ہے", "sd": "پيئڻ جو پاڻي مفت آهي" } }
+        {
+          "id": "a",
+          "label": {
+            "en": "The shop is closed",
+            "ur": "دکان بند ہے",
+            "sd": "دڪان بند آهي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "The shop is open",
+            "ur": "دکان کھلی ہے",
+            "sd": "دڪان کليل آهي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Drinking water is free",
+            "ur": "پینے کا پانی مفت ہے",
+            "sd": "پيئڻ جو پاڻي مفت آهي"
+          }
+        }
       ],
       "answer": "a",
-      "hints": [{ "en": "بند is the opposite of کھلا (open).", "ur": "'بند' لفظ 'کھلا' کی ضد ہے۔", "sd": "'بند' لفظ 'کھلا' جو ضد آهي." }],
-      "explanationRight": { "en": "Correct! بند means closed.", "ur": "درست! بند کا مطلب دکان بند ہے۔", "sd": "صحيح! بند معنيٰ دڪان بند آهي." },
-      "explanationWrong": { "en": "بند means closed, while کھلا means open.", "ur": "بند کا مطلب دکان بند ہونا ہے۔", "sd": "بند جو مطلب بند هئڻ آهي." }
+      "hints": [
+        {
+          "en": "بند is the opposite of کھلا (open).",
+          "ur": "'بند' لفظ 'کھلا' کی ضد ہے۔",
+          "sd": "'بند' لفظ 'کھلا' جو ضد آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! بند means closed.",
+        "ur": "درست! بند کا مطلب دکان بند ہے۔",
+        "sd": "صحيح! بند معنيٰ دڪان بند آهي."
+      },
+      "explanationWrong": {
+        "en": "بند means closed, while کھلا means open.",
+        "ur": "بند کا مطلب دکان بند ہونا ہے۔",
+        "sd": "بند جو مطلب بند هئڻ آهي."
+      },
+      "speech": {
+        "hi": "दुकान के दरवाज़े पर बंद लिखा हो तो उसका क्या मतलब है?"
+      }
     },
     {
       "id": "lang.l1.urdu.01.p2",
@@ -115,13 +157,66 @@
         "sd": "هر اردو بورڊ کي ان جي صحيح مطلب سان ملايو:"
       },
       "pairs": [
-        { "id": "m1", "left": { "en": "اسپتال", "ur": "اسپتال", "sd": "اسپتال" }, "right": { "en": "Hospital", "ur": "علاج گاہ / اسپتال", "sd": "اسپتال" } },
-        { "id": "m2", "left": { "en": "پینے کا پانی", "ur": "پینے کا پانی", "sd": "پینے کا پانی" }, "right": { "en": "Drinking water", "ur": "صاف پینے کا پانی", "sd": "پيئڻ جو پاڻي" } },
-        { "id": "m3", "left": { "en": "داخلہ بند", "ur": "داخلہ بند", "sd": "داخلہ بند" }, "right": { "en": "No entry", "ur": "اندر جانا منع ہے", "sd": "اندر وڃڻ منع آهي" } }
+        {
+          "id": "m1",
+          "left": {
+            "en": "اسپتال",
+            "ur": "اسپتال",
+            "sd": "اسپتال"
+          },
+          "right": {
+            "en": "Hospital",
+            "ur": "علاج گاہ / اسپتال",
+            "sd": "اسپتال"
+          }
+        },
+        {
+          "id": "m2",
+          "left": {
+            "en": "پینے کا پانی",
+            "ur": "پینے کا پانی",
+            "sd": "پینے کا پانی"
+          },
+          "right": {
+            "en": "Drinking water",
+            "ur": "صاف پینے کا پانی",
+            "sd": "پيئڻ جو پاڻي"
+          }
+        },
+        {
+          "id": "m3",
+          "left": {
+            "en": "داخلہ بند",
+            "ur": "داخلہ بند",
+            "sd": "داخلہ بند"
+          },
+          "right": {
+            "en": "No entry",
+            "ur": "اندر جانا منع ہے",
+            "sd": "اندر وڃڻ منع آهي"
+          }
+        }
       ],
-      "hints": [{ "en": "Look for پانی (water) inside پینے کا پانی.", "ur": "لفظ 'پانی' سے پینے کا پانی پہچانیں۔", "sd": "لفظ 'پاني' سان پيئڻ جو پاڻي سڃاڻو." }],
-      "explanationRight": { "en": "Great reading! All three signs are matched accurately.", "ur": "شاباش! تینوں بورڈ بالکل درست ملائے گئے۔", "sd": "شاباس! ٽئي بورڊ صحيح ملايا ويا." },
-      "explanationWrong": { "en": "Review: اسپتال = Hospital, پینے کا پانی = Drinking water, داخلہ بند = No entry.", "ur": "دوبارہ دیکھیں: اسپتال، پینے کا پانی، داخلہ بند۔", "sd": "وري ڏسو: اسپتال، پيئڻ جو پاڻي، داخلہ بند." }
+      "hints": [
+        {
+          "en": "Look for پانی (water) inside پینے کا پانی.",
+          "ur": "لفظ 'پانی' سے پینے کا پانی پہچانیں۔",
+          "sd": "لفظ 'پاني' سان پيئڻ جو پاڻي سڃاڻو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Great reading! All three signs are matched accurately.",
+        "ur": "شاباش! تینوں بورڈ بالکل درست ملائے گئے۔",
+        "sd": "شاباس! ٽئي بورڊ صحيح ملايا ويا."
+      },
+      "explanationWrong": {
+        "en": "Review: اسپتال = Hospital, پینے کا پانی = Drinking water, داخلہ بند = No entry.",
+        "ur": "دوبارہ دیکھیں: اسپتال، پینے کا پانی، داخلہ بند۔",
+        "sd": "وري ڏسو: اسپتال، پيئڻ جو پاڻي، داخلہ بند."
+      },
+      "speech": {
+        "hi": "हर उर्दू बोर्ड को उसके मतलब से मिलाएँ: अस्पताल, पीने का पानी, दाख़िला बंद।"
+      }
     },
     {
       "id": "lang.l1.urdu.01.p3",
@@ -132,18 +227,78 @@
         "sd": "هنن بورڊن کي 'استعمال ڪري سگهجي ٿو' ۽ 'اندر نه وڃو' ۾ ورهايو:"
       },
       "buckets": [
-        { "id": "go", "label": { "en": "Open / Safe to use", "ur": "کھلا / استعمال کریں", "sd": "کليل / استعمال ڪريو" } },
-        { "id": "stop", "label": { "en": "Closed / Restricted", "ur": "بند / منع", "sd": "بند / منع" } }
+        {
+          "id": "go",
+          "label": {
+            "en": "Open / Safe to use",
+            "ur": "کھلا / استعمال کریں",
+            "sd": "کليل / استعمال ڪريو"
+          }
+        },
+        {
+          "id": "stop",
+          "label": {
+            "en": "Closed / Restricted",
+            "ur": "بند / منع",
+            "sd": "بند / منع"
+          }
+        }
       ],
       "cards": [
-        { "id": "c1", "label": { "en": "کھلا", "ur": "کھلا", "sd": "کھلا" }, "bucketId": "go" },
-        { "id": "c2", "label": { "en": "پینے کا پانی", "ur": "پینے کا پانی", "sd": "پینے کا پانی" }, "bucketId": "go" },
-        { "id": "c3", "label": { "en": "داخلہ بند", "ur": "داخلہ بند", "sd": "داخلہ بند" }, "bucketId": "stop" },
-        { "id": "c4", "label": { "en": "خطرہ", "ur": "خطرہ", "sd": "خطرہ" }, "bucketId": "stop" }
+        {
+          "id": "c1",
+          "label": {
+            "en": "کھلا",
+            "ur": "کھلا",
+            "sd": "کھلا"
+          },
+          "bucketId": "go"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "پینے کا پانی",
+            "ur": "پینے کا پانی",
+            "sd": "پینے کا پانی"
+          },
+          "bucketId": "go"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "داخلہ بند",
+            "ur": "داخلہ بند",
+            "sd": "داخلہ بند"
+          },
+          "bucketId": "stop"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "خطرہ",
+            "ur": "خطرہ",
+            "sd": "خطرہ"
+          },
+          "bucketId": "stop"
+        }
       ],
-      "hints": [{ "en": "خطرہ means danger — always stay away.", "ur": "'خطرہ' کا مطلب احتیاط اور دور رہنا ہے۔", "sd": "'خطرہ' جو مطلب خطرو آهي — پري رهو." }],
-      "explanationRight": { "en": "Well done! You separated safe signs from warning signs.", "ur": "بہترین! آپ نے محفوظ اور انتباہی بورڈ درست الگ کیے۔", "sd": "بهترين! اوهان محفوظ ۽ خبرداري وارا بورڊ صحيح الڳ ڪيا." },
-      "explanationWrong": { "en": "کھلا and پینے کا پانی are safe to use; داخلہ بند and خطرہ mean stay out.", "ur": "کھلا اور پینے کا پانی محفوظ ہیں جبکہ داخلہ بند اور خطرہ منع کی علامت ہیں۔", "sd": "کھلا ۽ پینے کا پانی محفوظ آهن، داخلہ بند ۽ خطرہ منع جا نشان آهن." }
+      "hints": [
+        {
+          "en": "خطرہ means danger — always stay away.",
+          "ur": "'خطرہ' کا مطلب احتیاط اور دور رہنا ہے۔",
+          "sd": "'خطرہ' جو مطلب خطرو آهي — پري رهو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! You separated safe signs from warning signs.",
+        "ur": "بہترین! آپ نے محفوظ اور انتباہی بورڈ درست الگ کیے۔",
+        "sd": "بهترين! اوهان محفوظ ۽ خبرداري وارا بورڊ صحيح الڳ ڪيا."
+      },
+      "explanationWrong": {
+        "en": "کھلا and پینے کا پانی are safe to use; داخلہ بند and خطرہ mean stay out.",
+        "ur": "کھلا اور پینے کا پانی محفوظ ہیں جبکہ داخلہ بند اور خطرہ منع کی علامت ہیں۔",
+        "sd": "کھلا ۽ پینے کا پانی محفوظ آهن، داخلہ بند ۽ خطرہ منع جا نشان آهن."
+      }
     },
     {
       "id": "lang.l1.urdu.01.p4",
@@ -154,88 +309,308 @@
         "sd": "ڪهڙو لفظ بجلي يا تعمير جي خطري کان خبردار ڪري ٿو؟"
       },
       "options": [
-        { "id": "a", "label": { "en": "خطرہ", "ur": "خطرہ", "sd": "خطرہ" } },
-        { "id": "b", "label": { "en": "اسکول", "ur": "اسکول", "sd": "اسکول" } },
-        { "id": "c", "label": { "en": "کھلا", "ur": "کھلا", "sd": "کھلا" } }
+        {
+          "id": "a",
+          "label": {
+            "en": "خطرہ",
+            "ur": "خطرہ",
+            "sd": "خطرہ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "اسکول",
+            "ur": "اسکول",
+            "sd": "اسکول"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "کھلا",
+            "ur": "کھلا",
+            "sd": "کھلا"
+          }
+        }
       ],
       "answer": "a",
-      "hints": [{ "en": "It starts with خ.", "ur": "یہ لفظ 'خ' سے شروع ہوتا ہے۔", "sd": "هي لفظ 'خ' سان شروع ٿئي ٿو." }],
-      "explanationRight": { "en": "Correct! خطرہ means danger.", "ur": "درست! خطرہ انتباہی علامت ہے۔", "sd": "صحيح! خطرہ خبرداري جو نشان آهي." },
-      "explanationWrong": { "en": "خطرہ means danger; اسکول is school and کھلا is open.", "ur": "'خطرہ' خطرے سے خبردار کرتا ہے۔", "sd": "'خطرہ' خطري کان خبردار ڪري ٿو." }
+      "hints": [
+        {
+          "en": "It starts with خ.",
+          "ur": "یہ لفظ 'خ' سے شروع ہوتا ہے۔",
+          "sd": "هي لفظ 'خ' سان شروع ٿئي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! خطرہ means danger.",
+        "ur": "درست! خطرہ انتباہی علامت ہے۔",
+        "sd": "صحيح! خطرہ خبرداري جو نشان آهي."
+      },
+      "explanationWrong": {
+        "en": "خطرہ means danger; اسکول is school and کھلا is open.",
+        "ur": "'خطرہ' خطرے سے خبردار کرتا ہے۔",
+        "sd": "'خطرہ' خطري کان خبردار ڪري ٿو."
+      }
     }
   ],
   "quiz": [
     {
       "id": "lang.l1.urdu.01.q1",
       "type": "multiple_choice",
-      "prompt": { "en": "What does 'کھلا' on a shop door mean?", "ur": "دکان کے دروازے پر 'کھلا' لکھا ہو تو کیا مطلب ہے؟", "sd": "دڪان تي 'کھلا' لکيل هجي ته ڇا مطلب آهي؟" },
+      "prompt": {
+        "en": "What does 'کھلا' on a shop door mean?",
+        "ur": "دکان کے دروازے پر 'کھلا' لکھا ہو تو کیا مطلب ہے؟",
+        "sd": "دڪان تي 'کھلا' لکيل هجي ته ڇا مطلب آهي؟"
+      },
       "options": [
-        { "id": "a", "label": { "en": "Open", "ur": "دکان کھلی ہے", "sd": "کليل آهي" } },
-        { "id": "b", "label": { "en": "Closed", "ur": "دکان بند ہے", "sd": "بند آهي" } }
+        {
+          "id": "a",
+          "label": {
+            "en": "Open",
+            "ur": "دکان کھلی ہے",
+            "sd": "کليل آهي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Closed",
+            "ur": "دکان بند ہے",
+            "sd": "بند آهي"
+          }
+        }
       ],
       "answer": "a",
-      "hints": [{ "en": "Think of the opposite of بند.", "ur": "بند کا الٹ سوچیں۔", "sd": "بند جو ضد سوچيو." }],
-      "explanationRight": { "en": "Yes! کھلا means open.", "ur": "شاباش! کھلا کا مطلب کھلا ہوا۔", "sd": "شاباس! کھلا معنيٰ کليل." },
-      "explanationWrong": { "en": "کھلا means open; بند means closed.", "ur": "کھلا کا مطلب کھلا ہونا ہے۔", "sd": "کھلا معنيٰ کليل آهي." }
+      "hints": [
+        {
+          "en": "Think of the opposite of بند.",
+          "ur": "بند کا الٹ سوچیں۔",
+          "sd": "بند جو ضد سوچيو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Yes! کھلا means open.",
+        "ur": "شاباش! کھلا کا مطلب کھلا ہوا۔",
+        "sd": "شاباس! کھلا معنيٰ کليل."
+      },
+      "explanationWrong": {
+        "en": "کھلا means open; بند means closed.",
+        "ur": "کھلا کا مطلب کھلا ہونا ہے۔",
+        "sd": "کھلا معنيٰ کليل آهي."
+      }
     },
     {
       "id": "lang.l1.urdu.01.q2",
       "type": "multiple_choice",
-      "prompt": { "en": "Which sign points to clean water you can drink?", "ur": "کون سا بورڈ صاف پینے کے پانی کی نشاندہی کرتا ہے؟", "sd": "ڪهڙو بورڊ پيئڻ جي صاف پاڻيءَ جي نشاندهي ڪري ٿو؟" },
+      "prompt": {
+        "en": "Which sign points to clean water you can drink?",
+        "ur": "کون سا بورڈ صاف پینے کے پانی کی نشاندہی کرتا ہے؟",
+        "sd": "ڪهڙو بورڊ پيئڻ جي صاف پاڻيءَ جي نشاندهي ڪري ٿو؟"
+      },
       "options": [
-        { "id": "a", "label": { "en": "داخلہ بند", "ur": "داخلہ بند", "sd": "داخلہ بند" } },
-        { "id": "b", "label": { "en": "پینے کا پانی", "ur": "پینے کا پانی", "sd": "پینے کا پانی" } },
-        { "id": "c", "label": { "en": "خطرہ", "ur": "خطرہ", "sd": "خطرہ" } }
+        {
+          "id": "a",
+          "label": {
+            "en": "داخلہ بند",
+            "ur": "داخلہ بند",
+            "sd": "داخلہ بند"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "پینے کا پانی",
+            "ur": "پینے کا پانی",
+            "sd": "پینے کا پانی"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "خطرہ",
+            "ur": "خطرہ",
+            "sd": "خطرہ"
+          }
+        }
       ],
       "answer": "b",
-      "hints": [{ "en": "Look for پانی.", "ur": "لفظ پانی دیکھیں۔", "sd": "لفظ پاڻي ڏسو." }],
-      "explanationRight": { "en": "Correct! پینے کا پانی = drinking water.", "ur": "درست! پینے کا پانی۔", "sd": "صحيح! پینے کا پانی." },
-      "explanationWrong": { "en": "پینے کا پانی indicates drinking water.", "ur": "پینے کا پانی درست انتخاب ہے۔", "sd": "پینے کا پانی صحيح جواب آهي." }
+      "hints": [
+        {
+          "en": "Look for پانی.",
+          "ur": "لفظ پانی دیکھیں۔",
+          "sd": "لفظ پاڻي ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! پینے کا پانی = drinking water.",
+        "ur": "درست! پینے کا پانی۔",
+        "sd": "صحيح! پینے کا پانی."
+      },
+      "explanationWrong": {
+        "en": "پینے کا پانی indicates drinking water.",
+        "ur": "پینے کا پانی درست انتخاب ہے۔",
+        "sd": "پینے کا پانی صحيح جواب آهي."
+      }
     },
     {
       "id": "lang.l1.urdu.01.q3",
       "type": "multiple_choice",
-      "prompt": { "en": "You need a doctor. Which building sign should you look for?", "ur": "آپ کو ڈاکٹر کی ضرورت ہے۔ کون سا بورڈ تلاش کریں گے؟", "sd": "اوهان کي ڊاڪٽر جي ضرورت آهي. ڪهڙو بورڊ ڳوليندا؟" },
+      "prompt": {
+        "en": "You need a doctor. Which building sign should you look for?",
+        "ur": "آپ کو ڈاکٹر کی ضرورت ہے۔ کون سا بورڈ تلاش کریں گے؟",
+        "sd": "اوهان کي ڊاڪٽر جي ضرورت آهي. ڪهڙو بورڊ ڳوليندا؟"
+      },
       "options": [
-        { "id": "a", "label": { "en": "اسپتال", "ur": "اسپتال", "sd": "اسپتال" } },
-        { "id": "b", "label": { "en": "بس اڈہ", "ur": "بس اڈہ", "sd": "بس اڈہ" } },
-        { "id": "c", "label": { "en": "غلہ منڈی", "ur": "غلہ منڈی", "sd": "غلہ منڈی" } }
+        {
+          "id": "a",
+          "label": {
+            "en": "اسپتال",
+            "ur": "اسپتال",
+            "sd": "اسپتال"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "بس اڈہ",
+            "ur": "بس اڈہ",
+            "sd": "بس اڈہ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "غلہ منڈی",
+            "ur": "غلہ منڈی",
+            "sd": "غلہ منڈی"
+          }
+        }
       ],
       "answer": "a",
-      "hints": [{ "en": "Hospitals treat patients.", "ur": "مریضوں کا علاج کہاں ہوتا ہے؟", "sd": "مريضن جو علاج ڪٿي ٿئي ٿو؟" }],
-      "explanationRight": { "en": "Right! اسپتال means hospital.", "ur": "شاباش! اسپتال میں علاج ہوتا ہے۔", "sd": "شاباس! اسپتال ۾ علاج ٿئي ٿو." },
-      "explanationWrong": { "en": "اسپتال is hospital; بس اڈہ is bus stand; غلہ منڈی is grain market.", "ur": "اسپتال درست بورڈ ہے۔", "sd": "اسپتال صحيح بورڊ آهي." }
+      "hints": [
+        {
+          "en": "Hospitals treat patients.",
+          "ur": "مریضوں کا علاج کہاں ہوتا ہے؟",
+          "sd": "مريضن جو علاج ڪٿي ٿئي ٿو؟"
+        }
+      ],
+      "explanationRight": {
+        "en": "Right! اسپتال means hospital.",
+        "ur": "شاباش! اسپتال میں علاج ہوتا ہے۔",
+        "sd": "شاباس! اسپتال ۾ علاج ٿئي ٿو."
+      },
+      "explanationWrong": {
+        "en": "اسپتال is hospital; بس اڈہ is bus stand; غلہ منڈی is grain market.",
+        "ur": "اسپتال درست بورڈ ہے۔",
+        "sd": "اسپتال صحيح بورڊ آهي."
+      }
     },
     {
       "id": "lang.l1.urdu.01.q4",
       "type": "multiple_choice",
-      "prompt": { "en": "What should you do when you see 'داخلہ بند'?", "ur": "'داخلہ بند' لکھا دیکھ کر کیا کرنا چاہیے؟", "sd": "'داخلہ بند' لکيل ڏسي ڇا ڪرڻ گهرجي؟" },
+      "prompt": {
+        "en": "What should you do when you see 'داخلہ بند'?",
+        "ur": "'داخلہ بند' لکھا دیکھ کر کیا کرنا چاہیے؟",
+        "sd": "'داخلہ بند' لکيل ڏسي ڇا ڪرڻ گهرجي؟"
+      },
       "options": [
-        { "id": "a", "label": { "en": "Do not enter", "ur": "اندر نہ جائیں", "sd": "اندر نه وڃو" } },
-        { "id": "b", "label": { "en": "Walk straight inside", "ur": "سیدھے اندر چلے جائیں", "sd": "سڌو اندر هليا وڃو" } }
+        {
+          "id": "a",
+          "label": {
+            "en": "Do not enter",
+            "ur": "اندر نہ جائیں",
+            "sd": "اندر نه وڃو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Walk straight inside",
+            "ur": "سیدھے اندر چلے جائیں",
+            "sd": "سڌو اندر هليا وڃو"
+          }
+        }
       ],
       "answer": "a",
-      "hints": [{ "en": "بند means closed.", "ur": "بند کا مطلب منع ہے۔", "sd": "بند معنيٰ منع." }],
-      "explanationRight": { "en": "Correct! Respect 'No Entry' signs for safety.", "ur": "درست! حفاظت کے لیے اندر نہ جائیں۔", "sd": "صحيح! حفاظت لاءِ اندر نه وڃو." },
-      "explanationWrong": { "en": "داخلہ بند means No Entry.", "ur": "داخلہ بند کا مطلب اندر جانا منع ہے۔", "sd": "داخلہ بند معنيٰ اندر وڃڻ منع آهي." }
+      "hints": [
+        {
+          "en": "بند means closed.",
+          "ur": "بند کا مطلب منع ہے۔",
+          "sd": "بند معنيٰ منع."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! Respect 'No Entry' signs for safety.",
+        "ur": "درست! حفاظت کے لیے اندر نہ جائیں۔",
+        "sd": "صحيح! حفاظت لاءِ اندر نه وڃو."
+      },
+      "explanationWrong": {
+        "en": "داخلہ بند means No Entry.",
+        "ur": "داخلہ بند کا مطلب اندر جانا منع ہے۔",
+        "sd": "داخلہ بند معنيٰ اندر وڃڻ منع آهي."
+      }
     },
     {
       "id": "lang.l1.urdu.01.q5",
       "type": "multiple_choice",
-      "prompt": { "en": "Which sign means 'Danger'?", "ur": "کون سا بورڈ 'خطرہ' بتاتا ہے؟", "sd": "ڪهڙو بورڊ 'خطرو' ٻڌائي ٿو؟" },
+      "prompt": {
+        "en": "Which sign means 'Danger'?",
+        "ur": "کون سا بورڈ 'خطرہ' بتاتا ہے؟",
+        "sd": "ڪهڙو بورڊ 'خطرو' ٻڌائي ٿو؟"
+      },
       "options": [
-        { "id": "a", "label": { "en": "کھلا", "ur": "کھلا", "sd": "کھلا" } },
-        { "id": "b", "label": { "en": "خطرہ", "ur": "خطرہ", "sd": "خطرہ" } },
-        { "id": "c", "label": { "en": "پانی", "ur": "پانی", "sd": "پانی" } }
+        {
+          "id": "a",
+          "label": {
+            "en": "کھلا",
+            "ur": "کھلا",
+            "sd": "کھلا"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "خطرہ",
+            "ur": "خطرہ",
+            "sd": "خطرہ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "پانی",
+            "ur": "پانی",
+            "sd": "پانی"
+          }
+        }
       ],
       "answer": "b",
-      "hints": [{ "en": "Look for خ at the start.", "ur": "'خ' سے شروع ہونے والا لفظ دیکھیں۔", "sd": "'خ' سان شروع ٿيندڙ لفظ ڏسو." }],
-      "explanationRight": { "en": "Excellent! خطرہ warns of danger.", "ur": "شاباش! خطرہ درست ہے۔", "sd": "شاباس! خطرہ صحيح آهي." },
-      "explanationWrong": { "en": "خطرہ means danger.", "ur": "خطرہ درست لفظ ہے۔", "sd": "خطرہ صحيح لفظ آهي." }
+      "hints": [
+        {
+          "en": "Look for خ at the start.",
+          "ur": "'خ' سے شروع ہونے والا لفظ دیکھیں۔",
+          "sd": "'خ' سان شروع ٿيندڙ لفظ ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Excellent! خطرہ warns of danger.",
+        "ur": "شاباش! خطرہ درست ہے۔",
+        "sd": "شاباس! خطرہ صحيح آهي."
+      },
+      "explanationWrong": {
+        "en": "خطرہ means danger.",
+        "ur": "خطرہ درست لفظ ہے۔",
+        "sd": "خطرہ صحيح لفظ آهي."
+      }
     }
   ],
   "remediation": {
-    "title": { "en": "Five Signs to Memorise by Sight", "ur": "پانچ اہم بورڈ ایک نظر میں", "sd": "پنج اهم بورڊ هڪ نظر ۾" },
+    "title": {
+      "en": "Five Signs to Memorise by Sight",
+      "ur": "پانچ اہم بورڈ ایک نظر میں",
+      "sd": "پنج اهم بورڊ هڪ نظر ۾"
+    },
     "explanation": {
       "en": "Learn these five signs as whole pictures: کھلا (open), بند (closed), اسپتال (hospital), پینے کا پانی (drinking water), and خطرہ (danger).",
       "ur": "ان پانچ بورڈز کو پوری شکل کے ساتھ یاد کریں: کھلا، بند، اسپتال، پینے کا پانی، خطرہ۔",
@@ -247,8 +622,17 @@
       "sd": "داخلہ بند = اندر وڃڻ منع · پینے کا پانی = پيئڻ جو پاڻي."
     }
   },
-  "districtContext": { "uses": ["livelihoods"] },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
   "illustrativeCurrencyNote": false,
   "review_status": "ai_draft",
-  "sources": ["Adult Functional Literacy Guidelines (Pakistan)"]
+  "sources": [
+    "Adult Functional Literacy Guidelines (Pakistan)"
+  ],
+  "speech": {
+    "hi": "उर्दू में बाज़ार, बस और क्लिनिक के बोर्ड पढ़ना: खुला, बंद, अस्पताल, पीने का पानी, दाख़िला बंद, ख़तरा।"
+  }
 }

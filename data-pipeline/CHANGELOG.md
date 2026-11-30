@@ -1,5 +1,9 @@
 # Data Pipeline Changelog
 
+## 2026-11-30 — Phase E0 (Voice Dialect Selector & UI Polish — No District Data Changes)
+- Zero changes to extracted district/province statistics (2,489 official facts across 136 districts remain untouched).
+- Added optional `speech: { hi?: string, en?: string }` to `web/src/schemas/lessonSchema.ts` and populated curated `ai_draft` Devanagari `speech.hi` respellings across all 8 language-track lessons (`languages/l0/*.json`, `languages/l1/*.json`) for the Hindi-accent voice reading mode.
+
 ## 2026-11-29 — Phase F (Production Build Verification)
 - Re-verified `audit_spotcheck.py` (40/40 PASS, 0 FAIL) and `validate.py` (136 districts, 2,489 facts, 0 errors) against the Vercel production build and Demo Pack (`demo/WHAT_IS_REAL.md`).
 

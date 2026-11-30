@@ -43,7 +43,7 @@
 2. Show all **6 subjects** (Languages, Math, Science, Agriculture, Health & Safety, Business Basics — 62 trilingual lessons total), prerequisite locking, and the **Recommended for you** card.
 3. Click **"Counting 1 to 20 with Everyday Objects"** (`math.l1.counting.01`).
 4. Walk through the teacher flow:
-   - **1. Objective:** Point out the **Listen** TTS button and **AI draft** badge.
+   - **1. Objective & Voice Dialect Moment:** Switch to **اردو** (or open `/lesson/lang.l0.urdu.01`), click the small speaker-menu arrow next to **Listen**, select **Hindi-accent voice (approximate)**, and tap **Listen** — explain how learners on devices without a native Urdu/Sindhi voice can still hear approximate pronunciation via `hi-IN` Devanagari respellings (and point to the honest **"Approximate pronunciation"** badge and Settings > Listening controls).
    - **2. Explain:** Click **2. Explain** and show the live **In Your District** card pulling real PBS livestock numbers for the learner's selected district.
    - **4. Guided Practice:** Click **4. Guided Practice**, click **"Show hint (0/2)"** to show progressive hints, select **15**, click **"Check answer"**, and show the immediate explanation feedback.
    - **6. Mastery Quiz:** Click **6. Mastery Quiz**, explain the `>= 80%` mastery gate (4/5 or 5/5 passes and schedules Leitner spaced review; `< 80%` triggers targeted remediation + retry).

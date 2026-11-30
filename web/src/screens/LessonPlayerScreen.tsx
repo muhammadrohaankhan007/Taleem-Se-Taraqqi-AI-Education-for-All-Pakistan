@@ -12,11 +12,10 @@ import { loadDistrictProfile, loadProvinceProfile } from '../services/districtLo
 import type { DistrictProfile, ProvinceProfile } from '../schemas/districtSchema';
 import { evaluateMastery, scheduleReviewItem } from '../services/spacedReview';
 import { ExerciseRenderer } from '../components/ExerciseRenderer';
-import { tts } from '../services/tts';
+import { ListenButton } from '../components/ListenButton';
 import {
   ArrowLeft,
   ArrowRight,
-  Volume2,
   BookOpen,
   CheckCircle2,
   AlertTriangle,
@@ -294,49 +293,57 @@ export const LessonPlayerScreen: React.FC = () => {
     );
   };
 
+  const progressPct = Math.round(((stepIndex + 1) / STEPS.length) * 100);
+
   return (
-    <div className="max-w-4xl mx-auto px-4 py-6 sm:py-8 space-y-6">
+    <div className="max-w-[720px] mx-auto px-4 py-6 sm:py-8 space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <Link
           to={`/curriculum/${lesson.subject}`}
-          className="inline-flex items-center gap-1.5 text-xs font-bold text-stone-600 hover:text-teal-900 min-h-[44px]"
+          className="inline-flex items-center gap-1.5 text-sm font-semibold text-stone-700 hover:text-teal-900 min-h-[44px]"
         >
           <ArrowLeft className="w-4 h-4 rtl:rotate-180" />
           <span>{t('lessons:backToCurriculum')}</span>
         </Link>
 
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="px-2.5 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-900 text-[11px] font-bold">
-            {t('common:aiDraftBadge')}
+        {lesson.illustrativeCurrencyNote && (
+          <span className="px-2.5 py-1 rounded-lg bg-stone-100 border border-stone-300 text-stone-700 text-xs font-semibold">
+            {t('lessons:illustrativeCurrencyBadge')}
           </span>
-          {lesson.illustrativeCurrencyNote && (
-            <span className="px-2.5 py-1 rounded-full bg-stone-100 border border-stone-300 text-stone-700 text-[11px] font-bold">
-              {t('lessons:illustrativeCurrencyBadge')}
-            </span>
-          )}
-        </div>
+        )}
+      </div>
+
+      {/* Focus-mode Progress Bar */}
+      <div
+        className="w-full h-2 rounded-full bg-stone-200 overflow-hidden"
+        role="progressbar"
+        aria-label={titleText}
+        aria-valuenow={progressPct}
+        aria-valuemin={0}
+        aria-valuemax={100}
+      >
+        <div
+          className="h-full bg-teal-800 transition-all"
+          style={{ width: `${progressPct}%` }}
+        />
       </div>
 
       {/* Header card */}
-      <header className="bg-white border border-stone-200 rounded-2xl p-6 space-y-3">
+      <header className="bg-white border border-stone-200 rounded-2xl p-6 space-y-4">
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div className="space-y-1">
-            <span className="text-xs font-bold text-teal-800 uppercase tracking-wide">
+            <span className="text-xs font-bold text-teal-900 uppercase tracking-wide">
               {t('lessons:levelLabel', { level: lesson.level })}
             </span>
             <h1 data-testid="lesson-title" className="text-xl sm:text-2xl font-bold text-stone-950">
               {titleText}
             </h1>
           </div>
-          <button
-            type="button"
-            data-testid="lesson-listen-btn"
-            onClick={() => tts.speak(`${titleText}. ${objectiveText}`, lang)}
-            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-teal-50 hover:bg-teal-100 border border-teal-200 text-teal-950 text-xs font-bold min-h-[44px]"
-          >
-            <Volume2 className="w-4 h-4" />
-            <span>{t('lessons:listenAudio')}</span>
-          </button>
+          <ListenButton
+            text={`${titleText}. ${objectiveText}`}
+            speechHint={lesson.speech}
+            testId="lesson-listen-btn"
+          />
         </div>
 
         {/* 6-step navigation pills */}
@@ -349,7 +356,7 @@ export const LessonPlayerScreen: React.FC = () => {
                 type="button"
                 data-testid={`lesson-step-tab-${s}`}
                 onClick={() => setStep(s)}
-                className={`px-3 py-2 rounded-xl text-xs font-bold min-h-[40px] border transition-colors ${
+                className={`px-3 py-2 rounded-xl text-xs font-semibold min-h-[44px] border transition-colors ${
                   active
                     ? 'bg-teal-900 text-white border-teal-900'
                     : 'bg-stone-50 text-stone-700 border-stone-200 hover:border-teal-700'

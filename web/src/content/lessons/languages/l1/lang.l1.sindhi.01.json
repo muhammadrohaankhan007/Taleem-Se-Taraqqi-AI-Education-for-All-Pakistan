@@ -3,8 +3,12 @@
   "subject": "languages",
   "level": "L1",
   "order": 3,
-  "prerequisites": ["lang.l0.sindhi.01"],
-  "skills": ["lang.sindhi.reading.everyday_sentences"],
+  "prerequisites": [
+    "lang.l0.sindhi.01"
+  ],
+  "skills": [
+    "lang.sindhi.reading.everyday_sentences"
+  ],
   "title": {
     "en": "Reading Everyday Sindhi Words & Short Sentences",
     "ur": "سندھی میں روزمرہ الفاظ اور مختصر جملے پڑھنا",
@@ -97,14 +101,52 @@
         "sd": "'هيءُ صاف پاڻي آهي.' جملي ۾ ڪهڙي شيءِ جي ڳالهه آهي؟"
       },
       "options": [
-        { "id": "a", "label": { "en": "This is clean water", "ur": "یہ صاف پانی ہے", "sd": "صاف پاڻي" } },
-        { "id": "b", "label": { "en": "The shop is closed", "ur": "دکان بند ہے", "sd": "بند دڪان" } },
-        { "id": "c", "label": { "en": "The wheat is ready", "ur": "گندم تیار ہے", "sd": "تيار ڪڻڪ" } }
+        {
+          "id": "a",
+          "label": {
+            "en": "This is clean water",
+            "ur": "یہ صاف پانی ہے",
+            "sd": "صاف پاڻي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "The shop is closed",
+            "ur": "دکان بند ہے",
+            "sd": "بند دڪان"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "The wheat is ready",
+            "ur": "گندم تیار ہے",
+            "sd": "تيار ڪڻڪ"
+          }
+        }
       ],
       "answer": "a",
-      "hints": [{ "en": "پاڻي means water and صاف means clean.", "ur": "پاڻي یعنی پانی اور صاف یعنی صاف۔", "sd": "پاڻي ۽ صاف لفظ ڏسو." }],
-      "explanationRight": { "en": "Correct! صاف پاڻي means clean water.", "ur": "شاباش! اس کا مطلب 'یہ صاف پانی ہے'۔", "sd": "شاباس! هن جملي ۾ صاف پاڻيءَ جي ڳالهه آهي." },
-      "explanationWrong": { "en": "Look at the word پاڻي (water) inside the sentence.", "ur": "جملے میں لفظ 'پاڻي' دیکھیں۔", "sd": "جملي ۾ لفظ 'پاڻي' ڏسو." }
+      "hints": [
+        {
+          "en": "پاڻي means water and صاف means clean.",
+          "ur": "پاڻي یعنی پانی اور صاف یعنی صاف۔",
+          "sd": "پاڻي ۽ صاف لفظ ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! صاف پاڻي means clean water.",
+        "ur": "شاباش! اس کا مطلب 'یہ صاف پانی ہے'۔",
+        "sd": "شاباس! هن جملي ۾ صاف پاڻيءَ جي ڳالهه آهي."
+      },
+      "explanationWrong": {
+        "en": "Look at the word پاڻي (water) inside the sentence.",
+        "ur": "جملے میں لفظ 'پاڻي' دیکھیں۔",
+        "sd": "جملي ۾ لفظ 'پاڻي' ڏسو."
+      },
+      "speech": {
+        "hi": "हे साफ़ पाणी आहे का क्या मतलब है?"
+      }
     },
     {
       "id": "lang.l1.sindhi.01.p2",
@@ -115,13 +157,66 @@
         "sd": "هر سنڌي لفظ کي ان جي صحيح مطلب سان ملايو:"
       },
       "pairs": [
-        { "id": "m1", "left": { "en": "پاڻي", "ur": "پاڻي", "sd": "پاڻي" }, "right": { "en": "Water", "ur": "پانی", "sd": "پيئڻ جو پاڻي" } },
-        { "id": "m2", "left": { "en": "ڪڻڪ", "ur": "ڪڻڪ", "sd": "ڪڻڪ" }, "right": { "en": "Wheat", "ur": "گندم", "sd": "اناج (ڪڻڪ)" } },
-        { "id": "m3", "left": { "en": "ٻار", "ur": "ٻار", "sd": "ٻار" }, "right": { "en": "Children", "ur": "بچے", "sd": "ننڍڙا ٻار" } }
+        {
+          "id": "m1",
+          "left": {
+            "en": "پاڻي",
+            "ur": "پاڻي",
+            "sd": "پاڻي"
+          },
+          "right": {
+            "en": "Water",
+            "ur": "پانی",
+            "sd": "پيئڻ جو پاڻي"
+          }
+        },
+        {
+          "id": "m2",
+          "left": {
+            "en": "ڪڻڪ",
+            "ur": "ڪڻڪ",
+            "sd": "ڪڻڪ"
+          },
+          "right": {
+            "en": "Wheat",
+            "ur": "گندم",
+            "sd": "اناج (ڪڻڪ)"
+          }
+        },
+        {
+          "id": "m3",
+          "left": {
+            "en": "ٻار",
+            "ur": "ٻار",
+            "sd": "ٻار"
+          },
+          "right": {
+            "en": "Children",
+            "ur": "بچے",
+            "sd": "ننڍڙا ٻار"
+          }
+        }
       ],
-      "hints": [{ "en": "Remember ٻ from ٻڪري and ٻار.", "ur": "'ٻار' کا مطلب بچے ہے۔", "sd": "هر لفظ کي روزمره استعمال سان ملايو." }],
-      "explanationRight": { "en": "Great work! پاڻي = water, ڪڻڪ = wheat, ٻار = children.", "ur": "شاباش! تینوں الفاظ درست ہیں۔", "sd": "شاباس! ٽئي لفظ صحيح آهن." },
-      "explanationWrong": { "en": "Review: پاڻي = water, ڪڻڪ = wheat, ٻار = children.", "ur": "دوبارہ دیکھیں: پاڻي (پانی)، ڪڻڪ (گندم)، ٻار (بچے)۔", "sd": "وري ڏسو: پاڻي، ڪڻڪ، ٻار." }
+      "hints": [
+        {
+          "en": "Remember ٻ from ٻڪري and ٻار.",
+          "ur": "'ٻار' کا مطلب بچے ہے۔",
+          "sd": "هر لفظ کي روزمره استعمال سان ملايو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Great work! پاڻي = water, ڪڻڪ = wheat, ٻار = children.",
+        "ur": "شاباش! تینوں الفاظ درست ہیں۔",
+        "sd": "شاباس! ٽئي لفظ صحيح آهن."
+      },
+      "explanationWrong": {
+        "en": "Review: پاڻي = water, ڪڻڪ = wheat, ٻار = children.",
+        "ur": "دوبارہ دیکھیں: پاڻي (پانی)، ڪڻڪ (گندم)، ٻار (بچے)۔",
+        "sd": "وري ڏسو: پاڻي، ڪڻڪ، ٻار."
+      },
+      "speech": {
+        "hi": "सिंधी लफ़्ज़ों को उनके मतलब से मिलाएँ: पाणी, कणक, बार।"
+      }
     },
     {
       "id": "lang.l1.sindhi.01.p3",
@@ -132,15 +227,62 @@
         "sd": "لفظن کي ترتيب ڏئي جملو 'هيءُ صاف پاڻي آهي' ٺاهيو:"
       },
       "items": [
-        { "id": "w3", "label": { "en": "پاڻي", "ur": "پاڻي", "sd": "پاڻي" } },
-        { "id": "w1", "label": { "en": "هيءُ", "ur": "هيءُ", "sd": "هيءُ" } },
-        { "id": "w4", "label": { "en": "آهي", "ur": "آهي", "sd": "آهي" } },
-        { "id": "w2", "label": { "en": "صاف", "ur": "صاف", "sd": "صاف" } }
+        {
+          "id": "w3",
+          "label": {
+            "en": "پاڻي",
+            "ur": "پاڻي",
+            "sd": "پاڻي"
+          }
+        },
+        {
+          "id": "w1",
+          "label": {
+            "en": "هيءُ",
+            "ur": "هيءُ",
+            "sd": "هيءُ"
+          }
+        },
+        {
+          "id": "w4",
+          "label": {
+            "en": "آهي",
+            "ur": "آهي",
+            "sd": "آهي"
+          }
+        },
+        {
+          "id": "w2",
+          "label": {
+            "en": "صاف",
+            "ur": "صاف",
+            "sd": "صاف"
+          }
+        }
       ],
-      "correctOrder": ["w1", "w2", "w3", "w4"],
-      "hints": [{ "en": "Start with هيءُ (this) and finish with آهي (is).", "ur": "جملہ 'هيءُ' سے شروع اور 'آهي' پر ختم ہوگا۔", "sd": "جملو 'هيءُ' سان شروع ۽ 'آهي' تي ختم ٿيندو." }],
-      "explanationRight": { "en": "Well done! هيءُ صاف پاڻي آهي.", "ur": "بالکل درست: هيءُ صاف پاڻي آهي۔", "sd": "بلڪل صحيح: هيءُ صاف پاڻي آهي." },
-      "explanationWrong": { "en": "The correct order is: هيءُ → صاف → پاڻي → آهي.", "ur": "درست ترتیب: هيءُ صاف پاڻي آهي۔", "sd": "صحيح ترتيب: هيءُ صاف پاڻي آهي." }
+      "correctOrder": [
+        "w1",
+        "w2",
+        "w3",
+        "w4"
+      ],
+      "hints": [
+        {
+          "en": "Start with هيءُ (this) and finish with آهي (is).",
+          "ur": "جملہ 'هيءُ' سے شروع اور 'آهي' پر ختم ہوگا۔",
+          "sd": "جملو 'هيءُ' سان شروع ۽ 'آهي' تي ختم ٿيندو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! هيءُ صاف پاڻي آهي.",
+        "ur": "بالکل درست: هيءُ صاف پاڻي آهي۔",
+        "sd": "بلڪل صحيح: هيءُ صاف پاڻي آهي."
+      },
+      "explanationWrong": {
+        "en": "The correct order is: هيءُ → صاف → پاڻي → آهي.",
+        "ur": "درست ترتیب: هيءُ صاف پاڻي آهي۔",
+        "sd": "صحيح ترتيب: هيءُ صاف پاڻي آهي."
+      }
     },
     {
       "id": "lang.l1.sindhi.01.p4",
@@ -151,97 +293,330 @@
         "sd": "'ڪڻڪ جو فصل تيار ___.' جي آخر ۾ ڪهڙو لفظ ايندو؟"
       },
       "options": [
-        { "id": "a", "label": { "en": "آهي", "ur": "آهي", "sd": "آهي" } },
-        { "id": "b", "label": { "en": "پاڻي", "ur": "پاڻي", "sd": "پاڻي" } },
-        { "id": "c", "label": { "en": "بصر", "ur": "بصر", "sd": "بصر" } }
+        {
+          "id": "a",
+          "label": {
+            "en": "آهي",
+            "ur": "آهي",
+            "sd": "آهي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "پاڻي",
+            "ur": "پاڻي",
+            "sd": "پاڻي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "بصر",
+            "ur": "بصر",
+            "sd": "بصر"
+          }
+        }
       ],
       "answer": "a",
-      "hints": [{ "en": "We need the Sindhi word for 'is'.", "ur": "سندھی میں 'ہے' کو کیا کہتے ہیں؟", "sd": "جملي کي پورو ڪندڙ لفظ چونڊيو." }],
-      "explanationRight": { "en": "Correct! آهي completes the sentence.", "ur": "درست! 'آهي' جملے کو مکمل کرتا ہے۔", "sd": "صحيح! 'آهي' جملي کي مڪمل ڪري ٿو." },
-      "explanationWrong": { "en": "آهي means 'is' and ends the sentence.", "ur": "آخر میں 'آهي' آئے گا۔", "sd": "آخر ۾ 'آهي' ايندو." }
+      "hints": [
+        {
+          "en": "We need the Sindhi word for 'is'.",
+          "ur": "سندھی میں 'ہے' کو کیا کہتے ہیں؟",
+          "sd": "جملي کي پورو ڪندڙ لفظ چونڊيو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! آهي completes the sentence.",
+        "ur": "درست! 'آهي' جملے کو مکمل کرتا ہے۔",
+        "sd": "صحيح! 'آهي' جملي کي مڪمل ڪري ٿو."
+      },
+      "explanationWrong": {
+        "en": "آهي means 'is' and ends the sentence.",
+        "ur": "آخر میں 'آهي' آئے گا۔",
+        "sd": "آخر ۾ 'آهي' ايندو."
+      }
     }
   ],
   "quiz": [
     {
       "id": "lang.l1.sindhi.01.q1",
       "type": "multiple_choice",
-      "prompt": { "en": "What does 'ٻار اسڪول وڃن ٿا.' mean?", "ur": "'ٻار اسڪول وڃن ٿا.' کا کیا مطلب ہے؟", "sd": "'ٻار اسڪول وڃن ٿا.' ۾ ٻار ڪيڏانهن وڃن ٿا؟" },
+      "prompt": {
+        "en": "What does 'ٻار اسڪول وڃن ٿا.' mean?",
+        "ur": "'ٻار اسڪول وڃن ٿا.' کا کیا مطلب ہے؟",
+        "sd": "'ٻار اسڪول وڃن ٿا.' ۾ ٻار ڪيڏانهن وڃن ٿا؟"
+      },
       "options": [
-        { "id": "a", "label": { "en": "Children go to school", "ur": "بچے اسکول جاتے ہیں", "sd": "اسڪول" } },
-        { "id": "b", "label": { "en": "Goats drink water", "ur": "بکریاں پانی پیتی ہیں", "sd": "بازار" } }
+        {
+          "id": "a",
+          "label": {
+            "en": "Children go to school",
+            "ur": "بچے اسکول جاتے ہیں",
+            "sd": "اسڪول"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Goats drink water",
+            "ur": "بکریاں پانی پیتی ہیں",
+            "sd": "بازار"
+          }
+        }
       ],
       "answer": "a",
-      "hints": [{ "en": "Spot the word اسڪول.", "ur": "لفظ 'اسڪول' دیکھیں۔", "sd": "لفظ 'اسڪول' ڏسو." }],
-      "explanationRight": { "en": "Correct! ٻار اسڪول وڃن ٿا = Children go to school.", "ur": "شاباش! بچے اسکول جاتے ہیں۔", "sd": "شاباس! ٻار اسڪول وڃن ٿا." },
-      "explanationWrong": { "en": "ٻار means children and اسڪول means school.", "ur": "ٻار یعنی بچے اور اسڪول یعنی اسکول۔", "sd": "ٻار اسڪول وڃن ٿا." }
+      "hints": [
+        {
+          "en": "Spot the word اسڪول.",
+          "ur": "لفظ 'اسڪول' دیکھیں۔",
+          "sd": "لفظ 'اسڪول' ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! ٻار اسڪول وڃن ٿا = Children go to school.",
+        "ur": "شاباش! بچے اسکول جاتے ہیں۔",
+        "sd": "شاباس! ٻار اسڪول وڃن ٿا."
+      },
+      "explanationWrong": {
+        "en": "ٻار means children and اسڪول means school.",
+        "ur": "ٻار یعنی بچے اور اسڪول یعنی اسکول۔",
+        "sd": "ٻار اسڪول وڃن ٿا."
+      }
     },
     {
       "id": "lang.l1.sindhi.01.q2",
       "type": "multiple_choice",
-      "prompt": { "en": "Which crop is named in 'ڪڻڪ جو فصل تيار آهي.'?", "ur": "'ڪڻڪ جو فصل تيار آهي.' میں کس فصل کا ذکر ہے؟", "sd": "'ڪڻڪ جو فصل تيار آهي.' ۾ ڪهڙي فصل جو ذڪر آهي؟" },
+      "prompt": {
+        "en": "Which crop is named in 'ڪڻڪ جو فصل تيار آهي.'?",
+        "ur": "'ڪڻڪ جو فصل تيار آهي.' میں کس فصل کا ذکر ہے؟",
+        "sd": "'ڪڻڪ جو فصل تيار آهي.' ۾ ڪهڙي فصل جو ذڪر آهي؟"
+      },
       "options": [
-        { "id": "a", "label": { "en": "Rice", "ur": "چاول", "sd": "چانور" } },
-        { "id": "b", "label": { "en": "Wheat", "ur": "گندم", "sd": "ڪڻڪ" } },
-        { "id": "c", "label": { "en": "Cotton", "ur": "کپاس", "sd": "ڪپهه" } }
+        {
+          "id": "a",
+          "label": {
+            "en": "Rice",
+            "ur": "چاول",
+            "sd": "چانور"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Wheat",
+            "ur": "گندم",
+            "sd": "ڪڻڪ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Cotton",
+            "ur": "کپاس",
+            "sd": "ڪپهه"
+          }
+        }
       ],
       "answer": "b",
-      "hints": [{ "en": "ڪڻڪ is the winter staple grain.", "ur": "ڪڻڪ سردیوں کی اہم فصل ہے۔", "sd": "ڪڻڪ ربيع جو مکيه فصل آهي." }],
-      "explanationRight": { "en": "Yes! ڪڻڪ means wheat.", "ur": "درست! ڪڻڪ یعنی گندم۔", "sd": "صحيح! ڪڻڪ جو ذڪر آهي." },
-      "explanationWrong": { "en": "ڪڻڪ is the Sindhi word for wheat.", "ur": "سندھی میں گندم کو 'ڪڻڪ' کہتے ہیں۔", "sd": "ڪڻڪ صحيح جواب آهي." }
+      "hints": [
+        {
+          "en": "ڪڻڪ is the winter staple grain.",
+          "ur": "ڪڻڪ سردیوں کی اہم فصل ہے۔",
+          "sd": "ڪڻڪ ربيع جو مکيه فصل آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Yes! ڪڻڪ means wheat.",
+        "ur": "درست! ڪڻڪ یعنی گندم۔",
+        "sd": "صحيح! ڪڻڪ جو ذڪر آهي."
+      },
+      "explanationWrong": {
+        "en": "ڪڻڪ is the Sindhi word for wheat.",
+        "ur": "سندھی میں گندم کو 'ڪڻڪ' کہتے ہیں۔",
+        "sd": "ڪڻڪ صحيح جواب آهي."
+      }
     },
     {
       "id": "lang.l1.sindhi.01.q3",
       "type": "multiple_choice",
-      "prompt": { "en": "Which Sindhi word means 'clean'?", "ur": "سندھی میں 'صاف' کے لیے کون سا لفظ ہے؟", "sd": "جملو 'هيءُ صاف پاڻي آهي' ۾ صفت ڪهڙي آهي؟" },
+      "prompt": {
+        "en": "Which Sindhi word means 'clean'?",
+        "ur": "سندھی میں 'صاف' کے لیے کون سا لفظ ہے؟",
+        "sd": "جملو 'هيءُ صاف پاڻي آهي' ۾ صفت ڪهڙي آهي؟"
+      },
       "options": [
-        { "id": "a", "label": { "en": "صاف", "ur": "صاف", "sd": "صاف" } },
-        { "id": "b", "label": { "en": "ٻار", "ur": "ٻار", "sd": "ٻار" } },
-        { "id": "c", "label": { "en": "فصل", "ur": "فصل", "sd": "فصل" } }
+        {
+          "id": "a",
+          "label": {
+            "en": "صاف",
+            "ur": "صاف",
+            "sd": "صاف"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "ٻار",
+            "ur": "ٻار",
+            "sd": "ٻار"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "فصل",
+            "ur": "فصل",
+            "sd": "فصل"
+          }
+        }
       ],
       "answer": "a",
-      "hints": [{ "en": "It is spelled the same in Urdu and Sindhi.", "ur": "یہ اردو اور سندھی میں ایک جیسا لکھا جاتا ہے۔", "sd": "پاڻيءَ جي خوبي ٻڌائيندڙ لفظ ڏسو." }],
-      "explanationRight": { "en": "Correct! صاف means clean.", "ur": "درست! صاف۔", "sd": "صحيح! صاف." },
-      "explanationWrong": { "en": "صاف means clean.", "ur": "صاف درست لفظ ہے۔", "sd": "صاف صحيح لفظ آهي." }
+      "hints": [
+        {
+          "en": "It is spelled the same in Urdu and Sindhi.",
+          "ur": "یہ اردو اور سندھی میں ایک جیسا لکھا جاتا ہے۔",
+          "sd": "پاڻيءَ جي خوبي ٻڌائيندڙ لفظ ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! صاف means clean.",
+        "ur": "درست! صاف۔",
+        "sd": "صحيح! صاف."
+      },
+      "explanationWrong": {
+        "en": "صاف means clean.",
+        "ur": "صاف درست لفظ ہے۔",
+        "sd": "صاف صحيح لفظ آهي."
+      }
     },
     {
       "id": "lang.l1.sindhi.01.q4",
       "type": "multiple_choice",
-      "prompt": { "en": "Where does 'آهي' (is) usually sit in a Sindhi sentence?", "ur": "سندھی جملے میں 'آهي' عموماً کہاں آتا ہے؟", "sd": "سنڌي جملي ۾ 'آهي' عام طور ڪٿي اچي ٿو؟" },
+      "prompt": {
+        "en": "Where does 'آهي' (is) usually sit in a Sindhi sentence?",
+        "ur": "سندھی جملے میں 'آهي' عموماً کہاں آتا ہے؟",
+        "sd": "سنڌي جملي ۾ 'آهي' عام طور ڪٿي اچي ٿو؟"
+      },
       "options": [
-        { "id": "a", "label": { "en": "At the end", "ur": "آخر میں", "sd": "آخر ۾" } },
-        { "id": "b", "label": { "en": "At the very beginning", "ur": "سب سے شروع میں", "sd": "سڀ کان شروع ۾" } }
+        {
+          "id": "a",
+          "label": {
+            "en": "At the end",
+            "ur": "آخر میں",
+            "sd": "آخر ۾"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "At the very beginning",
+            "ur": "سب سے شروع میں",
+            "sd": "سڀ کان شروع ۾"
+          }
+        }
       ],
       "answer": "a",
-      "hints": [{ "en": "Look at 'هيءُ صاف پاڻي آهي.'", "ur": "مثال دیکھیں: 'هيءُ صاف پاڻي آهي.'", "sd": "مثال ڏسو: 'هيءُ صاف پاڻي آهي.'" }],
-      "explanationRight": { "en": "Right! Sindhi verbs like آهي come at the end.", "ur": "درست! آهي آخر میں آتا ہے۔", "sd": "صحيح! آهي آخر ۾ اچي ٿو." },
-      "explanationWrong": { "en": "In Sindhi, آهي sits at the end of the sentence.", "ur": "آهي جملے کے آخر میں آتا ہے۔", "sd": "آهي جملي جي آخر ۾ اچي ٿو." }
+      "hints": [
+        {
+          "en": "Look at 'هيءُ صاف پاڻي آهي.'",
+          "ur": "مثال دیکھیں: 'هيءُ صاف پاڻي آهي.'",
+          "sd": "مثال ڏسو: 'هيءُ صاف پاڻي آهي.'"
+        }
+      ],
+      "explanationRight": {
+        "en": "Right! Sindhi verbs like آهي come at the end.",
+        "ur": "درست! آهي آخر میں آتا ہے۔",
+        "sd": "صحيح! آهي آخر ۾ اچي ٿو."
+      },
+      "explanationWrong": {
+        "en": "In Sindhi, آهي sits at the end of the sentence.",
+        "ur": "آهي جملے کے آخر میں آتا ہے۔",
+        "sd": "آهي جملي جي آخر ۾ اچي ٿو."
+      }
     },
     {
       "id": "lang.l1.sindhi.01.q5",
       "type": "multiple_choice",
-      "prompt": { "en": "Which word means 'water' in Sindhi?", "ur": "سندھی میں 'پانی' کو کیا لکھتے ہیں؟", "sd": "هنن مان پيئڻ واري شيءِ ڪهڙي آهي؟" },
+      "prompt": {
+        "en": "Which word means 'water' in Sindhi?",
+        "ur": "سندھی میں 'پانی' کو کیا لکھتے ہیں؟",
+        "sd": "هنن مان پيئڻ واري شيءِ ڪهڙي آهي؟"
+      },
       "options": [
-        { "id": "a", "label": { "en": "پاڻي", "ur": "پاڻي", "sd": "پاڻي" } },
-        { "id": "b", "label": { "en": "تارو", "ur": "تارو", "sd": "تارو" } },
-        { "id": "c", "label": { "en": "ٻڪري", "ur": "ٻڪري", "sd": "ٻڪري" } }
+        {
+          "id": "a",
+          "label": {
+            "en": "پاڻي",
+            "ur": "پاڻي",
+            "sd": "پاڻي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "تارو",
+            "ur": "تارو",
+            "sd": "تارو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "ٻڪري",
+            "ur": "ٻڪري",
+            "sd": "ٻڪري"
+          }
+        }
       ],
       "answer": "a",
-      "hints": [{ "en": "It uses the Sindhi letter ڻ.", "ur": "اس میں سندھی حرف 'ڻ' آتا ہے۔", "sd": "پهرين اکر پ ۽ ڻ ڏسو." }],
-      "explanationRight": { "en": "Excellent! پاڻي means water.", "ur": "شاباش! پاڻي یعنی پانی۔", "sd": "شاباس! پاڻي صحيح آهي." },
-      "explanationWrong": { "en": "پاڻي is the Sindhi word for water.", "ur": "پاڻي درست لفظ ہے۔", "sd": "پاڻي صحيح لفظ آهي." }
+      "hints": [
+        {
+          "en": "It uses the Sindhi letter ڻ.",
+          "ur": "اس میں سندھی حرف 'ڻ' آتا ہے۔",
+          "sd": "پهرين اکر پ ۽ ڻ ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Excellent! پاڻي means water.",
+        "ur": "شاباش! پاڻي یعنی پانی۔",
+        "sd": "شاباس! پاڻي صحيح آهي."
+      },
+      "explanationWrong": {
+        "en": "پاڻي is the Sindhi word for water.",
+        "ur": "پاڻي درست لفظ ہے۔",
+        "sd": "پاڻي صحيح لفظ آهي."
+      }
     }
   ],
   "remediation": {
-    "title": { "en": "Spot the Key Noun First", "ur": "پہلے اہم اسم پہچانیں", "sd": "پهرين مکيه لفظ سڃاڻو" },
+    "title": {
+      "en": "Spot the Key Noun First",
+      "ur": "پہلے اہم اسم پہچانیں",
+      "sd": "پهرين مکيه لفظ سڃاڻو"
+    },
     "explanation": {
       "en": "When reading a short Sindhi sentence, find the familiar word first (پاڻي water, ڪڻڪ wheat, ٻار children, اسڪول school), then look at the end word آهي.",
       "ur": "مختصر سندھی جملہ پڑھتے وقت پہلے اہم لفظ (پاڻي، ڪڻڪ، ٻار، اسڪول) پہچانیں، پھر آخر میں 'آهي' دیکھیں۔",
       "sd": "مختصر سنڌي جملو پڙهڻ وقت پهرين سڃاتل لفظ (پاڻي، ڪڻڪ، ٻار، اسڪول) ڏسو ۽ پوءِ آخر ۾ 'آهي' پڙهو."
     },
-    "example": { "en": "هيءُ صاف پاڻي آهي = This is clean water.", "ur": "هيءُ صاف پاڻي آهي = یہ صاف پانی ہے۔", "sd": "هيءُ صاف پاڻي آهي." }
+    "example": {
+      "en": "هيءُ صاف پاڻي آهي = This is clean water.",
+      "ur": "هيءُ صاف پاڻي آهي = یہ صاف پانی ہے۔",
+      "sd": "هيءُ صاف پاڻي آهي."
+    }
   },
-  "districtContext": { "uses": ["crops"] },
+  "districtContext": {
+    "uses": [
+      "crops"
+    ]
+  },
   "illustrativeCurrencyNote": false,
   "review_status": "ai_draft",
-  "sources": ["Sindh Textbook Board (STBB) Primary Sindhi Reader"]
+  "sources": [
+    "Sindh Textbook Board (STBB) Primary Sindhi Reader"
+  ],
+  "speech": {
+    "hi": "सिंधी के रोज़मर्रा लफ़्ज़ और छोटे जुमले पढ़ना: हे साफ़ पाणी आहे। बार स्कूल वञन था। कणक जो फ़सल तैयार आहे।"
+  }
 }

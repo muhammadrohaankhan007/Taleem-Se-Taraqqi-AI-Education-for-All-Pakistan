@@ -1,20 +1,36 @@
-import React, { useState } from 'react';
+import React, { useCallback, useEffect, useState, useSyncExternalStore } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
 import { MAX_FAMILY_PROFILES } from '../services/accountStorage';
-import { Download, Trash2, LogOut, UserPlus, Check } from 'lucide-react';
+import { tts, type ReadingMode } from '../services/tts';
+import { Download, Trash2, LogOut, UserPlus, Check, Volume2 } from 'lucide-react';
 
 export const SettingsScreen: React.FC = () => {
   const { t } = useTranslation(['dashboard', 'common']);
   const { user, accountData, activeProfile, selectProfile, signOut, exportMyData, deleteMyData } =
     useAuth();
-  const { fontStyle, setFontStyle, digitStyle, setDigitStyle } = useLanguage();
+  const { lang, fontStyle, setFontStyle, digitStyle, setDigitStyle } = useLanguage();
   const navigate = useNavigate();
 
   const [exportDone, setExportDone] = useState(false);
   const [confirmDelete, setConfirmDelete] = useState(false);
+
+  useEffect(() => {
+    tts.setActiveProfileKey(activeProfile?.id);
+  }, [activeProfile?.id]);
+
+  const getTtsVersion = useCallback(() => tts.getSnapshotVersion(), []);
+  useSyncExternalStore(tts.subscribe.bind(tts), getTtsVersion, () => 0);
+
+  const voicePrefs = tts.getPreferences();
+  const groupedVoices = tts.getGroupedVoices();
+  const totalDeviceVoices =
+    groupedVoices.ur.length +
+    groupedVoices.sd.length +
+    groupedVoices.hi.length +
+    groupedVoices.en.length;
 
   const handleExport = () => {
     const json = exportMyData();
@@ -182,6 +198,140 @@ export const SettingsScreen: React.FC = () => {
               </button>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Listening & Voice Preferences */}
+      <section
+        data-testid="settings-listening-section"
+        className="bg-white border border-stone-200 rounded-2xl p-6 space-y-4"
+      >
+        <h2 className="text-xs font-bold uppercase tracking-wider text-stone-500">
+          {t('common:listeningSection')}
+        </h2>
+
+        <div className="space-y-2">
+          <span className="text-xs font-bold text-stone-800 block">
+            {t('common:listeningModeLabel')}
+          </span>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
+            {(
+              [
+                { id: 'native', key: 'voiceModeNativeShort' },
+                { id: 'hindi', key: 'voiceModeHindiShort' },
+                { id: 'indian_en', key: 'voiceModeIndianEnShort' },
+              ] as const
+            ).map((opt) => {
+              const active = voicePrefs.mode === opt.id;
+              return (
+                <button
+                  key={opt.id}
+                  type="button"
+                  data-testid={`settings-voice-mode-${opt.id}`}
+                  aria-pressed={active}
+                  onClick={() => tts.setPreferences({ mode: opt.id as ReadingMode, voiceURI: undefined })}
+                  className={`py-2.5 px-3 rounded-xl border text-xs font-bold min-h-[44px] ${
+                    active
+                      ? 'bg-teal-900 text-white border-teal-900'
+                      : 'bg-white text-stone-700 border-stone-300 hover:border-teal-700'
+                  }`}
+                >
+                  {t(`common:${opt.key}`)}
+                </button>
+              );
+            })}
+          </div>
+          <p className="text-xs text-stone-600">{t('common:listeningApproxNote')}</p>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div className="space-y-1.5">
+            <label htmlFor="voice-picker-select" className="text-xs font-bold text-stone-800 block">
+              {t('common:listeningVoiceLabel')}
+            </label>
+            {totalDeviceVoices > 0 ? (
+              <select
+                id="voice-picker-select"
+                data-testid="settings-voice-select"
+                value={voicePrefs.voiceURI ?? ''}
+                onChange={(e) =>
+                  tts.setPreferences({ voiceURI: e.target.value || undefined })
+                }
+                className="w-full min-h-[44px] px-3 rounded-xl border border-stone-300 bg-white text-xs font-semibold text-stone-800"
+              >
+                <option value="">{t('common:listeningVoiceAuto')}</option>
+                {groupedVoices.ur.length > 0 && (
+                  <optgroup label={t('common:langNativeUr')}>
+                    {groupedVoices.ur.map((v) => (
+                      <option key={v.voiceURI} value={v.voiceURI}>
+                        {v.name} ({v.lang})
+                      </option>
+                    ))}
+                  </optgroup>
+                )}
+                {groupedVoices.sd.length > 0 && (
+                  <optgroup label={t('common:langNativeSd')}>
+                    {groupedVoices.sd.map((v) => (
+                      <option key={v.voiceURI} value={v.voiceURI}>
+                        {v.name} ({v.lang})
+                      </option>
+                    ))}
+                  </optgroup>
+                )}
+                {groupedVoices.hi.length > 0 && (
+                  <optgroup label={t('common:voiceModeHindiShort')}>
+                    {groupedVoices.hi.map((v) => (
+                      <option key={v.voiceURI} value={v.voiceURI}>
+                        {v.name} ({v.lang})
+                      </option>
+                    ))}
+                  </optgroup>
+                )}
+                {groupedVoices.en.length > 0 && (
+                  <optgroup label={t('common:langNativeEn')}>
+                    {groupedVoices.en.map((v) => (
+                      <option key={v.voiceURI} value={v.voiceURI}>
+                        {v.name} ({v.lang})
+                      </option>
+                    ))}
+                  </optgroup>
+                )}
+              </select>
+            ) : (
+              <p className="text-xs text-amber-900 bg-amber-50 border border-amber-200 rounded-xl p-2.5">
+                {t('common:listeningNoVoices')}
+              </p>
+            )}
+          </div>
+
+          <div className="space-y-1.5">
+            <label htmlFor="voice-speed-slider" className="text-xs font-bold text-stone-800 block">
+              {t('common:listeningSpeedLabel', { rate: voicePrefs.rate.toFixed(1) })}
+            </label>
+            <input
+              id="voice-speed-slider"
+              data-testid="settings-voice-speed"
+              type="range"
+              min="0.6"
+              max="1.2"
+              step="0.1"
+              value={voicePrefs.rate}
+              onChange={(e) => tts.setPreferences({ rate: Number(e.target.value) })}
+              className="w-full min-h-[44px] accent-teal-800"
+            />
+          </div>
+        </div>
+
+        <div>
+          <button
+            type="button"
+            data-testid="settings-test-voice-btn"
+            onClick={() => tts.speak(t('common:listeningTestPhrase'), lang)}
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-teal-50 hover:bg-teal-100 border border-teal-200 text-teal-950 text-xs font-bold min-h-[44px]"
+          >
+            <Volume2 className="w-4 h-4" />
+            <span>{t('common:listeningTestBtn')}</span>
+          </button>
         </div>
       </section>
 

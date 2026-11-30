@@ -151,7 +151,7 @@ export const DistrictHubScreen: React.FC = () => {
                       <span className="text-xs font-semibold text-stone-600 block">
                         {fact.label[lang]}
                       </span>
-                      <span className="text-2xl font-bold text-stone-950 mt-1 block">
+                      <span className="text-2xl font-bold text-stone-950 mt-1 block tabular-nums">
                         {fact.value !== null ? formatNumber(fact.value) : t('common:dataPending')}
                         {fact.unit === '%' ? '%' : ''}
                       </span>
@@ -206,8 +206,8 @@ export const DistrictHubScreen: React.FC = () => {
                     <tr className="border-b border-stone-200 text-stone-600">
                       <th className="py-2.5 pe-3 text-start font-bold">{t('district:cropColName')}</th>
                       <th className="py-2.5 pe-3 text-start font-bold">{t('district:cropColSeason')}</th>
-                      <th className="py-2.5 pe-3 text-start font-bold">{t('district:cropColArea')}</th>
-                      <th className="py-2.5 pe-3 text-start font-bold">{t('district:cropColProd')}</th>
+                      <th className="py-2.5 pe-3 text-end font-bold">{t('district:cropColArea')}</th>
+                      <th className="py-2.5 pe-3 text-end font-bold">{t('district:cropColProd')}</th>
                       <th className="py-2.5 text-start font-bold">{t('district:cropColSource')}</th>
                     </tr>
                   </thead>
@@ -220,10 +220,10 @@ export const DistrictHubScreen: React.FC = () => {
                             {af.label[lang]}
                           </td>
                           <td className="py-2.5 pe-3 text-stone-600">{seasonLabel(af.season)}</td>
-                          <td className="py-2.5 pe-3 font-mono text-stone-900">
+                          <td className="py-2.5 pe-3 text-end font-mono tabular-nums text-stone-900">
                             {af.value !== null ? formatNumber(af.value) : t('common:dataPending')}
                           </td>
-                          <td className="py-2.5 pe-3 font-mono text-stone-900">
+                          <td className="py-2.5 pe-3 text-end font-mono tabular-nums text-stone-900">
                             {pf && pf.value !== null
                               ? `${formatNumber(pf.value)} ${pf.unit}`
                               : t('common:dataPending')}
@@ -298,20 +298,20 @@ export const DistrictHubScreen: React.FC = () => {
 
           {/* SECTION E: Provincial Context Fallback */}
           {needsProvincialFallback && province && province.facts.length > 0 && (
-            <section className="bg-white border border-amber-300 rounded-2xl p-6 space-y-4">
+            <section className="bg-stone-50/70 border border-stone-300 rounded-2xl p-6 space-y-4">
               <div className="space-y-1">
                 <h2 className="text-base font-bold text-stone-950">
                   {t('district:provincialSectionHeading')} — {province.name[lang]}
                 </h2>
-                <p className="text-xs text-amber-900 font-semibold">{t('district:tierBanner')}</p>
+                <p className="text-xs text-stone-700 font-medium">{t('district:tierBanner')}</p>
               </div>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
                 {province.facts.slice(0, 6).map((pf) => (
-                  <div key={pf.id} className="p-3.5 rounded-xl bg-stone-50 border border-stone-200">
+                  <div key={pf.id} className="p-3.5 rounded-xl bg-white border border-stone-200">
                     <span className="text-xs font-semibold text-stone-600 block">
                       {pf.label[lang]}
                     </span>
-                    <span className="text-lg font-bold text-stone-950 mt-1 block">
+                    <span className="text-lg font-bold text-stone-950 mt-1 block tabular-nums">
                       {pf.value !== null ? formatNumber(pf.value) : t('common:dataPending')}
                     </span>
                     <span className="text-[11px] text-stone-500 block mt-0.5">
@@ -346,10 +346,14 @@ export const DistrictHubScreen: React.FC = () => {
 
             {showReportForm && (
               <form onSubmit={handleReportSubmit} className="space-y-3 pt-2">
-                <label className="block text-xs font-semibold text-stone-700">
+                <label
+                  htmlFor="district-report-textarea"
+                  className="block text-xs font-semibold text-stone-700"
+                >
                   {t('district:reportPrompt')}
                 </label>
                 <textarea
+                  id="district-report-textarea"
                   rows={3}
                   value={reportText}
                   onChange={(e) => setReportText(e.target.value)}

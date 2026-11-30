@@ -7,10 +7,35 @@
 @layer base {
   body {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
     background-color: #faf8f4;
     color: #0f172a;
     -webkit-tap-highlight-color: transparent;
     overflow-x: hidden;
+  }
+
+  /* Default Urdu body: Noto Naskh Arabic >= 20px for calm low-RAM legibility */
+  .font-urdu-naskh {
+    font-family: 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', serif;
+    font-size: 20px;
+    line-height: 2.05;
+  }
+
+  /* Optional Nastaliq toggle for Urdu */
+  .font-urdu {
+    font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+    font-size: 20px;
+    line-height: 2.3;
+    letter-spacing: 0;
+  }
+
+  /* Sindhi body: Noto Naskh Arabic >= 20px */
+  .font-sindhi {
+    font-family: 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', serif;
+    font-size: 20px;
+    line-height: 2.05;
+    letter-spacing: 0.01em;
   }
 
   /* Accessible visible keyboard focus indicator across all interactive controls */
@@ -23,23 +48,14 @@
     outline-offset: 2px;
   }
 
-  /* Default Urdu body: Noto Naskh Arabic for reliable low-RAM legibility (ADR-003, Section 9.6) */
-  .font-urdu-naskh {
-    font-family: 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', serif;
-    line-height: 1.95;
-  }
-
-  /* Optional Nastaliq toggle for Urdu */
-  .font-urdu {
-    font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
-    line-height: 2.2;
-    letter-spacing: 0;
-  }
-
-  /* Sindhi body: Noto Naskh Arabic */
-  .font-sindhi {
-    font-family: 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', serif;
-    line-height: 1.95;
-    letter-spacing: 0.01em;
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
   }
 }
