@@ -21,7 +21,7 @@ test.describe('Phase A — Full 3-Language Journey (en / ur / sd)', () => {
     // English
     await switchLang('en');
     const enLandingH1 = await page.getByTestId('landing-heading').textContent();
-    expect(enLandingH1).toContain('Learn to Read');
+    expect(enLandingH1).toContain('Learn at your level');
     await page.getByTestId('preview-district-multan').click();
     await expect(page.getByTestId('preview-fact-population')).toHaveText('5,362,305');
     await page.screenshot({ path: path.join(SHOT_DIR, 'landing-en.png'), fullPage: true });

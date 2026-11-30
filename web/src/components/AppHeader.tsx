@@ -5,7 +5,7 @@ import { useLanguage } from '../context/LanguageContext';
 import { useAuth } from '../context/AuthContext';
 import { tts } from '../services/tts';
 import type { Language } from '../types';
-import { HelpCircle, Settings, LogIn } from 'lucide-react';
+import { HelpCircle, Settings } from 'lucide-react';
 
 interface Props {
   onOpenLimits: () => void;
@@ -16,9 +16,9 @@ const LANG_OPTIONS: {
   key: 'langNativeUr' | 'langNativeSd' | 'langNativeEn';
   fontClass: string;
 }[] = [
+  { code: 'en', key: 'langNativeEn', fontClass: 'font-sans' },
   { code: 'ur', key: 'langNativeUr', fontClass: 'font-urdu-naskh' },
   { code: 'sd', key: 'langNativeSd', fontClass: 'font-sindhi' },
-  { code: 'en', key: 'langNativeEn', fontClass: 'font-sans' },
 ];
 
 export const AppHeader: React.FC<Props> = ({ onOpenLimits }) => {
@@ -27,6 +27,7 @@ export const AppHeader: React.FC<Props> = ({ onOpenLimits }) => {
   const { user, activeProfile } = useAuth();
   const location = useLocation();
 
+  const isLanding = location.pathname === '/';
   const isLessonFocus = location.pathname.startsWith('/lesson/');
 
   useEffect(() => {
@@ -34,28 +35,30 @@ export const AppHeader: React.FC<Props> = ({ onOpenLimits }) => {
   }, [activeProfile?.id]);
 
   return (
-    <header className="sticky top-0 z-40 bg-[#FAF8F4]/95 backdrop-blur-md border-b border-stone-200">
-      <div className="max-w-5xl mx-auto px-4 py-2.5 flex flex-wrap items-center justify-between gap-3">
-        {/* Masthead Brand */}
+    <header className="md:sticky md:top-0 z-40 bg-surface border-b border-border">
+      <div className="container-page py-3 flex flex-wrap items-center justify-between gap-3">
+        {/* Wordmark */}
         <Link
           to={user && activeProfile?.onboardingComplete ? '/home' : '/'}
-          className="flex items-center gap-2.5 text-stone-900 hover:text-teal-900 transition-colors min-h-[44px]"
+          className="inline-flex items-center gap-2.5 text-ink hover:text-brand-700 transition-colors duration-150 min-h-[44px]"
         >
           <span
             aria-hidden="true"
-            className="w-8 h-8 rounded-lg bg-teal-900 text-stone-50 flex items-center justify-center font-serif font-bold text-base"
+            className="w-8 h-8 rounded-control bg-brand-700 text-ink-inverse flex items-center justify-center font-arabic font-bold text-base"
           >
             ت
           </span>
-          <span className="font-bold text-base tracking-tight">{t('appName')}</span>
+          <span className="font-heading font-semibold text-lg tracking-tight text-ink">
+            {t('appName')}
+          </span>
         </Link>
 
-        {/* Global Language Switcher */}
+        {/* Language Switcher (EN | اردو | سنڌي) */}
         <div
           role="group"
           aria-label={t('changeLanguage')}
           data-testid="language-switcher"
-          className="inline-flex items-center bg-stone-100 p-1 rounded-xl border border-stone-200"
+          className="inline-flex items-center bg-surface-subtle p-1 rounded-control border border-border"
         >
           {LANG_OPTIONS.map((opt) => {
             const active = lang === opt.code;
@@ -67,10 +70,10 @@ export const AppHeader: React.FC<Props> = ({ onOpenLimits }) => {
                 data-testid={`lang-btn-${opt.code}`}
                 aria-pressed={active}
                 onClick={() => setLang(opt.code)}
-                className={`min-h-[44px] px-3 py-1 rounded-lg text-sm font-bold transition-colors ${opt.fontClass} ${
+                className={`min-h-[44px] px-3 py-1 rounded-control type-small font-semibold transition-colors duration-150 cursor-pointer ${opt.fontClass} ${
                   active
-                    ? 'bg-teal-900 text-white'
-                    : 'text-stone-700 hover:bg-white hover:text-stone-950'
+                    ? 'bg-brand-700 text-ink-inverse'
+                    : 'text-ink-muted hover:bg-surface-raised hover:text-ink'
                 }`}
               >
                 {t(opt.key)}
@@ -79,9 +82,9 @@ export const AppHeader: React.FC<Props> = ({ onOpenLimits }) => {
           })}
         </div>
 
-        {/* Right Controls (hidden nav links in Lesson Focus Mode) */}
+        {/* Right Controls */}
         <div className="flex items-center gap-2">
-          {!isLessonFocus && user && activeProfile?.onboardingComplete && (
+          {!isLanding && !isLessonFocus && user && activeProfile?.onboardingComplete && (
             <nav aria-label={t('navHome')} className="hidden md:flex items-center gap-1">
               {[
                 { to: '/home', label: t('navHome') },
@@ -94,10 +97,10 @@ export const AppHeader: React.FC<Props> = ({ onOpenLimits }) => {
                   <Link
                     key={item.to}
                     to={item.to}
-                    className={`px-3 py-2 rounded-lg text-sm font-semibold transition-colors min-h-[44px] flex items-center ${
+                    className={`px-3 py-2 rounded-control type-small font-semibold transition-colors duration-150 min-h-[44px] flex items-center ${
                       isActive
-                        ? 'bg-teal-50 text-teal-950 border border-teal-200'
-                        : 'text-stone-700 hover:bg-stone-100'
+                        ? 'bg-brand-100 text-brand-800 border border-brand-200'
+                        : 'text-ink-muted hover:bg-surface-subtle hover:text-ink'
                     }`}
                   >
                     {item.label}
@@ -112,9 +115,9 @@ export const AppHeader: React.FC<Props> = ({ onOpenLimits }) => {
               to="/settings"
               data-testid="nav-settings-link"
               title={t('navSettings')}
-              className="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-white border border-stone-200 hover:border-teal-700 text-stone-800 text-sm font-semibold min-h-[44px]"
+              className="inline-flex items-center gap-2 px-3 py-2 rounded-control bg-surface-raised border border-border hover:border-border-strong text-ink type-small font-semibold min-h-[44px]"
             >
-              <Settings className="w-4 h-4 text-teal-800" />
+              <Settings strokeWidth={1.75} className="w-4 h-4 text-brand-700" />
               <span className="hidden sm:inline">{activeProfile?.name || user.displayName}</span>
               <span className="sr-only">{t('navSettings')}</span>
             </Link>
@@ -122,42 +125,45 @@ export const AppHeader: React.FC<Props> = ({ onOpenLimits }) => {
             <Link
               to="/auth"
               data-testid="nav-signin-link"
-              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-teal-900 hover:bg-teal-950 text-white text-sm font-semibold min-h-[44px]"
+              className="inline-flex items-center justify-center px-3 py-2 rounded-control text-brand-700 hover:bg-surface-subtle type-small font-semibold min-h-[44px] transition-colors duration-150"
             >
-              <LogIn className="w-4 h-4" />
               <span>{t('navSignIn')}</span>
             </Link>
           )}
 
-          <button
-            type="button"
-            onClick={onOpenLimits}
-            data-testid="open-limits-btn"
-            aria-label={t('navLimits')}
-            title={t('navLimits')}
-            className="p-2.5 rounded-xl bg-white border border-stone-200 hover:border-stone-400 text-stone-700 min-h-[44px] min-w-[44px] flex items-center justify-center"
-          >
-            <HelpCircle className="w-4 h-4" />
-          </button>
+          {!isLanding && (
+            <button
+              type="button"
+              onClick={onOpenLimits}
+              data-testid="open-limits-btn"
+              aria-label={t('navLimits')}
+              title={t('navLimits')}
+              className="p-2.5 rounded-control bg-surface-raised border border-border hover:border-border-strong text-ink-muted hover:text-ink min-h-[44px] min-w-[44px] flex items-center justify-center cursor-pointer"
+            >
+              <HelpCircle strokeWidth={1.75} className="w-5 h-5" />
+            </button>
+          )}
         </div>
       </div>
 
-      {/* Single consolidated honesty & draft status line across the app */}
-      <div
-        data-testid="ai-draft-banner"
-        className="bg-stone-100 border-t border-stone-200 px-4 py-1.5 text-xs text-stone-700"
-      >
-        <div className="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-2">
-          <span>{t('statusBarDraft')}</span>
-          <button
-            type="button"
-            onClick={onOpenLimits}
-            className="text-teal-900 font-semibold underline hover:text-teal-950"
-          >
-            {t('statusBarDetails')}
-          </button>
+      {/* Consolidated honesty bar on app screens (Landing shows dedicated Notice section) */}
+      {!isLanding && (
+        <div
+          data-testid="ai-draft-banner"
+          className="bg-surface-subtle border-t border-border py-1.5"
+        >
+          <div className="container-page flex flex-wrap items-center justify-between gap-2 type-caption text-ink-muted">
+            <span>{t('statusBarDraft')}</span>
+            <button
+              type="button"
+              onClick={onOpenLimits}
+              className="text-brand-600 font-semibold underline hover:text-brand-800 cursor-pointer"
+            >
+              {t('statusBarDetails')}
+            </button>
+          </div>
         </div>
-      </div>
+      )}
     </header>
   );
 };
