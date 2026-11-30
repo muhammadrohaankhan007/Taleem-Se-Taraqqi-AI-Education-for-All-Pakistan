@@ -61,4 +61,22 @@ Every text/background pair meets or exceeds WCAG 2.1 AA (`>= 4.5:1` for body tex
 
 ## 4. Component Library (`web/src/components/ui/`)
 
-*(Updated as components are implemented in Part 2.)*
+| Component | File | Key Props | Accessibility & Token Notes |
+| :--- | :--- | :--- | :--- |
+| `Button` | `ui/Button.tsx` | `variant?: 'primary' \| 'secondary' \| 'ghost' \| 'danger'`, `size?: 'md' \| 'sm'`, `fullWidth?: boolean`, `...ButtonHTMLAttributes` | `min-h-[48px]` (`md`) / `min-h-[44px]` (`sm`), `rounded-control`, `150ms` transitions |
+| `IconButton` | `ui/Button.tsx` | `label: string` (required), `variant?: 'secondary' \| 'ghost'`, `...ButtonHTMLAttributes` | Enforces `aria-label` + `title`, `min-h-[44px] min-w-[44px]` |
+| `Input` | `ui/FormControls.tsx` | `label: string`, `helperText?: string`, `errorText?: string`, `...InputHTMLAttributes` | Visible `<label htmlFor>` above input, `min-h-[48px]`, `border-border-strong` |
+| `Select` | `ui/FormControls.tsx` | `label: string`, `helperText?: string`, `...SelectHTMLAttributes` | Visible `<label htmlFor>` above select, `min-h-[48px]` |
+| `SearchField` | `ui/FormControls.tsx` | `label: string`, `hideLabel?: boolean`, `...InputHTMLAttributes` | Logical `ps-11` icon spacing for RTL, `type="search"`, `min-h-[48px]` |
+| `ChoiceRow` | `ui/FormControls.tsx` | `label: string`, `description?: string`, `selected: boolean`, `mode?: 'checkbox' \| 'radio'`, `onToggle: () => void`, `testId?: string` | Full-row button with `role="checkbox"\|"radio"`, `aria-checked`, checkmark indicator |
+| `Card` | `ui/Display.tsx` | `padding?: 'default' \| 'compact' \| 'none'`, `...HTMLAttributes` | Flat `bg-surface-raised`, `1px` `border-border`, `rounded-card`; never nested |
+| `Notice` | `ui/Display.tsx` | `tone?: 'info' \| 'warning' \| 'draft' \| 'danger' \| 'success'`, `title?: string`, `testId?: string` | Icon + text (never color alone), replaces all ad-hoc banners |
+| `Chip` | `ui/Display.tsx` | `tone?: 'neutral' \| 'brand' \| 'success' \| 'warning'` | Compact `rounded-control` pill with `1px` border |
+| `Stat` | `ui/Display.tsx` | `label: string`, `value: string \| number`, `unit?: string`, `source?: string`, `testId?: string` | `tabular-nums`, optional unit and source line |
+| `ProgressBar` | `ui/Display.tsx` | `value: number`, `max?: number`, `label: string` | `role="progressbar"` with mandatory `aria-label` |
+| `Tabs` | `ui/Navigation.tsx` | `items: TabItem[]`, `activeId: string`, `onChange: (id: string) => void`, `ariaLabel: string` | `role="tablist"` / `role="tab"`, `aria-selected`, `min-h-[44px]` |
+| `Stepper` | `ui/Navigation.tsx` | `steps: StepItem[]`, `currentIndex: number` | Ordered `<ol>`, `aria-current="step"`, checkmark for completed steps |
+| `ListRow` | `ui/Navigation.tsx` | `title: string`, `subtitle?: string`, `meta?: ReactNode`, `selected?: boolean`, `leadingIcon?: ReactNode`, `testId?: string` | Whole row is a single `<button>`, `min-h-[48px]`, selected checkmark |
+| `Modal` | `ui/Navigation.tsx` | `open: boolean`, `title: string`, `closeLabel: string`, `onClose: () => void` | `role="dialog"`, `aria-modal="true"`, single `--shadow-overlay` token |
+| `Table` | `ui/Table.tsx` | `columns: TableColumn<T>[]`, `rows: T[]`, `rowKey: (row: T) => string`, `sourceCaption?: ReactNode`, `emptyText?: string` | Numeric columns use `text-end tabular-nums`; source caption slot sits directly underneath |
+| `ListenButton` | `ListenButton.tsx` (re-exported from `ui/index.ts`) | `text: string`, `speechHint?: SpeechHint`, `testId?: string`, `compact?: boolean` | Active voice-mode pill + inline mode switcher + approximate pronunciation badge |

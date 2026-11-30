@@ -44,17 +44,22 @@ const BusinessHubScreen = lazy(() =>
 const HealthHubScreen = lazy(() =>
   import('./screens/HealthHubScreen').then((m) => ({ default: m.HealthHubScreen })),
 );
+const DesignSystemScreen = import.meta.env.DEV
+  ? lazy(() =>
+      import('./screens/DesignSystemScreen').then((m) => ({ default: m.DesignSystemScreen })),
+    )
+  : null;
 
 const RouteLoadingFallback: React.FC = () => {
   const { t } = useTranslation('common');
-  return <div className="p-8 text-center text-sm text-stone-500">{t('loading')}</div>;
+  return <div className="p-8 text-center type-small text-ink-muted">{t('loading')}</div>;
 };
 
 const RequireAuth: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const { user, authReady } = useAuth();
   const { t } = useTranslation('common');
   if (!authReady) {
-    return <div className="p-8 text-center text-sm text-stone-500">{t('loading')}</div>;
+    return <div className="p-8 text-center type-small text-ink-muted">{t('loading')}</div>;
   }
   if (!user) {
     return <Navigate to="/auth" replace />;
@@ -65,12 +70,12 @@ const RequireAuth: React.FC<{ children: React.ReactNode }> = ({ children }) => {
 const NotFoundScreen: React.FC = () => {
   const { t } = useTranslation('errors');
   return (
-    <div className="max-w-lg mx-auto px-4 py-16 text-center space-y-4">
-      <h1 className="text-2xl font-bold text-stone-950">{t('notFoundTitle')}</h1>
-      <p className="text-sm text-stone-600">{t('notFoundBody')}</p>
+    <div className="container-reading py-16 text-center space-y-4">
+      <h1 className="type-h2 text-ink">{t('notFoundTitle')}</h1>
+      <p className="type-body text-ink-muted">{t('notFoundBody')}</p>
       <Link
         to="/"
-        className="inline-flex items-center justify-center px-5 py-3 rounded-xl bg-teal-900 text-white text-xs font-bold min-h-[44px]"
+        className="inline-flex items-center justify-center px-5 py-3 rounded-control bg-brand-700 hover:bg-brand-800 text-ink-inverse type-small font-semibold min-h-[48px]"
       >
         {t('goHome')}
       </Link>
@@ -82,7 +87,7 @@ const AppShell: React.FC = () => {
   const [isLimitsOpen, setIsLimitsOpen] = useState(false);
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#FAF8F4] text-stone-900">
+    <div className="min-h-screen flex flex-col bg-surface text-ink">
       <AppHeader onOpenLimits={() => setIsLimitsOpen(true)} />
       <SpeechNoticeBadge />
 
@@ -188,6 +193,8 @@ const AppShell: React.FC = () => {
                 </RequireAuth>
               }
             />
+
+            {DesignSystemScreen && <Route path="/design" element={<DesignSystemScreen />} />}
 
             <Route path="*" element={<NotFoundScreen />} />
           </Routes>

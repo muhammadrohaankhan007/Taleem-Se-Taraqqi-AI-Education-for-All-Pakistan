@@ -46,20 +46,20 @@ export const ListenButton: React.FC<ListenButtonProps> = ({
 
   return (
     <div className="relative inline-flex flex-col items-end gap-1">
-      <div className="inline-flex items-stretch rounded-xl border border-teal-200 bg-teal-50 overflow-hidden">
+      <div className="inline-flex items-stretch rounded-control border border-brand-200 bg-brand-100 overflow-hidden">
         <button
           type="button"
           data-testid={testId}
           onClick={handleSpeak}
-          className={`inline-flex items-center gap-2 hover:bg-teal-100 text-teal-950 font-bold min-h-[44px] transition-colors ${
-            compact ? 'px-3 text-xs' : 'px-4 text-sm'
+          className={`inline-flex items-center gap-2 hover:bg-brand-200/60 text-brand-800 font-semibold min-h-[44px] transition-colors duration-150 cursor-pointer ${
+            compact ? 'px-3 type-caption' : 'px-4 type-small'
           }`}
         >
-          <Volume2 className="w-4 h-4 shrink-0" />
+          <Volume2 strokeWidth={1.75} className="w-4 h-4 shrink-0" />
           <span>{t('lessons:listenAudio')}</span>
           <span
             data-testid={`${testId}-mode`}
-            className="px-2 py-0.5 rounded-md bg-white border border-teal-200 text-[11px] font-semibold text-teal-900"
+            className="px-2 py-0.5 rounded bg-surface-raised border border-brand-200 type-caption font-semibold text-brand-800"
           >
             {modeLabel(prefs.mode)}
           </span>
@@ -71,16 +71,16 @@ export const ListenButton: React.FC<ListenButtonProps> = ({
           aria-expanded={menuOpen}
           aria-label={t('common:voiceModeLabel')}
           onClick={() => setMenuOpen((o) => !o)}
-          className="px-2.5 border-s border-teal-200 hover:bg-teal-100 text-teal-900 min-h-[44px] flex items-center justify-center"
+          className="px-2.5 border-s border-brand-200 hover:bg-brand-200/60 text-brand-800 min-h-[44px] flex items-center justify-center cursor-pointer"
         >
-          <ChevronDown className="w-4 h-4" />
+          <ChevronDown strokeWidth={1.75} className="w-4 h-4" />
         </button>
       </div>
 
       {usedApprox && (
         <span
           data-testid={`${testId}-approx-badge`}
-          className="text-[11px] font-medium text-amber-900 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded-md"
+          className="type-caption font-medium text-warning-ink bg-warning-bg border border-warning-border px-2 py-0.5 rounded"
         >
           {t('common:voiceApproxBadge')}
         </span>
@@ -90,7 +90,7 @@ export const ListenButton: React.FC<ListenButtonProps> = ({
         <div
           role="menu"
           data-testid={`${testId}-menu`}
-          className="absolute end-0 top-12 z-50 w-64 rounded-xl bg-white border border-stone-200 shadow-lg p-1.5 space-y-1"
+          className="absolute end-0 top-12 z-50 w-64 rounded-card bg-surface-raised border border-border shadow-overlay p-1.5 space-y-1"
         >
           {(
             [
@@ -108,10 +108,10 @@ export const ListenButton: React.FC<ListenButtonProps> = ({
                 aria-checked={active}
                 data-testid={`${testId}-mode-${opt.id}`}
                 onClick={() => handleSelectMode(opt.id)}
-                className={`w-full text-start px-3 py-2.5 rounded-lg text-xs font-semibold min-h-[44px] ${
+                className={`w-full text-start px-3 py-2.5 rounded-control type-small font-semibold min-h-[44px] cursor-pointer ${
                   active
-                    ? 'bg-teal-900 text-white'
-                    : 'text-stone-800 hover:bg-stone-100'
+                    ? 'bg-brand-700 text-ink-inverse'
+                    : 'text-ink hover:bg-surface-subtle'
                 }`}
               >
                 {t(`common:${opt.labelKey}`)}
