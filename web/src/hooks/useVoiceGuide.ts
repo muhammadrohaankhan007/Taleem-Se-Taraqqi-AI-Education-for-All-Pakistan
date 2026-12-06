@@ -4,7 +4,6 @@ import { useLanguage } from '../context/LanguageContext';
 import { composeGuidanceText, type GuidanceKey } from '../data/voiceGuidance';
 import { tts, type VoiceStatus } from '../services/tts';
 
-const MUTE_KEY = 'tst_voice_guide_muted_v1';
 const AUTO_KEY = 'tst_voice_guide_auto_v1';
 
 function readBool(key: string, fallback: boolean): boolean {
@@ -50,7 +49,7 @@ export interface UseVoiceGuideResult {
  * Automatically cancels queued speech on route changes, language switches, or unmount.
  */
 export function useVoiceGuide(): UseVoiceGuideResult {
-  const { lang } = useLanguage();
+  const { lang, muted, setMuted: setGlobalMuted } = useLanguage();
   const location = useLocation();
 
   const [isSpeaking, setIsSpeaking] = useState(false);
@@ -60,17 +59,17 @@ export function useVoiceGuide(): UseVoiceGuideResult {
   const [usedApproximateFallback, setUsedApproximateFallback] = useState(false);
   const [lastError, setLastError] = useState<string | null>(null);
   const [transcript, setTranscript] = useState('');
-  const [muted, setMutedState] = useState<boolean>(() => readBool(MUTE_KEY, false));
   const [autoGuide, setAutoGuideState] = useState<boolean>(() => readBool(AUTO_KEY, false));
 
-  const setMuted = useCallback((next: boolean) => {
-    setMutedState(next);
-    writeBool(MUTE_KEY, next);
-    if (next) {
-      tts.cancel();
-      setIsSpeaking(false);
-    }
-  }, []);
+  const setMuted = useCallback(
+    (next: boolean) => {
+      setGlobalMuted(next);
+      if (next) {
+        setIsSpeaking(false);
+      }
+    },
+    [setGlobalMuted],
+  );
 
   const setAutoGuide = useCallback((next: boolean) => {
     setAutoGuideState(next);

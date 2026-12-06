@@ -166,6 +166,19 @@ export const SettingsScreen: React.FC = () => {
               >
                 {t('common:fontNastaliq')}
               </button>
+              <button
+                type="button"
+                data-testid="font-gulzar-btn"
+                aria-pressed={fontStyle === 'gulzar'}
+                onClick={() => setFontStyle('gulzar')}
+                className={`flex-1 py-2.5 px-3 rounded-xl border text-xs font-bold min-h-[44px] ${
+                  fontStyle === 'gulzar'
+                    ? 'bg-teal-900 text-white border-teal-900'
+                    : 'bg-white text-stone-700 border-stone-300'
+                }`}
+              >
+                {t('common:fontGulzar')}
+              </button>
             </div>
           </div>
 

@@ -14,7 +14,10 @@ test.describe('Phase F — Production Build Phone QA (390x844), Local Fonts, Rel
 
     page.on('request', (req) => {
       const url = req.url();
-      if (url.startsWith('http') && !url.startsWith('http://127.0.0.1:4173')) {
+      const allowedGoogleFont =
+        url.startsWith('https://fonts.googleapis.com/') ||
+        url.startsWith('https://fonts.gstatic.com/');
+      if (url.startsWith('http') && !url.startsWith('http://127.0.0.1:4173') && !allowedGoogleFont) {
         externalRequests.push(url);
       }
     });

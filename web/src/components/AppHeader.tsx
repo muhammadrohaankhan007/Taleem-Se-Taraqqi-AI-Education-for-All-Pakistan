@@ -5,7 +5,7 @@ import { useLanguage } from '../context/LanguageContext';
 import { useAuth } from '../context/AuthContext';
 import { tts } from '../services/tts';
 import type { Language } from '../types';
-import { HelpCircle, Settings } from 'lucide-react';
+import { HelpCircle, Settings, Volume2, VolumeX } from 'lucide-react';
 
 interface Props {
   onOpenLimits: () => void;
@@ -23,7 +23,7 @@ const LANG_OPTIONS: {
 
 export const AppHeader: React.FC<Props> = ({ onOpenLimits }) => {
   const { t } = useTranslation('common');
-  const { lang, setLang } = useLanguage();
+  const { lang, setLang, muted, setMuted } = useLanguage();
   const { user, activeProfile } = useAuth();
   const location = useLocation();
 
@@ -130,6 +130,28 @@ export const AppHeader: React.FC<Props> = ({ onOpenLimits }) => {
             >
               <span>{t('navSignIn')}</span>
             </Link>
+          )}
+
+          {!isLanding && (
+            <button
+              type="button"
+              onClick={() => setMuted(!muted)}
+              data-testid="global-mute-btn"
+              aria-pressed={muted}
+              aria-label={muted ? t('globalUnmute') : t('globalMute')}
+              title={muted ? t('globalUnmute') : t('globalMute')}
+              className={`p-2.5 rounded-control border min-h-[44px] min-w-[44px] flex items-center justify-center cursor-pointer transition-colors duration-150 ${
+                muted
+                  ? 'bg-warning-bg border-warning-border text-warning-ink'
+                  : 'bg-surface-raised border-border hover:border-border-strong text-ink-muted hover:text-ink'
+              }`}
+            >
+              {muted ? (
+                <VolumeX strokeWidth={1.75} className="w-5 h-5" />
+              ) : (
+                <Volume2 strokeWidth={1.75} className="w-5 h-5" />
+              )}
+            </button>
           )}
 
           {!isLanding && (

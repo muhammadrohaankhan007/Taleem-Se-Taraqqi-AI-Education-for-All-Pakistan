@@ -17,10 +17,9 @@ import {
   Stepper,
 } from '../components/ui';
 import { VoiceGuideBar } from '../components/VoiceGuideBar';
+import { AvatarBadge } from '../components/AvatarBadge';
+import { AVATAR_OPTIONS, DEFAULT_AVATAR_ID } from '../components/avatarOptions';
 import { ArrowLeft, ArrowRight, Check, HelpCircle, MapPin } from 'lucide-react';
-
-// Clean typographic profile badges (zero emojis)
-const AVATARS = ['A', 'B', 'C', 'D', 'E', 'F'];
 
 const LIVELIHOOD_KEYS = [
   { id: 'crops', key: 'livelihoodCrops' as const },
@@ -49,7 +48,7 @@ export const OnboardingScreen: React.FC = () => {
   // Step 2: profile form
   const [name, setName] = useState('');
   const [role, setRole] = useState<LearnerRole>('child');
-  const [avatar, setAvatar] = useState(AVATARS[0]);
+  const [avatar, setAvatar] = useState<string>(DEFAULT_AVATAR_ID);
   const [consentChecked, setConsentChecked] = useState(false);
   const [formError, setFormError] = useState<string | null>(null);
 
@@ -314,9 +313,7 @@ export const OnboardingScreen: React.FC = () => {
                       className="w-full px-4 py-3 bg-surface-raised hover:bg-surface-subtle flex items-center justify-between text-start min-h-[52px] cursor-pointer"
                     >
                       <span className="flex items-center gap-3">
-                        <span className="w-8 h-8 rounded-full bg-brand-100 border border-brand-200 text-brand-800 type-small font-semibold flex items-center justify-center">
-                          {p.name.slice(0, 1).toUpperCase()}
-                        </span>
+                        <AvatarBadge avatarId={p.avatar} size="sm" />
                         <span className="type-small font-semibold text-ink">{p.name}</span>
                       </span>
                       <span className="type-caption font-semibold text-brand-600">
@@ -372,21 +369,41 @@ export const OnboardingScreen: React.FC = () => {
                 <span className="block type-small font-semibold text-ink">
                   {t('onboarding:avatarLabel')}
                 </span>
-                <div className="flex flex-wrap gap-2">
-                  {AVATARS.map((av) => (
-                    <button
-                      key={av}
-                      type="button"
-                      aria-pressed={avatar === av}
-                      onClick={() => setAvatar(av)}
-                      className={`w-12 h-12 rounded-control border type-small font-semibold flex items-center justify-center cursor-pointer ${avatar === av
-                        ? 'border-brand-700 bg-brand-100 text-brand-800'
-                        : 'border-border bg-surface-raised text-ink-muted hover:border-border-strong'
+                <div
+                  role="group"
+                  aria-label={t('onboarding:avatarLabel')}
+                  className="grid grid-cols-3 sm:grid-cols-6 gap-2.5"
+                >
+                  {AVATAR_OPTIONS.map((av) => {
+                    const selected = avatar === av.id;
+                    return (
+                      <button
+                        key={av.id}
+                        type="button"
+                        data-testid={`avatar-option-${av.id}`}
+                        aria-pressed={selected}
+                        onClick={() => setAvatar(av.id)}
+                        className={`relative min-h-[84px] p-2.5 rounded-card border-2 flex flex-col items-center justify-center gap-1.5 transition-colors duration-150 cursor-pointer ${
+                          selected
+                            ? 'border-brand-700 bg-brand-100 ring-2 ring-brand-200 text-ink'
+                            : 'border-border bg-surface-raised text-ink-muted hover:border-border-strong'
                         }`}
-                    >
-                      {av}
-                    </button>
-                  ))}
+                      >
+                        <AvatarBadge avatarId={av.id} size="md" />
+                        <span className="type-caption font-semibold text-ink text-center leading-tight">
+                          {t(`onboarding:${av.labelKey}`)}
+                        </span>
+                        {selected && (
+                          <span
+                            aria-hidden="true"
+                            className="absolute top-1.5 end-1.5 w-5 h-5 rounded-full bg-brand-700 text-ink-inverse flex items-center justify-center"
+                          >
+                            <Check strokeWidth={2.5} className="w-3 h-3" />
+                          </span>
+                        )}
+                      </button>
+                    );
+                  })}
                 </div>
               </div>
 

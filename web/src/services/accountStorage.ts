@@ -3,7 +3,7 @@ import type { LessonLevel, LessonSubject } from '../schemas/lessonSchema';
 import type { MasteryRecord, SpacedReviewItem } from './spacedReview';
 
 export type LearnerRole = 'child' | 'adult' | 'elder';
-export type FontStyle = 'naskh' | 'nastaliq';
+export type FontStyle = 'naskh' | 'nastaliq' | 'gulzar';
 export type DigitStyle = 'western' | 'urdu';
 
 export interface FamilyLearnerProfile {

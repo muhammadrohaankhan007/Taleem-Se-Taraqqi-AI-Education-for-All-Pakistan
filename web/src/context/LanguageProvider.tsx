@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useState, useSyncExternalStore } from 'react';
 import type { Language } from '../types';
 import { getStoredLanguage, saveStoredLanguage, LANGUAGE_KEY } from '../services/storage';
 import { getTranslation, type TranslationKey } from '../data/translations';
@@ -9,14 +9,16 @@ import { LanguageContext, type LanguageContextType } from './LanguageContext';
 
 const FONT_STYLE_KEY = 'tst_font_style_v2';
 const DIGIT_STYLE_KEY = 'tst_digit_style_v2';
-const ALL_FONT_CLASSES = ['font-sans', 'font-urdu', 'font-urdu-naskh', 'font-sindhi'];
+const ALL_FONT_CLASSES = ['font-sans', 'font-urdu', 'font-urdu-naskh', 'font-sindhi', 'font-gulzar'];
 const URDU_DIGITS = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
 
 const isLanguage = (v: unknown): v is Language => v === 'en' || v === 'ur' || v === 'sd';
 
 function getStoredFontStyle(): FontStyle {
   try {
-    return localStorage.getItem(FONT_STYLE_KEY) === 'nastaliq' ? 'nastaliq' : 'naskh';
+    const raw = localStorage.getItem(FONT_STYLE_KEY);
+    if (raw === 'nastaliq' || raw === 'gulzar') return raw;
+    return 'naskh';
   } catch {
     return 'naskh';
   }
@@ -34,6 +36,11 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
   const [lang, setLangState] = useState<Language>(() => getStoredLanguage());
   const [fontStyle, setFontStyleState] = useState<FontStyle>(() => getStoredFontStyle());
   const [digitStyle, setDigitStyleState] = useState<DigitStyle>(() => getStoredDigitStyle());
+  const getMuteSnapshot = useCallback(() => tts.isMuted(), []);
+  const muted = useSyncExternalStore(tts.subscribe.bind(tts), getMuteSnapshot, () => false);
+  const setMuted = useCallback((next: boolean) => {
+    tts.setMuted(next);
+  }, []);
 
   const setLang = useCallback((next: Language) => {
     if (!isLanguage(next)) return;
@@ -65,6 +72,8 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
   const fontFamily =
     lang === 'en'
       ? 'font-sans'
+      : fontStyle === 'gulzar'
+      ? 'font-gulzar'
       : lang === 'sd'
       ? 'font-sindhi'
       : fontStyle === 'nastaliq'
@@ -122,12 +131,14 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
       digitStyle,
       setDigitStyle,
       formatNumber,
+      muted,
+      setMuted,
       isUrdu: lang === 'ur',
       isSindhi: lang === 'sd',
       isEnglish: lang === 'en',
       t,
     }),
-    [lang, setLang, dir, fontFamily, fontStyle, setFontStyle, digitStyle, setDigitStyle, formatNumber, t],
+    [lang, setLang, dir, fontFamily, fontStyle, setFontStyle, digitStyle, setDigitStyle, formatNumber, muted, setMuted, t],
   );
 
   return (

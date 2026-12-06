@@ -113,6 +113,23 @@
     line-height: 1.7;
   }
 
+  /* Gulzar editorial option for Urdu & Sindhi with generous line-height & Naskh fallback for Sindhi glyphs */
+  .font-gulzar {
+    font-family: var(--font-gulzar);
+    font-size: calc(var(--text-body) + 2px);
+    line-height: 2.25;
+    letter-spacing: 0;
+  }
+
+  .font-gulzar h1,
+  .font-gulzar h2,
+  .font-gulzar h3 {
+    font-family: var(--font-gulzar);
+    font-weight: 400;
+    line-height: 2.05;
+    letter-spacing: 0;
+  }
+
   /* Accessible keyboard focus indicator across all interactive controls */
   a:focus-visible,
   button:focus-visible,
@@ -125,6 +142,7 @@
   }
 
   @media (prefers-reduced-motion: reduce) {
+
     *,
     *::before,
     *::after {

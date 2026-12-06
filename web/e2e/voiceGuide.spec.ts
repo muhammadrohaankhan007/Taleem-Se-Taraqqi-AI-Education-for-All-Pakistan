@@ -77,13 +77,15 @@ test.describe('Trilingual Explanatory Voice Guide (en / ur / sd)', () => {
     );
     expect(cancels).toBeGreaterThanOrEqual(2);
 
-    // Return to English and complete Demo onboarding through Area step
+    // Return to English and complete Demo onboarding through Area step (picking SVG farmer avatar)
     await page.getByTestId('lang-btn-en').click();
     await page.getByTestId('demo-name-input').fill('Tariq Guide');
     await page.getByTestId('demo-signin-btn').click();
     await page.getByTestId('onboarding-next-btn').click();
     await page.getByTestId('profile-name-input').fill('Sana');
     await page.getByTestId('role-adult').click();
+    await page.getByTestId('avatar-option-farmer').click();
+    await expect(page.getByTestId('avatar-option-farmer')).toHaveAttribute('aria-pressed', 'true');
     await page.getByTestId('create-profile-submit').click();
 
     // 2. Onboarding Area explanatory guidance
@@ -99,12 +101,31 @@ test.describe('Trilingual Explanatory Voice Guide (en / ur / sd)', () => {
     await page.getByTestId('livelihoods-continue-btn').click();
     await page.getByTestId('finish-onboarding-btn').click();
 
-    // 3. Lesson Explain + Exercise Hint & Feedback guidance
+    // 3. Lesson Explain + Exercise Hint & Feedback guidance + Global Mute check
     await page.goto('/lesson/math.l1.counting.01');
     await page.getByTestId('lesson-step-tab-explain').click();
     await expect(page.getByTestId('lesson-explain-voice-guide-caption')).toContainText(
       'worked example',
     );
+
+    // Toggle Global Mute in header and verify Listen button does not call speak()
+    await page.getByTestId('global-mute-btn').click();
+    await expect(page.getByTestId('global-mute-btn')).toHaveAttribute('aria-pressed', 'true');
+    const callsBeforeMute = await page.evaluate(
+      () => (window as unknown as { __vgCalls: Array<{ text: string; lang: string }> }).__vgCalls.length,
+    );
+    await page.getByTestId('lesson-listen-btn').click();
+    const callsAfterMute = await page.evaluate(
+      () => (window as unknown as { __vgCalls: Array<{ text: string; lang: string }> }).__vgCalls.length,
+    );
+    expect(callsAfterMute).toBe(callsBeforeMute);
+    await page.getByTestId('global-mute-btn').click();
+
+    // Verify Listen dropdown opens, selects Indian English mode, and closes cleanly
+    await page.getByTestId('lesson-listen-btn-menu-toggle').click();
+    await expect(page.getByTestId('lesson-listen-btn-menu')).toBeVisible();
+    await page.getByTestId('lesson-listen-btn-mode-indian_en').click();
+    await expect(page.getByTestId('lesson-listen-btn-menu')).toBeHidden();
 
     await page.getByTestId('lesson-step-tab-guided').click();
     const firstHintBtn = page.locator('[data-testid$="-hint-btn"]').first();

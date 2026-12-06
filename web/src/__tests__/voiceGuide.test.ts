@@ -5,13 +5,20 @@ import {
   composeGuidanceText,
   getVoiceGuidance,
 } from '../data/voiceGuidance';
-import { groupSupportedVoices, selectVoiceForMode, tts, type VoiceLike } from '../services/tts';
+import {
+  groupSupportedVoices,
+  selectVoiceForMode,
+  splitIntoNaturalClauses,
+  tts,
+  type VoiceLike,
+} from '../services/tts';
 import type { Language } from '../types';
 
 const LANGS: Language[] = ['en', 'ur', 'sd'];
 
 afterEach(() => {
   tts.setRemoteEndpoint(null);
+  tts.setMuted(false);
   vi.restoreAllMocks();
 });
 
@@ -144,5 +151,51 @@ describe('Error-Safe TTS Controller & VITE_TTS_ENDPOINT Hook', () => {
       URL.revokeObjectURL = origRevokeObjectURL;
       globalThis.Audio = origAudio;
     }
+  });
+
+  it('splits long text into natural sentence/clause chunks and prefers smoother English voices', () => {
+    const longText =
+      'First sentence explains what is happening on this screen. Second sentence explains how to complete the step carefully, and third sentence tells you when to press Continue.';
+    const chunks = splitIntoNaturalClauses(longText, 90);
+    expect(chunks.length).toBeGreaterThanOrEqual(2);
+
+    const enVoices: VoiceLike[] = [
+      { name: 'Microsoft David Desktop', lang: 'en-US', voiceURI: 'david' },
+      { name: 'Google US English Natural', lang: 'en-US', voiceURI: 'google-us' },
+      { name: 'Microsoft Ravi', lang: 'en-IN', voiceURI: 'ravi' },
+    ];
+    const grouped = groupSupportedVoices(enVoices);
+    expect(grouped.en[0].voiceURI).toBe('ravi');
+    expect(grouped.en[1].voiceURI).toBe('google-us');
+    expect(grouped.en[2].voiceURI).toBe('david');
+  });
+
+  it('global mute immediately cancels audio and blocks speak() / speakAsync()', async () => {
+    const speakSpy = vi.fn();
+    const cancelSpy = vi.fn();
+    Object.defineProperty(window, 'speechSynthesis', {
+      configurable: true,
+      value: {
+        getVoices: () => [
+          { name: 'Google English India', lang: 'en-IN', voiceURI: 'en-in', default: true, localService: true },
+        ],
+        cancel: cancelSpy,
+        speak: speakSpy,
+        addEventListener: () => {},
+        removeEventListener: () => {},
+      },
+    });
+
+    tts.setMuted(true);
+    expect(tts.isMuted()).toBe(true);
+    expect(cancelSpy).toHaveBeenCalled();
+
+    const syncRes = tts.speakWithResult('Should not speak', 'en');
+    expect(syncRes.status).toBe('none');
+    expect(speakSpy).not.toHaveBeenCalled();
+
+    const asyncRes = await tts.speakAsync('Should also not speak', 'en');
+    expect(asyncRes.status).toBe('none');
+    expect(speakSpy).not.toHaveBeenCalled();
   });
 });

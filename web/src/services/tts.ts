@@ -48,8 +48,69 @@ export interface GroupedVoices {
 type Listener = () => void;
 
 const PREF_STORAGE_PREFIX = 'tst_voice_prefs_v1_';
-const DEFAULT_PREFS: VoicePreferences = { mode: 'native', rate: 0.9 };
+const GLOBAL_MUTE_KEY = 'tst_voice_guide_muted_v1';
+const DEFAULT_PREFS: VoicePreferences = { mode: 'native', rate: 0.94 };
 const ALLOWED_EN_PREFIXES = ['en-in', 'en-pk', 'en-gb', 'en-us'];
+
+const NATURAL_VOICE_HINTS = [
+  'natural',
+  'neural',
+  'google',
+  'samantha',
+  'rishi',
+  'veena',
+  'heera',
+  'neerja',
+  'ravi',
+  'aria',
+  'jenny',
+  'sonia',
+];
+const HARSH_VOICE_HINTS = ['espeak', 'david', 'zira', 'mark', 'robotic'];
+
+function voiceQualityPenalty(name: string): number {
+  const lower = name.toLowerCase();
+  if (NATURAL_VOICE_HINTS.some((h) => lower.includes(h))) return 0;
+  if (HARSH_VOICE_HINTS.some((h) => lower.includes(h))) return 2;
+  return 1;
+}
+
+/**
+ * Splits long text into natural sentence/clause chunks so browser speechSynthesis
+ * speaks more smoothly without choppy clipping.
+ */
+export function splitIntoNaturalClauses(text: string, maxChars = 140): string[] {
+  const cleaned = text.replace(/\s+/g, ' ').trim();
+  if (!cleaned) return [];
+  if (cleaned.length <= maxChars) return [cleaned];
+
+  const rawParts = cleaned
+    .split(/(?<=[.!?۔؟؛\n])\s+/)
+    .map((p) => p.trim())
+    .filter(Boolean);
+
+  const chunks: string[] = [];
+  for (const part of rawParts) {
+    if (part.length <= maxChars) {
+      chunks.push(part);
+      continue;
+    }
+    const subParts = part.split(/(?<=[,،;])\s+/).map((p) => p.trim()).filter(Boolean);
+    let current = '';
+    for (const sub of subParts) {
+      if (!current) {
+        current = sub;
+      } else if (current.length + sub.length + 1 <= maxChars) {
+        current = `${current} ${sub}`;
+      } else {
+        chunks.push(current);
+        current = sub;
+      }
+    }
+    if (current) chunks.push(current);
+  }
+  return chunks.length > 0 ? chunks : [cleaned];
+}
 
 function normLang(langTag: string): string {
   return langTag.toLowerCase().replace('_', '-');
@@ -79,7 +140,7 @@ export function groupSupportedVoices<T extends VoiceLike>(voices: T[]): {
     }
   }
 
-  // Sort English voices so en-IN / en-PK appear first
+  // Sort English voices: prefer en-IN / en-PK first, and within each locale prefer smoother natural voices over harsh defaults
   en.sort((a, b) => {
     const rank = (tag: string) => {
       const n = normLang(tag);
@@ -88,7 +149,9 @@ export function groupSupportedVoices<T extends VoiceLike>(voices: T[]): {
       if (n.startsWith('en-gb')) return 2;
       return 3;
     };
-    return rank(a.lang) - rank(b.lang);
+    const localeDiff = rank(a.lang) - rank(b.lang);
+    if (localeDiff !== 0) return localeDiff;
+    return voiceQualityPenalty(a.name) - voiceQualityPenalty(b.name);
   });
 
   return { ur, sd, hi, en };
@@ -173,9 +236,17 @@ class TtsService {
   private activeAudio: HTMLAudioElement | null = null;
   private activeAbort: AbortController | null = null;
   private activeObjectUrl: string | null = null;
+  private muted = false;
 
   constructor() {
     this.loadPrefsFromStorage();
+    try {
+      if (typeof localStorage !== 'undefined') {
+        this.muted = localStorage.getItem(GLOBAL_MUTE_KEY) === 'true';
+      }
+    } catch {
+      this.muted = false;
+    }
     try {
       const envEndpoint = (import.meta as { env?: Record<string, string | undefined> }).env
         ?.VITE_TTS_ENDPOINT;
@@ -204,6 +275,25 @@ class TtsService {
 
   public getRemoteEndpoint(): string | null {
     return this.remoteEndpoint;
+  }
+
+  public isMuted(): boolean {
+    return this.muted;
+  }
+
+  public setMuted(next: boolean) {
+    this.muted = next;
+    try {
+      if (typeof localStorage !== 'undefined') {
+        localStorage.setItem(GLOBAL_MUTE_KEY, String(next));
+      }
+    } catch {
+      // ignore
+    }
+    if (next) {
+      this.cancel();
+    }
+    this.notify();
   }
 
   private notify() {
@@ -316,6 +406,19 @@ class TtsService {
   }
 
   public speakWithResult(text: string, lang: Language, options?: SpeakOptions): SpeakResult {
+    if (this.muted) {
+      this.cancel();
+      options?.onEnd?.();
+      return {
+        status: 'none',
+        usedMode: this.prefs.mode,
+        spokenText: text,
+        voiceLang: lang,
+        usedApproximateFallback: false,
+        provider: 'text_only',
+      };
+    }
+
     const voices = this.getVoices();
     const picked = selectVoiceForMode(lang, this.prefs.mode, voices, this.prefs.voiceURI);
 
@@ -327,6 +430,7 @@ class TtsService {
         spokenText: text,
         voiceLang: lang,
         usedApproximateFallback: false,
+        provider: 'text_only',
       };
     }
 
@@ -349,20 +453,24 @@ class TtsService {
 
     try {
       this.synth.cancel();
-      const utterance = new SpeechSynthesisUtterance(spokenText);
-      utterance.rate = this.prefs.rate;
-      utterance.pitch = 1.0;
-      utterance.lang = voiceLang;
-      if (picked.voice) {
-        utterance.voice = picked.voice;
-      }
-      if (options?.onEnd) {
-        utterance.onend = () => options.onEnd?.();
-        utterance.onerror = () => options.onEnd?.();
-      } else {
-        utterance.onerror = () => undefined;
-      }
-      this.synth.speak(utterance);
+      const clauses = splitIntoNaturalClauses(spokenText);
+      clauses.forEach((clause, idx) => {
+        const utterance = new SpeechSynthesisUtterance(clause);
+        utterance.rate = this.prefs.rate;
+        utterance.pitch = 0.98;
+        utterance.lang = voiceLang;
+        if (picked.voice) {
+          utterance.voice = picked.voice;
+        }
+        const isLast = idx === clauses.length - 1;
+        if (options?.onEnd && isLast) {
+          utterance.onend = () => options.onEnd?.();
+          utterance.onerror = () => options.onEnd?.();
+        } else {
+          utterance.onerror = () => undefined;
+        }
+        this.synth!.speak(utterance);
+      });
       return {
         status: picked.status,
         usedMode: picked.effectiveMode,
@@ -399,7 +507,7 @@ class TtsService {
     options?: SpeakOptions,
   ): Promise<SpeakResult> {
     this.cancel();
-    if (!text.trim()) {
+    if (this.muted || !text.trim()) {
       options?.onEnd?.();
       return {
         status: 'none',
@@ -529,6 +637,9 @@ class TtsService {
     }
 
     try {
+      if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+        this.synth = window.speechSynthesis;
+      }
       this.synth?.cancel();
     } catch {
       // ignore

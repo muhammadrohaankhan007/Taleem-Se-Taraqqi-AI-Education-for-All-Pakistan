@@ -13,6 +13,8 @@ export interface LanguageContextType {
   digitStyle: DigitStyle;
   setDigitStyle: (style: DigitStyle) => void;
   formatNumber: (value: number | string) => string;
+  muted: boolean;
+  setMuted: (muted: boolean) => void;
   isUrdu: boolean;
   isSindhi: boolean;
   isEnglish: boolean;
