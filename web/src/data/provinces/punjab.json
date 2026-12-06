@@ -1,0 +1,133 @@
+{
+  "id": "punjab",
+  "name": {
+    "en": "Punjab",
+    "ur": "پنجاب",
+    "sd": "پنجاب"
+  },
+  "review_status": "ai_draft",
+  "retrieved_on": "2026-11-28",
+  "district_count": 36,
+  "facts": [
+    {
+      "id": "punjab.demographics.population",
+      "category": "demographics",
+      "label": {
+        "en": "Population (Census 2023)",
+        "ur": "آبادی (مردم شماری 2023)",
+        "sd": "آبادي (مردم شماري 2023)"
+      },
+      "value": 127688922,
+      "unit": "persons",
+      "original_value": 127688922,
+      "original_unit": "persons",
+      "season": "n/a",
+      "year": "2023",
+      "source_id": "pbs-census-2023-punjab",
+      "source_ref": "Derived sum of 36 districts in Table 1",
+      "retrieved_on": "2026-11-28",
+      "confidence": "derived",
+      "notes": "Sum of official PBS Census 2023 Table 1 district populations."
+    },
+    {
+      "id": "punjab.livestock.cattle",
+      "category": "livestock",
+      "label": {
+        "en": "Cattle population",
+        "ur": "گائے بیل کی تعداد",
+        "sd": "ڳئون ۽ ڍڳن جو انگ"
+      },
+      "value": 26968461,
+      "unit": "head",
+      "original_value": 26968461,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-country",
+      "source_ref": "Table 7.1, page 115",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "punjab.livestock.buffaloes",
+      "category": "livestock",
+      "label": {
+        "en": "Buffalo population",
+        "ur": "بھینسوں کی تعداد",
+        "sd": "مينهن جو انگ"
+      },
+      "value": 29561249,
+      "unit": "head",
+      "original_value": 29561249,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-country",
+      "source_ref": "Table 7.1, page 115",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "punjab.livestock.sheep",
+      "category": "livestock",
+      "label": {
+        "en": "Sheep population",
+        "ur": "بھیڑوں کی تعداد",
+        "sd": "رڍن جو انگ"
+      },
+      "value": 13384625,
+      "unit": "head",
+      "original_value": 13384625,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-country",
+      "source_ref": "Table 7.1, page 115",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "punjab.livestock.goats",
+      "category": "livestock",
+      "label": {
+        "en": "Goat population",
+        "ur": "بکریوں کی تعداد",
+        "sd": "ٻڪرين جو انگ"
+      },
+      "value": 31309109,
+      "unit": "head",
+      "original_value": 31309109,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-country",
+      "source_ref": "Table 7.1, page 115",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "punjab.livestock.camels",
+      "category": "livestock",
+      "label": {
+        "en": "Camel population",
+        "ur": "اونٹوں کی تعداد",
+        "sd": "اٺن جو انگ"
+      },
+      "value": 251504,
+      "unit": "head",
+      "original_value": 251504,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-country",
+      "source_ref": "Table 7.1, page 115",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    }
+  ]
+}

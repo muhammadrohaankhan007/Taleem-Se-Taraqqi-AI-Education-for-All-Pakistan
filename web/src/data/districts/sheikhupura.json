@@ -1,0 +1,498 @@
+{
+  "id": "sheikhupura",
+  "province_id": "punjab",
+  "name": {
+    "en": "Sheikhupura",
+    "ur": "شیخوپورہ",
+    "sd": "شيخوپوره"
+  },
+  "tier": "tier_a",
+  "review_status": "ai_draft",
+  "retrieved_on": "2026-11-28",
+  "facts": [
+    {
+      "id": "punjab.sheikhupura.demographics.population",
+      "category": "demographics",
+      "label": {
+        "en": "Population (Census 2023)",
+        "ur": "آبادی (مردم شماری 2023)",
+        "sd": "آبادي (مردم شماري 2023)"
+      },
+      "value": 4049418,
+      "unit": "persons",
+      "original_value": 4049418,
+      "original_unit": "persons",
+      "season": "n/a",
+      "year": "2023",
+      "source_id": "pbs-census-2023-punjab",
+      "source_ref": "Table 1, page 8",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "punjab.sheikhupura.demographics.area",
+      "category": "demographics",
+      "label": {
+        "en": "Land Area (sq km)",
+        "ur": "کل رقبہ (مربع کلومیٹر)",
+        "sd": "ڪل ايراضي (چورس ڪلوميٽر)"
+      },
+      "value": 3744,
+      "unit": "sq km",
+      "original_value": 3744,
+      "original_unit": "sq km",
+      "season": "n/a",
+      "year": "2023",
+      "source_id": "pbs-census-2023-punjab",
+      "source_ref": "Table 1, page 8",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "punjab.sheikhupura.demographics.urban_pct",
+      "category": "demographics",
+      "label": {
+        "en": "Urban Share (%)",
+        "ur": "شہری آبادی کا تناسب (%)",
+        "sd": "شهري آبادي جو سيڪڙو (%)"
+      },
+      "value": 38.3,
+      "unit": "%",
+      "original_value": 38.3,
+      "original_unit": "%",
+      "season": "n/a",
+      "year": "2023",
+      "source_id": "pbs-census-2023-punjab",
+      "source_ref": "Table 1, page 8",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "punjab.sheikhupura.crops.wheat.area",
+      "category": "crops",
+      "label": {
+        "en": "Wheat area",
+        "ur": "گندم کا رقبہ",
+        "sd": "ڪڻڪ جي ايراضي"
+      },
+      "value": 560928.3,
+      "unit": "acres",
+      "original_value": 227.0,
+      "original_unit": "000 hectares",
+      "season": "rabi",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 1, page 20",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "punjab.sheikhupura.crops.wheat.production",
+      "category": "crops",
+      "label": {
+        "en": "Wheat production",
+        "ur": "گندم کی پیداوار",
+        "sd": "ڪڻڪ جي پيداوار"
+      },
+      "value": 797000.0,
+      "unit": "tonnes",
+      "original_value": 797.0,
+      "original_unit": "000 tonnes",
+      "season": "rabi",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 1, page 20",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "punjab.sheikhupura.crops.rice.area",
+      "category": "crops",
+      "label": {
+        "en": "Rice area",
+        "ur": "چاول / دھان کا رقبہ",
+        "sd": "چانور / ساريون جي ايراضي"
+      },
+      "value": 586997.9,
+      "unit": "acres",
+      "original_value": 237.55,
+      "original_unit": "000 hectares",
+      "season": "kharif",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 2, page 23",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "punjab.sheikhupura.crops.rice.production",
+      "category": "crops",
+      "label": {
+        "en": "Rice production",
+        "ur": "چاول / دھان کی پیداوار",
+        "sd": "چانور / ساريون جي پيداوار"
+      },
+      "value": 502700.0,
+      "unit": "tonnes",
+      "original_value": 502.7,
+      "original_unit": "000 tonnes",
+      "season": "kharif",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 2, page 23",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "punjab.sheikhupura.crops.maize.area",
+      "category": "crops",
+      "label": {
+        "en": "Maize area",
+        "ur": "مکئی کا رقبہ",
+        "sd": "مڪئي جي ايراضي"
+      },
+      "value": 0.0,
+      "unit": "acres",
+      "original_value": 0.0,
+      "original_unit": "000 hectares",
+      "season": "kharif",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 3, page 26",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "punjab.sheikhupura.crops.maize.production",
+      "category": "crops",
+      "label": {
+        "en": "Maize production",
+        "ur": "مکئی کی پیداوار",
+        "sd": "مڪئي جي پيداوار"
+      },
+      "value": 2000.0,
+      "unit": "tonnes",
+      "original_value": 2.0,
+      "original_unit": "000 tonnes",
+      "season": "kharif",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 3, page 26",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "punjab.sheikhupura.crops.sugarcane.area",
+      "category": "crops",
+      "label": {
+        "en": "Sugarcane area",
+        "ur": "گنا کا رقبہ",
+        "sd": "ڪمند جي ايراضي"
+      },
+      "value": 4003.1,
+      "unit": "acres",
+      "original_value": 1.62,
+      "original_unit": "000 hectares",
+      "season": "kharif",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 7, page 38",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "punjab.sheikhupura.crops.sugarcane.production",
+      "category": "crops",
+      "label": {
+        "en": "Sugarcane production",
+        "ur": "گنا کی پیداوار",
+        "sd": "ڪمند جي پيداوار"
+      },
+      "value": 104800.0,
+      "unit": "tonnes",
+      "original_value": 104.8,
+      "original_unit": "000 tonnes",
+      "season": "kharif",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 7, page 38",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "punjab.sheikhupura.fruits_vegetables.potato.area",
+      "category": "fruits_vegetables",
+      "label": {
+        "en": "Potato area",
+        "ur": "آلو کا رقبہ",
+        "sd": "پٽاٽا جي ايراضي"
+      },
+      "value": 3849.9,
+      "unit": "acres",
+      "original_value": 1558.0,
+      "original_unit": "hectares",
+      "season": "rabi",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 34, page 109",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "punjab.sheikhupura.fruits_vegetables.potato.production",
+      "category": "fruits_vegetables",
+      "label": {
+        "en": "Potato production",
+        "ur": "آلو کی پیداوار",
+        "sd": "پٽاٽا جي پيداوار"
+      },
+      "value": 54369.0,
+      "unit": "tonnes",
+      "original_value": 54369.0,
+      "original_unit": "tonnes",
+      "season": "rabi",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 34, page 109",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "punjab.sheikhupura.fruits_vegetables.citrus.area",
+      "category": "fruits_vegetables",
+      "label": {
+        "en": "Citrus area",
+        "ur": "کینو / ترشاوہ پھل کا رقبہ",
+        "sd": "ڪينو / ليمون جي ايراضي"
+      },
+      "value": 3175.3,
+      "unit": "acres",
+      "original_value": 1285.0,
+      "original_unit": "hectares",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 38, page 121",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "punjab.sheikhupura.fruits_vegetables.citrus.production",
+      "category": "fruits_vegetables",
+      "label": {
+        "en": "Citrus production",
+        "ur": "کینو / ترشاوہ پھل کی پیداوار",
+        "sd": "ڪينو / ليمون جي پيداوار"
+      },
+      "value": 22461.0,
+      "unit": "tonnes",
+      "original_value": 22461.0,
+      "original_unit": "tonnes",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 38, page 121",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "punjab.sheikhupura.livestock.cattle",
+      "category": "livestock",
+      "label": {
+        "en": "Cattle population",
+        "ur": "گائے بیل کی تعداد",
+        "sd": "ڳئون ۽ ڍڳن جو انگ"
+      },
+      "value": 565431,
+      "unit": "head",
+      "original_value": 565431,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-punjab",
+      "source_ref": "Table 7.1, page 147",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "punjab.sheikhupura.livestock.buffaloes",
+      "category": "livestock",
+      "label": {
+        "en": "Buffalo population",
+        "ur": "بھینسوں کی تعداد",
+        "sd": "مينهن جو انگ"
+      },
+      "value": 800549,
+      "unit": "head",
+      "original_value": 800549,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-punjab",
+      "source_ref": "Table 7.1, page 147",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "punjab.sheikhupura.livestock.sheep",
+      "category": "livestock",
+      "label": {
+        "en": "Sheep population",
+        "ur": "بھیڑوں کی تعداد",
+        "sd": "رڍن جو انگ"
+      },
+      "value": 144839,
+      "unit": "head",
+      "original_value": 144839,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-punjab",
+      "source_ref": "Table 7.1, page 147",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "punjab.sheikhupura.livestock.goats",
+      "category": "livestock",
+      "label": {
+        "en": "Goat population",
+        "ur": "بکریوں کی تعداد",
+        "sd": "ٻڪرين جو انگ"
+      },
+      "value": 258998,
+      "unit": "head",
+      "original_value": 258998,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-punjab",
+      "source_ref": "Table 7.1, page 147",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "punjab.sheikhupura.livestock.camels",
+      "category": "livestock",
+      "label": {
+        "en": "Camel population",
+        "ur": "اونٹوں کی تعداد",
+        "sd": "اٺن جو انگ"
+      },
+      "value": 338,
+      "unit": "head",
+      "original_value": 338,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-punjab",
+      "source_ref": "Table 7.1, page 147",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    }
+  ],
+  "derived": {
+    "top_crops_by_area": [
+      {
+        "crop_key": "rice",
+        "label": {
+          "en": "Rice",
+          "ur": "چاول / دھان",
+          "sd": "چانور / ساريون"
+        },
+        "area_acres": 586997.9,
+        "production_value": 502700.0,
+        "production_unit": "tonnes",
+        "season": "kharif",
+        "year": "2024-25",
+        "source_id": "mnfsr-cap-2024-25",
+        "confidence": "derived",
+        "notes": "Derived by sorting official MNFSR CAP 2024-25 crop area facts descending."
+      },
+      {
+        "crop_key": "wheat",
+        "label": {
+          "en": "Wheat",
+          "ur": "گندم",
+          "sd": "ڪڻڪ"
+        },
+        "area_acres": 560928.3,
+        "production_value": 797000.0,
+        "production_unit": "tonnes",
+        "season": "rabi",
+        "year": "2024-25",
+        "source_id": "mnfsr-cap-2024-25",
+        "confidence": "derived",
+        "notes": "Derived by sorting official MNFSR CAP 2024-25 crop area facts descending."
+      },
+      {
+        "crop_key": "sugarcane",
+        "label": {
+          "en": "Sugarcane",
+          "ur": "گنا",
+          "sd": "ڪمند"
+        },
+        "area_acres": 4003.1,
+        "production_value": 104800.0,
+        "production_unit": "tonnes",
+        "season": "kharif",
+        "year": "2024-25",
+        "source_id": "mnfsr-cap-2024-25",
+        "confidence": "derived",
+        "notes": "Derived by sorting official MNFSR CAP 2024-25 crop area facts descending."
+      },
+      {
+        "crop_key": "potato",
+        "label": {
+          "en": "Potato",
+          "ur": "آلو",
+          "sd": "پٽاٽا"
+        },
+        "area_acres": 3849.9,
+        "production_value": 54369.0,
+        "production_unit": "tonnes",
+        "season": "rabi",
+        "year": "2024-25",
+        "source_id": "mnfsr-cap-2024-25",
+        "confidence": "derived",
+        "notes": "Derived by sorting official MNFSR CAP 2024-25 crop area facts descending."
+      },
+      {
+        "crop_key": "citrus",
+        "label": {
+          "en": "Citrus",
+          "ur": "کینو / ترشاوہ پھل",
+          "sd": "ڪينو / ليمون"
+        },
+        "area_acres": 3175.3,
+        "production_value": 22461.0,
+        "production_unit": "tonnes",
+        "season": "annual",
+        "year": "2024-25",
+        "source_id": "mnfsr-cap-2024-25",
+        "confidence": "derived",
+        "notes": "Derived by sorting official MNFSR CAP 2024-25 crop area facts descending."
+      }
+    ]
+  }
+}

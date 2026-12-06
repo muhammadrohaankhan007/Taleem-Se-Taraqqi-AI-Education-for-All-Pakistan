@@ -1,296 +1,301 @@
-import React, { useState, useEffect } from 'react';
-import type { Language, UserProfile } from '../types';
+import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
+import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
-import { DIAGNOSTIC_QUESTIONS } from '../data/quizQuestions';
-import { tts } from '../services/tts';
-import { updateStoredProfile } from '../services/storage';
-import confetti from 'canvas-confetti';
-import { Volume2, Award, ArrowRight, CheckCircle2 } from 'lucide-react';
+import { computePerSubjectPlacement, type PlacementResult } from '../services/spacedReview';
+import type { LocalizedString } from '../schemas/lessonSchema';
+import { resolveLocalized } from '../schemas/lessonSchema';
+import { ArrowLeft, ArrowRight, CheckCircle2, Compass } from 'lucide-react';
 
-interface Props {
-  language?: Language;
-  profile: UserProfile;
-  onFinish: () => void;
+interface PlacementQuestion {
+  id: string;
+  subject: 'languages' | 'math';
+  prompt: LocalizedString;
+  options: { id: string; label: LocalizedString }[];
+  answer: string;
 }
 
-export const PlacementQuizScreen: React.FC<Props> = ({
-  profile,
-  onFinish,
-}) => {
-  const { lang, isUrdu, isSindhi } = useLanguage();
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [score, setScore] = useState(0);
-  const [selectedOption, setSelectedOption] = useState<number | null>(null);
-  const [isCompleted, setIsCompleted] = useState(false);
+const PLACEMENT_QUESTIONS: PlacementQuestion[] = [
+  {
+    id: 'pl-lang-1',
+    subject: 'languages',
+    prompt: {
+      en: 'Which Urdu letter makes the "b" sound (ب)?',
+      ur: 'کون سا حرف "ب" کی آواز دیتا ہے؟',
+      sd: 'ڪهڙو اکر "ب" جو آواز ڏئي ٿو؟',
+    },
+    options: [
+      { id: 'a', label: { en: 'ب', ur: 'ب', sd: 'ب' } },
+      { id: 'b', label: { en: 'س', ur: 'س', sd: 'س' } },
+      { id: 'c', label: { en: 'م', ur: 'م', sd: 'م' } },
+    ],
+    answer: 'a',
+  },
+  {
+    id: 'pl-lang-2',
+    subject: 'languages',
+    prompt: {
+      en: 'Which Sindhi word means "water"?',
+      ur: 'سندھی میں "پانی" کو کیا کہتے ہیں؟',
+      sd: 'سنڌي ۾ "پاڻي" جو صحيح لفظ ڪهڙو آهي؟',
+    },
+    options: [
+      { id: 'a', label: { en: 'پاڻي', ur: 'پاڻي', sd: 'پاڻي' } },
+      { id: 'b', label: { en: 'ڪتاب', ur: 'ڪتاب', sd: 'ڪتاب' } },
+      { id: 'c', label: { en: 'گھر', ur: 'گھر', sd: 'گھر' } },
+    ],
+    answer: 'a',
+  },
+  {
+    id: 'pl-lang-3',
+    subject: 'languages',
+    prompt: {
+      en: 'Read the short sign: "OPEN 9 AM". What does it mean?',
+      ur: 'مختصر بورڈ پڑھیں: "OPEN 9 AM"۔ اس کا کیا مطلب ہے؟',
+      sd: 'مختصر بورڊ پڙهو: "OPEN 9 AM". هن جو ڇا مطلب آهي؟',
+    },
+    options: [
+      {
+        id: 'a',
+        label: {
+          en: 'The place opens at 9 in the morning',
+          ur: 'یہ جگہ صبح ۹ بجے کھلتی ہے',
+          sd: 'هي جاءِ صبح ۹ وڳي کلي ٿي',
+        },
+      },
+      {
+        id: 'b',
+        label: {
+          en: 'Closed all day',
+          ur: 'سارا دن بند ہے',
+          sd: 'سڄو ڏينهن بند آهي',
+        },
+      },
+    ],
+    answer: 'a',
+  },
+  {
+    id: 'pl-lang-4',
+    subject: 'languages',
+    prompt: {
+      en: 'Which sentence is complete and clear?',
+      ur: 'کون سا جملہ مکمل اور واضح ہے؟',
+      sd: 'ڪهڙو جملو مڪمل ۽ صاف آهي؟',
+    },
+    options: [
+      {
+        id: 'a',
+        label: {
+          en: 'The shop sells fresh milk.',
+          ur: 'دکان پر تازہ دودھ ملتا ہے۔',
+          sd: 'دڪان تي تازو کير ملي ٿو.',
+        },
+      },
+      {
+        id: 'b',
+        label: {
+          en: 'Fresh milk shop',
+          ur: 'تازہ دودھ دکان',
+          sd: 'تازو کير دڪان',
+        },
+      },
+    ],
+    answer: 'a',
+  },
+  {
+    id: 'pl-math-1',
+    subject: 'math',
+    prompt: {
+      en: 'What is 8 + 7?',
+      ur: '۸ + ۷ کتنا ہوتا ہے؟',
+      sd: '۸ + ۷ ڪيترا ٿيندا؟',
+    },
+    options: [
+      { id: 'a', label: { en: '14', ur: '14', sd: '14' } },
+      { id: 'b', label: { en: '15', ur: '15', sd: '15' } },
+      { id: 'c', label: { en: '16', ur: '16', sd: '16' } },
+    ],
+    answer: 'b',
+  },
+  {
+    id: 'pl-math-2',
+    subject: 'math',
+    prompt: {
+      en: 'What is 6 × 7?',
+      ur: '۶ × ۷ کتنا ہوتا ہے؟',
+      sd: '۶ × ۷ ڪيترا ٿيندا؟',
+    },
+    options: [
+      { id: 'a', label: { en: '36', ur: '36', sd: '36' } },
+      { id: 'b', label: { en: '42', ur: '42', sd: '42' } },
+      { id: 'c', label: { en: '48', ur: '48', sd: '48' } },
+    ],
+    answer: 'b',
+  },
+  {
+    id: 'pl-math-3',
+    subject: 'math',
+    prompt: {
+      en: 'Half (1/2) of 40 kg of grain is:',
+      ur: '۴۰ کلو اناج کا آدھا (1/2) کتنا ہے؟',
+      sd: '۴۰ ڪلو اناج جو اڌ (1/2) ڪيترو آهي؟',
+    },
+    options: [
+      { id: 'a', label: { en: '10 kg', ur: '10 kg', sd: '10 kg' } },
+      { id: 'b', label: { en: '20 kg', ur: '20 kg', sd: '20 kg' } },
+      { id: 'c', label: { en: '30 kg', ur: '30 kg', sd: '30 kg' } },
+    ],
+    answer: 'b',
+  },
+  {
+    id: 'pl-math-4',
+    subject: 'math',
+    prompt: {
+      en: 'What is 10% of 500?',
+      ur: '۵۰۰ کا ۱۰ فیصد کتنا ہوتا ہے؟',
+      sd: '۵۰۰ جو ۱۰ سيڪڙو ڪيترو ٿيندو؟',
+    },
+    options: [
+      { id: 'a', label: { en: '25', ur: '25', sd: '25' } },
+      { id: 'b', label: { en: '50', ur: '50', sd: '50' } },
+      { id: 'c', label: { en: '100', ur: '100', sd: '100' } },
+    ],
+    answer: 'b',
+  },
+];
 
-  const q = DIAGNOSTIC_QUESTIONS[currentIndex];
+export const PlacementQuizScreen: React.FC = () => {
+  const { t } = useTranslation(['lessons', 'common']);
+  const { lang } = useLanguage();
+  const { activeProfile, updateActiveProfile } = useAuth();
+  const missingLabel = t('common:notYetTranslated');
 
-  const playQuestionAudio = () => {
-    let text = q.questionEn;
-    if (lang === 'ur') text = q.questionUr;
-    if (lang === 'sd') text = q.questionSd;
-    tts.speak(text, lang);
-  };
+  const [answers, setAnswers] = useState<Record<string, string>>({});
+  const [result, setResult] = useState<PlacementResult | null>(null);
 
-  useEffect(() => {
-    if (!isCompleted) {
-      let text = q.questionEn;
-      if (lang === 'ur') text = q.questionUr;
-      if (lang === 'sd') text = q.questionSd;
-      tts.speak(text, lang);
+  const langQs = PLACEMENT_QUESTIONS.filter((q) => q.subject === 'languages');
+  const mathQs = PLACEMENT_QUESTIONS.filter((q) => q.subject === 'math');
+
+  const allAnswered = Object.keys(answers).length === PLACEMENT_QUESTIONS.length;
+
+  const handleSubmit = () => {
+    const langCorrect = langQs.filter((q) => answers[q.id] === q.answer).length;
+    const mathCorrect = mathQs.filter((q) => answers[q.id] === q.answer).length;
+    const placement = computePerSubjectPlacement(langCorrect, mathCorrect);
+    setResult(placement);
+
+    if (activeProfile) {
+      updateActiveProfile({
+        subjectLevels: {
+          ...(activeProfile.subjectLevels ?? {}),
+          languages: placement.languages,
+          math: placement.math,
+        },
+      });
     }
-  }, [currentIndex, isCompleted, lang, q.questionEn, q.questionUr, q.questionSd]);
-
-  const handleSelectOption = (index: number) => {
-    setSelectedOption(index);
-    const options = lang === 'sd' ? q.optionsSd : lang === 'ur' ? q.optionsUr : q.optionsEn;
-    tts.speak(options[index], lang);
   };
 
-  const handleNext = () => {
-    if (selectedOption === null) return;
-
-    const nextScore = selectedOption === q.correctIndex ? score + 1 : score;
-    setScore(nextScore);
-    setSelectedOption(null);
-
-    if (currentIndex < DIAGNOSTIC_QUESTIONS.length - 1) {
-      setCurrentIndex(currentIndex + 1);
-    } else {
-      // Completed quiz!
-      finishQuiz(nextScore);
-    }
-  };
-
-  const finishQuiz = (finalScore: number) => {
-    setIsCompleted(true);
-    try {
-      confetti({ particleCount: 75, spread: 70, origin: { y: 0.6 } });
-    } catch {}
-
-    let assignedLevel = 'Level 0: Non-Reader';
-    let assignedLevelUr = 'سطح 0: غیر خواندہ (Non-Reader)';
-    let assignedLevelSd = 'ليول 0: اڻ پڙهيل (Non-Reader)';
-
-    let suggestedPathway = 'Foundational Letters & Sounds';
-    let suggestedPathwayUr = 'بنیادی حروف و صوتیات (Letters & Sounds)';
-    let suggestedPathwaySd = 'بنيادي اکر ۽ آواز (Letters & Sounds)';
-
-    if (finalScore >= 4 && finalScore <= 6) {
-      assignedLevel = 'Level 1: Emergent Reader';
-      assignedLevelUr = 'سطح 1: ابتدائی خواندگی (Emergent)';
-      assignedLevelSd = 'ليول 1: شروعاتي پڙهندڙ (Emergent)';
-      suggestedPathway = 'Numeracy & Agriculture';
-      suggestedPathwayUr = 'بنیادی ریاضی اور زراعت (Numeracy & Farming)';
-      suggestedPathwaySd = 'بنيادي ڳڻپ ۽ چانورن جي پوک';
-    } else if (finalScore >= 7) {
-      assignedLevel = 'Level 2: Applied Lifeskills';
-      assignedLevelUr = 'سطح 2: عملی مہارت و صحت (Applied)';
-      assignedLevelSd = 'ليول 2: عملي زندگي ۽ صحت (Applied)';
-      suggestedPathway = 'Livestock, Health & Trade';
-      suggestedPathwayUr = 'مال مویشی، گھریلو صحت و کاروبار';
-      suggestedPathwaySd = 'مال، صحت ۽ روزگار';
-    }
-
-    const updated: UserProfile = {
-      ...profile,
-      level: assignedLevel,
-      levelUr: assignedLevelUr,
-      levelSd: assignedLevelSd,
-      pathway: suggestedPathway,
-      pathwayUr: suggestedPathwayUr,
-      pathwaySd: suggestedPathwaySd,
-      stars: profile.stars + finalScore + 5, // Bonus stars for completion
-    };
-
-    updateStoredProfile(updated);
-
-    const completionVoice = isSindhi
-      ? `شاباس! جائزو مڪمل ٿيو. اوهان جو اسڪور ${finalScore} آهي ۽ ليول مقرر ڪئي وئي آهي.`
-      : isUrdu
-      ? `شاباش! جائزہ مکمل ہو گیا۔ آپ کا اسکور ${finalScore} ہے اور سطح مقرر کر دی گئی ہے۔`
-      : `Well done! Placement assessment complete. Your assigned score is ${finalScore}.`;
-    tts.speak(completionVoice, lang);
-  };
-
-  if (isCompleted) {
-    const finalLevel =
-      score <= 3
-        ? isSindhi ? 'ليول 0: اڻ پڙهيل (Non-Reader)' : isUrdu ? 'سطح 0: غیر خواندہ (Non-Reader)' : 'Level 0: Non-Reader'
-        : score <= 6
-        ? isSindhi ? 'ليول 1: شروعاتي پڙهندڙ (Emergent)' : isUrdu ? 'سطح 1: ابتدائی خواندگی (Emergent)' : 'Level 1: Emergent Reader'
-        : isSindhi ? 'ليول 2: عملي زندگي ۽ صحت (Applied)' : isUrdu ? 'سطح 2: عملی مہارت و صحت (Applied)' : 'Level 2: Applied Lifeskills';
-
-    return (
-      <div className="max-w-2xl mx-auto p-4 md:p-8 animate-in zoom-in-95 duration-200">
-        <div className="bg-white rounded-3xl p-8 border border-slate-200 shadow-xl text-center">
-          <div className="w-20 h-20 rounded-3xl bg-amber-100 text-amber-700 flex items-center justify-center text-4xl mx-auto mb-4 shadow-inner">
-            <Award className="w-10 h-10" />
-          </div>
-
-          <span className="inline-block bg-amber-100 text-amber-900 px-3 py-1 rounded-full text-xs font-bold mb-3">
-            [SIMULATED PLACEMENT COMPLETED]
-          </span>
-
-          <h2
-            className={`text-2xl md:text-3xl font-black text-slate-900 mb-2 ${
-              isUrdu ? 'font-urdu' : isSindhi ? 'font-sindhi' : ''
-            }`}
-          >
-            {isSindhi ? 'مبارڪون! جائزو مڪمل ٿي ويو' : isUrdu ? 'مبارک ہو! تشخیصی جائزہ مکمل' : 'Diagnostic Assessment Complete!'}
-          </h2>
-
-          <p className="text-slate-600 text-sm mb-6">
-            {profile.name} • {score} / {DIAGNOSTIC_QUESTIONS.length} {isSindhi ? 'صحيح جواب' : isUrdu ? 'درست جواب' : 'Correct'}
+  const renderSection = (title: string, questions: PlacementQuestion[]) => (
+    <section className="space-y-3">
+      <h2 className="text-base sm:text-lg font-bold text-stone-900">{title}</h2>
+      {questions.map((q) => (
+        <div
+          key={q.id}
+          data-testid={`placement-q-${q.id}`}
+          className="bg-white border border-stone-200 rounded-2xl p-5 space-y-3"
+        >
+          <p className="text-sm font-bold text-stone-900">
+            {resolveLocalized(q.prompt, lang, missingLabel)}
           </p>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
+            {q.options.map((opt) => {
+              const active = answers[q.id] === opt.id;
+              return (
+                <button
+                  key={opt.id}
+                  type="button"
+                  data-testid={`placement-opt-${q.id}-${opt.id}`}
+                  aria-pressed={active}
+                  onClick={() => setAnswers((prev) => ({ ...prev, [q.id]: opt.id }))}
+                  className={`p-3 rounded-xl border-2 text-start text-xs sm:text-sm font-semibold min-h-[48px] transition-colors ${
+                    active
+                      ? 'border-teal-800 bg-teal-50 text-teal-950'
+                      : 'border-stone-200 bg-white hover:border-stone-400 text-stone-800'
+                  }`}
+                >
+                  {resolveLocalized(opt.label, lang, missingLabel)}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      ))}
+    </section>
+  );
 
-          <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-5 mb-8 text-start space-y-3">
-            <div>
-              <span className="text-xs text-emerald-700 font-bold block uppercase tracking-wider">
-                {isSindhi ? 'مقرر ٿيل ليول (Assigned Level):' : isUrdu ? 'مقرر کردہ تعلیمی سطح (Assigned Level):' : 'Assigned Learning Level:'}
-              </span>
-              <p className="text-lg font-bold text-emerald-950">{finalLevel}</p>
-            </div>
-            <div className="pt-2 border-t border-emerald-200">
-              <span className="text-xs text-emerald-700 font-bold block uppercase tracking-wider">
-                {isSindhi ? 'تجويز ڪيل تعليمي رستو (Suggested Pathway):' : isUrdu ? 'تجویز کردہ تعلیمی ٹریک (Suggested Pathway):' : 'Recommended Pathway:'}
-              </span>
-              <p className="text-sm font-semibold text-emerald-900">
-                {score <= 3
-                  ? isSindhi ? 'بنيادي اکر، تصويرون ۽ صوتیات' : isUrdu ? 'بنیادی حروف شناسی، تصویر شناسی اور صوتیات' : 'Foundational Phonics & Picture Literacy'
-                  : score <= 6
-                  ? isSindhi ? 'بنيادي ڳڻپ، چانورن جي پوک ۽ خرچ' : isUrdu ? 'بنیادی گنتی، دھان کی کاشت اور مارکیٹ حساب' : 'Foundational Numeracy & Sindh Agriculture'
-                  : isSindhi ? 'مال مويشي، گھرو صحت ۽ بچت' : isUrdu ? 'مال مویشی، گھریلو صحت اور ایزی پیسہ بچت' : 'Livestock Care, Health & Commerce'}
+  return (
+    <div className="max-w-4xl mx-auto px-4 py-6 sm:py-8 space-y-6">
+      <Link
+        to="/lessons"
+        className="inline-flex items-center gap-1.5 text-xs font-bold text-stone-600 hover:text-teal-900 min-h-[44px]"
+      >
+        <ArrowLeft className="w-4 h-4 rtl:rotate-180" />
+        <span>{t('lessons:backToCurriculum')}</span>
+      </Link>
+
+      <header className="bg-white border border-stone-200 rounded-2xl p-6 space-y-2">
+        <h1 data-testid="placement-heading" className="text-2xl font-bold text-stone-950 flex items-center gap-2">
+          <Compass className="w-5 h-5 text-teal-800" />
+          <span>{t('lessons:placementHeading')}</span>
+        </h1>
+        <p className="text-sm text-stone-600">{t('lessons:placementIntro')}</p>
+      </header>
+
+      {!result ? (
+        <>
+          {renderSection(t('lessons:placementSectionLang'), langQs)}
+          {renderSection(t('lessons:placementSectionMath'), mathQs)}
+          <div className="flex justify-end pt-2">
+            <button
+              type="button"
+              data-testid="placement-submit-btn"
+              disabled={!allAnswered}
+              onClick={handleSubmit}
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-teal-900 hover:bg-teal-950 disabled:opacity-40 text-white text-sm font-bold min-h-[48px]"
+            >
+              <span>{t('lessons:placementSubmit')}</span>
+              <ArrowRight className="w-4 h-4 rtl:-scale-x-100" />
+            </button>
+          </div>
+        </>
+      ) : (
+        <section
+          data-testid="placement-result-card"
+          className="bg-emerald-50 border border-emerald-200 rounded-2xl p-6 space-y-4 text-emerald-950"
+        >
+          <div className="flex items-start gap-3">
+            <CheckCircle2 className="w-6 h-6 text-emerald-700 shrink-0 mt-0.5" />
+            <div className="space-y-1">
+              <h2 className="text-lg font-bold">{t('lessons:placementResultTitle')}</h2>
+              <p className="text-sm">
+                {t('lessons:placementResultBody', {
+                  langLevel: result.languages,
+                  mathLevel: result.math,
+                })}
               </p>
             </div>
           </div>
-
-          <button
-            onClick={onFinish}
-            className="w-full min-h-[64px] bg-emerald-700 hover:bg-emerald-800 text-white rounded-2xl font-bold text-lg flex items-center justify-center gap-2 shadow-lg transition-all active:scale-98"
+          <Link
+            to="/lessons"
+            data-testid="placement-go-curriculum-btn"
+            className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-teal-900 hover:bg-teal-950 text-white text-xs font-bold min-h-[44px]"
           >
-            <span>{isSindhi ? 'تعليمي مرڪز ڏانهن وڃو' : isUrdu ? 'تعلیمی مرکز میں داخل ہوں' : 'Enter Learning Center'}</span>
-            <ArrowRight className="w-5 h-5 rtl:-scale-x-100" />
-          </button>
-        </div>
-      </div>
-    );
-  }
-
-  const options =
-    lang === 'sd'
-      ? q.optionsSd
-      : lang === 'ur'
-      ? q.optionsUr
-      : q.optionsEn;
-
-  const questionText =
-    lang === 'sd'
-      ? q.questionSd
-      : lang === 'ur'
-      ? q.questionUr
-      : q.questionEn;
-
-  return (
-    <div className="max-w-3xl mx-auto p-4 md:p-8">
-      {/* Quiz Card */}
-      <div className="bg-white rounded-3xl p-6 md:p-8 shadow-xl border border-slate-200">
-        {/* Progress Header */}
-        <div className="flex items-center justify-between mb-4">
-          <div className="flex items-center gap-2">
-            <span className="text-2xl">{profile.avatar}</span>
-            <span className="font-bold text-sm text-slate-800">{profile.name}</span>
-          </div>
-          <div className="flex items-center gap-2">
-            <span className="bg-emerald-100 text-emerald-900 text-xs px-3 py-1 rounded-full font-bold">
-              {isSindhi ? `سوال ${currentIndex + 1} مان ${DIAGNOSTIC_QUESTIONS.length}` : isUrdu ? `سوال ${currentIndex + 1} از ${DIAGNOSTIC_QUESTIONS.length}` : `Question ${currentIndex + 1} of ${DIAGNOSTIC_QUESTIONS.length}`}
-            </span>
-            <span className="bg-amber-100 text-amber-900 text-[10px] font-bold px-2 py-0.5 rounded">
-              [SIMULATED]
-            </span>
-          </div>
-        </div>
-
-        {/* Progress Bar */}
-        <div className="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden mb-6">
-          <div
-            className="h-full bg-emerald-600 transition-all duration-300"
-            style={{
-              width: `${((currentIndex + 1) / DIAGNOSTIC_QUESTIONS.length) * 100}%`,
-            }}
-          />
-        </div>
-
-        {/* Visual Question Area */}
-        <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 text-center mb-6">
-          <div className="text-6xl mb-4 select-none animate-bounce-short">
-            {q.visualEmoji}
-          </div>
-          <h3
-            className={`text-lg md:text-xl font-bold text-slate-900 mb-3 ${
-              isUrdu ? 'font-urdu' : isSindhi ? 'font-sindhi' : ''
-            }`}
-          >
-            {questionText}
-          </h3>
-
-          <button
-            onClick={playQuestionAudio}
-            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-emerald-100 text-emerald-900 text-xs font-bold hover:bg-emerald-200 transition-colors shadow-xs"
-          >
-            <Volume2 className="w-4 h-4 text-emerald-700" />
-            <span>{isSindhi ? 'سوال ٻيهر ٻڌو' : isUrdu ? 'سوال دوبارہ سنیں' : 'Replay Question Audio'}</span>
-          </button>
-        </div>
-
-        {/* 3 Large Picture / Text Option Buttons (>= 64px) */}
-        <div className="space-y-3 mb-8">
-          {options.map((opt, idx) => {
-            const isSelected = selectedOption === idx;
-            return (
-              <button
-                key={idx}
-                onClick={() => handleSelectOption(idx)}
-                className={`w-full min-h-[64px] p-4 rounded-2xl border-2 flex items-center justify-between text-start text-base md:text-lg font-bold transition-all active:scale-99 ${
-                  isSelected
-                    ? 'border-emerald-600 bg-emerald-50 text-emerald-950 ring-2 ring-emerald-600/30 shadow-md'
-                    : 'border-slate-200 hover:border-slate-300 bg-white text-slate-800'
-                }`}
-              >
-                <div className="flex items-center gap-3">
-                  <div
-                    className={`w-8 h-8 rounded-full border flex items-center justify-center text-sm ${
-                      isSelected
-                        ? 'border-emerald-700 bg-emerald-700 text-white'
-                        : 'border-slate-300 text-slate-500'
-                    }`}
-                  >
-                    {idx + 1}
-                  </div>
-                  <span className={isUrdu ? 'font-urdu' : isSindhi ? 'font-sindhi' : ''}>
-                    {opt}
-                  </span>
-                </div>
-                {isSelected && <CheckCircle2 className="w-5 h-5 text-emerald-700" />}
-              </button>
-            );
-          })}
-        </div>
-
-        {/* Next / Submit Button (>= 64px) */}
-        <button
-          onClick={handleNext}
-          disabled={selectedOption === null}
-          className="w-full min-h-[64px] bg-emerald-700 hover:bg-emerald-800 disabled:opacity-40 text-white rounded-2xl font-bold text-lg flex items-center justify-center gap-2 shadow-lg transition-all active:scale-98"
-        >
-          <span>
-            {currentIndex === DIAGNOSTIC_QUESTIONS.length - 1
-              ? isSindhi ? 'جائزو مڪمل ڪريو' : isUrdu ? 'جائزہ مکمل کریں' : 'Complete Assessment'
-              : isSindhi ? 'اڳيون سوال' : isUrdu ? 'اگلا سوال' : 'Next Question'}
-          </span>
-          <ArrowRight className="w-5 h-5 rtl:-scale-x-100" />
-        </button>
-      </div>
+            <span>{t('lessons:goToLearningPath')}</span>
+            <ArrowRight className="w-4 h-4 rtl:-scale-x-100" />
+          </Link>
+        </section>
+      )}
     </div>
   );
 };

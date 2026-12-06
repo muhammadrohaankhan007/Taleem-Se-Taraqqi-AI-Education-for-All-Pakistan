@@ -1,0 +1,675 @@
+{
+  "id": "lang.l1.english.01",
+  "subject": "languages",
+  "level": "L1",
+  "order": 4,
+  "prerequisites": [
+    "lang.l0.english.02"
+  ],
+  "skills": [
+    "english.words.sentences"
+  ],
+  "title": {
+    "en": "Everyday English Words & Simple Sentences",
+    "ur": "روزمرہ انگریزی الفاظ اور سادہ جملے",
+    "sd": "روزمره انگريزي لفظ ۽ سادا جملا"
+  },
+  "objective": {
+    "en": "Read everyday 3–6 letter English words and understand simple Subject–Verb–Object sentences.",
+    "ur": "روزمرہ کے سادہ انگریزی الفاظ اور مختصر جملے پڑھنا اور سمجھنا۔",
+    "sd": "روزمره جا سادا انگريزي لفظ ۽ مختصر جملا پڙهڻ ۽ سمجهڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Everyday English Words & Simple Sentences",
+        "ur": "روزمرہ انگریزی الفاظ اور سادہ جملے",
+        "sd": "روزمره انگريزي لفظ ۽ سادا جملا"
+      },
+      "body": {
+        "en": "Simple English sentences follow Subject + Verb + Object: 'The farmer waters the crop.' / 'Ali reads a book.'",
+        "ur": "سادہ انگریزی جملے میں پہلے فاعل، پھر فعل اور پھر مفعول آتا ہے: 'Ali reads a book.'",
+        "sd": "سادي انگريزي جملي ۾ پهرين فاعل، پوءِ فعل ۽ پوءِ مفعول ايندو آهي: 'Ali reads a book.'"
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Letter & Word Guide",
+        "ur": "حروف و الفاظ کی رہنمائی",
+        "sd": "اکرن ۽ لفظن جي رهنمائي"
+      },
+      "visual": "Subject (Ali) + Verb (reads) + Object (a book)",
+      "caption": {
+        "en": "Read everyday 3–6 letter English words and understand simple Subject–Verb–Object sentences.",
+        "ur": "روزمرہ کے سادہ انگریزی الفاظ اور مختصر جملے پڑھنا اور سمجھنا۔",
+        "sd": "روزمره جا سادا انگريزي لفظ ۽ مختصر جملا پڙهڻ ۽ سمجهڻ."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Teacher Walkthrough",
+      "ur": "استاد کی حل شدہ مثال",
+      "sd": "استاد جو حل ٿيل مثال"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Step 1: Look at the shape/word.",
+          "ur": "مرحلہ ۱: شکل یا لفظ غور سے دیکھیں۔",
+          "sd": "مرحلو ۱: شڪل يا لفظ غور سان ڏسو."
+        },
+        "calculationOrNote": {
+          "en": "Subject (Ali) + Verb (reads) + Object (a book)",
+          "ur": "Subject (Ali) + Verb (reads) + Object (a book)",
+          "sd": "Subject (Ali) + Verb (reads) + Object (a book)"
+        },
+        "result": {
+          "en": "Identify the key sound.",
+          "ur": "بنیادی آواز پہچانیں۔",
+          "sd": "بنيادي آواز سڃاڻو."
+        }
+      },
+      {
+        "prompt": {
+          "en": "Step 2: Apply to an everyday word.",
+          "ur": "مرحلہ ۲: روزمرہ لفظ میں پہچانیں۔",
+          "sd": "مرحلو ۲: روزمره لفظ ۾ سڃاڻو."
+        },
+        "calculationOrNote": {
+          "en": "Which sentence is grammatically complete in English?",
+          "ur": "ان میں سے کون سا انگریزی جملہ قواعد کے مطابق درست ہے؟",
+          "sd": "انهن مان ڪهڙو انگريزي جملو گرامر موجب صحيح آهي؟"
+        },
+        "result": {
+          "en": "Ali reads a book.",
+          "ur": "Ali reads a book.",
+          "sd": "Ali reads a book."
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "lang.l1.english.01.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which sentence is grammatically complete in English?",
+        "ur": "ان میں سے کون سا انگریزی جملہ قواعد کے مطابق درست ہے؟",
+        "sd": "انهن مان ڪهڙو انگريزي جملو گرامر موجب صحيح آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "Ali reads a book.",
+            "ur": "Ali reads a book.",
+            "sd": "Ali reads a book."
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "Book reads Ali a.",
+            "ur": "Book reads Ali a.",
+            "sd": "Book reads Ali a."
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "Reads book Ali.",
+            "ur": "Reads book Ali.",
+            "sd": "Reads book Ali."
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "Look closely at the shape and dots/letters in the guide above.",
+          "ur": "اوپر دی گئی رہنمائی میں شکل اور حروف غور سے دیکھیں۔",
+          "sd": "مٿي ڏنل رهنمائيءَ ۾ شڪل ۽ اکر غور سان ڏسو."
+        },
+        {
+          "en": "Subject (Ali) + Verb (reads) + Object (a book).",
+          "ur": "فاعل + فعل + مفعول کی درست ترتیب ہے۔",
+          "sd": "فاعل + فعل + مفعول جي صحيح ترتيب آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! Subject (Ali) + Verb (reads) + Object (a book).",
+        "ur": "شاباش! فاعل + فعل + مفعول کی درست ترتیب ہے۔",
+        "sd": "شاباس! فاعل + فعل + مفعول جي صحيح ترتيب آهي."
+      },
+      "explanationWrong": {
+        "en": "Try again: Subject (Ali) + Verb (reads) + Object (a book).",
+        "ur": "دوبارہ کوشش کریں: فاعل + فعل + مفعول کی درست ترتیب ہے۔",
+        "sd": "وري ڪوشش ڪريو: فاعل + فعل + مفعول جي صحيح ترتيب آهي."
+      }
+    },
+    {
+      "id": "lang.l1.english.01.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What does the English word 'Clinic' mean?",
+        "ur": "انگریزی لفظ 'Clinic' کا کیا مطلب ہے؟",
+        "sd": "انگريزي لفظ 'Clinic' جي معنيٰ ڇا آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "Health center / Dispensary",
+            "ur": "Health center / Dispensary",
+            "sd": "Health center / Dispensary"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "Bus stand",
+            "ur": "Bus stand",
+            "sd": "Bus stand"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "Wheat bag",
+            "ur": "Wheat bag",
+            "sd": "Wheat bag"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "School",
+            "ur": "School",
+            "sd": "School"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "Look closely at the shape and dots/letters in the guide above.",
+          "ur": "اوپر دی گئی رہنمائی میں شکل اور حروف غور سے دیکھیں۔",
+          "sd": "مٿي ڏنل رهنمائيءَ ۾ شڪل ۽ اکر غور سان ڏسو."
+        },
+        {
+          "en": "Clinic is a health care center.",
+          "ur": "کلینک سے مراد علاج گاہ یا مرکزِ صحت ہے۔",
+          "sd": "ڪلينڪ يعني علاج گاهه يا اسپتال."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! Clinic is a health care center.",
+        "ur": "شاباش! کلینک سے مراد علاج گاہ یا مرکزِ صحت ہے۔",
+        "sd": "شاباس! ڪلينڪ يعني علاج گاهه يا اسپتال."
+      },
+      "explanationWrong": {
+        "en": "Try again: Clinic is a health care center.",
+        "ur": "دوبارہ کوشش کریں: کلینک سے مراد علاج گاہ یا مرکزِ صحت ہے۔",
+        "sd": "وري ڪوشش ڪريو: ڪلينڪ يعني علاج گاهه يا اسپتال."
+      }
+    },
+    {
+      "id": "lang.l1.english.01.p3",
+      "type": "matching",
+      "prompt": {
+        "en": "Match each prompt with its correct answer:",
+        "ur": "ہر سوال کو اس کے درست جواب سے ملائیں:",
+        "sd": "هر سوال کي صحيح جواب سان ملايو:"
+      },
+      "pairs": [
+        {
+          "id": "m1",
+          "left": {
+            "en": "Which letters spell the word 'BAG'?",
+            "ur": "لفظ 'BAG' کی درست ہجے کیا ہے؟",
+            "sd": "لفظ 'BAG' جي صحيح هِجي ڪهڙي آهي؟"
+          },
+          "right": {
+            "en": "B - A - G",
+            "ur": "B - A - G",
+            "sd": "B - A - G"
+          }
+        },
+        {
+          "id": "m2",
+          "left": {
+            "en": "What is the verb (action word) in 'Zainab drinks clean water'?",
+            "ur": "'Zainab drinks clean water' میں فعل (کام) کون سا لفظ ہے؟",
+            "sd": "'Zainab drinks clean water' ۾ فعل (ڪم) ڪهڙو لفظ آهي؟"
+          },
+          "right": {
+            "en": "drinks",
+            "ur": "drinks",
+            "sd": "drinks"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "en": "Read each item aloud slowly.",
+          "ur": "ہر جملہ آہستہ آواز سے پڑھیں۔",
+          "sd": "هر جملو آهستي آواز سان پڙهو."
+        },
+        {
+          "en": "B-A-G spells Bag.",
+          "ur": "B-A-G سے Bag بنتا ہے۔",
+          "sd": "B-A-G مان Bag ٺهي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! Both matches are right.",
+        "ur": "شاباش! دونوں جوڑے درست ہیں۔",
+        "sd": "شاباس! ٻئي جوڙا صحيح آهن."
+      },
+      "explanationWrong": {
+        "en": "Review: B-A-G spells Bag. | 'drinks' is the action word (verb).",
+        "ur": "جائزہ لیں: B-A-G سے Bag بنتا ہے۔ | 'drinks' عمل یعنی فعل ہے۔",
+        "sd": "جائزو: B-A-G مان Bag ٺهي ٿو. | 'drinks' فعل آهي."
+      }
+    },
+    {
+      "id": "lang.l1.english.01.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort these items into the matching category:",
+        "ur": "ان اشیاء کو درست خانے میں رکھیں:",
+        "sd": "هنن شين کي صحيح خاني ۾ رکو:"
+      },
+      "buckets": [
+        {
+          "id": "b1",
+          "label": {
+            "en": "Correct Answer for Q1",
+            "ur": "پہلے سوال کا درست جواب",
+            "sd": "پهرين سوال جو صحيح جواب"
+          }
+        },
+        {
+          "id": "b2",
+          "label": {
+            "en": "Correct Answer for Q5",
+            "ur": "آخری سوال کا درست جواب",
+            "sd": "آخري سوال جو صحيح جواب"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Ali reads a book.",
+            "ur": "Ali reads a book.",
+            "sd": "Ali reads a book."
+          },
+          "bucketId": "b1"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Water",
+            "ur": "Water",
+            "sd": "Water"
+          },
+          "bucketId": "b2"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Recall Q1: Which sentence is grammatically complete in English?",
+          "ur": "پہلا سوال یاد کریں: ان میں سے کون سا انگریزی جملہ قواعد کے مطابق درست ہے؟",
+          "sd": "پهريون سوال ياد ڪريو: انهن مان ڪهڙو انگريزي جملو گرامر موجب صحيح آهي؟"
+        },
+        {
+          "en": "Recall Q5: Which word means 'پانی / پاڻي'?",
+          "ur": "پانچواں سوال یاد کریں: انگریزی میں 'پانی / پاڻي' کو کیا کہتے ہیں؟",
+          "sd": "پنجون سوال ياد ڪريو: انگريزيءَ ۾ 'پاڻي' کي ڇا چئبو آهي؟"
+        }
+      ],
+      "explanationRight": {
+        "en": "Great sorting! You placed both answers accurately.",
+        "ur": "بہترین! آپ نے دونوں درست خانوں میں رکھے۔",
+        "sd": "تمام بهترين! ٻئي صحيح خاني ۾ رکيا."
+      },
+      "explanationWrong": {
+        "en": "Check which answer belongs to Q1 vs Q5.",
+        "ur": "دیکھیں کون سا جواب پہلے اور کون سا آخری سوال کا ہے۔",
+        "sd": "چيڪ ڪريو ڪهڙو جواب ڪهڙي سوال جو آهي."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "lang.l1.english.01.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which sentence is grammatically complete in English?",
+        "ur": "ان میں سے کون سا انگریزی جملہ قواعد کے مطابق درست ہے؟",
+        "sd": "انهن مان ڪهڙو انگريزي جملو گرامر موجب صحيح آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "Ali reads a book.",
+            "ur": "Ali reads a book.",
+            "sd": "Ali reads a book."
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "Book reads Ali a.",
+            "ur": "Book reads Ali a.",
+            "sd": "Book reads Ali a."
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "Reads book Ali.",
+            "ur": "Reads book Ali.",
+            "sd": "Reads book Ali."
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "Subject (Ali) + Verb (reads) + Object (a book).",
+          "ur": "فاعل + فعل + مفعول کی درست ترتیب ہے۔",
+          "sd": "فاعل + فعل + مفعول جي صحيح ترتيب آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! Subject (Ali) + Verb (reads) + Object (a book).",
+        "ur": "شاباش! فاعل + فعل + مفعول کی درست ترتیب ہے۔",
+        "sd": "شاباس! فاعل + فعل + مفعول جي صحيح ترتيب آهي."
+      },
+      "explanationWrong": {
+        "en": "Review: Subject (Ali) + Verb (reads) + Object (a book).",
+        "ur": "وضاحت: فاعل + فعل + مفعول کی درست ترتیب ہے۔",
+        "sd": "سمجهاڻي: فاعل + فعل + مفعول جي صحيح ترتيب آهي."
+      }
+    },
+    {
+      "id": "lang.l1.english.01.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What does the English word 'Clinic' mean?",
+        "ur": "انگریزی لفظ 'Clinic' کا کیا مطلب ہے؟",
+        "sd": "انگريزي لفظ 'Clinic' جي معنيٰ ڇا آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "Health center / Dispensary",
+            "ur": "Health center / Dispensary",
+            "sd": "Health center / Dispensary"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "Bus stand",
+            "ur": "Bus stand",
+            "sd": "Bus stand"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "Wheat bag",
+            "ur": "Wheat bag",
+            "sd": "Wheat bag"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "School",
+            "ur": "School",
+            "sd": "School"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "Clinic is a health care center.",
+          "ur": "کلینک سے مراد علاج گاہ یا مرکزِ صحت ہے۔",
+          "sd": "ڪلينڪ يعني علاج گاهه يا اسپتال."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! Clinic is a health care center.",
+        "ur": "شاباش! کلینک سے مراد علاج گاہ یا مرکزِ صحت ہے۔",
+        "sd": "شاباس! ڪلينڪ يعني علاج گاهه يا اسپتال."
+      },
+      "explanationWrong": {
+        "en": "Review: Clinic is a health care center.",
+        "ur": "وضاحت: کلینک سے مراد علاج گاہ یا مرکزِ صحت ہے۔",
+        "sd": "سمجهاڻي: ڪلينڪ يعني علاج گاهه يا اسپتال."
+      }
+    },
+    {
+      "id": "lang.l1.english.01.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which letters spell the word 'BAG'?",
+        "ur": "لفظ 'BAG' کی درست ہجے کیا ہے؟",
+        "sd": "لفظ 'BAG' جي صحيح هِجي ڪهڙي آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "B - A - G",
+            "ur": "B - A - G",
+            "sd": "B - A - G"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "B - E - G",
+            "ur": "B - E - G",
+            "sd": "B - E - G"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "D - A - G",
+            "ur": "D - A - G",
+            "sd": "D - A - G"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "B - O - G",
+            "ur": "B - O - G",
+            "sd": "B - O - G"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "B-A-G spells Bag.",
+          "ur": "B-A-G سے Bag بنتا ہے۔",
+          "sd": "B-A-G مان Bag ٺهي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! B-A-G spells Bag.",
+        "ur": "شاباش! B-A-G سے Bag بنتا ہے۔",
+        "sd": "شاباس! B-A-G مان Bag ٺهي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Review: B-A-G spells Bag.",
+        "ur": "وضاحت: B-A-G سے Bag بنتا ہے۔",
+        "sd": "سمجهاڻي: B-A-G مان Bag ٺهي ٿو."
+      }
+    },
+    {
+      "id": "lang.l1.english.01.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What is the verb (action word) in 'Zainab drinks clean water'?",
+        "ur": "'Zainab drinks clean water' میں فعل (کام) کون سا لفظ ہے؟",
+        "sd": "'Zainab drinks clean water' ۾ فعل (ڪم) ڪهڙو لفظ آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "drinks",
+            "ur": "drinks",
+            "sd": "drinks"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "Zainab",
+            "ur": "Zainab",
+            "sd": "Zainab"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "water",
+            "ur": "water",
+            "sd": "water"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "clean",
+            "ur": "clean",
+            "sd": "clean"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "'drinks' is the action word (verb).",
+          "ur": "'drinks' عمل یعنی فعل ہے۔",
+          "sd": "'drinks' فعل آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 'drinks' is the action word (verb).",
+        "ur": "شاباش! 'drinks' عمل یعنی فعل ہے۔",
+        "sd": "شاباس! 'drinks' فعل آهي."
+      },
+      "explanationWrong": {
+        "en": "Review: 'drinks' is the action word (verb).",
+        "ur": "وضاحت: 'drinks' عمل یعنی فعل ہے۔",
+        "sd": "سمجهاڻي: 'drinks' فعل آهي."
+      }
+    },
+    {
+      "id": "lang.l1.english.01.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which word means 'پانی / پاڻي'?",
+        "ur": "انگریزی میں 'پانی / پاڻي' کو کیا کہتے ہیں؟",
+        "sd": "انگريزيءَ ۾ 'پاڻي' کي ڇا چئبو آهي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "Water",
+            "ur": "Water",
+            "sd": "Water"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "Wheat",
+            "ur": "Wheat",
+            "sd": "Wheat"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "Wood",
+            "ur": "Wood",
+            "sd": "Wood"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "Wind",
+            "ur": "Wind",
+            "sd": "Wind"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "Water means پانی / پاڻي.",
+          "ur": "Water کا مطلب پانی ہے۔",
+          "sd": "Water جي معنيٰ پاڻي آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! Water means پانی / پاڻي.",
+        "ur": "شاباش! Water کا مطلب پانی ہے۔",
+        "sd": "شاباس! Water جي معنيٰ پاڻي آهي."
+      },
+      "explanationWrong": {
+        "en": "Review: Water means پانی / پاڻي.",
+        "ur": "وضاحت: Water کا مطلب پانی ہے۔",
+        "sd": "سمجهاڻي: Water جي معنيٰ پاڻي آهي."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Quick Phonics Review",
+      "ur": "صوتیات کی فوری دہرائی",
+      "sd": "آوازن جي فوري دهرائي"
+    },
+    "explanation": {
+      "en": "Simple English sentences follow Subject + Verb + Object: 'The farmer waters the crop.' / 'Ali reads a book.'",
+      "ur": "سادہ انگریزی جملے میں پہلے فاعل، پھر فعل اور پھر مفعول آتا ہے: 'Ali reads a book.'",
+      "sd": "سادي انگريزي جملي ۾ پهرين فاعل، پوءِ فعل ۽ پوءِ مفعول ايندو آهي: 'Ali reads a book.'"
+    },
+    "example": {
+      "en": "Subject (Ali) + Verb (reads) + Object (a book).",
+      "ur": "فاعل + فعل + مفعول کی درست ترتیب ہے۔",
+      "sd": "فاعل + فعل + مفعول جي صحيح ترتيب آهي."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "review_status": "ai_draft",
+  "sources": [],
+  "speech": {
+    "hi": "रोज़मर्रा के अंग्रेज़ी शब्द और साइन बोर्ड पढ़ना: ओपन, क्लोज़्ड, वाटर, हॉस्पिटल।",
+    "en": "Reading everyday English words and signs: Open, Closed, Water, Hospital."
+  }
+}

@@ -1,0 +1,623 @@
+{
+  "id": "math.l2.division.04",
+  "subject": "math",
+  "level": "L2",
+  "order": 4,
+  "prerequisites": [
+    "math.l2.division.03"
+  ],
+  "skills": [
+    "math.division.yield_per_acre"
+  ],
+  "title": {
+    "en": "Division with Remainders & Yield per Acre",
+    "ur": "باقی کے ساتھ تقسیم اور فی ایکڑ پیداوار",
+    "sd": "باقي سان ونڊ ۽ في ايڪڙ پيداوار"
+  },
+  "objective": {
+    "en": "Calculate per-unit averages (such as harvest yield per acre) and interpret remainders.",
+    "ur": "فی اکائی اوسط (جیسے فی ایکڑ پیداوار) نکالنا اور باقی کو سمجھنا۔",
+    "sd": "في ايڪڙ سراسري پيداوار ڪڍڻ ۽ باقي سمجهڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Division with Remainders & Yield per Acre",
+        "ur": "باقی کے ساتھ تقسیم اور فی ایکڑ پیداوار",
+        "sd": "باقي سان ونڊ ۽ في ايڪڙ پيداوار"
+      },
+      "body": {
+        "en": "Average Yield per Acre = Total Harvest ÷ Total Acres. When dividing items that don't split evenly, the leftover is the remainder.",
+        "ur": "فی ایکڑ پیداوار = کل پیداوار ÷ کل ایکڑ۔ اگر تقسیم پوری نہ ہو تو بچنے والی مقدار 'باقی' کہلاتی ہے۔",
+        "sd": "في ايڪڙ پيداوار = ڪل پيداوار ÷ ڪل ايڪڙ."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Visual Guide",
+        "ur": "تصویری رہنمائی",
+        "sd": "تصويري رهنمائي"
+      },
+      "visual": "160 maunds ÷ 4 acres = 40 maunds / acre",
+      "caption": {
+        "en": "Per-acre yield helps compare seed and irrigation choices.",
+        "ur": "فی ایکڑ پیداوار فصل کی کارکردگی بتاتی ہے۔",
+        "sd": "في ايڪڙ پيداوار فصل جي ڪارڪردگي ٻڌائي ٿي."
+      }
+    },
+    {
+      "type": "district_fact",
+      "heading": {
+        "en": "In Your District",
+        "ur": "آپ کے ضلع میں",
+        "sd": "اوهان جي ضلعي ۾"
+      },
+      "factCategory": "crops",
+      "intro": {
+        "en": "See how real numbers from your district connect to this math skill:",
+        "ur": "دیکھیں آپ کے ضلع کے حقیقی اعداد اس ریاضی کی مہارت سے کیسے جڑتے ہیں:",
+        "sd": "ڏسو ته اوهان جي ضلعي جا حقيقي انگ هن حسابي مهارت سان ڪيئن جڙن ٿا:"
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: 225 Maunds Across 5 Acres",
+      "ur": "مثال: ۵ ایکڑ سے ۲۲۵ من پیداوار",
+      "sd": "مثال: ۵ ايڪڙن مان ۲۲۵ مڻ پيداوار"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Set up division",
+          "ur": "تقسیم ترتیب دیں",
+          "sd": "ونڊ لکو"
+        },
+        "calculationOrNote": {
+          "en": "225 ÷ 5",
+          "ur": "۲۲۵ ÷ ۵",
+          "sd": "225 ÷ 5"
+        },
+        "result": {
+          "en": "200÷5=40, 25÷5=5",
+          "ur": "۲۰۰÷۵=۴۰، ۲۵÷۵=۵",
+          "sd": "40 + 5"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Combine",
+          "ur": "جمع کریں",
+          "sd": "ملايو"
+        },
+        "calculationOrNote": {
+          "en": "40 + 5 = 45",
+          "ur": "۴۰ + ۵ = ۴۵",
+          "sd": "40 + 5 = 45"
+        },
+        "result": {
+          "en": "45 maunds/acre",
+          "ur": "۴۵ من فی ایکڑ",
+          "sd": "45 مڻ/ايڪڙ"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "math.l2.division.04.item.1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "180 maunds from 4 acres. Yield per acre?",
+        "ur": "۴ ایکڑ سے ۱۸۰ من حاصل ہوئے۔ فی ایکڑ پیداوار؟",
+        "sd": "۴ ايڪڙن مان ۱۸۰ مڻ لٿا. في ايڪڙ پيداوار؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "40",
+            "ur": "40",
+            "sd": "40"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "45",
+            "ur": "45",
+            "sd": "45"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "50",
+            "ur": "50",
+            "sd": "50"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "35",
+            "ur": "35",
+            "sd": "35"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 180 ÷ 4 = 45 maunds/acre.",
+        "ur": "شاباش! ۱۸۰ ÷ ۴ = ۴۵ من فی ایکڑ۔",
+        "sd": "شاباس! ۱۸۰ ÷ ۴ = ۴۵ مڻ في ايڪڙ."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 180 ÷ 4 = 45 maunds/acre.",
+        "ur": "دوبارہ دیکھیں۔ ۱۸۰ ÷ ۴ = ۴۵ من فی ایکڑ۔",
+        "sd": "وري ڏسو. ۱۸۰ ÷ ۴ = ۴۵ مڻ في ايڪڙ."
+      }
+    },
+    {
+      "id": "math.l2.division.04.item.2",
+      "type": "numeric",
+      "prompt": {
+        "en": "250 maunds from 5 acres. Yield per acre?",
+        "ur": "۵ ایکڑ سے ۲۵۰ من حاصل ہوئے۔ فی ایکڑ؟",
+        "sd": "۵ ايڪڙن مان ۲۵۰ مڻ لٿا. في ايڪڙ؟"
+      },
+      "answer": 50,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 250 ÷ 5 = 50.",
+        "ur": "بہترین! ۲۵۰ ÷ ۵ = ۵۰ من۔",
+        "sd": "تمام بهترين! ۲۵۰ ÷ ۵ = ۵۰ مڻ."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 250 ÷ 5 = 50.",
+        "ur": "طریقہ دیکھیں: ۲۵۰ ÷ ۵ = ۵۰ من۔",
+        "sd": "طريقو ڏسو: ۲۵۰ ÷ ۵ = ۵۰ مڻ."
+      }
+    },
+    {
+      "id": "math.l2.division.04.item.3",
+      "type": "ordering",
+      "prompt": {
+        "en": "Arrange these values from smallest to largest:",
+        "ur": "ان اعداد کو سب سے چھوٹے سے بڑے کی ترتیب میں رکھیں:",
+        "sd": "هنن انگن کي ننڍي کان وڏي ترتيب ۾ رکو:"
+      },
+      "items": [
+        {
+          "id": "n2",
+          "label": {
+            "en": "45",
+            "ur": "45",
+            "sd": "45"
+          }
+        },
+        {
+          "id": "n3",
+          "label": {
+            "en": "50",
+            "ur": "50",
+            "sd": "50"
+          }
+        },
+        {
+          "id": "n1",
+          "label": {
+            "en": "2",
+            "ur": "2",
+            "sd": "2"
+          }
+        }
+      ],
+      "correctOrder": [
+        "n1",
+        "n2",
+        "n3"
+      ],
+      "hints": [
+        {
+          "en": "Start by finding the smallest number.",
+          "ur": "سب سے پہلے سب سے چھوٹا عدد تلاش کریں۔",
+          "sd": "سڀ کان اڳ ننڍو انگ ڳوليو."
+        },
+        {
+          "en": "2 is smaller than 45, which is smaller than 50.",
+          "ur": "2 عدد 45 سے چھوٹا ہے اور 45 عدد 50 سے چھوٹا ہے۔",
+          "sd": "2 انگ 45 کان ننڍو آهي ۽ 45 انگ 50 کان ننڍو آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct ascending order: 2 < 45 < 50.",
+        "ur": "درست ترتیب: 2 < 45 < 50۔",
+        "sd": "صحيح ترتيب: 2 < 45 < 50."
+      },
+      "explanationWrong": {
+        "en": "Smallest to largest is 2, then 45, then 50.",
+        "ur": "چھوٹے سے بڑے کی درست ترتیب 2، 45، 50 ہے۔",
+        "sd": "ننڍي کان وڏي ترتيب 2، 45، 50 آهي."
+      }
+    },
+    {
+      "id": "math.l2.division.04.item.4",
+      "type": "matching",
+      "prompt": {
+        "en": "Match each question with its correct answer:",
+        "ur": "ہر سوال کو اس کے درست جواب سے ملائیں:",
+        "sd": "هر سوال کي ان جي صحيح جواب سان ملايو:"
+      },
+      "pairs": [
+        {
+          "id": "m1",
+          "left": {
+            "en": "What is the remainder of 17 ÷ 5?",
+            "ur": "۱۷ ÷ ۵ میں کتنا باقی (Remainder) بچتا ہے؟",
+            "sd": "۱۷ ÷ ۵ ۾ ڪيترو باقي بچي ٿو؟"
+          },
+          "right": {
+            "en": "2",
+            "ur": "2",
+            "sd": "2"
+          }
+        },
+        {
+          "id": "m2",
+          "left": {
+            "en": "120 bags shared equally among 3 partners. Bags each?",
+            "ur": "۱۲۰ بوریاں ۳ حصے داروں میں برابر بانٹیں۔ فی فرد؟",
+            "sd": "۱۲۰ ٻوريون ۳ ڀائيوارن ۾ ورهايو. في فرد؟"
+          },
+          "right": {
+            "en": "40",
+            "ur": "40",
+            "sd": "40"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "en": "Solve the first expression, then match it.",
+          "ur": "پہلی عبارت حل کریں اور جواب سے ملائیں۔",
+          "sd": "پهريون سوال حل ڪري جواب سان ملايو."
+        },
+        {
+          "en": "5 × 3 = 15, and 17 − 15 = 2 remainder.",
+          "ur": "۵ × ۳ = ۱۵، باقی ۲ بچتا ہے۔",
+          "sd": "۵ × ۳ = ۱۵، باقي ۲ بچي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Great matching! Both pairs are accurate.",
+        "ur": "شاباش! دونوں جوڑے بالکل درست ہیں۔",
+        "sd": "شاباس! ٻئي جوڙا بلڪل صحيح آهن."
+      },
+      "explanationWrong": {
+        "en": "Review: 5 × 3 = 15, and 17 − 15 = 2 remainder. | 120 ÷ 3 = 40 bags each.",
+        "ur": "جائزہ لیں: ۵ × ۳ = ۱۵، باقی ۲ بچتا ہے۔ | ۱۲۰ ÷ ۳ = ۴۰ بوریاں۔",
+        "sd": "جائزو وٺو: ۵ × ۳ = ۱۵، باقي ۲ بچي ٿو. | ۱۲۰ ÷ ۳ = ۴۰ ٻوريون."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "math.l2.division.04.item.101",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "180 maunds from 4 acres. Yield per acre?",
+        "ur": "۴ ایکڑ سے ۱۸۰ من حاصل ہوئے۔ فی ایکڑ پیداوار؟",
+        "sd": "۴ ايڪڙن مان ۱۸۰ مڻ لٿا. في ايڪڙ پيداوار؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "40",
+            "ur": "40",
+            "sd": "40"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "45",
+            "ur": "45",
+            "sd": "45"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "50",
+            "ur": "50",
+            "sd": "50"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "35",
+            "ur": "35",
+            "sd": "35"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 180 ÷ 4 = 45 maunds/acre.",
+        "ur": "شاباش! ۱۸۰ ÷ ۴ = ۴۵ من فی ایکڑ۔",
+        "sd": "شاباس! ۱۸۰ ÷ ۴ = ۴۵ مڻ في ايڪڙ."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 180 ÷ 4 = 45 maunds/acre.",
+        "ur": "دوبارہ دیکھیں۔ ۱۸۰ ÷ ۴ = ۴۵ من فی ایکڑ۔",
+        "sd": "وري ڏسو. ۱۸۰ ÷ ۴ = ۴۵ مڻ في ايڪڙ."
+      }
+    },
+    {
+      "id": "math.l2.division.04.item.102",
+      "type": "numeric",
+      "prompt": {
+        "en": "250 maunds from 5 acres. Yield per acre?",
+        "ur": "۵ ایکڑ سے ۲۵۰ من حاصل ہوئے۔ فی ایکڑ؟",
+        "sd": "۵ ايڪڙن مان ۲۵۰ مڻ لٿا. في ايڪڙ؟"
+      },
+      "answer": 50,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 250 ÷ 5 = 50.",
+        "ur": "بہترین! ۲۵۰ ÷ ۵ = ۵۰ من۔",
+        "sd": "تمام بهترين! ۲۵۰ ÷ ۵ = ۵۰ مڻ."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 250 ÷ 5 = 50.",
+        "ur": "طریقہ دیکھیں: ۲۵۰ ÷ ۵ = ۵۰ من۔",
+        "sd": "طريقو ڏسو: ۲۵۰ ÷ ۵ = ۵۰ مڻ."
+      }
+    },
+    {
+      "id": "math.l2.division.04.item.103",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What is the remainder of 17 ÷ 5?",
+        "ur": "۱۷ ÷ ۵ میں کتنا باقی (Remainder) بچتا ہے؟",
+        "sd": "۱۷ ÷ ۵ ۾ ڪيترو باقي بچي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "1",
+            "ur": "1",
+            "sd": "1"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "2",
+            "ur": "2",
+            "sd": "2"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "3",
+            "ur": "3",
+            "sd": "3"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "4",
+            "ur": "4",
+            "sd": "4"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 5 × 3 = 15, and 17 − 15 = 2 remainder.",
+        "ur": "شاباش! ۵ × ۳ = ۱۵، باقی ۲ بچتا ہے۔",
+        "sd": "شاباس! ۵ × ۳ = ۱۵، باقي ۲ بچي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 5 × 3 = 15, and 17 − 15 = 2 remainder.",
+        "ur": "دوبارہ دیکھیں۔ ۵ × ۳ = ۱۵، باقی ۲ بچتا ہے۔",
+        "sd": "وري ڏسو. ۵ × ۳ = ۱۵، باقي ۲ بچي ٿو."
+      }
+    },
+    {
+      "id": "math.l2.division.04.item.104",
+      "type": "numeric",
+      "prompt": {
+        "en": "120 bags shared equally among 3 partners. Bags each?",
+        "ur": "۱۲۰ بوریاں ۳ حصے داروں میں برابر بانٹیں۔ فی فرد؟",
+        "sd": "۱۲۰ ٻوريون ۳ ڀائيوارن ۾ ورهايو. في فرد؟"
+      },
+      "answer": 40,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 120 ÷ 3 = 40 bags each.",
+        "ur": "بہترین! ۱۲۰ ÷ ۳ = ۴۰ بوریاں۔",
+        "sd": "تمام بهترين! ۱۲۰ ÷ ۳ = ۴۰ ٻوريون."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 120 ÷ 3 = 40 bags each.",
+        "ur": "طریقہ دیکھیں: ۱۲۰ ÷ ۳ = ۴۰ بوریاں۔",
+        "sd": "طريقو ڏسو: ۱۲۰ ÷ ۳ = ۴۰ ٻوريون."
+      }
+    },
+    {
+      "id": "math.l2.division.04.item.105",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What is the remainder of 23 ÷ 4?",
+        "ur": "۲۳ ÷ ۴ میں کتنا باقی بچتا ہے؟",
+        "sd": "۲۳ ÷ ۴ ۾ ڪيترو باقي بچي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "0",
+            "ur": "0",
+            "sd": "0"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "1",
+            "ur": "1",
+            "sd": "1"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "2",
+            "ur": "2",
+            "sd": "2"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "3",
+            "ur": "3",
+            "sd": "3"
+          }
+        }
+      ],
+      "answer": "o3",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 4 × 5 = 20, remainder 3.",
+        "ur": "شاباش! ۴ × ۵ = ۲۰، باقی ۳ بچتا ہے۔",
+        "sd": "شاباس! ۴ × ۵ = ۲۰، باقي ۳ بچي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 4 × 5 = 20, remainder 3.",
+        "ur": "دوبارہ دیکھیں۔ ۴ × ۵ = ۲۰، باقی ۳ بچتا ہے۔",
+        "sd": "وري ڏسو. ۴ × ۵ = ۲۰، باقي ۳ بچي ٿو."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review This Step Simply",
+      "ur": "آئیے اس تصور کو سادہ انداز میں دہرائیں",
+      "sd": "اچو ته هن تصور کي سادي طريقي سان دهرايون"
+    },
+    "explanation": {
+      "en": "Average Yield per Acre = Total Harvest ÷ Total Acres. When dividing items that don't split evenly, the leftover is the remainder.",
+      "ur": "فی ایکڑ پیداوار = کل پیداوار ÷ کل ایکڑ۔ اگر تقسیم پوری نہ ہو تو بچنے والی مقدار 'باقی' کہلاتی ہے۔",
+      "sd": "في ايڪڙ پيداوار = ڪل پيداوار ÷ ڪل ايڪڙ."
+    },
+    "example": {
+      "en": "180 ÷ 4 = 45 maunds/acre.",
+      "ur": "۱۸۰ ÷ ۴ = ۴۵ من فی ایکڑ۔",
+      "sd": "۱۸۰ ÷ ۴ = ۴۵ مڻ في ايڪڙ."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "crops"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "mnfsr-cap-2024-25"
+  ]
+}

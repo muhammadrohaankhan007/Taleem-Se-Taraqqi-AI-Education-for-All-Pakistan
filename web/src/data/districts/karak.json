@@ -1,0 +1,346 @@
+{
+  "id": "karak",
+  "province_id": "kp",
+  "name": {
+    "en": "Karak",
+    "ur": "کرک",
+    "sd": "ڪرڪ"
+  },
+  "tier": "tier_a",
+  "review_status": "ai_draft",
+  "retrieved_on": "2026-11-28",
+  "facts": [
+    {
+      "id": "kp.karak.demographics.population",
+      "category": "demographics",
+      "label": {
+        "en": "Population (Census 2023)",
+        "ur": "آبادی (مردم شماری 2023)",
+        "sd": "آبادي (مردم شماري 2023)"
+      },
+      "value": 815878,
+      "unit": "persons",
+      "original_value": 815878,
+      "original_unit": "persons",
+      "season": "n/a",
+      "year": "2023",
+      "source_id": "pbs-census-2023-kp",
+      "source_ref": "Table 1, page 3",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "kp.karak.demographics.area",
+      "category": "demographics",
+      "label": {
+        "en": "Land Area (sq km)",
+        "ur": "کل رقبہ (مربع کلومیٹر)",
+        "sd": "ڪل ايراضي (چورس ڪلوميٽر)"
+      },
+      "value": 3371,
+      "unit": "sq km",
+      "original_value": 3371,
+      "original_unit": "sq km",
+      "season": "n/a",
+      "year": "2023",
+      "source_id": "pbs-census-2023-kp",
+      "source_ref": "Table 1, page 3",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "kp.karak.demographics.urban_pct",
+      "category": "demographics",
+      "label": {
+        "en": "Urban Share (%)",
+        "ur": "شہری آبادی کا تناسب (%)",
+        "sd": "شهري آبادي جو سيڪڙو (%)"
+      },
+      "value": 7.12,
+      "unit": "%",
+      "original_value": 7.12,
+      "original_unit": "%",
+      "season": "n/a",
+      "year": "2023",
+      "source_id": "pbs-census-2023-kp",
+      "source_ref": "Table 1, page 3",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "kp.karak.crops.wheat.area",
+      "category": "crops",
+      "label": {
+        "en": "Wheat area",
+        "ur": "گندم کا رقبہ",
+        "sd": "ڪڻڪ جي ايراضي"
+      },
+      "value": 13714.3,
+      "unit": "acres",
+      "original_value": 5.55,
+      "original_unit": "000 hectares",
+      "season": "rabi",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 1, page 21",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "kp.karak.crops.wheat.production",
+      "category": "crops",
+      "label": {
+        "en": "Wheat production",
+        "ur": "گندم کی پیداوار",
+        "sd": "ڪڻڪ جي پيداوار"
+      },
+      "value": 3820.0,
+      "unit": "tonnes",
+      "original_value": 3.82,
+      "original_unit": "000 tonnes",
+      "season": "rabi",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 1, page 21",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "kp.karak.crops.maize.area",
+      "category": "crops",
+      "label": {
+        "en": "Maize area",
+        "ur": "مکئی کا رقبہ",
+        "sd": "مڪئي جي ايراضي"
+      },
+      "value": 49.4,
+      "unit": "acres",
+      "original_value": 0.02,
+      "original_unit": "000 hectares",
+      "season": "kharif",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 3, page 27",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "kp.karak.crops.maize.production",
+      "category": "crops",
+      "label": {
+        "en": "Maize production",
+        "ur": "مکئی کی پیداوار",
+        "sd": "مڪئي جي پيداوار"
+      },
+      "value": 20.0,
+      "unit": "tonnes",
+      "original_value": 0.02,
+      "original_unit": "000 tonnes",
+      "season": "kharif",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 3, page 27",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "kp.karak.crops.gram.area",
+      "category": "crops",
+      "label": {
+        "en": "Gram area",
+        "ur": "چنا کا رقبہ",
+        "sd": "چڻا جي ايراضي"
+      },
+      "value": 4447.9,
+      "unit": "acres",
+      "original_value": 1.8,
+      "original_unit": "000 hectares",
+      "season": "rabi",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 13, page 55",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "kp.karak.crops.gram.production",
+      "category": "crops",
+      "label": {
+        "en": "Gram production",
+        "ur": "چنا کی پیداوار",
+        "sd": "چڻا جي پيداوار"
+      },
+      "value": 620.0,
+      "unit": "tonnes",
+      "original_value": 0.62,
+      "original_unit": "000 tonnes",
+      "season": "rabi",
+      "year": "2024-25",
+      "source_id": "mnfsr-cap-2024-25",
+      "source_ref": "Table 13, page 55",
+      "retrieved_on": "2026-11-28",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "kp.karak.livestock.cattle",
+      "category": "livestock",
+      "label": {
+        "en": "Cattle population",
+        "ur": "گائے بیل کی تعداد",
+        "sd": "ڳئون ۽ ڍڳن جو انگ"
+      },
+      "value": 363544,
+      "unit": "head",
+      "original_value": 363544,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-kp",
+      "source_ref": "Table 7.1, page 149",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "kp.karak.livestock.buffaloes",
+      "category": "livestock",
+      "label": {
+        "en": "Buffalo population",
+        "ur": "بھینسوں کی تعداد",
+        "sd": "مينهن جو انگ"
+      },
+      "value": 3864,
+      "unit": "head",
+      "original_value": 3864,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-kp",
+      "source_ref": "Table 7.1, page 149",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "kp.karak.livestock.sheep",
+      "category": "livestock",
+      "label": {
+        "en": "Sheep population",
+        "ur": "بھیڑوں کی تعداد",
+        "sd": "رڍن جو انگ"
+      },
+      "value": 34796,
+      "unit": "head",
+      "original_value": 34796,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-kp",
+      "source_ref": "Table 7.1, page 149",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "kp.karak.livestock.goats",
+      "category": "livestock",
+      "label": {
+        "en": "Goat population",
+        "ur": "بکریوں کی تعداد",
+        "sd": "ٻڪرين جو انگ"
+      },
+      "value": 857962,
+      "unit": "head",
+      "original_value": 857962,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-kp",
+      "source_ref": "Table 7.1, page 149",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    },
+    {
+      "id": "kp.karak.livestock.camels",
+      "category": "livestock",
+      "label": {
+        "en": "Camel population",
+        "ur": "اونٹوں کی تعداد",
+        "sd": "اٺن جو انگ"
+      },
+      "value": 5717,
+      "unit": "head",
+      "original_value": 5717,
+      "original_unit": "head",
+      "season": "annual",
+      "year": "2024-25",
+      "source_id": "pbs-ag-census-2024-kp",
+      "source_ref": "Table 7.1, page 149",
+      "retrieved_on": "2026-11-27",
+      "confidence": "official",
+      "notes": ""
+    }
+  ],
+  "derived": {
+    "top_crops_by_area": [
+      {
+        "crop_key": "wheat",
+        "label": {
+          "en": "Wheat",
+          "ur": "گندم",
+          "sd": "ڪڻڪ"
+        },
+        "area_acres": 13714.3,
+        "production_value": 3820.0,
+        "production_unit": "tonnes",
+        "season": "rabi",
+        "year": "2024-25",
+        "source_id": "mnfsr-cap-2024-25",
+        "confidence": "derived",
+        "notes": "Derived by sorting official MNFSR CAP 2024-25 crop area facts descending."
+      },
+      {
+        "crop_key": "gram",
+        "label": {
+          "en": "Gram",
+          "ur": "چنا",
+          "sd": "چڻا"
+        },
+        "area_acres": 4447.9,
+        "production_value": 620.0,
+        "production_unit": "tonnes",
+        "season": "rabi",
+        "year": "2024-25",
+        "source_id": "mnfsr-cap-2024-25",
+        "confidence": "derived",
+        "notes": "Derived by sorting official MNFSR CAP 2024-25 crop area facts descending."
+      },
+      {
+        "crop_key": "maize",
+        "label": {
+          "en": "Maize",
+          "ur": "مکئی",
+          "sd": "مڪئي"
+        },
+        "area_acres": 49.4,
+        "production_value": 20.0,
+        "production_unit": "tonnes",
+        "season": "kharif",
+        "year": "2024-25",
+        "source_id": "mnfsr-cap-2024-25",
+        "confidence": "derived",
+        "notes": "Derived by sorting official MNFSR CAP 2024-25 crop area facts descending."
+      }
+    ]
+  }
+}

@@ -1,0 +1,631 @@
+{
+  "id": "sci.l1.materials.03",
+  "subject": "science",
+  "level": "L1",
+  "order": 3,
+  "prerequisites": [
+    "sci.l1.living.01"
+  ],
+  "skills": [
+    "science.materials"
+  ],
+  "title": {
+    "en": "Materials: What Everyday Things Are Made Of",
+    "ur": "مادے: روزمرہ اشیاء کس چیز سے بنتی ہیں",
+    "sd": "مادا: روزمره جون شيون ڪهڙي شيءِ مان ٺهن ٿيون"
+  },
+  "objective": {
+    "en": "Identify wood, clay, metal, cloth, and plastic and match each material to its practical property.",
+    "ur": "لکڑی، مٹی، دھات، کپڑے اور پلاسٹک کی خصوصیات اور روزمرہ استعمال پہچاننا۔",
+    "sd": "ڪاٺ، مٽي، ڌاتو، ڪپڙي ۽ پلاسٽڪ جون خوبيون ۽ استعمال سڃاڻڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Materials: What Everyday Things Are Made Of",
+        "ur": "مادے: روزمرہ اشیاء کس چیز سے بنتی ہیں",
+        "sd": "مادا: روزمره جون شيون ڪهڙي شيءِ مان ٺهن ٿيون"
+      },
+      "body": {
+        "en": "Every object is made from a material chosen for its properties. Metal conducts heat well for cooking pots; clay keeps drinking water cool in summer; cotton cloth breathes in heat; plastic is waterproof for buckets.",
+        "ur": "ہر چیز اس کی خصوصیات کے مطابق خاص مادے سے بنائی جاتی ہے۔ دھات گرمی پہنچاتی ہے اس لیے برتن بنتے ہیں، مٹی کا گھڑا پانی ٹھنڈا رکھتا ہے، سوتی کپڑا گرمی میں آرام دہ ہے اور پلاسٹک پانی روکتا ہے۔",
+        "sd": "هر شيءِ ان جي خاصيت موجب ٺاهي ويندي آهي. ڌاتو گرمي پهچائي ٿو تنهنڪري ديڳڙا ٺهن ٿا، مٽيءَ جو دلو پاڻي ٿڌو رکي ٿو ۽ سوتي ڪپڙو گرميءَ ۾ آرام ڏئي ٿو."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Key Visual Summary",
+        "ur": "اہم تصویری خلاصہ",
+        "sd": "اهم تصويري خلاصو"
+      },
+      "visual": "Metal (heat/strong) · Clay (cooling) · Cotton (breathable) · Plastic (waterproof)",
+      "caption": {
+        "en": "Choose materials by whether you need strength, heat, cooling, or waterproofing.",
+        "ur": "مضبوطی، گرمی، ٹھنڈک یا پانی روکنے کے مطابق درست مادہ منتخب کریں۔",
+        "sd": "مضبوطي، گرمي، ٿڌڪ يا پاڻي روڪڻ موجب صحيح مادو چونڊيو."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Why Cooking Pots Have Wooden Handles",
+      "ur": "مثال: پتیلی کا دستہ لکڑی کا کیوں ہوتا ہے؟",
+      "sd": "مثال: ديڳڙي جو دستو ڪاٺ جو ڇو هوندو آهي؟"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Check the pot body (metal)",
+          "ur": "برتن کے حصے (دھات) کو دیکھیں",
+          "sd": "ديڳڙي جو جسم (ڌاتو) ڏسو"
+        },
+        "calculationOrNote": {
+          "en": "Metal heats up fast to cook food.",
+          "ur": "دھات جلدی گرم ہو کر کھانا پکاتی ہے۔",
+          "sd": "ڌاتو جلدي گرم ٿي کاڌو پچائي ٿو."
+        },
+        "result": {
+          "en": "Good heat conductor",
+          "ur": "گرمی کا اچھا موصل",
+          "sd": "گرميءَ جو سٺو موصل"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Check the handle (wood)",
+          "ur": "لکڑی کے دستے کو دیکھیں",
+          "sd": "ڪاٺ جو دستو ڏسو"
+        },
+        "calculationOrNote": {
+          "en": "Wood stays cool so your hand does not burn.",
+          "ur": "لکڑی ٹھنڈی رہتی ہے تاکہ ہاتھ نہ جلے۔",
+          "sd": "ڪاٺ ٿڌو رهي ٿو ته هٿ نه سڙي."
+        },
+        "result": {
+          "en": "Heat insulator",
+          "ur": "گرمی روکنے والا",
+          "sd": "گرمي روڪيندڙ"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "sci.l1.materials.03.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why is a cooking pot made of metal rather than wood?",
+        "ur": "کھانا پکانے کی دیگچی لکڑی کے بجائے دھات کی کیوں بنتی ہے؟",
+        "sd": "کاڌي پچائڻ جي ديڳڙي ڪاٺ بدران ڌاتوءَ جي ڇو ٺهي ٿي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Metal conducts heat and does not burn",
+            "ur": "دھات گرمی پہنچاتی ہے اور جلتی نہیں",
+            "sd": "ڌاتو گرمي پهچائي ٿو ۽ سڙي نٿو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Wood is heavier",
+            "ur": "لکڑی زیادہ بھاری ہے",
+            "sd": "ڪاٺ وڌيڪ ڳرو آهي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Metal melts in water",
+            "ur": "دھات پانی میں گھل جاتی ہے",
+            "sd": "ڌاتو پاڻيءَ ۾ ڳري وڃي ٿو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Think about fire under the pot.",
+          "ur": "آگ اور گرمی کے بارے میں سوچیں۔",
+          "sd": "باهه ۽ گرميءَ بابت سوچيو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Metal transfers heat safely without catching fire.",
+        "ur": "دھات بغیر جلے گرمی کھانے تک پہنچاتی ہے۔",
+        "sd": "ڌاتو بنا سڙڻ جي گرمي پهچائي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Metal transfers heat safely without catching fire.",
+        "ur": "دھات بغیر جلے گرمی کھانے تک پہنچاتی ہے۔",
+        "sd": "ڌاتو بنا سڙڻ جي گرمي پهچائي ٿو."
+      }
+    },
+    {
+      "id": "sci.l1.materials.03.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which material is best for summer clothing in Pakistan?",
+        "ur": "پاکستان کی گرمیوں میں لباس کے لیے کون سا مادہ سب سے بہتر ہے؟",
+        "sd": "پاڪستان جي اونهاري ۾ ڪپڙن لاءِ ڪهڙو مادو بهتر آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Thick plastic sheet",
+            "ur": "موٹی پلاسٹک شیٹ",
+            "sd": "ٿلهي پلاسٽڪ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Cotton cloth",
+            "ur": "سوتی کپڑا",
+            "sd": "سوتي ڪپڙو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Iron wire",
+            "ur": "لوہے کی تار",
+            "sd": "لوهه جي تار"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Cotton lets air pass through.",
+          "ur": "سوتی کپڑے سے ہوا گزرتی ہے۔",
+          "sd": "سوتي ڪپڙي مان هوا گذري ٿي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Cotton cloth is light, breathable, and absorbs sweat.",
+        "ur": "سوتی کپڑا ہلکا اور ہوا دار ہوتا ہے۔",
+        "sd": "سوتي ڪپڙو هلڪو ۽ هوادار آهي."
+      },
+      "explanationWrong": {
+        "en": "Cotton cloth is light, breathable, and absorbs sweat.",
+        "ur": "سوتی کپڑا ہلکا اور ہوا دار ہوتا ہے۔",
+        "sd": "سوتي ڪپڙو هلڪو ۽ هوادار آهي."
+      }
+    },
+    {
+      "id": "sci.l1.materials.03.p3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why do earthen matkas (clay pots) keep water cool?",
+        "ur": "مٹی کا گھڑا پانی کو ٹھنڈا کیوں رکھتا ہے؟",
+        "sd": "مٽيءَ جو دلو پاڻيءَ کي ٿڌو ڇو رکي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Tiny pores allow slow evaporation that cools the water",
+            "ur": "باریک مساموں سے ہلکی تبخیر پانی کو ٹھنڈا کرتی ہے",
+            "sd": "ننڍڙن سوراخن مان بخار اڏامڻ سان پاڻي ٿڌو رهي ٿو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Clay contains ice",
+            "ur": "مٹی میں برف ہوتی ہے",
+            "sd": "مٽيءَ ۾ برف هوندي آهي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Clay blocks all air",
+            "ur": "مٹی ہوا روک دیتی ہے",
+            "sd": "مٽي هوا روڪي ٿي"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Evaporation cools surfaces.",
+          "ur": "تبخیر سے ٹھنڈک پیدا ہوتی ہے۔",
+          "sd": "بخار اڏامڻ سان ٿڌڪ ٿئي ٿي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Evaporation through clay pores naturally cools stored water.",
+        "ur": "مٹی کے مساموں سے تبخیر پانی ٹھنڈا رکھتی ہے۔",
+        "sd": "مٽيءَ جي سوراخن مان تبخير پاڻي ٿڌو رکي ٿي."
+      },
+      "explanationWrong": {
+        "en": "Evaporation through clay pores naturally cools stored water.",
+        "ur": "مٹی کے مساموں سے تبخیر پانی ٹھنڈا رکھتی ہے۔",
+        "sd": "مٽيءَ جي سوراخن مان تبخير پاڻي ٿڌو رکي ٿي."
+      }
+    },
+    {
+      "id": "sci.l1.materials.03.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort into 'Natural material' vs 'Manufactured material':",
+        "ur": "'قدرتی مادہ' اور 'انسان کا بنایا مادہ' الگ کریں:",
+        "sd": "'قدرتي مادو' ۽ 'هٿرادو مادو' الڳ ڪريو:"
+      },
+      "buckets": [
+        {
+          "id": "natural",
+          "label": {
+            "en": "Natural",
+            "ur": "قدرتی",
+            "sd": "قدرتي"
+          }
+        },
+        {
+          "id": "made",
+          "label": {
+            "en": "Manufactured",
+            "ur": "مصنوعی / تیار کردہ",
+            "sd": "هٿرادو"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Wood",
+            "ur": "لکڑی",
+            "sd": "ڪاٺ"
+          },
+          "bucketId": "natural"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Cotton",
+            "ur": "کپاس / روئی",
+            "sd": "ڪپهه"
+          },
+          "bucketId": "natural"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "Plastic bottle",
+            "ur": "پلاسٹک بوتل",
+            "sd": "پلاسٽڪ بوتل"
+          },
+          "bucketId": "made"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "Glass sheet",
+            "ur": "شیشے کی شیٹ",
+            "sd": "شيشي جي شيٽ"
+          },
+          "bucketId": "made"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Think carefully about the main rule from the explanation.",
+          "ur": "وضاحت میں بیان کردہ بنیادی اصول یاد کریں۔",
+          "sd": "وضاحت ۾ ڏنل بنيادي اصول ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Wood and cotton come directly from nature; plastic and glass are manufactured.",
+        "ur": "لکڑی اور کپاس قدرتی ہیں؛ پلاسٹک اور شیشہ تیار کردہ۔",
+        "sd": "ڪاٺ ۽ ڪپهه قدرتي آهن؛ پلاسٽڪ ۽ شيشو هٿرادو."
+      },
+      "explanationWrong": {
+        "en": "Wood and cotton come directly from nature; plastic and glass are manufactured.",
+        "ur": "لکڑی اور کپاس قدرتی ہیں؛ پلاسٹک اور شیشہ تیار کردہ۔",
+        "sd": "ڪاٺ ۽ ڪپهه قدرتي آهن؛ پلاسٽڪ ۽ شيشو هٿرادو."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "sci.l1.materials.03.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which material is best for summer clothing in Pakistan?",
+        "ur": "پاکستان کی گرمیوں میں لباس کے لیے کون سا مادہ سب سے بہتر ہے؟",
+        "sd": "پاڪستان جي اونهاري ۾ ڪپڙن لاءِ ڪهڙو مادو بهتر آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Thick plastic sheet",
+            "ur": "موٹی پلاسٹک شیٹ",
+            "sd": "ٿلهي پلاسٽڪ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Cotton cloth",
+            "ur": "سوتی کپڑا",
+            "sd": "سوتي ڪپڙو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Iron wire",
+            "ur": "لوہے کی تار",
+            "sd": "لوهه جي تار"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Cotton lets air pass through.",
+          "ur": "سوتی کپڑے سے ہوا گزرتی ہے۔",
+          "sd": "سوتي ڪپڙي مان هوا گذري ٿي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Cotton cloth is light, breathable, and absorbs sweat.",
+        "ur": "سوتی کپڑا ہلکا اور ہوا دار ہوتا ہے۔",
+        "sd": "سوتي ڪپڙو هلڪو ۽ هوادار آهي."
+      },
+      "explanationWrong": {
+        "en": "Cotton cloth is light, breathable, and absorbs sweat.",
+        "ur": "سوتی کپڑا ہلکا اور ہوا دار ہوتا ہے۔",
+        "sd": "سوتي ڪپڙو هلڪو ۽ هوادار آهي."
+      }
+    },
+    {
+      "id": "sci.l1.materials.03.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why do earthen matkas (clay pots) keep water cool?",
+        "ur": "مٹی کا گھڑا پانی کو ٹھنڈا کیوں رکھتا ہے؟",
+        "sd": "مٽيءَ جو دلو پاڻيءَ کي ٿڌو ڇو رکي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Tiny pores allow slow evaporation that cools the water",
+            "ur": "باریک مساموں سے ہلکی تبخیر پانی کو ٹھنڈا کرتی ہے",
+            "sd": "ننڍڙن سوراخن مان بخار اڏامڻ سان پاڻي ٿڌو رهي ٿو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Clay contains ice",
+            "ur": "مٹی میں برف ہوتی ہے",
+            "sd": "مٽيءَ ۾ برف هوندي آهي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Clay blocks all air",
+            "ur": "مٹی ہوا روک دیتی ہے",
+            "sd": "مٽي هوا روڪي ٿي"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Evaporation cools surfaces.",
+          "ur": "تبخیر سے ٹھنڈک پیدا ہوتی ہے۔",
+          "sd": "بخار اڏامڻ سان ٿڌڪ ٿئي ٿي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Evaporation through clay pores naturally cools stored water.",
+        "ur": "مٹی کے مساموں سے تبخیر پانی ٹھنڈا رکھتی ہے۔",
+        "sd": "مٽيءَ جي سوراخن مان تبخير پاڻي ٿڌو رکي ٿي."
+      },
+      "explanationWrong": {
+        "en": "Evaporation through clay pores naturally cools stored water.",
+        "ur": "مٹی کے مساموں سے تبخیر پانی ٹھنڈا رکھتی ہے۔",
+        "sd": "مٽيءَ جي سوراخن مان تبخير پاڻي ٿڌو رکي ٿي."
+      }
+    },
+    {
+      "id": "sci.l1.materials.03.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which material is waterproof and used for rain covers?",
+        "ur": "کون سا مادہ پانی روکتا ہے اور بارش سے بچاؤ میں کام آتا ہے؟",
+        "sd": "ڪهڙو مادو پاڻي روڪي ٿو ۽ مينهن کان بچاءُ ۾ ڪم اچي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Dry paper",
+            "ur": "خشک کاغذ",
+            "sd": "سڪل ڪاغذ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Plastic",
+            "ur": "پلاسٹک",
+            "sd": "پلاسٽڪ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Cotton wool",
+            "ur": "روئی",
+            "sd": "ڪپهه"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Water runs right off it.",
+          "ur": "اس پر سے پانی پھسل جاتا ہے۔",
+          "sd": "ان تان پاڻي لڙهي وڃي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Plastic is waterproof and shields grain or goods from rain.",
+        "ur": "پلاسٹک پانی نہیں گزرنے دیتا۔",
+        "sd": "پلاسٽڪ پاڻي روڪي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Plastic is waterproof and shields grain or goods from rain.",
+        "ur": "پلاسٹک پانی نہیں گزرنے دیتا۔",
+        "sd": "پلاسٽڪ پاڻي روڪي ٿو."
+      }
+    },
+    {
+      "id": "sci.l1.materials.03.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why should plastic bags never be burned in open piles?",
+        "ur": "پلاسٹک کی تھیلیاں کھلے عام کیوں نہیں جلانی چاہئیں؟",
+        "sd": "پلاسٽڪ جون ٿيلهيون کليل جاءِ تي ڇو نه ساڙڻ گهرجن؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "They release toxic smoke harmful to lungs",
+            "ur": "ان سے زہریلا دھواں نکلتا ہے جو پھیپھڑوں کو نقصان دیتا ہے",
+            "sd": "انهن مان زهريلو دونهون نڪري ٿو جيڪو ڦڦڙن لاءِ نقصانڪار آهي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "They turn into drinking water",
+            "ur": "وہ پینے کا پانی بن جاتی ہیں",
+            "sd": "اهي پيئڻ جو پاڻي بڻجي وڃن ٿيون"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "They cool the air",
+            "ur": "ہوا کو ٹھنڈا کرتی ہیں",
+            "sd": "هوا کي ٿڌو ڪن ٿيون"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Think about smoke inhalation.",
+          "ur": "دھوئیں کے نقصان سوچیں۔",
+          "sd": "دونهي جو نقصان سوچيو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Burning plastic creates harmful fumes; reuse or dispose of it safely.",
+        "ur": "پلاسٹک جلانے سے زہریلا دھواں پیدا ہوتا ہے۔",
+        "sd": "پلاسٽڪ ساڙڻ سان زهريلو دونهون پيدا ٿئي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Burning plastic creates harmful fumes; reuse or dispose of it safely.",
+        "ur": "پلاسٹک جلانے سے زہریلا دھواں پیدا ہوتا ہے۔",
+        "sd": "پلاسٽڪ ساڙڻ سان زهريلو دونهون پيدا ٿئي ٿو."
+      }
+    },
+    {
+      "id": "sci.l1.materials.03.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which material is naturally magnetic?",
+        "ur": "کون سا مادہ مقناطیس سے چپکتا ہے؟",
+        "sd": "ڪهڙو مادو مقناطيس سان چمبڙي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Wood",
+            "ur": "لکڑی",
+            "sd": "ڪاٺ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Iron",
+            "ur": "لوہا",
+            "sd": "لوهه"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Clay",
+            "ur": "مٹی",
+            "sd": "مٽي"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Think of nails and tools.",
+          "ur": "کیل اور اوزار یاد کریں۔",
+          "sd": "ڪوڪا ۽ اوزار ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Iron and steel are attracted to magnets.",
+        "ur": "لوہا مقناطیس سے چپکتا ہے۔",
+        "sd": "لوهه مقناطيس سان چمبڙي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Iron and steel are attracted to magnets.",
+        "ur": "لوہا مقناطیس سے چپکتا ہے۔",
+        "sd": "لوهه مقناطيس سان چمبڙي ٿو."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review the Core Idea",
+      "ur": "آئیے بنیادی بات دہرائیں",
+      "sd": "اچو ته بنيادي ڳالهه دهرايون"
+    },
+    "explanation": {
+      "en": "Every object is made from a material chosen for its properties. Metal conducts heat well for cooking pots; clay keeps drinking water cool in summer; cotton cloth breathes in heat; plastic is waterproof for buckets.",
+      "ur": "ہر چیز اس کی خصوصیات کے مطابق خاص مادے سے بنائی جاتی ہے۔ دھات گرمی پہنچاتی ہے اس لیے برتن بنتے ہیں، مٹی کا گھڑا پانی ٹھنڈا رکھتا ہے، سوتی کپڑا گرمی میں آرام دہ ہے اور پلاسٹک پانی روکتا ہے۔",
+      "sd": "هر شيءِ ان جي خاصيت موجب ٺاهي ويندي آهي. ڌاتو گرمي پهچائي ٿو تنهنڪري ديڳڙا ٺهن ٿا، مٽيءَ جو دلو پاڻي ٿڌو رکي ٿو ۽ سوتي ڪپڙو گرميءَ ۾ آرام ڏئي ٿو."
+    },
+    "example": {
+      "en": "Choose materials by whether you need strength, heat, cooling, or waterproofing.",
+      "ur": "مضبوطی، گرمی، ٹھنڈک یا پانی روکنے کے مطابق درست مادہ منتخب کریں۔",
+      "sd": "مضبوطي، گرمي، ٿڌڪ يا پاڻي روڪڻ موجب صحيح مادو چونڊيو."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "Single National Curriculum (SNC) Pakistan — General Science Grade 4"
+  ]
+}

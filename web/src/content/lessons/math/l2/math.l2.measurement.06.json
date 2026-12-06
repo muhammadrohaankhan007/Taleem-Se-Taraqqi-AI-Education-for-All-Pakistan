@@ -1,0 +1,607 @@
+{
+  "id": "math.l2.measurement.06",
+  "subject": "math",
+  "level": "L2",
+  "order": 6,
+  "prerequisites": [
+    "math.l2.multiplication.02"
+  ],
+  "skills": [
+    "math.measurement.units"
+  ],
+  "title": {
+    "en": "Length & Weight Units (m, km, kg, Maund)",
+    "ur": "لمبائی اور وزن کی اکائیاں (میٹر، کلو، من)",
+    "sd": "ڊيگهه ۽ وزن جون اڪائيون (ميٽر، ڪلو، مڻ)"
+  },
+  "objective": {
+    "en": "Convert between meters/kilometers and kilograms/maunds (1 maund = 40 kg).",
+    "ur": "میٹر/کلومیٹر اور کلوگرام/من (۱ من = ۴۰ کلو) میں تبادلہ کرنا۔",
+    "sd": "ميٽر/ڪلوميٽر ۽ ڪلوگرام/مڻ (۱ مڻ = ۴۰ ڪلو) ۾ تبديلي ڪرڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Length & Weight Units (m, km, kg, Maund)",
+        "ur": "لمبائی اور وزن کی اکائیاں (میٹر، کلو، من)",
+        "sd": "ڊيگهه ۽ وزن جون اڪائيون (ميٽر، ڪلو، مڻ)"
+      },
+      "body": {
+        "en": "1 kilometer = 1,000 meters. 1 kilogram = 1,000 grams. In Pakistan grain markets, 1 maund (من) = 40 kilograms.",
+        "ur": "۱ کلومیٹر = ۱,۰۰۰ میٹر۔ ۱ کلوگرام = ۱,۰۰۰ گرام۔ پاکستانی منڈی میں ۱ من = ۴۰ کلوگرام ہوتا ہے۔",
+        "sd": "۱ ڪلوميٽر = ۱,۰۰۰ ميٽر. ۱ ڪلو = ۱,۰۰۰ گرام. منڊيءَ ۾ ۱ مڻ = ۴۰ ڪلو هوندو آهي."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Visual Guide",
+        "ur": "تصویری رہنمائی",
+        "sd": "تصويري رهنمائي"
+      },
+      "visual": "1 km = 1,000 m  ·  1 kg = 1,000 g  ·  1 maund = 40 kg",
+      "caption": {
+        "en": "Knowing kg-to-maund conversion protects farmers at weighbridges.",
+        "ur": "کلو سے من کا حساب منڈی میں درست وزن کی تصدیق کرتا ہے۔",
+        "sd": "ڪلو کان مڻ جو حساب منڊيءَ ۾ صحيح تور جي پڪ ڪري ٿو."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Convert 200 kg to Maunds",
+      "ur": "مثال: ۲۰۰ کلوگرام کو من میں بدلیں",
+      "sd": "مثال: ۲۰۰ ڪلو کي مڻن ۾ بدلايو"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Recall 1 maund = 40 kg",
+          "ur": "۱ من = ۴۰ کلوگرام",
+          "sd": "1 مڻ = 40 ڪلو"
+        },
+        "calculationOrNote": {
+          "en": "Divide kg by 40",
+          "ur": "کلو کو ۴۰ پر تقسیم کریں",
+          "sd": "ڪلو کي ۴۰ سان ونڊيو"
+        },
+        "result": {
+          "en": "200 ÷ 40",
+          "ur": "۲۰۰ ÷ ۴۰",
+          "sd": "200 ÷ 40"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Compute",
+          "ur": "حساب کریں",
+          "sd": "حساب ڪريو"
+        },
+        "calculationOrNote": {
+          "en": "200 ÷ 40 = 5",
+          "ur": "۲۰۰ ÷ ۴۰ = ۵",
+          "sd": "5"
+        },
+        "result": {
+          "en": "5 maunds",
+          "ur": "۵ من",
+          "sd": "5 مڻ"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "math.l2.measurement.06.item.1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "How many kilograms are in 3 maunds (1 maund = 40 kg)?",
+        "ur": "۳ من میں کتنے کلوگرام ہوتے ہیں؟",
+        "sd": "۳ مڻن ۾ ڪيترا ڪلوگرام هوندا آهن؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "80",
+            "ur": "80",
+            "sd": "80"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "100",
+            "ur": "100",
+            "sd": "100"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "120",
+            "ur": "120",
+            "sd": "120"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "160",
+            "ur": "160",
+            "sd": "160"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 3 × 40 = 120 kg.",
+        "ur": "شاباش! ۳ × ۴۰ = ۱۲۰ کلوگرام۔",
+        "sd": "شاباس! ۳ × ۴۰ = ۱۲۰ ڪلوگرام."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 3 × 40 = 120 kg.",
+        "ur": "دوبارہ دیکھیں۔ ۳ × ۴۰ = ۱۲۰ کلوگرام۔",
+        "sd": "وري ڏسو. ۳ × ۴۰ = ۱۲۰ ڪلوگرام."
+      }
+    },
+    {
+      "id": "math.l2.measurement.06.item.2",
+      "type": "numeric",
+      "prompt": {
+        "en": "How many meters are in 2 kilometers?",
+        "ur": "۲ کلومیٹر میں کتنے میٹر ہوتے ہیں؟",
+        "sd": "۲ ڪلوميٽرن ۾ ڪيترا ميٽر هوندا آهن؟"
+      },
+      "answer": 2000,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 2 × 1000 = 2000 m.",
+        "ur": "بہترین! ۲ × ۱۰۰۰ = ۲۰۰۰ میٹر۔",
+        "sd": "تمام بهترين! ۲ × ۱۰۰۰ = ۲۰۰۰ ميٽر."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 2 × 1000 = 2000 m.",
+        "ur": "طریقہ دیکھیں: ۲ × ۱۰۰۰ = ۲۰۰۰ میٹر۔",
+        "sd": "طريقو ڏسو: ۲ × ۱۰۰۰ = ۲۰۰۰ ميٽر."
+      }
+    },
+    {
+      "id": "math.l2.measurement.06.item.3",
+      "type": "ordering",
+      "prompt": {
+        "en": "Arrange these values from smallest to largest:",
+        "ur": "ان اعداد کو سب سے چھوٹے سے بڑے کی ترتیب میں رکھیں:",
+        "sd": "هنن انگن کي ننڍي کان وڏي ترتيب ۾ رکو:"
+      },
+      "items": [
+        {
+          "id": "n2",
+          "label": {
+            "en": "120",
+            "ur": "120",
+            "sd": "120"
+          }
+        },
+        {
+          "id": "n3",
+          "label": {
+            "en": "2000",
+            "ur": "2000",
+            "sd": "2000"
+          }
+        },
+        {
+          "id": "n1",
+          "label": {
+            "en": "10",
+            "ur": "10",
+            "sd": "10"
+          }
+        }
+      ],
+      "correctOrder": [
+        "n1",
+        "n2",
+        "n3"
+      ],
+      "hints": [
+        {
+          "en": "Start by finding the smallest number.",
+          "ur": "سب سے پہلے سب سے چھوٹا عدد تلاش کریں۔",
+          "sd": "سڀ کان اڳ ننڍو انگ ڳوليو."
+        },
+        {
+          "en": "10 is smaller than 120, which is smaller than 2000.",
+          "ur": "10 عدد 120 سے چھوٹا ہے اور 120 عدد 2000 سے چھوٹا ہے۔",
+          "sd": "10 انگ 120 کان ننڍو آهي ۽ 120 انگ 2000 کان ننڍو آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct ascending order: 10 < 120 < 2000.",
+        "ur": "درست ترتیب: 10 < 120 < 2000۔",
+        "sd": "صحيح ترتيب: 10 < 120 < 2000."
+      },
+      "explanationWrong": {
+        "en": "Smallest to largest is 10, then 120, then 2000.",
+        "ur": "چھوٹے سے بڑے کی درست ترتیب 10، 120، 2000 ہے۔",
+        "sd": "ننڍي کان وڏي ترتيب 10، 120، 2000 آهي."
+      }
+    },
+    {
+      "id": "math.l2.measurement.06.item.4",
+      "type": "matching",
+      "prompt": {
+        "en": "Match each question with its correct answer:",
+        "ur": "ہر سوال کو اس کے درست جواب سے ملائیں:",
+        "sd": "هر سوال کي ان جي صحيح جواب سان ملايو:"
+      },
+      "pairs": [
+        {
+          "id": "m1",
+          "left": {
+            "en": "Convert 400 kg into maunds:",
+            "ur": "۴۰۰ کلوگرام کتنے من بنتے ہیں؟",
+            "sd": "۴۰۰ ڪلوگرام ڪيترا مڻ ٿيندا؟"
+          },
+          "right": {
+            "en": "10",
+            "ur": "10",
+            "sd": "10"
+          }
+        },
+        {
+          "id": "m2",
+          "left": {
+            "en": "How many grams are in 3 kilograms?",
+            "ur": "۳ کلوگرام میں کتنے گرام ہوتے ہیں؟",
+            "sd": "۳ ڪلوگرام ۾ ڪيترا گرام هوندا آهن؟"
+          },
+          "right": {
+            "en": "3000",
+            "ur": "3000",
+            "sd": "3000"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "en": "Solve the first expression, then match it.",
+          "ur": "پہلی عبارت حل کریں اور جواب سے ملائیں۔",
+          "sd": "پهريون سوال حل ڪري جواب سان ملايو."
+        },
+        {
+          "en": "400 ÷ 40 = 10 maunds.",
+          "ur": "۴۰۰ ÷ ۴۰ = ۱۰ من۔",
+          "sd": "۴۰۰ ÷ ۴۰ = ۱۰ مڻ."
+        }
+      ],
+      "explanationRight": {
+        "en": "Great matching! Both pairs are accurate.",
+        "ur": "شاباش! دونوں جوڑے بالکل درست ہیں۔",
+        "sd": "شاباس! ٻئي جوڙا بلڪل صحيح آهن."
+      },
+      "explanationWrong": {
+        "en": "Review: 400 ÷ 40 = 10 maunds. | 3 × 1000 = 3000 g.",
+        "ur": "جائزہ لیں: ۴۰۰ ÷ ۴۰ = ۱۰ من۔ | ۳ × ۱۰۰۰ = ۳۰۰۰ گرام۔",
+        "sd": "جائزو وٺو: ۴۰۰ ÷ ۴۰ = ۱۰ مڻ. | ۳ × ۱۰۰۰ = ۳۰۰۰ گرام."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "math.l2.measurement.06.item.101",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "How many kilograms are in 3 maunds (1 maund = 40 kg)?",
+        "ur": "۳ من میں کتنے کلوگرام ہوتے ہیں؟",
+        "sd": "۳ مڻن ۾ ڪيترا ڪلوگرام هوندا آهن؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "80",
+            "ur": "80",
+            "sd": "80"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "100",
+            "ur": "100",
+            "sd": "100"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "120",
+            "ur": "120",
+            "sd": "120"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "160",
+            "ur": "160",
+            "sd": "160"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 3 × 40 = 120 kg.",
+        "ur": "شاباش! ۳ × ۴۰ = ۱۲۰ کلوگرام۔",
+        "sd": "شاباس! ۳ × ۴۰ = ۱۲۰ ڪلوگرام."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 3 × 40 = 120 kg.",
+        "ur": "دوبارہ دیکھیں۔ ۳ × ۴۰ = ۱۲۰ کلوگرام۔",
+        "sd": "وري ڏسو. ۳ × ۴۰ = ۱۲۰ ڪلوگرام."
+      }
+    },
+    {
+      "id": "math.l2.measurement.06.item.102",
+      "type": "numeric",
+      "prompt": {
+        "en": "How many meters are in 2 kilometers?",
+        "ur": "۲ کلومیٹر میں کتنے میٹر ہوتے ہیں؟",
+        "sd": "۲ ڪلوميٽرن ۾ ڪيترا ميٽر هوندا آهن؟"
+      },
+      "answer": 2000,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 2 × 1000 = 2000 m.",
+        "ur": "بہترین! ۲ × ۱۰۰۰ = ۲۰۰۰ میٹر۔",
+        "sd": "تمام بهترين! ۲ × ۱۰۰۰ = ۲۰۰۰ ميٽر."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 2 × 1000 = 2000 m.",
+        "ur": "طریقہ دیکھیں: ۲ × ۱۰۰۰ = ۲۰۰۰ میٹر۔",
+        "sd": "طريقو ڏسو: ۲ × ۱۰۰۰ = ۲۰۰۰ ميٽر."
+      }
+    },
+    {
+      "id": "math.l2.measurement.06.item.103",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Convert 400 kg into maunds:",
+        "ur": "۴۰۰ کلوگرام کتنے من بنتے ہیں؟",
+        "sd": "۴۰۰ ڪلوگرام ڪيترا مڻ ٿيندا؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "8",
+            "ur": "8",
+            "sd": "8"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "10",
+            "ur": "10",
+            "sd": "10"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "12",
+            "ur": "12",
+            "sd": "12"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "40",
+            "ur": "40",
+            "sd": "40"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 400 ÷ 40 = 10 maunds.",
+        "ur": "شاباش! ۴۰۰ ÷ ۴۰ = ۱۰ من۔",
+        "sd": "شاباس! ۴۰۰ ÷ ۴۰ = ۱۰ مڻ."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 400 ÷ 40 = 10 maunds.",
+        "ur": "دوبارہ دیکھیں۔ ۴۰۰ ÷ ۴۰ = ۱۰ من۔",
+        "sd": "وري ڏسو. ۴۰۰ ÷ ۴۰ = ۱۰ مڻ."
+      }
+    },
+    {
+      "id": "math.l2.measurement.06.item.104",
+      "type": "numeric",
+      "prompt": {
+        "en": "How many grams are in 3 kilograms?",
+        "ur": "۳ کلوگرام میں کتنے گرام ہوتے ہیں؟",
+        "sd": "۳ ڪلوگرام ۾ ڪيترا گرام هوندا آهن؟"
+      },
+      "answer": 3000,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 3 × 1000 = 3000 g.",
+        "ur": "بہترین! ۳ × ۱۰۰۰ = ۳۰۰۰ گرام۔",
+        "sd": "تمام بهترين! ۳ × ۱۰۰۰ = ۳۰۰۰ گرام."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 3 × 1000 = 3000 g.",
+        "ur": "طریقہ دیکھیں: ۳ × ۱۰۰۰ = ۳۰۰۰ گرام۔",
+        "sd": "طريقو ڏسو: ۳ × ۱۰۰۰ = ۳۰۰۰ گرام."
+      }
+    },
+    {
+      "id": "math.l2.measurement.06.item.105",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "How many centimeters are in 5 meters (1 m = 100 cm)?",
+        "ur": "۵ میٹر میں کتنے سینٹی میٹر ہوتے ہیں؟",
+        "sd": "۵ ميٽرن ۾ ڪيترا سينٽي ميٽر هوندا آهن؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "50",
+            "ur": "50",
+            "sd": "50"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "500",
+            "ur": "500",
+            "sd": "500"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "5000",
+            "ur": "5000",
+            "sd": "5000"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "105",
+            "ur": "105",
+            "sd": "105"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 5 × 100 = 500 cm.",
+        "ur": "شاباش! ۵ × ۱۰۰ = ۵۰۰ سینٹی میٹر۔",
+        "sd": "شاباس! ۵ × ۱۰۰ = ۵۰۰ سينٽي ميٽر."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 5 × 100 = 500 cm.",
+        "ur": "دوبارہ دیکھیں۔ ۵ × ۱۰۰ = ۵۰۰ سینٹی میٹر۔",
+        "sd": "وري ڏسو. ۵ × ۱۰۰ = ۵۰۰ سينٽي ميٽر."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review This Step Simply",
+      "ur": "آئیے اس تصور کو سادہ انداز میں دہرائیں",
+      "sd": "اچو ته هن تصور کي سادي طريقي سان دهرايون"
+    },
+    "explanation": {
+      "en": "1 kilometer = 1,000 meters. 1 kilogram = 1,000 grams. In Pakistan grain markets, 1 maund (من) = 40 kilograms.",
+      "ur": "۱ کلومیٹر = ۱,۰۰۰ میٹر۔ ۱ کلوگرام = ۱,۰۰۰ گرام۔ پاکستانی منڈی میں ۱ من = ۴۰ کلوگرام ہوتا ہے۔",
+      "sd": "۱ ڪلوميٽر = ۱,۰۰۰ ميٽر. ۱ ڪلو = ۱,۰۰۰ گرام. منڊيءَ ۾ ۱ مڻ = ۴۰ ڪلو هوندو آهي."
+    },
+    "example": {
+      "en": "3 × 40 = 120 kg.",
+      "ur": "۳ × ۴۰ = ۱۲۰ کلوگرام۔",
+      "sd": "۳ × ۴۰ = ۱۲۰ ڪلوگرام."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": []
+}

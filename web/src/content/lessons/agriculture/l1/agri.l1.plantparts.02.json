@@ -1,0 +1,632 @@
+{
+  "id": "agri.l1.plantparts.02",
+  "subject": "agriculture",
+  "level": "L1",
+  "order": 2,
+  "prerequisites": [
+    "agri.l1.seasons.01"
+  ],
+  "skills": [
+    "agri.plant_parts"
+  ],
+  "title": {
+    "en": "Parts of a Plant & Their Roles on the Farm",
+    "ur": "پودے کے حصے اور کھیت میں ان کا کردار",
+    "sd": "ٻوٽي جا حصا ۽ ٻنيءَ ۾ انهن جو ڪردار"
+  },
+  "objective": {
+    "en": "Match roots, stems, leaves, flowers, and seeds to their jobs in crop growth.",
+    "ur": "جڑ، تنے، پتے، پھول اور بیج کے کام کو فصل کی نشوونما سے جوڑنا۔",
+    "sd": "پاڙن، ٿڙ، پنن، گلن ۽ ٻجن جي ڪم کي فصل جي واڌ سان ڳنڍڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Parts of a Plant & Their Roles on the Farm",
+        "ur": "پودے کے حصے اور کھیت میں ان کا کردار",
+        "sd": "ٻوٽي جا حصا ۽ ٻنيءَ ۾ انهن جو ڪردار"
+      },
+      "body": {
+        "en": "Every part of a crop plant has a job: roots anchor the plant and absorb water; stems carry water up and hold leaves toward sunlight; leaves make food; flowers form fruits and seeds that produce the next harvest.",
+        "ur": "فصل کے ہر حصے کا الگ کام ہے: جڑیں پودے کو مضبوط رکھتی اور پانی جذب کرتی ہیں؛ تنا پانی اوپر پہنچاتا ہے؛ پتے خوراک بناتے ہیں؛ پھول سے پھل اور بیج بنتے ہیں جو اگلی فصل دیتے ہیں۔",
+        "sd": "ٻوٽي جي هر حصي جو الڳ ڪم آهي: پاڙون پاڻي جذب ڪن ٿيون؛ ٿڙ پاڻي مٿي پهچائي ٿو؛ پن خوراڪ ٺاهين ٿا؛ گلن مان ميوو ۽ ٻج ٺهن ٿا."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Key Visual Summary",
+        "ur": "اہم تصویری خلاصہ",
+        "sd": "اهم تصويري خلاصو"
+      },
+      "visual": "🌱 Roots (water/anchor) → 🌿 Stem (transport) → 🍃 Leaves (food) → 🌼 Flower → 🌾 Seed",
+      "caption": {
+        "en": "Healthy roots and clean leaves are essential for strong grain filling.",
+        "ur": "مضبوط جڑیں اور صحت مند پتے بہتر پیداوار کی بنیاد ہیں۔",
+        "sd": "مضبوط پاڙون ۽ صحت مند پن سٺي پيداوار جو بنياد آهن."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Checking a Young Cotton Plant",
+      "ur": "مثال: کپاس کے نئے پودے کا معائنہ",
+      "sd": "مثال: ڪپهه جي نئين ٻوٽي جو معائنو"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Inspect the leaves",
+          "ur": "پتوں کا معائنہ کریں",
+          "sd": "پنن جو معائنو ڪريو"
+        },
+        "calculationOrNote": {
+          "en": "Green, clean leaves make energy for boll growth.",
+          "ur": "سبز اور صاف پتے پودے کو توانائی دیتے ہیں۔",
+          "sd": "ساوا ۽ صاف پن ٻوٽي کي توانائي ڏين ٿا."
+        },
+        "result": {
+          "en": "Healthy food factory",
+          "ur": "صحت مند خوراک سازی",
+          "sd": "صحت مند خوراڪ سازي"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Check the soil around roots",
+          "ur": "جڑوں کے گرد مٹی دیکھیں",
+          "sd": "پاڙن وٽ مٽي ڏسو"
+        },
+        "calculationOrNote": {
+          "en": "Loose, moist (not waterlogged) soil lets roots breathe.",
+          "ur": "نرم اور متوازن نم مٹی میں جڑیں سانس لیتی ہیں۔",
+          "sd": "نرم ۽ مناسب آلي مٽيءَ ۾ پاڙون ساهه کڻن ٿيون."
+        },
+        "result": {
+          "en": "Strong root system",
+          "ur": "مضبوط جڑیں",
+          "sd": "مضبوط پاڙون"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "agri.l1.plantparts.02.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which plant part carries water from the roots up to the leaves?",
+        "ur": "پودے کا کون سا حصہ جڑوں سے پانی پتوں تک پہنچاتا ہے؟",
+        "sd": "ٻوٽي جو ڪهڙو حصو پاڙن مان پاڻي پنن تائين پهچائي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Stem",
+            "ur": "تنا",
+            "sd": "ٿڙ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Seed coat",
+            "ur": "بیج کا چھلکا",
+            "sd": "ٻج جو کل"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Flower petal",
+            "ur": "پھول کی پتی",
+            "sd": "گل جي پتي"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "It acts like pipes connecting roots and leaves.",
+          "ur": "یہ جڑوں اور پتوں کے درمیان نالی کا کام کرتا ہے۔",
+          "sd": "اهو پاڙن ۽ پنن کي ڳنڍي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "The stem transports water upward and supports the plant.",
+        "ur": "تنا پانی اوپر پہنچاتا اور پودے کو سہارا دیتا ہے۔",
+        "sd": "ٿڙ پاڻي مٿي پهچائي ٿو."
+      },
+      "explanationWrong": {
+        "en": "The stem transports water upward and supports the plant.",
+        "ur": "تنا پانی اوپر پہنچاتا اور پودے کو سہارا دیتا ہے۔",
+        "sd": "ٿڙ پاڻي مٿي پهچائي ٿو."
+      }
+    },
+    {
+      "id": "agri.l1.plantparts.02.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which part of a plant anchors it firmly in the soil?",
+        "ur": "پودے کا کون سا حصہ اسے مٹی میں مضبوطی سے تھامے رکھتا ہے؟",
+        "sd": "ٻوٽي جو ڪهڙو حصو ان کي مٽيءَ ۾ مضبوط رکي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Leaves",
+            "ur": "پتے",
+            "sd": "پن"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Roots",
+            "ur": "جڑیں",
+            "sd": "پاڙون"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Flowers",
+            "ur": "پھول",
+            "sd": "گل"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "They spread underground.",
+          "ur": "یہ زمین کے نیچے پھیلتی ہیں۔",
+          "sd": "اهي زمين هيٺ پکڙجن ٿيون."
+        }
+      ],
+      "explanationRight": {
+        "en": "Roots anchor the plant and absorb water and nutrients.",
+        "ur": "جڑیں پودے کو تھامے رکھتی ہیں۔",
+        "sd": "پاڙون ٻوٽي کي مضبوط رکن ٿيون."
+      },
+      "explanationWrong": {
+        "en": "Roots anchor the plant and absorb water and nutrients.",
+        "ur": "جڑیں پودے کو تھامے رکھتی ہیں۔",
+        "sd": "پاڙون ٻوٽي کي مضبوط رکن ٿيون."
+      }
+    },
+    {
+      "id": "agri.l1.plantparts.02.p3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Where does a plant make most of its food?",
+        "ur": "پودا اپنی زیادہ تر خوراک کہاں بناتا ہے؟",
+        "sd": "ٻوٽو پنهنجي گهڻي خوراڪ ڪٿي ٺاهي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "In its green leaves",
+            "ur": "سبز پتوں میں",
+            "sd": "سائي پنن ۾"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "In dry roots",
+            "ur": "خشک جڑوں میں",
+            "sd": "سڪل پاڙن ۾"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "In fallen bark",
+            "ur": "گری ہوئی چھال میں",
+            "sd": "ڪريل کل ۾"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Leaves catch sunlight.",
+          "ur": "پتے دھوپ جذب کرتے ہیں۔",
+          "sd": "پن اس جذب ڪن ٿا."
+        }
+      ],
+      "explanationRight": {
+        "en": "Green leaves use sunlight, air, and water to make food.",
+        "ur": "سبز پتے دھوپ کی مدد سے خوراک بناتے ہیں۔",
+        "sd": "ساوا پن اس سان خوراڪ ٺاهين ٿا."
+      },
+      "explanationWrong": {
+        "en": "Green leaves use sunlight, air, and water to make food.",
+        "ur": "سبز پتے دھوپ کی مدد سے خوراک بناتے ہیں۔",
+        "sd": "ساوا پن اس سان خوراڪ ٺاهين ٿا."
+      }
+    },
+    {
+      "id": "agri.l1.plantparts.02.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort into 'Below ground' vs 'Above ground':",
+        "ur": "'زمین کے نیچے' اور 'زمین کے اوپر' الگ کریں:",
+        "sd": "'زمين هيٺ' ۽ 'زمين مٿان' الڳ ڪريو:"
+      },
+      "buckets": [
+        {
+          "id": "below",
+          "label": {
+            "en": "Below ground",
+            "ur": "زمین کے نیچے",
+            "sd": "زمين هيٺ"
+          }
+        },
+        {
+          "id": "above",
+          "label": {
+            "en": "Above ground",
+            "ur": "زمین کے اوپر",
+            "sd": "زمين مٿان"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Main roots",
+            "ur": "بنیادی جڑیں",
+            "sd": "مکيه پاڙون"
+          },
+          "bucketId": "below"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Root hairs",
+            "ur": "باریک جڑیں",
+            "sd": "ننڍيون پاڙون"
+          },
+          "bucketId": "below"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "Leaves",
+            "ur": "پتے",
+            "sd": "پن"
+          },
+          "bucketId": "above"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "Flowers",
+            "ur": "پھول",
+            "sd": "گل"
+          },
+          "bucketId": "above"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Think carefully about the main rule from the explanation.",
+          "ur": "وضاحت میں بیان کردہ بنیادی اصول یاد کریں۔",
+          "sd": "وضاحت ۾ ڏنل بنيادي اصول ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Roots grow below ground; leaves and flowers grow above ground in sunlight.",
+        "ur": "جڑیں زمین کے نیچے اور پتے و پھول اوپر اگتے ہیں۔",
+        "sd": "پاڙون زمين هيٺ ۽ پن ۽ گل مٿي اڀرن ٿا."
+      },
+      "explanationWrong": {
+        "en": "Roots grow below ground; leaves and flowers grow above ground in sunlight.",
+        "ur": "جڑیں زمین کے نیچے اور پتے و پھول اوپر اگتے ہیں۔",
+        "sd": "پاڙون زمين هيٺ ۽ پن ۽ گل مٿي اڀرن ٿا."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "agri.l1.plantparts.02.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which part of a plant anchors it firmly in the soil?",
+        "ur": "پودے کا کون سا حصہ اسے مٹی میں مضبوطی سے تھامے رکھتا ہے؟",
+        "sd": "ٻوٽي جو ڪهڙو حصو ان کي مٽيءَ ۾ مضبوط رکي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Leaves",
+            "ur": "پتے",
+            "sd": "پن"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Roots",
+            "ur": "جڑیں",
+            "sd": "پاڙون"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Flowers",
+            "ur": "پھول",
+            "sd": "گل"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "They spread underground.",
+          "ur": "یہ زمین کے نیچے پھیلتی ہیں۔",
+          "sd": "اهي زمين هيٺ پکڙجن ٿيون."
+        }
+      ],
+      "explanationRight": {
+        "en": "Roots anchor the plant and absorb water and nutrients.",
+        "ur": "جڑیں پودے کو تھامے رکھتی ہیں۔",
+        "sd": "پاڙون ٻوٽي کي مضبوط رکن ٿيون."
+      },
+      "explanationWrong": {
+        "en": "Roots anchor the plant and absorb water and nutrients.",
+        "ur": "جڑیں پودے کو تھامے رکھتی ہیں۔",
+        "sd": "پاڙون ٻوٽي کي مضبوط رکن ٿيون."
+      }
+    },
+    {
+      "id": "agri.l1.plantparts.02.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Where does a plant make most of its food?",
+        "ur": "پودا اپنی زیادہ تر خوراک کہاں بناتا ہے؟",
+        "sd": "ٻوٽو پنهنجي گهڻي خوراڪ ڪٿي ٺاهي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "In its green leaves",
+            "ur": "سبز پتوں میں",
+            "sd": "سائي پنن ۾"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "In dry roots",
+            "ur": "خشک جڑوں میں",
+            "sd": "سڪل پاڙن ۾"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "In fallen bark",
+            "ur": "گری ہوئی چھال میں",
+            "sd": "ڪريل کل ۾"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Leaves catch sunlight.",
+          "ur": "پتے دھوپ جذب کرتے ہیں۔",
+          "sd": "پن اس جذب ڪن ٿا."
+        }
+      ],
+      "explanationRight": {
+        "en": "Green leaves use sunlight, air, and water to make food.",
+        "ur": "سبز پتے دھوپ کی مدد سے خوراک بناتے ہیں۔",
+        "sd": "ساوا پن اس سان خوراڪ ٺاهين ٿا."
+      },
+      "explanationWrong": {
+        "en": "Green leaves use sunlight, air, and water to make food.",
+        "ur": "سبز پتے دھوپ کی مدد سے خوراک بناتے ہیں۔",
+        "sd": "ساوا پن اس سان خوراڪ ٺاهين ٿا."
+      }
+    },
+    {
+      "id": "agri.l1.plantparts.02.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What develops from a pollinated flower?",
+        "ur": "پھول کے بعد عموماً کیا بنتا ہے؟",
+        "sd": "گل کان پوءِ عام طور ڇا ٺهي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Soil stones",
+            "ur": "مٹی کے پتھر",
+            "sd": "مٽيءَ جا پٿر"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Fruit and seeds",
+            "ur": "پھل اور بیج",
+            "sd": "ميوو ۽ ٻج"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Roots",
+            "ur": "جڑیں",
+            "sd": "پاڙون"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Seeds grow inside fruits or pods.",
+          "ur": "بیج پھل یا پھلی کے اندر بنتے ہیں۔",
+          "sd": "ٻج ميوي يا ڦريءَ اندر ٺهن ٿا."
+        }
+      ],
+      "explanationRight": {
+        "en": "Flowers produce fruits containing seeds for the next crop.",
+        "ur": "پھولوں سے پھل اور بیج بنتے ہیں۔",
+        "sd": "گلن مان ميوو ۽ ٻج ٺهن ٿا."
+      },
+      "explanationWrong": {
+        "en": "Flowers produce fruits containing seeds for the next crop.",
+        "ur": "پھولوں سے پھل اور بیج بنتے ہیں۔",
+        "sd": "گلن مان ميوو ۽ ٻج ٺهن ٿا."
+      }
+    },
+    {
+      "id": "agri.l1.plantparts.02.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why is standing floodwater for many days harmful to most crop roots?",
+        "ur": "کئی دن تک کھڑا پانی زیادہ تر فصلوں کی جڑوں کو کیوں نقصان دیتا ہے؟",
+        "sd": "ڪيترائي ڏينهن بيٺل پاڻي گهڻن فصلن جي پاڙن لاءِ ڇو نقصانڪار آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Roots also need tiny air spaces in soil to breathe",
+            "ur": "جڑوں کو سانس لینے کے لیے مٹی میں ہوا کی ضرورت ہوتی ہے",
+            "sd": "پاڙن کي ساهه کڻڻ لاءِ مٽيءَ ۾ هوا گهرجي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Water turns roots into glass",
+            "ur": "پانی جڑوں کو شیشہ بنا دیتا ہے",
+            "sd": "پاڻي پاڙن کي شيشو بڻائي ٿو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Roots dislike all moisture",
+            "ur": "جڑوں کو نمی پسند نہیں",
+            "sd": "پاڙن کي آلاڻ پسند ناهي"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Waterlogging blocks oxygen around roots.",
+          "ur": "سیم یا کھڑے پانی سے جڑوں کو ہوا نہیں ملتی۔",
+          "sd": "بيٺل پاڻيءَ سان پاڙن کي هوا نٿي ملي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Waterlogged soil suffocates roots (except specially adapted crops like paddy rice).",
+        "ur": "کھڑا پانی جڑوں کی ہوا بند کر دیتا ہے۔",
+        "sd": "بيٺل پاڻي پاڙن جي هوا بند ڪري ٿو."
+      },
+      "explanationWrong": {
+        "en": "Waterlogged soil suffocates roots (except specially adapted crops like paddy rice).",
+        "ur": "کھڑا پانی جڑوں کی ہوا بند کر دیتا ہے۔",
+        "sd": "بيٺل پاڻي پاڙن جي هوا بند ڪري ٿو."
+      }
+    },
+    {
+      "id": "agri.l1.plantparts.02.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which part of wheat do we harvest and mill into flour?",
+        "ur": "گندم کا کون سا حصہ ہم کاٹ کر آٹا بناتے ہیں؟",
+        "sd": "ڪڻڪ جو ڪهڙو حصو اسان اٽي لاءِ استعمال ڪريون ٿا؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "The roots",
+            "ur": "جڑیں",
+            "sd": "پاڙون"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "The seeds (grain)",
+            "ur": "بیج (دانہ / اناج)",
+            "sd": "ٻج (داڻو / اناج)"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Only green leaves",
+            "ur": "صرف سبز پتے",
+            "sd": "رڳو ساوا پن"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Grain is the seed at the top of the wheat stalk.",
+          "ur": "دانہ گندم کا بیج ہوتا ہے۔",
+          "sd": "داڻو ڪڻڪ جو ٻج هوندو آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Wheat grain is the seed of the wheat plant.",
+        "ur": "گندم کا دانہ ہی اس کا بیج ہے۔",
+        "sd": "ڪڻڪ جو داڻو ان جو ٻج آهي."
+      },
+      "explanationWrong": {
+        "en": "Wheat grain is the seed of the wheat plant.",
+        "ur": "گندم کا دانہ ہی اس کا بیج ہے۔",
+        "sd": "ڪڻڪ جو داڻو ان جو ٻج آهي."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review the Core Idea",
+      "ur": "آئیے بنیادی بات دہرائیں",
+      "sd": "اچو ته بنيادي ڳالهه دهرايون"
+    },
+    "explanation": {
+      "en": "Every part of a crop plant has a job: roots anchor the plant and absorb water; stems carry water up and hold leaves toward sunlight; leaves make food; flowers form fruits and seeds that produce the next harvest.",
+      "ur": "فصل کے ہر حصے کا الگ کام ہے: جڑیں پودے کو مضبوط رکھتی اور پانی جذب کرتی ہیں؛ تنا پانی اوپر پہنچاتا ہے؛ پتے خوراک بناتے ہیں؛ پھول سے پھل اور بیج بنتے ہیں جو اگلی فصل دیتے ہیں۔",
+      "sd": "ٻوٽي جي هر حصي جو الڳ ڪم آهي: پاڙون پاڻي جذب ڪن ٿيون؛ ٿڙ پاڻي مٿي پهچائي ٿو؛ پن خوراڪ ٺاهين ٿا؛ گلن مان ميوو ۽ ٻج ٺهن ٿا."
+    },
+    "example": {
+      "en": "Healthy roots and clean leaves are essential for strong grain filling.",
+      "ur": "مضبوط جڑیں اور صحت مند پتے بہتر پیداوار کی بنیاد ہیں۔",
+      "sd": "مضبوط پاڙون ۽ صحت مند پن سٺي پيداوار جو بنياد آهن."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "PARC Basic Crop Botany Guide",
+    "SNC General Science Grade 4"
+  ]
+}

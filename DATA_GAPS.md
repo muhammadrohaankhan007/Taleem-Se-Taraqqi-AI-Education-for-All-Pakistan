@@ -1,0 +1,15 @@
+# Data Gaps Log
+
+*Last Updated: 2026-11-28 (Phase D Independent Audit)*
+
+Per Rule 0.1 & 0.2: every number must be programmatically extracted from an official government source in `data-pipeline/raw/manifest.json`. Where an official source was unreachable or lacks a sub-table, the UI displays **"Data pending"** and the gap is recorded below.
+
+| Scope | Missing Data | Exact Reason / Error | Current UI Behavior |
+| :--- | :--- | :--- | :--- |
+| **Gilgit-Baltistan (GB)** & **Azad Jammu & Kashmir (AJK)** | District-level Census 2023 demographics, Crops 2024–25, Livestock 2024–25 | Not published in PBS Census 2023 Table 1 PDFs, PBS Ag Census 2024–25 Country Report Table 7.1, or MNFSR CAP 2024–25 | Listed in Province selector as `tier_c` with honest `"Data pending"` banner |
+| **AMIS Daily Market Rates** (`pitb.gov.pk/node/2960` / `agripunjab.punjab.gov.pk`) | District mandi daily/weekly commodity prices | Rate sheets are dynamic web tables / not static downloadable district PDFs | Both District Hub and `/business` display honest `"Data pending — ask your local market committee or facilitator"` |
+| **SMEDA District Profiles & Pre-Feasibility Studies** (`smeda.org`) | District-level industry/trade profiles | Not programmatically extracted as static district tables | District Hub displays honest `"Data pending"` |
+| **Punjab Crop Reporting Service** (`https://crs-agripunjab.punjab.gov.pk/`) | Supplemental Kharif/Rabi final estimates | DNS resolution failed (`The remote name could not be resolved`) | Covered instead by official MNFSR `CAP 2024-25.pdf` (120 districts after Phase D alias recovery) |
+| **Balochistan Bureau of Statistics** (`https://bos.balochistan.gov.pk/`) | Supplemental provincial agricultural bulletin | DNS resolution failed (`getaddrinfo failed`) | Covered by official PBS Census 2023 (34 districts), PBS Ag Census 2024–25 Balochistan Report (34 districts), and MNFSR `CAP 2024-25.pdf` |
+| **16 Urban / Newly Carved / Merged Districts** (`chaman`, `duki`, `sohbatpur`, `surab`, `sujawal`, 5 Karachi sub-districts + `malir`, `lower/upper-chitral`, `lower/upper-kohistan`, `kolai-palas-kohistan`) | District-specific crop rows in MNFSR CAP 2024–25 (120 of 136 districts have official crop rows after Phase D fixed 7 alias misses: `muzaffargarh`, `umer-kot`, `torghar`, `swabi`, `buner`, `musakhel`, `dera-bugti`) | Confirmed absent/merged in MNFSR CAP pp.20–28 (e.g., CAP prints single `Chitral` / `Kohistan` / `Karachi` rows) | Marked `tier_b`; District Hub automatically displays **Section E: Provincial Context Fallback** alongside verified district demographics & livestock |
+| **Province Sum Differences (> 1%)** | Punjab Cattle (`-2.14%` vs printed Punjab total) and KP Buffalo (`-1.00%` vs printed KP total) | Punjab Table 7.1 includes a separate non-district `Cholistan` row (`~575,955` cattle); KP has 1 newly carved district missing from Table 7.1 | Documented transparently in `data-pipeline/reports/spotcheck.md`; Sindh and Balochistan sums match within `0.00%` |

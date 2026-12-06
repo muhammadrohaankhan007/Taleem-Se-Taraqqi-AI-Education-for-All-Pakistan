@@ -1,39 +1,271 @@
 import type { Language } from '../types';
+import { translitToDevanagari } from './translit';
 
-/**
- * How well the current device can speak a language:
- *  - native:  a voice whose language matches (e.g. ur-PK) exists
- *  - fallback: no native voice, but a related-script voice (Urdu/Arabic) exists and is used
- *  - none:    nothing usable; speech is skipped and the UI shows a text-mode notice
- */
 export type VoiceStatus = 'native' | 'fallback' | 'none';
+export type ReadingMode = 'native' | 'hindi' | 'indian_en';
+export type VoiceGroupKey = 'ur' | 'sd' | 'hi' | 'en';
+
+export interface VoicePreferences {
+  mode: ReadingMode;
+  rate: number; // 0.6 .. 1.2
+  voiceURI?: string;
+}
+
+export interface SpeechHint {
+  hi?: string;
+  en?: string;
+}
+
+export interface SpeakOptions {
+  speechHint?: SpeechHint;
+  onEnd?: () => void;
+}
+
+export interface SpeakResult {
+  status: VoiceStatus;
+  usedMode: ReadingMode;
+  spokenText: string;
+  voiceLang: string;
+  voiceName?: string;
+  usedApproximateFallback: boolean;
+  provider?: 'remote' | 'browser' | 'text_only';
+  error?: string;
+}
+
+export interface VoiceLike {
+  name: string;
+  lang: string;
+  voiceURI: string;
+}
+
+export interface GroupedVoices {
+  ur: VoiceLike[];
+  sd: VoiceLike[];
+  hi: VoiceLike[];
+  en: VoiceLike[];
+}
 
 type Listener = () => void;
 
-/** Ordered list of BCP-47 language prefixes we are willing to use per UI language. */
-const VOICE_PREFERENCE: Record<Language, { native: string[]; fallback: string[] }> = {
-  en: { native: ['en'], fallback: [] },
-  ur: { native: ['ur'], fallback: ['ar'] },
-  // Sindhi has almost no browser voices; Urdu then Arabic share its script.
-  sd: { native: ['sd'], fallback: ['ur', 'ar'] },
-};
+const PREF_STORAGE_PREFIX = 'tst_voice_prefs_v1_';
+const GLOBAL_MUTE_KEY = 'tst_voice_guide_muted_v1';
+const DEFAULT_PREFS: VoicePreferences = { mode: 'native', rate: 0.92 };
+const ALLOWED_EN_PREFIXES = ['en-us', 'en-gb', 'en-in', 'en-pk'];
 
-const UTTERANCE_LANG: Record<Language, string> = { en: 'en-US', ur: 'ur-PK', sd: 'sd-PK' };
+const NATURAL_VOICE_HINTS = [
+  'natural',
+  'neural',
+  'google',
+  'samantha',
+  'rishi',
+  'veena',
+  'heera',
+  'neerja',
+  'ravi',
+  'aria',
+  'jenny',
+  'sonia',
+];
+const HARSH_VOICE_HINTS = ['espeak', 'david', 'zira', 'mark', 'robotic'];
+
+function voiceQualityPenalty(name: string): number {
+  const lower = name.toLowerCase();
+  if (NATURAL_VOICE_HINTS.some((h) => lower.includes(h))) return 0;
+  if (HARSH_VOICE_HINTS.some((h) => lower.includes(h))) return 2;
+  return 1;
+}
+
+/**
+ * Normalizes text before speech synthesis so punctuation, arrows, and Urdu/Sindhi
+ * phrasing flow naturally without abrupt stops or robotic reads.
+ */
+export function normalizeTextForSpeech(text: string): string {
+  return text
+    .replace(/[→←↔]/g, ', ')
+    .replace(/[*_`#]/g, '')
+    .replace(/\s*[·•|]\s*/g, ', ')
+    .replace(/([۔؟؛،!?.,])(?=\S)/g, '$1 ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/**
+ * Splits long text into natural sentence/clause chunks so browser speechSynthesis
+ * speaks more smoothly without choppy clipping.
+ */
+export function splitIntoNaturalClauses(text: string, maxChars = 140): string[] {
+  const cleaned = normalizeTextForSpeech(text);
+  if (!cleaned) return [];
+  if (cleaned.length <= maxChars) return [cleaned];
+
+  const rawParts = cleaned
+    .split(/(?<=[.!?۔؟؛\n])\s+/)
+    .map((p) => p.trim())
+    .filter(Boolean);
+
+  const chunks: string[] = [];
+  for (const part of rawParts) {
+    if (part.length <= maxChars) {
+      chunks.push(part);
+      continue;
+    }
+    const subParts = part.split(/(?<=[,،;])\s+/).map((p) => p.trim()).filter(Boolean);
+    let current = '';
+    for (const sub of subParts) {
+      if (!current) {
+        current = sub;
+      } else if (current.length + sub.length + 1 <= maxChars) {
+        current = `${current} ${sub}`;
+      } else {
+        chunks.push(current);
+        current = sub;
+      }
+    }
+    if (current) chunks.push(current);
+  }
+  return chunks.length > 0 ? chunks : [cleaned];
+}
+
+function normLang(langTag: string): string {
+  return langTag.toLowerCase().replace('_', '-');
+}
+
+export function groupSupportedVoices<T extends VoiceLike>(voices: T[]): {
+  ur: T[];
+  sd: T[];
+  hi: T[];
+  en: T[];
+} {
+  const ur: T[] = [];
+  const sd: T[] = [];
+  const hi: T[] = [];
+  const en: T[] = [];
+
+  for (const v of voices) {
+    const tag = normLang(v.lang);
+    if (tag.startsWith('ur')) {
+      ur.push(v);
+    } else if (tag.startsWith('sd')) {
+      sd.push(v);
+    } else if (tag === 'hi-in' || tag === 'hi') {
+      hi.push(v);
+    } else if (ALLOWED_EN_PREFIXES.some((p) => tag.startsWith(p))) {
+      en.push(v);
+    }
+  }
+
+  const sortUrdu = (a: T, b: T) => {
+    const rank = (tag: string) => {
+      const n = normLang(tag);
+      if (n === 'ur-pk') return 0;
+      if (n === 'ur-in') return 1;
+      return 2;
+    };
+    const diff = rank(a.lang) - rank(b.lang);
+    return diff !== 0 ? diff : voiceQualityPenalty(a.name) - voiceQualityPenalty(b.name);
+  };
+
+  const sortSindhi = (a: T, b: T) => {
+    const rank = (tag: string) => {
+      const n = normLang(tag);
+      if (n === 'sd-pk') return 0;
+      if (n === 'sd-in') return 1;
+      return 2;
+    };
+    const diff = rank(a.lang) - rank(b.lang);
+    return diff !== 0 ? diff : voiceQualityPenalty(a.name) - voiceQualityPenalty(b.name);
+  };
+
+  // Prefer smoother/natural voices first for English, then en-US / en-GB / en-IN / en-PK
+  en.sort((a, b) => {
+    const qDiff = voiceQualityPenalty(a.name) - voiceQualityPenalty(b.name);
+    if (qDiff !== 0) return qDiff;
+    const rank = (tag: string) => {
+      const n = normLang(tag);
+      if (n.startsWith('en-us')) return 0;
+      if (n.startsWith('en-gb')) return 1;
+      if (n.startsWith('en-in')) return 2;
+      return 3;
+    };
+    return rank(a.lang) - rank(b.lang);
+  });
+
+  ur.sort(sortUrdu);
+  sd.sort(sortSindhi);
+
+  return { ur, sd, hi, en };
+}
+
+export function selectVoiceForMode<T extends VoiceLike>(
+  lang: Language,
+  _mode: ReadingMode,
+  voices: T[],
+  preferredVoiceURI?: string,
+): { voice?: T; status: VoiceStatus; effectiveMode: ReadingMode } {
+  const grouped = groupSupportedVoices(voices);
+  const allSupported = [...grouped.ur, ...grouped.sd, ...grouped.en];
+
+  if (preferredVoiceURI) {
+    const explicit = allSupported.find((v) => v.voiceURI === preferredVoiceURI);
+    if (explicit) {
+      const n = normLang(explicit.lang);
+      const isNative = n.startsWith(lang);
+      return { voice: explicit, status: isNative ? 'native' : 'fallback', effectiveMode: 'native' };
+    }
+  }
+
+  if (lang === 'en') {
+    const enVoice = grouped.en[0] ?? voices.find((v) => normLang(v.lang).startsWith('en'));
+    if (enVoice) return { voice: enVoice, status: 'native', effectiveMode: 'native' };
+    return { status: 'none', effectiveMode: 'native' };
+  }
+
+  if (lang === 'ur') {
+    if (grouped.ur[0]) return { voice: grouped.ur[0], status: 'native', effectiveMode: 'native' };
+    return { status: 'none', effectiveMode: 'native' };
+  }
+
+  // Sindhi — strictly native sd-PK / sd-IN / sd only (never masquerade Arabic or Hindi as native Sindhi)
+  if (grouped.sd[0]) return { voice: grouped.sd[0], status: 'native', effectiveMode: 'native' };
+  return { status: 'none', effectiveMode: 'native' };
+}
 
 class TtsService {
   private synth: SpeechSynthesis | null = null;
   private voices: SpeechSynthesisVoice[] = [];
   private listeners = new Set<Listener>();
+  private profileKey = 'default';
+  private prefs: VoicePreferences = { ...DEFAULT_PREFS };
+  private snapshotVersion = 0;
+  private remoteEndpoint: string | null = null;
+  private activeAudio: HTMLAudioElement | null = null;
+  private activeAbort: AbortController | null = null;
+  private activeObjectUrl: string | null = null;
+  private muted = false;
 
   constructor() {
+    this.loadPrefsFromStorage();
+    try {
+      if (typeof localStorage !== 'undefined') {
+        this.muted = localStorage.getItem(GLOBAL_MUTE_KEY) === 'true';
+      }
+    } catch {
+      this.muted = false;
+    }
+    try {
+      const envEndpoint = (import.meta as { env?: Record<string, string | undefined> }).env
+        ?.VITE_TTS_ENDPOINT;
+      this.remoteEndpoint = envEndpoint?.trim() || null;
+    } catch {
+      this.remoteEndpoint = null;
+    }
     try {
       if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
         this.synth = window.speechSynthesis;
         this.loadVoices();
-        // Chrome loads voices asynchronously; refresh and tell listeners.
         this.synth.addEventListener?.('voiceschanged', () => {
           this.loadVoices();
-          this.listeners.forEach((fn) => fn()); // voice list changed: subscribers re-check
+          this.notify();
         });
       }
     } catch {
@@ -41,8 +273,109 @@ class TtsService {
     }
   }
 
+  public setRemoteEndpoint(url: string | null) {
+    this.remoteEndpoint = url?.trim() || null;
+    this.notify();
+  }
+
+  public getRemoteEndpoint(): string | null {
+    return this.remoteEndpoint;
+  }
+
+  public isMuted(): boolean {
+    return this.muted;
+  }
+
+  public setMuted(next: boolean) {
+    this.muted = next;
+    try {
+      if (typeof localStorage !== 'undefined') {
+        localStorage.setItem(GLOBAL_MUTE_KEY, String(next));
+      }
+    } catch {
+      // ignore
+    }
+    if (next) {
+      this.cancel();
+    }
+    this.notify();
+  }
+
+  private notify() {
+    this.snapshotVersion += 1;
+    this.listeners.forEach((fn) => fn());
+  }
+
+  public getSnapshotVersion(): number {
+    return this.snapshotVersion;
+  }
+
+  private storageKey(): string {
+    return `${PREF_STORAGE_PREFIX}${this.profileKey}`;
+  }
+
+  private loadPrefsFromStorage() {
+    try {
+      if (typeof localStorage === 'undefined') return;
+      const raw = localStorage.getItem(this.storageKey());
+      if (!raw) {
+        this.prefs = { ...DEFAULT_PREFS };
+        return;
+      }
+      const parsed = JSON.parse(raw) as Partial<VoicePreferences>;
+      const mode: ReadingMode =
+        parsed.mode === 'hindi' || parsed.mode === 'indian_en' ? parsed.mode : 'native';
+      const rate =
+        typeof parsed.rate === 'number' && parsed.rate >= 0.6 && parsed.rate <= 1.2
+          ? parsed.rate
+          : DEFAULT_PREFS.rate;
+      this.prefs = {
+        mode,
+        rate,
+        voiceURI: typeof parsed.voiceURI === 'string' ? parsed.voiceURI : undefined,
+      };
+    } catch {
+      this.prefs = { ...DEFAULT_PREFS };
+    }
+  }
+
+  public setActiveProfileKey(profileId: string | null | undefined) {
+    const next = profileId || 'default';
+    if (next === this.profileKey) return;
+    this.profileKey = next;
+    this.loadPrefsFromStorage();
+    this.notify();
+  }
+
+  public getPreferences(): VoicePreferences {
+    return this.prefs;
+  }
+
+  public setPreferences(update: Partial<VoicePreferences>) {
+    const nextRate =
+      typeof update.rate === 'number'
+        ? Math.min(1.2, Math.max(0.6, Math.round(update.rate * 10) / 10))
+        : this.prefs.rate;
+    this.prefs = {
+      ...this.prefs,
+      ...update,
+      rate: nextRate,
+    };
+    try {
+      if (typeof localStorage !== 'undefined') {
+        localStorage.setItem(this.storageKey(), JSON.stringify(this.prefs));
+      }
+    } catch {
+      // ignore storage errors
+    }
+    this.notify();
+  }
+
   private loadVoices() {
     try {
+      if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+        this.synth = window.speechSynthesis;
+      }
       this.voices = this.synth?.getVoices() ?? [];
     } catch {
       this.voices = [];
@@ -50,36 +383,26 @@ class TtsService {
   }
 
   public getVoices(): SpeechSynthesisVoice[] {
-    if (!this.synth) return [];
-    if (this.voices.length === 0) this.loadVoices();
+    this.loadVoices();
     return this.voices;
   }
 
-  private findVoice(prefixes: string[]): SpeechSynthesisVoice | undefined {
-    const list = this.getVoices();
-    for (const prefix of prefixes) {
-      const match = list.find((v) => v.lang.toLowerCase().replace('_', '-').startsWith(prefix));
-      if (match) return match;
-    }
-    return undefined;
+  public getGroupedVoices(): GroupedVoices {
+    return groupSupportedVoices(this.getVoices());
   }
 
-  /** Describe how speech will behave for a language on this device (no side effects). */
   public getVoiceStatus(lang: Language): VoiceStatus {
-    if (!this.synth) return 'none';
-    const pref = VOICE_PREFERENCE[lang];
-    if (this.findVoice(pref.native)) return 'native';
-    if (this.findVoice(pref.fallback)) return 'fallback';
-    // English can always use the browser default voice if any voice exists at all.
-    if (lang === 'en' && this.getVoices().length > 0) return 'native';
-    return 'none';
+    if (this.remoteEndpoint) return 'native';
+    const voices = this.getVoices();
+    if (!this.synth || voices.length === 0) return 'none';
+    const picked = selectVoiceForMode(lang, this.prefs.mode, voices, this.prefs.voiceURI);
+    return picked.status;
   }
 
   public hasVoiceFor(lang: Language): boolean {
     return this.getVoiceStatus(lang) === 'native';
   }
 
-  /** Subscribe to voice-list changes. Returns an unsubscribe function. */
   public subscribe(fn: Listener): () => void {
     this.listeners.add(fn);
     return () => {
@@ -87,54 +410,249 @@ class TtsService {
     };
   }
 
-  /**
-   * Speak text. Never throws and never blocks the click that called it.
-   * Returns the voice status that was used so callers can show a notice if they wish.
-   */
-  public speak(text: string, lang: Language, onEnd?: () => void): VoiceStatus {
-    const status = this.getVoiceStatus(lang);
-
-    if (!this.synth || status === 'none' || !text) {
-      onEnd?.();
-      return status === 'none' || !this.synth ? 'none' : status;
+  public speakWithResult(text: string, lang: Language, options?: SpeakOptions): SpeakResult {
+    if (this.muted) {
+      this.cancel();
+      options?.onEnd?.();
+      return {
+        status: 'none',
+        usedMode: this.prefs.mode,
+        spokenText: text,
+        voiceLang: lang,
+        usedApproximateFallback: false,
+        provider: 'text_only',
+      };
     }
+
+    const voices = this.getVoices();
+    const picked = selectVoiceForMode(lang, this.prefs.mode, voices, this.prefs.voiceURI);
+
+    if (!this.synth || picked.status === 'none' || !text.trim()) {
+      options?.onEnd?.();
+      return {
+        status: 'none',
+        usedMode: this.prefs.mode,
+        spokenText: text,
+        voiceLang: lang,
+        usedApproximateFallback: false,
+        provider: 'text_only',
+      };
+    }
+
+    let spokenText = text;
+    let usedApproximateFallback = false;
+
+    if (picked.effectiveMode === 'hindi' && (lang === 'ur' || lang === 'sd')) {
+      if (options?.speechHint?.hi?.trim()) {
+        spokenText = options.speechHint.hi.trim();
+        usedApproximateFallback = true;
+      } else {
+        spokenText = translitToDevanagari(text, lang);
+        usedApproximateFallback = true;
+      }
+    } else if (lang === 'en' && options?.speechHint?.en?.trim()) {
+      spokenText = options.speechHint.en.trim();
+    }
+
+    const voiceLang = picked.voice?.lang ?? (lang === 'en' ? 'en-IN' : lang === 'ur' ? 'ur-PK' : 'sd-PK');
 
     try {
       this.synth.cancel();
-
-      const utterance = new SpeechSynthesisUtterance(text);
-      utterance.rate = 0.9; // slightly slower for low-literacy learners
-      utterance.pitch = 1.0;
-      utterance.lang = UTTERANCE_LANG[lang];
-
-      const pref = VOICE_PREFERENCE[lang];
-      const voice = this.findVoice(pref.native) ?? this.findVoice(pref.fallback);
-      if (voice) {
-        utterance.voice = voice;
-        if (status === 'fallback') utterance.lang = voice.lang; // match the substitute voice
-      }
-
-      if (onEnd) {
-        utterance.onend = () => onEnd();
-        utterance.onerror = () => onEnd();
-      } else {
-        utterance.onerror = () => undefined; // swallow 'interrupted'/'canceled' errors quietly
-      }
-
-      this.synth.speak(utterance);
-      return status;
-    } catch {
-      onEnd?.();
-      return 'none';
+      const clauses = splitIntoNaturalClauses(spokenText);
+      clauses.forEach((clause, idx) => {
+        const utterance = new SpeechSynthesisUtterance(clause);
+        utterance.rate = this.prefs.rate;
+        utterance.pitch = 0.98;
+        utterance.lang = voiceLang;
+        if (picked.voice) {
+          utterance.voice = picked.voice;
+        }
+        const isLast = idx === clauses.length - 1;
+        if (options?.onEnd && isLast) {
+          utterance.onend = () => options.onEnd?.();
+          utterance.onerror = () => options.onEnd?.();
+        } else {
+          utterance.onerror = () => undefined;
+        }
+        this.synth!.speak(utterance);
+      });
+      return {
+        status: picked.status,
+        usedMode: picked.effectiveMode,
+        spokenText,
+        voiceLang,
+        voiceName: picked.voice?.name,
+        usedApproximateFallback,
+        provider: 'browser',
+      };
+    } catch (err: unknown) {
+      options?.onEnd?.();
+      return {
+        status: 'none',
+        usedMode: picked.effectiveMode,
+        spokenText,
+        voiceLang,
+        usedApproximateFallback,
+        provider: 'text_only',
+        error: err instanceof Error ? err.message : 'Speech synthesis unavailable',
+      };
     }
   }
 
-  public stop() {
+  /**
+   * Error-safe async speech pipeline:
+   * 1. If VITE_TTS_ENDPOINT (e.g. local Piper / Meta MMS VITS server) is configured,
+   *    requests synthesized audio with a 3.5s timeout.
+   * 2. On any network, HTTP, timeout, or audio playback failure, gracefully falls back
+   *    to browser speechSynthesis (and then text-only) without ever throwing.
+   */
+  public async speakAsync(
+    text: string,
+    lang: Language,
+    options?: SpeakOptions,
+  ): Promise<SpeakResult> {
+    this.cancel();
+    if (this.muted || !text.trim()) {
+      options?.onEnd?.();
+      return {
+        status: 'none',
+        usedMode: this.prefs.mode,
+        spokenText: text,
+        voiceLang: lang,
+        usedApproximateFallback: false,
+        provider: 'text_only',
+      };
+    }
+
+    let remoteError: string | undefined;
+
+    if (this.remoteEndpoint && typeof fetch === 'function') {
+      const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+      this.activeAbort = controller;
+      const timer = controller ? setTimeout(() => controller.abort(), 3500) : null;
+
+      try {
+        const response = await fetch(this.remoteEndpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            text,
+            lang,
+            rate: this.prefs.rate,
+          }),
+          signal: controller?.signal,
+        });
+
+        if (!response.ok) {
+          throw new Error(`TTS endpoint HTTP ${response.status}`);
+        }
+
+        const blob = await response.blob();
+        if (typeof Audio === 'undefined' || typeof URL === 'undefined' || !URL.createObjectURL) {
+          throw new Error('Browser Audio playback unavailable');
+        }
+
+        const url = URL.createObjectURL(blob);
+        this.activeObjectUrl = url;
+        const audio = new Audio(url);
+        audio.playbackRate = this.prefs.rate;
+        this.activeAudio = audio;
+
+        const cleanup = () => {
+          if (this.activeObjectUrl === url) {
+            try {
+              URL.revokeObjectURL(url);
+            } catch {
+              // ignore
+            }
+            this.activeObjectUrl = null;
+          }
+          if (this.activeAudio === audio) {
+            this.activeAudio = null;
+          }
+          options?.onEnd?.();
+        };
+
+        audio.onended = cleanup;
+        audio.onerror = cleanup;
+        await audio.play();
+
+        return {
+          status: 'native',
+          usedMode: 'native',
+          spokenText: text,
+          voiceLang: lang === 'en' ? 'en-PK' : lang === 'ur' ? 'ur-PK' : 'sd-PK',
+          voiceName: 'Local Open-Source TTS',
+          usedApproximateFallback: false,
+          provider: 'remote',
+        };
+      } catch (err: unknown) {
+        remoteError = err instanceof Error ? err.message : 'Remote TTS unavailable';
+      } finally {
+        if (timer) clearTimeout(timer);
+        if (this.activeAbort === controller) {
+          this.activeAbort = null;
+        }
+      }
+    }
+
+    const browserResult = this.speakWithResult(text, lang, options);
+    return {
+      ...browserResult,
+      provider: browserResult.status === 'none' ? 'text_only' : 'browser',
+      error: browserResult.error ?? remoteError,
+    };
+  }
+
+  public speak(
+    text: string,
+    lang: Language,
+    onEndOrOptions?: (() => void) | SpeakOptions,
+  ): VoiceStatus {
+    const opts: SpeakOptions | undefined =
+      typeof onEndOrOptions === 'function' ? { onEnd: onEndOrOptions } : onEndOrOptions;
+    return this.speakWithResult(text, lang, opts).status;
+  }
+
+  public cancel() {
     try {
+      this.activeAbort?.abort();
+    } catch {
+      // ignore
+    }
+    this.activeAbort = null;
+
+    try {
+      if (this.activeAudio) {
+        this.activeAudio.pause();
+        this.activeAudio.currentTime = 0;
+      }
+    } catch {
+      // ignore
+    }
+    this.activeAudio = null;
+
+    if (this.activeObjectUrl) {
+      try {
+        URL.revokeObjectURL(this.activeObjectUrl);
+      } catch {
+        // ignore
+      }
+      this.activeObjectUrl = null;
+    }
+
+    try {
+      if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+        this.synth = window.speechSynthesis;
+      }
       this.synth?.cancel();
     } catch {
       // ignore
     }
+  }
+
+  public stop() {
+    this.cancel();
   }
 }
 

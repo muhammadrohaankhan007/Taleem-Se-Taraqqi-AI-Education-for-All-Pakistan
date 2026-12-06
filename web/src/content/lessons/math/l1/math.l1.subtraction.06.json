@@ -1,0 +1,607 @@
+{
+  "id": "math.l1.subtraction.06",
+  "subject": "math",
+  "level": "L1",
+  "order": 6,
+  "prerequisites": [
+    "math.l1.subtraction.05"
+  ],
+  "skills": [
+    "math.subtraction.two_digit"
+  ],
+  "title": {
+    "en": "Two-Digit Subtraction (With Borrowing)",
+    "ur": "دو ہندسوں کی تفریق (ادھار لے کر)",
+    "sd": "ٻن انگن جي ڪٽ (اوڌر سان)"
+  },
+  "objective": {
+    "en": "Subtract two-digit numbers accurately, including borrowing 1 ten when needed.",
+    "ur": "دو ہندسوں کے اعداد کی تفریق کرنا، بشمول دہائی سے ادھار لینا۔",
+    "sd": "ٻن انگن جي ڪٽ ڪرڻ، ڏهاڪي مان اوڌر وٺڻ سميت."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Two-Digit Subtraction (With Borrowing)",
+        "ur": "دو ہندسوں کی تفریق (ادھار لے کر)",
+        "sd": "ٻن انگن جي ڪٽ (اوڌر سان)"
+      },
+      "body": {
+        "en": "If the top Ones digit is smaller than the bottom Ones digit, borrow 1 Ten (10 ones) from the Tens column.",
+        "ur": "اگر اوپر کی اکائی نیچے والی اکائی سے چھوٹی ہو تو دہائی سے ۱ ادھار (۱۰ اکائیاں) لیں۔",
+        "sd": "جيڪڏهن مٿيون ايڪو ننڍو هجي ته ڏهاڪي مان ۱ اوڌر وٺو."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Visual Guide",
+        "ur": "تصویری رہنمائی",
+        "sd": "تصويري رهنمائي"
+      },
+      "visual": "  52  →  4 tens + 12 ones\n- 18\n----\n  34",
+      "caption": {
+        "en": "Borrowing 1 ten adds 10 to the ones place.",
+        "ur": "۱ دہائی ادھار لینے سے اکائی میں ۱۰ کا اضافہ ہوتا ہے۔",
+        "sd": "۱ ڏهاڪو اوڌر وٺڻ سان ايڪي ۾ ۱۰ وڌن ٿا."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: 64 - 29",
+      "ur": "مثال: ۶۴ - ۲۹",
+      "sd": "مثال: ۶۴ - ۲۹"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Borrow 1 ten",
+          "ur": "۱ دہائی ادھار لیں",
+          "sd": "۱ ڏهاڪو اوڌر وٺو"
+        },
+        "calculationOrNote": {
+          "en": "64 becomes 5 tens + 14 ones",
+          "ur": "۶۴ بن گیا ۵ دہائیاں + ۱۴ اکائیاں",
+          "sd": "64 = 5 tens + 14 ones"
+        },
+        "result": {
+          "en": "14 - 9 = 5",
+          "ur": "۱۴ - ۹ = ۵",
+          "sd": "14 - 9 = 5"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Subtract tens",
+          "ur": "دہائیاں گھٹائیں",
+          "sd": "ڏهاڪا ڪٽيو"
+        },
+        "calculationOrNote": {
+          "en": "5 - 2 = 3",
+          "ur": "۵ - ۲ = ۳",
+          "sd": "5 - 2 = 3"
+        },
+        "result": {
+          "en": "35",
+          "ur": "۳۵",
+          "sd": "35"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "math.l1.subtraction.06.item.1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Compute: 48 - 23 =",
+        "ur": "حساب کریں: ۴۸ - ۲۳ =",
+        "sd": "حساب ڪريو: ۴۸ - ۲۳ ="
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "23",
+            "ur": "23",
+            "sd": "23"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "24",
+            "ur": "24",
+            "sd": "24"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "25",
+            "ur": "25",
+            "sd": "25"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "26",
+            "ur": "26",
+            "sd": "26"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 48 - 23 = 25.",
+        "ur": "شاباش! ۴۸ - ۲۳ = ۲۵۔",
+        "sd": "شاباس! ۴۸ - ۲۳ = ۲۵."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 48 - 23 = 25.",
+        "ur": "دوبارہ دیکھیں۔ ۴۸ - ۲۳ = ۲۵۔",
+        "sd": "وري ڏسو. ۴۸ - ۲۳ = ۲۵."
+      }
+    },
+    {
+      "id": "math.l1.subtraction.06.item.2",
+      "type": "numeric",
+      "prompt": {
+        "en": "Compute: 52 - 17 =",
+        "ur": "حساب کریں: ۵۲ - ۱۷ =",
+        "sd": "حساب ڪريو: ۵۲ - ۱۷ ="
+      },
+      "answer": 35,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 52 - 17 = 35.",
+        "ur": "بہترین! ۵۲ - ۱۷ = ۳۵۔",
+        "sd": "تمام بهترين! ۵۲ - ۱۷ = ۳۵."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 52 - 17 = 35.",
+        "ur": "طریقہ دیکھیں: ۵۲ - ۱۷ = ۳۵۔",
+        "sd": "طريقو ڏسو: ۵۲ - ۱۷ = ۳۵."
+      }
+    },
+    {
+      "id": "math.l1.subtraction.06.item.3",
+      "type": "ordering",
+      "prompt": {
+        "en": "Arrange these values from smallest to largest:",
+        "ur": "ان اعداد کو سب سے چھوٹے سے بڑے کی ترتیب میں رکھیں:",
+        "sd": "هنن انگن کي ننڍي کان وڏي ترتيب ۾ رکو:"
+      },
+      "items": [
+        {
+          "id": "n2",
+          "label": {
+            "en": "35",
+            "ur": "35",
+            "sd": "35"
+          }
+        },
+        {
+          "id": "n3",
+          "label": {
+            "en": "42",
+            "ur": "42",
+            "sd": "42"
+          }
+        },
+        {
+          "id": "n1",
+          "label": {
+            "en": "25",
+            "ur": "25",
+            "sd": "25"
+          }
+        }
+      ],
+      "correctOrder": [
+        "n1",
+        "n2",
+        "n3"
+      ],
+      "hints": [
+        {
+          "en": "Start by finding the smallest number.",
+          "ur": "سب سے پہلے سب سے چھوٹا عدد تلاش کریں۔",
+          "sd": "سڀ کان اڳ ننڍو انگ ڳوليو."
+        },
+        {
+          "en": "25 is smaller than 35, which is smaller than 42.",
+          "ur": "25 عدد 35 سے چھوٹا ہے اور 35 عدد 42 سے چھوٹا ہے۔",
+          "sd": "25 انگ 35 کان ننڍو آهي ۽ 35 انگ 42 کان ننڍو آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct ascending order: 25 < 35 < 42.",
+        "ur": "درست ترتیب: 25 < 35 < 42۔",
+        "sd": "صحيح ترتيب: 25 < 35 < 42."
+      },
+      "explanationWrong": {
+        "en": "Smallest to largest is 25, then 35, then 42.",
+        "ur": "چھوٹے سے بڑے کی درست ترتیب 25، 35، 42 ہے۔",
+        "sd": "ننڍي کان وڏي ترتيب 25، 35، 42 آهي."
+      }
+    },
+    {
+      "id": "math.l1.subtraction.06.item.4",
+      "type": "matching",
+      "prompt": {
+        "en": "Match each question with its correct answer:",
+        "ur": "ہر سوال کو اس کے درست جواب سے ملائیں:",
+        "sd": "هر سوال کي ان جي صحيح جواب سان ملايو:"
+      },
+      "pairs": [
+        {
+          "id": "m1",
+          "left": {
+            "en": "Compute: 70 - 28 =",
+            "ur": "حساب کریں: ۷۰ - ۲۸ =",
+            "sd": "حساب ڪريو: ۷۰ - ۲۸ ="
+          },
+          "right": {
+            "en": "42",
+            "ur": "42",
+            "sd": "42"
+          }
+        },
+        {
+          "id": "m2",
+          "left": {
+            "en": "Compute: 83 - 36 =",
+            "ur": "حساب کریں: ۸۳ - ۳۶ =",
+            "sd": "حساب ڪريو: ۸۳ - ۳۶ ="
+          },
+          "right": {
+            "en": "47",
+            "ur": "47",
+            "sd": "47"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "en": "Solve the first expression, then match it.",
+          "ur": "پہلی عبارت حل کریں اور جواب سے ملائیں۔",
+          "sd": "پهريون سوال حل ڪري جواب سان ملايو."
+        },
+        {
+          "en": "70 - 28 = 42.",
+          "ur": "۷۰ - ۲۸ = ۴۲۔",
+          "sd": "۷۰ - ۲۸ = ۴۲."
+        }
+      ],
+      "explanationRight": {
+        "en": "Great matching! Both pairs are accurate.",
+        "ur": "شاباش! دونوں جوڑے بالکل درست ہیں۔",
+        "sd": "شاباس! ٻئي جوڙا بلڪل صحيح آهن."
+      },
+      "explanationWrong": {
+        "en": "Review: 70 - 28 = 42. | 83 - 36 = 47.",
+        "ur": "جائزہ لیں: ۷۰ - ۲۸ = ۴۲۔ | ۸۳ - ۳۶ = ۴۷۔",
+        "sd": "جائزو وٺو: ۷۰ - ۲۸ = ۴۲. | ۸۳ - ۳۶ = ۴۷."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "math.l1.subtraction.06.item.101",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Compute: 48 - 23 =",
+        "ur": "حساب کریں: ۴۸ - ۲۳ =",
+        "sd": "حساب ڪريو: ۴۸ - ۲۳ ="
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "23",
+            "ur": "23",
+            "sd": "23"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "24",
+            "ur": "24",
+            "sd": "24"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "25",
+            "ur": "25",
+            "sd": "25"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "26",
+            "ur": "26",
+            "sd": "26"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 48 - 23 = 25.",
+        "ur": "شاباش! ۴۸ - ۲۳ = ۲۵۔",
+        "sd": "شاباس! ۴۸ - ۲۳ = ۲۵."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 48 - 23 = 25.",
+        "ur": "دوبارہ دیکھیں۔ ۴۸ - ۲۳ = ۲۵۔",
+        "sd": "وري ڏسو. ۴۸ - ۲۳ = ۲۵."
+      }
+    },
+    {
+      "id": "math.l1.subtraction.06.item.102",
+      "type": "numeric",
+      "prompt": {
+        "en": "Compute: 52 - 17 =",
+        "ur": "حساب کریں: ۵۲ - ۱۷ =",
+        "sd": "حساب ڪريو: ۵۲ - ۱۷ ="
+      },
+      "answer": 35,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 52 - 17 = 35.",
+        "ur": "بہترین! ۵۲ - ۱۷ = ۳۵۔",
+        "sd": "تمام بهترين! ۵۲ - ۱۷ = ۳۵."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 52 - 17 = 35.",
+        "ur": "طریقہ دیکھیں: ۵۲ - ۱۷ = ۳۵۔",
+        "sd": "طريقو ڏسو: ۵۲ - ۱۷ = ۳۵."
+      }
+    },
+    {
+      "id": "math.l1.subtraction.06.item.103",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Compute: 70 - 28 =",
+        "ur": "حساب کریں: ۷۰ - ۲۸ =",
+        "sd": "حساب ڪريو: ۷۰ - ۲۸ ="
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "42",
+            "ur": "42",
+            "sd": "42"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "48",
+            "ur": "48",
+            "sd": "48"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "52",
+            "ur": "52",
+            "sd": "52"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "38",
+            "ur": "38",
+            "sd": "38"
+          }
+        }
+      ],
+      "answer": "o0",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 70 - 28 = 42.",
+        "ur": "شاباش! ۷۰ - ۲۸ = ۴۲۔",
+        "sd": "شاباس! ۷۰ - ۲۸ = ۴۲."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 70 - 28 = 42.",
+        "ur": "دوبارہ دیکھیں۔ ۷۰ - ۲۸ = ۴۲۔",
+        "sd": "وري ڏسو. ۷۰ - ۲۸ = ۴۲."
+      }
+    },
+    {
+      "id": "math.l1.subtraction.06.item.104",
+      "type": "numeric",
+      "prompt": {
+        "en": "Compute: 83 - 36 =",
+        "ur": "حساب کریں: ۸۳ - ۳۶ =",
+        "sd": "حساب ڪريو: ۸۳ - ۳۶ ="
+      },
+      "answer": 47,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 83 - 36 = 47.",
+        "ur": "بہترین! ۸۳ - ۳۶ = ۴۷۔",
+        "sd": "تمام بهترين! ۸۳ - ۳۶ = ۴۷."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 83 - 36 = 47.",
+        "ur": "طریقہ دیکھیں: ۸۳ - ۳۶ = ۴۷۔",
+        "sd": "طريقو ڏسو: ۸۳ - ۳۶ = ۴۷."
+      }
+    },
+    {
+      "id": "math.l1.subtraction.06.item.105",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Compute: 91 - 45 =",
+        "ur": "حساب کریں: ۹۱ - ۴۵ =",
+        "sd": "حساب ڪريو: ۹۱ - ۴۵ ="
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "44",
+            "ur": "44",
+            "sd": "44"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "46",
+            "ur": "46",
+            "sd": "46"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "54",
+            "ur": "54",
+            "sd": "54"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "56",
+            "ur": "56",
+            "sd": "56"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 91 - 45 = 46.",
+        "ur": "شاباش! ۹۱ - ۴۵ = ۴۶۔",
+        "sd": "شاباس! ۹۱ - ۴۵ = ۴۶."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 91 - 45 = 46.",
+        "ur": "دوبارہ دیکھیں۔ ۹۱ - ۴۵ = ۴۶۔",
+        "sd": "وري ڏسو. ۹۱ - ۴۵ = ۴۶."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review This Step Simply",
+      "ur": "آئیے اس تصور کو سادہ انداز میں دہرائیں",
+      "sd": "اچو ته هن تصور کي سادي طريقي سان دهرايون"
+    },
+    "explanation": {
+      "en": "If the top Ones digit is smaller than the bottom Ones digit, borrow 1 Ten (10 ones) from the Tens column.",
+      "ur": "اگر اوپر کی اکائی نیچے والی اکائی سے چھوٹی ہو تو دہائی سے ۱ ادھار (۱۰ اکائیاں) لیں۔",
+      "sd": "جيڪڏهن مٿيون ايڪو ننڍو هجي ته ڏهاڪي مان ۱ اوڌر وٺو."
+    },
+    "example": {
+      "en": "48 - 23 = 25.",
+      "ur": "۴۸ - ۲۳ = ۲۵۔",
+      "sd": "۴۸ - ۲۳ = ۲۵."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": []
+}

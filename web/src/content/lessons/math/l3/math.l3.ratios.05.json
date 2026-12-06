@@ -1,0 +1,623 @@
+{
+  "id": "math.l3.ratios.05",
+  "subject": "math",
+  "level": "L3",
+  "order": 5,
+  "prerequisites": [
+    "math.l2.division.03"
+  ],
+  "skills": [
+    "math.ratios.proportions"
+  ],
+  "title": {
+    "en": "Ratios & Proportions in Daily Life",
+    "ur": "تناسب اور نسبت کا روزمرہ استعمال",
+    "sd": "تناسب ۽ نسبت جو روزمره استعمال"
+  },
+  "objective": {
+    "en": "Scale recipes, cement/sand mixes, and feed ratios proportionally.",
+    "ur": "نسبت کے مطابق اشیاء کی مقدار کو دگنا یا تگنا کرنا۔",
+    "sd": "نسبت موجب شين جي مقدار کي ٻيڻو يا ٽيڻو ڪرڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Ratios & Proportions in Daily Life",
+        "ur": "تناسب اور نسبت کا روزمرہ استعمال",
+        "sd": "تناسب ۽ نسبت جو روزمره استعمال"
+      },
+      "body": {
+        "en": "A ratio compares two quantities, like 1 : 3 (1 part cement to 3 parts sand). To double the mix, multiply BOTH parts by 2 → 2 : 6.",
+        "ur": "نسبت دو مقداروں کا موازنہ ہے، جیسے ۱ : ۳ (۱ حصہ سیمنٹ اور ۳ حصے ریت)۔ دگنا کرنے کے لیے دونوں کو ۲ سے ضرب دیں → ۲ : ۶۔",
+        "sd": "نسبت ٻن مقدارن جي ڀيٽ آهي، جهڙوڪ ۱ : ۳. ٻيڻو ڪرڻ لاءِ ٻنهي کي ۲ سان ضرب ڏيو → ۲ : ۶."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Visual Guide",
+        "ur": "تصویری رہنمائی",
+        "sd": "تصويري رهنمائي"
+      },
+      "visual": "1 : 3  × 2  →  2 : 6   |   1 : 3  × 4  →  4 : 12",
+      "caption": {
+        "en": "Always multiply or divide both sides of a ratio by the same number.",
+        "ur": "نسبت کے دونوں حصوں کو ہمیشہ ایک ہی عدد سے ضرب یا تقسیم کریں۔",
+        "sd": "نسبت جي ٻنهي پاسن کي ساڳئي انگ سان ضرب ڏيو."
+      }
+    },
+    {
+      "type": "district_fact",
+      "heading": {
+        "en": "In Your District",
+        "ur": "آپ کے ضلع میں",
+        "sd": "اوهان جي ضلعي ۾"
+      },
+      "factCategory": "livestock",
+      "intro": {
+        "en": "See how real numbers from your district connect to this math skill:",
+        "ur": "دیکھیں آپ کے ضلع کے حقیقی اعداد اس ریاضی کی مہارت سے کیسے جڑتے ہیں:",
+        "sd": "ڏسو ته اوهان جي ضلعي جا حقيقي انگ هن حسابي مهارت سان ڪيئن جڙن ٿا:"
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Scaling a 1:4 Mix",
+      "ur": "مثال: ۱:۴ کے تناسب کو ۳ گنا کرنا",
+      "sd": "مثال: ۱:۴ جي تناسب کي ۳ ڀيرا وڌائڻ"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "First part × 3",
+          "ur": "پہلا حصہ × ۳",
+          "sd": "پهريون حصو × ۳"
+        },
+        "calculationOrNote": {
+          "en": "1 × 3 = 3",
+          "ur": "۱ × ۳ = ۳",
+          "sd": "3"
+        },
+        "result": {
+          "en": "3",
+          "ur": "۳",
+          "sd": "3"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Second part × 3",
+          "ur": "دوسرا حصہ × ۳",
+          "sd": "ٻيون حصو × ۳"
+        },
+        "calculationOrNote": {
+          "en": "4 × 3 = 12",
+          "ur": "۴ × ۳ = ۱۲",
+          "sd": "12"
+        },
+        "result": {
+          "en": "3 : 12",
+          "ur": "۳ : ۱۲",
+          "sd": "3 : 12"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "math.l3.ratios.05.item.1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "A mortar mix is 1 bag cement to 4 bags sand. For 3 bags cement, how many sand bags?",
+        "ur": "۱ بوری سیمنٹ کے ساتھ ۴ بوریاں ریت۔ ۳ بوری سیمنٹ کے لیے کتنی ریت؟",
+        "sd": "۱ ٻوري سيمينٽ سان ۴ ٻوريون واري. ۳ سيمينٽ لاءِ ڪيتري واري؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "7",
+            "ur": "7",
+            "sd": "7"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "9",
+            "ur": "9",
+            "sd": "9"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "12",
+            "ur": "12",
+            "sd": "12"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "16",
+            "ur": "16",
+            "sd": "16"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 3 × 4 = 12 bags of sand.",
+        "ur": "شاباش! ۳ × ۴ = ۱۲ بوریاں ریت۔",
+        "sd": "شاباس! ۳ × ۴ = ۱۲ ٻوريون واري."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 3 × 4 = 12 bags of sand.",
+        "ur": "دوبارہ دیکھیں۔ ۳ × ۴ = ۱۲ بوریاں ریت۔",
+        "sd": "وري ڏسو. ۳ × ۴ = ۱۲ ٻوريون واري."
+      }
+    },
+    {
+      "id": "math.l3.ratios.05.item.2",
+      "type": "numeric",
+      "prompt": {
+        "en": "2 cows drink 6 buckets of water. At this rate, 5 cows drink how many?",
+        "ur": "۲ گائیں ۶ بالٹیاں پانی پیتی ہیں۔ ۵ گائیں کتنی پئیں گی؟",
+        "sd": "۲ ڳئون ۶ بالٽيون پاڻي پيئن ٿيون. ۵ ڳئون ڪيتريون پيئنديون؟"
+      },
+      "answer": 15,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 1 cow drinks 3 buckets; 5 × 3 = 15.",
+        "ur": "بہترین! ۱ گائے ۳ بالٹیاں، ۵ × ۳ = ۱۵۔",
+        "sd": "تمام بهترين! ۱ ڳئون ۳ بالٽيون، ۵ × ۳ = ۱۵."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 1 cow drinks 3 buckets; 5 × 3 = 15.",
+        "ur": "طریقہ دیکھیں: ۱ گائے ۳ بالٹیاں، ۵ × ۳ = ۱۵۔",
+        "sd": "طريقو ڏسو: ۱ ڳئون ۳ بالٽيون، ۵ × ۳ = ۱۵."
+      }
+    },
+    {
+      "id": "math.l3.ratios.05.item.3",
+      "type": "ordering",
+      "prompt": {
+        "en": "Arrange these values from smallest to largest:",
+        "ur": "ان اعداد کو سب سے چھوٹے سے بڑے کی ترتیب میں رکھیں:",
+        "sd": "هنن انگن کي ننڍي کان وڏي ترتيب ۾ رکو:"
+      },
+      "items": [
+        {
+          "id": "n2",
+          "label": {
+            "en": "15",
+            "ur": "15",
+            "sd": "15"
+          }
+        },
+        {
+          "id": "n3",
+          "label": {
+            "en": "150",
+            "ur": "150",
+            "sd": "150"
+          }
+        },
+        {
+          "id": "n1",
+          "label": {
+            "en": "12",
+            "ur": "12",
+            "sd": "12"
+          }
+        }
+      ],
+      "correctOrder": [
+        "n1",
+        "n2",
+        "n3"
+      ],
+      "hints": [
+        {
+          "en": "Start by finding the smallest number.",
+          "ur": "سب سے پہلے سب سے چھوٹا عدد تلاش کریں۔",
+          "sd": "سڀ کان اڳ ننڍو انگ ڳوليو."
+        },
+        {
+          "en": "12 is smaller than 15, which is smaller than 150.",
+          "ur": "12 عدد 15 سے چھوٹا ہے اور 15 عدد 150 سے چھوٹا ہے۔",
+          "sd": "12 انگ 15 کان ننڍو آهي ۽ 15 انگ 150 کان ننڍو آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct ascending order: 12 < 15 < 150.",
+        "ur": "درست ترتیب: 12 < 15 < 150۔",
+        "sd": "صحيح ترتيب: 12 < 15 < 150."
+      },
+      "explanationWrong": {
+        "en": "Smallest to largest is 12, then 15, then 150.",
+        "ur": "چھوٹے سے بڑے کی درست ترتیب 12، 15، 150 ہے۔",
+        "sd": "ننڍي کان وڏي ترتيب 12، 15، 150 آهي."
+      }
+    },
+    {
+      "id": "math.l3.ratios.05.item.4",
+      "type": "matching",
+      "prompt": {
+        "en": "Match each question with its correct answer:",
+        "ur": "ہر سوال کو اس کے درست جواب سے ملائیں:",
+        "sd": "هر سوال کي ان جي صحيح جواب سان ملايو:"
+      },
+      "pairs": [
+        {
+          "id": "m1",
+          "left": {
+            "en": "If 3 kg of flour costs PKR 450, what does 1 kg cost?",
+            "ur": "اگر ۳ کلو آٹا ۴۵۰ روپے کا ہے تو ۱ کلو کی قیمت؟",
+            "sd": "جيڪڏهن ۳ ڪلو اٽو ۴۵۰ رپيا آهي ته ۱ ڪلو جي قيمت؟"
+          },
+          "right": {
+            "en": "150",
+            "ur": "150",
+            "sd": "150"
+          }
+        },
+        {
+          "id": "m2",
+          "left": {
+            "en": "A feed mix is 2 parts grain to 5 parts fodder. For 4 parts grain, how many parts fodder?",
+            "ur": "چارے کا تناسب ۲ حصے دانہ اور ۵ حصے بھوسہ۔ ۴ حصے دانے پر بھوسہ؟",
+            "sd": "۲ حصا داڻو ۽ ۵ حصا گاهه. ۴ حصن داڻي تي ڪيترو گاهه؟"
+          },
+          "right": {
+            "en": "10",
+            "ur": "10",
+            "sd": "10"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "en": "Solve the first expression, then match it.",
+          "ur": "پہلی عبارت حل کریں اور جواب سے ملائیں۔",
+          "sd": "پهريون سوال حل ڪري جواب سان ملايو."
+        },
+        {
+          "en": "450 ÷ 3 = 150.",
+          "ur": "۴۵۰ ÷ ۳ = ۱۵۰ روپے۔",
+          "sd": "۴۵۰ ÷ ۳ = ۱۵۰ رپيا."
+        }
+      ],
+      "explanationRight": {
+        "en": "Great matching! Both pairs are accurate.",
+        "ur": "شاباش! دونوں جوڑے بالکل درست ہیں۔",
+        "sd": "شاباس! ٻئي جوڙا بلڪل صحيح آهن."
+      },
+      "explanationWrong": {
+        "en": "Review: 450 ÷ 3 = 150. | Double both sides: 4 : 10.",
+        "ur": "جائزہ لیں: ۴۵۰ ÷ ۳ = ۱۵۰ روپے۔ | دونوں کو دگنا کریں: ۴ : ۱۰۔",
+        "sd": "جائزو وٺو: ۴۵۰ ÷ ۳ = ۱۵۰ رپيا. | ٻنهي کي ٻيڻو ڪريو: ۴ : ۱۰."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "math.l3.ratios.05.item.101",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "A mortar mix is 1 bag cement to 4 bags sand. For 3 bags cement, how many sand bags?",
+        "ur": "۱ بوری سیمنٹ کے ساتھ ۴ بوریاں ریت۔ ۳ بوری سیمنٹ کے لیے کتنی ریت؟",
+        "sd": "۱ ٻوري سيمينٽ سان ۴ ٻوريون واري. ۳ سيمينٽ لاءِ ڪيتري واري؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "7",
+            "ur": "7",
+            "sd": "7"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "9",
+            "ur": "9",
+            "sd": "9"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "12",
+            "ur": "12",
+            "sd": "12"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "16",
+            "ur": "16",
+            "sd": "16"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 3 × 4 = 12 bags of sand.",
+        "ur": "شاباش! ۳ × ۴ = ۱۲ بوریاں ریت۔",
+        "sd": "شاباس! ۳ × ۴ = ۱۲ ٻوريون واري."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 3 × 4 = 12 bags of sand.",
+        "ur": "دوبارہ دیکھیں۔ ۳ × ۴ = ۱۲ بوریاں ریت۔",
+        "sd": "وري ڏسو. ۳ × ۴ = ۱۲ ٻوريون واري."
+      }
+    },
+    {
+      "id": "math.l3.ratios.05.item.102",
+      "type": "numeric",
+      "prompt": {
+        "en": "2 cows drink 6 buckets of water. At this rate, 5 cows drink how many?",
+        "ur": "۲ گائیں ۶ بالٹیاں پانی پیتی ہیں۔ ۵ گائیں کتنی پئیں گی؟",
+        "sd": "۲ ڳئون ۶ بالٽيون پاڻي پيئن ٿيون. ۵ ڳئون ڪيتريون پيئنديون؟"
+      },
+      "answer": 15,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 1 cow drinks 3 buckets; 5 × 3 = 15.",
+        "ur": "بہترین! ۱ گائے ۳ بالٹیاں، ۵ × ۳ = ۱۵۔",
+        "sd": "تمام بهترين! ۱ ڳئون ۳ بالٽيون، ۵ × ۳ = ۱۵."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 1 cow drinks 3 buckets; 5 × 3 = 15.",
+        "ur": "طریقہ دیکھیں: ۱ گائے ۳ بالٹیاں، ۵ × ۳ = ۱۵۔",
+        "sd": "طريقو ڏسو: ۱ ڳئون ۳ بالٽيون، ۵ × ۳ = ۱۵."
+      }
+    },
+    {
+      "id": "math.l3.ratios.05.item.103",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "If 3 kg of flour costs PKR 450, what does 1 kg cost?",
+        "ur": "اگر ۳ کلو آٹا ۴۵۰ روپے کا ہے تو ۱ کلو کی قیمت؟",
+        "sd": "جيڪڏهن ۳ ڪلو اٽو ۴۵۰ رپيا آهي ته ۱ ڪلو جي قيمت؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "120",
+            "ur": "120",
+            "sd": "120"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "150",
+            "ur": "150",
+            "sd": "150"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "180",
+            "ur": "180",
+            "sd": "180"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "225",
+            "ur": "225",
+            "sd": "225"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 450 ÷ 3 = 150.",
+        "ur": "شاباش! ۴۵۰ ÷ ۳ = ۱۵۰ روپے۔",
+        "sd": "شاباس! ۴۵۰ ÷ ۳ = ۱۵۰ رپيا."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 450 ÷ 3 = 150.",
+        "ur": "دوبارہ دیکھیں۔ ۴۵۰ ÷ ۳ = ۱۵۰ روپے۔",
+        "sd": "وري ڏسو. ۴۵۰ ÷ ۳ = ۱۵۰ رپيا."
+      }
+    },
+    {
+      "id": "math.l3.ratios.05.item.104",
+      "type": "numeric",
+      "prompt": {
+        "en": "A feed mix is 2 parts grain to 5 parts fodder. For 4 parts grain, how many parts fodder?",
+        "ur": "چارے کا تناسب ۲ حصے دانہ اور ۵ حصے بھوسہ۔ ۴ حصے دانے پر بھوسہ؟",
+        "sd": "۲ حصا داڻو ۽ ۵ حصا گاهه. ۴ حصن داڻي تي ڪيترو گاهه؟"
+      },
+      "answer": 10,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! Double both sides: 4 : 10.",
+        "ur": "بہترین! دونوں کو دگنا کریں: ۴ : ۱۰۔",
+        "sd": "تمام بهترين! ٻنهي کي ٻيڻو ڪريو: ۴ : ۱۰."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: Double both sides: 4 : 10.",
+        "ur": "طریقہ دیکھیں: دونوں کو دگنا کریں: ۴ : ۱۰۔",
+        "sd": "طريقو ڏسو: ٻنهي کي ٻيڻو ڪريو: ۴ : ۱۰."
+      }
+    },
+    {
+      "id": "math.l3.ratios.05.item.105",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "If 4 notebooks cost PKR 320, what do 2 notebooks cost?",
+        "ur": "۴ کاپیاں ۳۲۰ روپے کی ہوں تو ۲ کاپیاں کتنے کی؟",
+        "sd": "۴ ڪاپيون ۳۲۰ رپين جون هجن ته ۲ ڪاپيون ڪيتري جون؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "80",
+            "ur": "80",
+            "sd": "80"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "120",
+            "ur": "120",
+            "sd": "120"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "160",
+            "ur": "160",
+            "sd": "160"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "240",
+            "ur": "240",
+            "sd": "240"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! Half the quantity costs half: 320 ÷ 2 = 160.",
+        "ur": "شاباش! نصف مقدار کی قیمت نصف یعنی ۱۶۰ روپے۔",
+        "sd": "شاباس! اڌ مقدار جي قيمت اڌ يعني ۱۶۰ رپيا."
+      },
+      "explanationWrong": {
+        "en": "Not quite. Half the quantity costs half: 320 ÷ 2 = 160.",
+        "ur": "دوبارہ دیکھیں۔ نصف مقدار کی قیمت نصف یعنی ۱۶۰ روپے۔",
+        "sd": "وري ڏسو. اڌ مقدار جي قيمت اڌ يعني ۱۶۰ رپيا."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review This Step Simply",
+      "ur": "آئیے اس تصور کو سادہ انداز میں دہرائیں",
+      "sd": "اچو ته هن تصور کي سادي طريقي سان دهرايون"
+    },
+    "explanation": {
+      "en": "A ratio compares two quantities, like 1 : 3 (1 part cement to 3 parts sand). To double the mix, multiply BOTH parts by 2 → 2 : 6.",
+      "ur": "نسبت دو مقداروں کا موازنہ ہے، جیسے ۱ : ۳ (۱ حصہ سیمنٹ اور ۳ حصے ریت)۔ دگنا کرنے کے لیے دونوں کو ۲ سے ضرب دیں → ۲ : ۶۔",
+      "sd": "نسبت ٻن مقدارن جي ڀيٽ آهي، جهڙوڪ ۱ : ۳. ٻيڻو ڪرڻ لاءِ ٻنهي کي ۲ سان ضرب ڏيو → ۲ : ۶."
+    },
+    "example": {
+      "en": "3 × 4 = 12 bags of sand.",
+      "ur": "۳ × ۴ = ۱۲ بوریاں ریت۔",
+      "sd": "۳ × ۴ = ۱۲ ٻوريون واري."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livestock"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "pbs-ag-census-2024-country"
+  ]
+}

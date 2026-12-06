@@ -1,0 +1,646 @@
+{
+  "id": "agri.l1.livestock.04",
+  "subject": "agriculture",
+  "level": "L1",
+  "order": 4,
+  "prerequisites": [
+    "agri.l1.seasons.01"
+  ],
+  "skills": [
+    "agri.livestock_care"
+  ],
+  "title": {
+    "en": "Livestock Care Basics: Feed, Water, Shade & Calling a Vet",
+    "ur": "مویشیوں کی بنیادی دیکھ بھال: چارہ، صاف پانی، سایہ اور ویٹ ڈاکٹر",
+    "sd": "مال مويشين جي سار سنڀال: چارو، صاف پاڻي، ڇانو ۽ ويٽ ڊاڪٽر"
+  },
+  "objective": {
+    "en": "Apply daily care fundamentals (clean water, shade, balanced fodder, hygiene) and recognise when to call a Veterinary Officer — without ever guessing drug dosages.",
+    "ur": "مویشیوں کے لیے صاف پانی، سایہ، متوازن چارہ اور صفائی کے اصول اپنانا اور جاننا کہ ویٹرنری ڈاکٹر کو کب بلانا ہے — بغیر خود سے دوا کی مقدار بتائے۔",
+    "sd": "مال مويشين لاءِ صاف پاڻي، ڇانو، متوازن چارو ۽ صفائيءَ جا اصول سکڻ ۽ ڄاڻڻ ته ويٽرنري ڊاڪٽر کي ڪڏهن سڏجي."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Livestock Care Basics: Feed, Water, Shade & Calling a Vet",
+        "ur": "مویشیوں کی بنیادی دیکھ بھال: چارہ، صاف پانی، سایہ اور ویٹ ڈاکٹر",
+        "sd": "مال مويشين جي سار سنڀال: چارو، صاف پاڻي، ڇانو ۽ ويٽ ڊاڪٽر"
+      },
+      "body": {
+        "en": "Healthy cattle, buffaloes, sheep, and goats need four daily essentials: clean fresh drinking water, balanced green and dry fodder, cool shade in Pakistan's hot summers, and a dry clean shelter. Never give unprescribed medicines or guess injection dosages — if an animal stops eating, bloats, has fever, or cannot stand, call your local Civil Veterinary Hospital or Livestock Officer immediately.",
+        "ur": "صحت مند گائے، بھینس، بھیڑ اور بکریوں کو روزانہ چار چیزیں درکار ہیں: صاف تازہ پانی، متوازن سبز و خشک چارہ، گرمیوں میں ٹھنڈا سایہ اور صاف خشک باڑہ۔ خود سے دوائی یا ٹیکے کی مقدار ہرگز تجویز نہ کریں — اگر جانور چارہ چھوڑ دے، پیٹ پھولے، بخار ہو یا اٹھ نہ سکے تو فوراً قریبی ویٹرنری اسپتال یا لائیو اسٹاک افسر کو بلائیں۔",
+        "sd": "صحت مند ڳئون، مينهن ۽ ٻڪرين کي روزانو چار شيون گهرجن: صاف تازو پاڻي، متوازن چارو، اونهاري ۾ ڇانو ۽ صاف سڪل واڙو. پنهنجي مرضيءَ سان دوا يا سئي جي مقدار هرگز نه ڏيو — بيماريءَ جي صورت ۾ فوري ويٽرنري ڊاڪٽر کي سڏيو."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Key Visual Summary",
+        "ur": "اہم تصویری خلاصہ",
+        "sd": "اهم تصويري خلاصو"
+      },
+      "visual": "💧 Clean Water · 🌿 Balanced Fodder · 🌳 Summer Shade · 🩺 Call Vet for Illness (NO self-dosing)",
+      "caption": {
+        "en": "Vaccination schedules and treatments must always come from a qualified Veterinary Officer.",
+        "ur": "ویکسینیشن شیڈول اور علاج ہمیشہ مستند ویٹرنری افسر کے مشورے سے کروائیں۔",
+        "sd": "ويڪسينيشن ۽ علاج هميشه مستند ويٽرنري ڊاڪٽر جي مشوري سان ڪرايو."
+      }
+    },
+    {
+      "type": "district_fact",
+      "heading": {
+        "en": "In Your District",
+        "ur": "آپ کے ضلع میں",
+        "sd": "اوهان جي ضلعي ۾"
+      },
+      "factCategory": "livestock",
+      "intro": {
+        "en": "Official 2024–25 PBS Agricultural Census livestock counts in your district:",
+        "ur": "پی بی ایس زرعی مردم شماری ۲۰۲۴-۲۵ کے مطابق آپ کے ضلع میں مویشی:",
+        "sd": "پي بي ايس زرعي مردم شماري ۲۰۲۴-۲۵ موجب اوهان جي ضلعي ۾ مال مويشي:"
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Heat Stress Check in June",
+      "ur": "مثال: جون کی گرمی میں بھینس کی دیکھ بھال",
+      "sd": "مثال: جون جي گرميءَ ۾ مينهن جي سار سنڀال"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Provide shade and fresh cool water",
+          "ur": "سایہ اور تازہ ٹھنڈا پانی فراہم کریں",
+          "sd": "ڇانو ۽ تازو ٿڌو پاڻي ڏيو"
+        },
+        "calculationOrNote": {
+          "en": "Buffaloes overheat quickly in direct midday sun and lose milk yield.",
+          "ur": "تیز دھوپ میں بھینسیں جلد گرمی کا شکار ہوتی ہیں اور دودھ کم ہو جاتا ہے۔",
+          "sd": "تيز اس ۾ مينهن جلدي گرميءَ جو شکار ٿين ٿيون ۽ کير گهٽجي ٿو."
+        },
+        "result": {
+          "en": "Cooler animal, steadier milk",
+          "ur": "جانور محفوظ اور دودھ برقرار",
+          "sd": "جانور محفوظ ۽ کير برقرار"
+        }
+      },
+      {
+        "prompt": {
+          "en": "What if the animal refuses fodder and breathes rapidly?",
+          "ur": "اگر جانور چارہ چھوڑ دے اور تیز سانس لے؟",
+          "sd": "جيڪڏهن جانور چارو ڇڏي ۽ تيز ساهه کڻي؟"
+        },
+        "calculationOrNote": {
+          "en": "Do not pour home mixtures or guess medicine doses.",
+          "ur": "خود سے ٹوٹکے یا اندازے سے دوا ہرگز نہ دیں۔",
+          "sd": "اندازي سان دوا هرگز نه ڏيو."
+        },
+        "result": {
+          "en": "Call local Veterinary Officer",
+          "ur": "فوراً ویٹرنری ڈاکٹر کو بلائیں",
+          "sd": "فوري ويٽرنري ڊاڪٽر کي سڏيو"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "agri.l1.livestock.04.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which four daily basics keep livestock healthy?",
+        "ur": "کون سی چار روزمرہ بنیادی چیزیں مویشیوں کو صحت مند رکھتی ہیں؟",
+        "sd": "ڪهڙيون چار روزمره شيون مال مويشين کي صحت مند رکن ٿيون؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Clean water, balanced fodder, summer shade, and a clean dry shelter",
+            "ur": "صاف پانی، متوازن چارہ، سایہ اور صاف خشک باڑہ",
+            "sd": "صاف پاڻي، متوازن چارو، ڇانو ۽ صاف سڪل واڙو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Dirty stagnant water only",
+            "ur": "صرف گندا کھڑا پانی",
+            "sd": "رڳو گندو بيٺل پاڻي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Direct midday sun with no shelter",
+            "ur": "بغیر سائے کے تیز دھوپ",
+            "sd": "بنا ڇانو تيز اس"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Think of comfort, hydration, and hygiene.",
+          "ur": "پانی، خوراک، سایہ اور صفائی یاد کریں۔",
+          "sd": "پاڻي، خوراڪ، ڇانو ۽ صفائي ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Clean water, fodder, shade, and hygiene prevent most avoidable stress.",
+        "ur": "صاف پانی، چارہ، سایہ اور صفائی بنیادی ضروریات ہیں۔",
+        "sd": "صاف پاڻي، چارو، ڇانو ۽ صفائي بنيادي ضرورتون آهن."
+      },
+      "explanationWrong": {
+        "en": "Clean water, fodder, shade, and hygiene prevent most avoidable stress.",
+        "ur": "صاف پانی، چارہ، سایہ اور صفائی بنیادی ضروریات ہیں۔",
+        "sd": "صاف پاڻي، چارو، ڇانو ۽ صفائي بنيادي ضرورتون آهن."
+      }
+    },
+    {
+      "id": "agri.l1.livestock.04.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "If a cow or buffalo stops eating, bloats, or cannot stand, what should you do?",
+        "ur": "اگر گائے یا بھینس چارہ چھوڑ دے، پیٹ پھولے یا اٹھ نہ سکے تو کیا کریں؟",
+        "sd": "جيڪڏهن ڳئون يا مينهن چارو ڇڏي، پيٽ ڦوڪجي يا اٿي نه سگهي ته ڇا ڪريو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Guess an antibiotic dose from a neighbour",
+            "ur": "پڑوسی کے اندازے سے دوا دے دیں",
+            "sd": "پاڙيسريءَ جي اندازي سان دوا ڏيو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Call the nearest Civil Veterinary Hospital / Veterinary Officer immediately",
+            "ur": "فوراً قریبی سرکاری ویٹرنری اسپتال یا ویٹ ڈاکٹر کو بلائیں",
+            "sd": "فوري ويجھي سرڪاري ويٽرنري اسپتال يا ڊاڪٽر کي سڏيو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Wait one full week",
+            "ur": "پورا ہفتہ انتظار کریں",
+            "sd": "سڄو هفتو انتظار ڪريو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Downer or bloated animals are urgent vet emergencies.",
+          "ur": "یہ ہنگامی حالت ہے؛ فوراً ویٹ ڈاکٹر کو بلائیں۔",
+          "sd": "هي ايمرجنسي آهي؛ فوري ويٽرنري ڊاڪٽر سڏيو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Prompt veterinary care saves animals; never self-dose medicines.",
+        "ur": "بروقت ویٹرنری علاج جانور کی جان بچاتا ہے۔",
+        "sd": "بروقت ويٽرنري علاج جانور بچائي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Prompt veterinary care saves animals; never self-dose medicines.",
+        "ur": "بروقت ویٹرنری علاج جانور کی جان بچاتا ہے۔",
+        "sd": "بروقت ويٽرنري علاج جانور بچائي ٿو."
+      }
+    },
+    {
+      "id": "agri.l1.livestock.04.p3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why should livestock drinking troughs be scrubbed regularly?",
+        "ur": "مویشیوں کے پانی کی کھرلی باقاعدگی سے صاف کرنا کیوں ضروری ہے؟",
+        "sd": "مال جي پاڻيءَ جي حوضي باقاعدگيءَ سان صاف ڪرڻ ڇو ضروري آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "To prevent algae, dirt, and waterborne illness",
+            "ur": "کائی، گندگی اور پانی کی بیماریوں سے بچاؤ کے لیے",
+            "sd": "گندگي ۽ پاڻيءَ جي بيمارين کان بچاءُ لاءِ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "To make the trough heavier",
+            "ur": "کھرلی بھاری کرنے کے لیے",
+            "sd": "حوضي ڳري ڪرڻ لاءِ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Animals prefer muddy water",
+            "ur": "جانور گندا پانی پسند کرتے ہیں",
+            "sd": "جانور گندو پاڻي پسند ڪن ٿا"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Clean water keeps digestion and milk safe.",
+          "ur": "صاف پانی ہاضمے اور دودھ کے لیے ضروری ہے۔",
+          "sd": "صاف پاڻي صحت ۽ کير لاءِ ضروري آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Clean troughs reduce infection and encourage animals to drink enough water.",
+        "ur": "صاف کھرلی سے جانور بیماریوں سے محفوظ رہتے ہیں۔",
+        "sd": "صاف پاڻيءَ سان جانور بيمارين کان محفوظ رهن ٿا."
+      },
+      "explanationWrong": {
+        "en": "Clean troughs reduce infection and encourage animals to drink enough water.",
+        "ur": "صاف کھرلی سے جانور بیماریوں سے محفوظ رہتے ہیں۔",
+        "sd": "صاف پاڻيءَ سان جانور بيمارين کان محفوظ رهن ٿا."
+      }
+    },
+    {
+      "id": "agri.l1.livestock.04.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort into 'Good Livestock Care' vs 'Unsafe Practice':",
+        "ur": "'بہتر دیکھ بھال' اور 'غیر محفوظ عمل' الگ کریں:",
+        "sd": "'سٺي سار سنڀال' ۽ 'غير محفوظ عمل' الڳ ڪريو:"
+      },
+      "buckets": [
+        {
+          "id": "good",
+          "label": {
+            "en": "Good Care",
+            "ur": "بہتر دیکھ بھال",
+            "sd": "سٺي سار سنڀال"
+          }
+        },
+        {
+          "id": "unsafe",
+          "label": {
+            "en": "Unsafe Practice",
+            "ur": "غیر محفوظ عمل",
+            "sd": "غير محفوظ عمل"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Provide summer shade & fresh water",
+            "ur": "گرمی میں سایہ اور تازہ پانی",
+            "sd": "اونهاري ۾ ڇانو ۽ تازو پاڻي"
+          },
+          "bucketId": "good"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Call Vet Officer for sick animal",
+            "ur": "بیمار جانور کے لیے ویٹ ڈاکٹر بلانا",
+            "sd": "بيمار جانور لاءِ ويٽ ڊاڪٽر سڏڻ"
+          },
+          "bucketId": "good"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "Guessing injection dosage yourself",
+            "ur": "خود سے ٹیکے کی مقدار کا اندازہ",
+            "sd": "پاڻمرادو سئي جي مقدار جو اندازو"
+          },
+          "bucketId": "unsafe"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "Leaving shed muddy for weeks",
+            "ur": "ہفتوں باڑہ کیچڑ میں چھوڑنا",
+            "sd": "هفتن تائين واڙو گندو ڇڏڻ"
+          },
+          "bucketId": "unsafe"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Think carefully about the main rule from the explanation.",
+          "ur": "وضاحت میں بیان کردہ بنیادی اصول یاد کریں۔",
+          "sd": "وضاحت ۾ ڏنل بنيادي اصول ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Shade, water, and qualified vet care protect herds; self-dosing and muddy sheds cause harm.",
+        "ur": "سایہ، صاف پانی اور ویٹ ڈاکٹر محفوظ ہیں؛ خود سے دوا اور گندگی خطرناک۔",
+        "sd": "ڇانو، پاڻي ۽ ويٽ ڊاڪٽر محفوظ آهن؛ پاڻمرادو دوا خطرناڪ."
+      },
+      "explanationWrong": {
+        "en": "Shade, water, and qualified vet care protect herds; self-dosing and muddy sheds cause harm.",
+        "ur": "سایہ، صاف پانی اور ویٹ ڈاکٹر محفوظ ہیں؛ خود سے دوا اور گندگی خطرناک۔",
+        "sd": "ڇانو، پاڻي ۽ ويٽ ڊاڪٽر محفوظ آهن؛ پاڻمرادو دوا خطرناڪ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "agri.l1.livestock.04.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "If a cow or buffalo stops eating, bloats, or cannot stand, what should you do?",
+        "ur": "اگر گائے یا بھینس چارہ چھوڑ دے، پیٹ پھولے یا اٹھ نہ سکے تو کیا کریں؟",
+        "sd": "جيڪڏهن ڳئون يا مينهن چارو ڇڏي، پيٽ ڦوڪجي يا اٿي نه سگهي ته ڇا ڪريو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Guess an antibiotic dose from a neighbour",
+            "ur": "پڑوسی کے اندازے سے دوا دے دیں",
+            "sd": "پاڙيسريءَ جي اندازي سان دوا ڏيو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Call the nearest Civil Veterinary Hospital / Veterinary Officer immediately",
+            "ur": "فوراً قریبی سرکاری ویٹرنری اسپتال یا ویٹ ڈاکٹر کو بلائیں",
+            "sd": "فوري ويجھي سرڪاري ويٽرنري اسپتال يا ڊاڪٽر کي سڏيو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Wait one full week",
+            "ur": "پورا ہفتہ انتظار کریں",
+            "sd": "سڄو هفتو انتظار ڪريو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Downer or bloated animals are urgent vet emergencies.",
+          "ur": "یہ ہنگامی حالت ہے؛ فوراً ویٹ ڈاکٹر کو بلائیں۔",
+          "sd": "هي ايمرجنسي آهي؛ فوري ويٽرنري ڊاڪٽر سڏيو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Prompt veterinary care saves animals; never self-dose medicines.",
+        "ur": "بروقت ویٹرنری علاج جانور کی جان بچاتا ہے۔",
+        "sd": "بروقت ويٽرنري علاج جانور بچائي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Prompt veterinary care saves animals; never self-dose medicines.",
+        "ur": "بروقت ویٹرنری علاج جانور کی جان بچاتا ہے۔",
+        "sd": "بروقت ويٽرنري علاج جانور بچائي ٿو."
+      }
+    },
+    {
+      "id": "agri.l1.livestock.04.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why should livestock drinking troughs be scrubbed regularly?",
+        "ur": "مویشیوں کے پانی کی کھرلی باقاعدگی سے صاف کرنا کیوں ضروری ہے؟",
+        "sd": "مال جي پاڻيءَ جي حوضي باقاعدگيءَ سان صاف ڪرڻ ڇو ضروري آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "To prevent algae, dirt, and waterborne illness",
+            "ur": "کائی، گندگی اور پانی کی بیماریوں سے بچاؤ کے لیے",
+            "sd": "گندگي ۽ پاڻيءَ جي بيمارين کان بچاءُ لاءِ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "To make the trough heavier",
+            "ur": "کھرلی بھاری کرنے کے لیے",
+            "sd": "حوضي ڳري ڪرڻ لاءِ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Animals prefer muddy water",
+            "ur": "جانور گندا پانی پسند کرتے ہیں",
+            "sd": "جانور گندو پاڻي پسند ڪن ٿا"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Clean water keeps digestion and milk safe.",
+          "ur": "صاف پانی ہاضمے اور دودھ کے لیے ضروری ہے۔",
+          "sd": "صاف پاڻي صحت ۽ کير لاءِ ضروري آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Clean troughs reduce infection and encourage animals to drink enough water.",
+        "ur": "صاف کھرلی سے جانور بیماریوں سے محفوظ رہتے ہیں۔",
+        "sd": "صاف پاڻيءَ سان جانور بيمارين کان محفوظ رهن ٿا."
+      },
+      "explanationWrong": {
+        "en": "Clean troughs reduce infection and encourage animals to drink enough water.",
+        "ur": "صاف کھرلی سے جانور بیماریوں سے محفوظ رہتے ہیں۔",
+        "sd": "صاف پاڻيءَ سان جانور بيمارين کان محفوظ رهن ٿا."
+      }
+    },
+    {
+      "id": "agri.l1.livestock.04.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why is keeping the animal shed dry and removing dung daily helpful?",
+        "ur": "باڑہ خشک رکھنا اور گوبر روزانہ صاف کرنا کیوں مفید ہے؟",
+        "sd": "واڙو سڪل رکڻ ۽ ڇيڻو روز صاف ڪرڻ ڇو مفيد آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "It stops animals from sleeping",
+            "ur": "جانور سوتے نہیں",
+            "sd": "جانور سمهن نٿا"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "It reduces flies, hoof infections, and udder problems",
+            "ur": "اس سے مکھیاں، کھر اور تھن کی بیماریاں کم ہوتی ہیں",
+            "sd": "ان سان مکيون، کُرن ۽ ٿڻن جون بيماريون گهٽجن ٿيون"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "It wastes time",
+            "ur": "وقت ضائع ہوتا ہے",
+            "sd": "وقت ضايع ٿئي ٿو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Wet dirty floors cause hoof rot and mastitis.",
+          "ur": "گندے گیلے فرش سے بیماریاں پھیلتی ہیں۔",
+          "sd": "گندي آلي فرش سان بيماريون پکڙجن ٿيون."
+        }
+      ],
+      "explanationRight": {
+        "en": "Clean, dry bedding protects hooves and milk hygiene.",
+        "ur": "صاف خشک باڑہ کھر اور دودھ دونوں کی حفاظت کرتا ہے۔",
+        "sd": "صاف سڪل واڙو جانورن ۽ کير جي حفاظت ڪري ٿو."
+      },
+      "explanationWrong": {
+        "en": "Clean, dry bedding protects hooves and milk hygiene.",
+        "ur": "صاف خشک باڑہ کھر اور دودھ دونوں کی حفاظت کرتا ہے۔",
+        "sd": "صاف سڪل واڙو جانورن ۽ کير جي حفاظت ڪري ٿو."
+      }
+    },
+    {
+      "id": "agri.l1.livestock.04.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Who should set the vaccination schedule for your herd?",
+        "ur": "آپ کے مویشیوں کی ویکسینیشن کا شیڈول کون طے کرے گا؟",
+        "sd": "اوهان جي مال جي ويڪسينيشن جو شيڊول ڪير طئي ڪندو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Your provincial Livestock Department / Veterinary Officer",
+            "ur": "صوبائی محکمہ لائیو اسٹاک یا ویٹرنری افسر",
+            "sd": "صوبائي لائيو اسٽاڪ کاتو يا ويٽرنري آفيسر"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "An online guess",
+            "ur": "انٹرنیٹ کا اندازہ",
+            "sd": "انٽرنيٽ جو اندازو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "No one ever needs vaccines",
+            "ur": "ویکسین کی ضرورت نہیں",
+            "sd": "ويڪسين جي ضرورت ناهي"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Government Livestock Departments run seasonal FMD/HS drives.",
+          "ur": "محکمہ لائیو اسٹاک موسمی ویکسینیشن مہم چلاتا ہے۔",
+          "sd": "لائيو اسٽاڪ کاتو موسمي ويڪسينيشن هلائي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Follow your local Livestock Department's official vaccination calendar.",
+        "ur": "محکمہ لائیو اسٹاک کے مستند شیڈول پر عمل کریں۔",
+        "sd": "لائيو اسٽاڪ کاتي جي شيڊول تي عمل ڪريو."
+      },
+      "explanationWrong": {
+        "en": "Follow your local Livestock Department's official vaccination calendar.",
+        "ur": "محکمہ لائیو اسٹاک کے مستند شیڈول پر عمل کریں۔",
+        "sd": "لائيو اسٽاڪ کاتي جي شيڊول تي عمل ڪريو."
+      }
+    },
+    {
+      "id": "agri.l1.livestock.04.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What should you do before milking a cow or buffalo?",
+        "ur": "گائے یا بھینس کا دودھ دوہنے سے پہلے کیا کرنا چاہیے؟",
+        "sd": "ڳئون يا مينهن جو کير ڏهڻ کان اڳ ڇا ڪرڻ گهرجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Use a dusty unwashed bucket",
+            "ur": "گندی بالٹی استعمال کریں",
+            "sd": "گندي بالٽي استعمال ڪريو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Wash your hands, clean the udder gently, and use a clean steel bucket",
+            "ur": "ہاتھ دھوئیں، تھن صاف کریں اور صاف اسٹیل کی بالٹی استعمال کریں",
+            "sd": "هٿ ڌوئو، ٿڻ صاف ڪريو ۽ صاف بالٽي استعمال ڪريو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Skip handwashing",
+            "ur": "ہاتھ نہ دھوئیں",
+            "sd": "هٿ نه ڌوئو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Clean milking keeps milk fresh longer.",
+          "ur": "صفائی سے دودھ دیر تک خراب نہیں ہوتا۔",
+          "sd": "صفائيءَ سان کير دير تائين خراب نٿو ٿئي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Clean hands, clean udder, and clean vessels protect family health and milk quality.",
+        "ur": "صفائی سے دودھ محفوظ اور معیاری رہتا ہے۔",
+        "sd": "صفائيءَ سان کير محفوظ ۽ معياري رهي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Clean hands, clean udder, and clean vessels protect family health and milk quality.",
+        "ur": "صفائی سے دودھ محفوظ اور معیاری رہتا ہے۔",
+        "sd": "صفائيءَ سان کير محفوظ ۽ معياري رهي ٿو."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review the Core Idea",
+      "ur": "آئیے بنیادی بات دہرائیں",
+      "sd": "اچو ته بنيادي ڳالهه دهرايون"
+    },
+    "explanation": {
+      "en": "Healthy cattle, buffaloes, sheep, and goats need four daily essentials: clean fresh drinking water, balanced green and dry fodder, cool shade in Pakistan's hot summers, and a dry clean shelter. Never give unprescribed medicines or guess injection dosages — if an animal stops eating, bloats, has fever, or cannot stand, call your local Civil Veterinary Hospital or Livestock Officer immediately.",
+      "ur": "صحت مند گائے، بھینس، بھیڑ اور بکریوں کو روزانہ چار چیزیں درکار ہیں: صاف تازہ پانی، متوازن سبز و خشک چارہ، گرمیوں میں ٹھنڈا سایہ اور صاف خشک باڑہ۔ خود سے دوائی یا ٹیکے کی مقدار ہرگز تجویز نہ کریں — اگر جانور چارہ چھوڑ دے، پیٹ پھولے، بخار ہو یا اٹھ نہ سکے تو فوراً قریبی ویٹرنری اسپتال یا لائیو اسٹاک افسر کو بلائیں۔",
+      "sd": "صحت مند ڳئون، مينهن ۽ ٻڪرين کي روزانو چار شيون گهرجن: صاف تازو پاڻي، متوازن چارو، اونهاري ۾ ڇانو ۽ صاف سڪل واڙو. پنهنجي مرضيءَ سان دوا يا سئي جي مقدار هرگز نه ڏيو — بيماريءَ جي صورت ۾ فوري ويٽرنري ڊاڪٽر کي سڏيو."
+    },
+    "example": {
+      "en": "Vaccination schedules and treatments must always come from a qualified Veterinary Officer.",
+      "ur": "ویکسینیشن شیڈول اور علاج ہمیشہ مستند ویٹرنری افسر کے مشورے سے کروائیں۔",
+      "sd": "ويڪسينيشن ۽ علاج هميشه مستند ويٽرنري ڊاڪٽر جي مشوري سان ڪرايو."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livestock"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "pbs-ag-census-2024-country",
+    "Provincial Livestock & Dairy Development Department Extension Guide (Pakistan)"
+  ]
+}

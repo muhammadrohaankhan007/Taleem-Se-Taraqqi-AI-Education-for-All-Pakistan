@@ -1,0 +1,607 @@
+{
+  "id": "math.l3.area.06",
+  "subject": "math",
+  "level": "L3",
+  "order": 6,
+  "prerequisites": [
+    "math.l2.multiplication.02"
+  ],
+  "skills": [
+    "math.geometry.area_perimeter"
+  ],
+  "title": {
+    "en": "Perimeter & Area of Rectangular Plots",
+    "ur": "مستطیل کھیت کا احاطہ اور رقبہ",
+    "sd": "چورس ۽ مستطيل ٻنيءَ جو گهيرو ۽ ايراضي"
+  },
+  "objective": {
+    "en": "Calculate perimeter (fencing length) and area (surface size) of rectangular fields.",
+    "ur": "مستطیل کھیت یا کمرے کا احاطہ (باڑ کی لمبائی) اور رقبہ نکالنا۔",
+    "sd": "مستطيل ٻنيءَ يا ڪمري جو گهيرو ۽ ايراضي ڪڍڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Perimeter & Area of Rectangular Plots",
+        "ur": "مستطیل کھیت کا احاطہ اور رقبہ",
+        "sd": "چورس ۽ مستطيل ٻنيءَ جو گهيرو ۽ ايراضي"
+      },
+      "body": {
+        "en": "Perimeter = 2 × (Length + Width) — used for fencing or walls. Area = Length × Width — used for flooring, plots, and land.",
+        "ur": "احاطہ = ۲ × (لمبائی + چوڑائی) — باڑ یا دیوار کے لیے۔ رقبہ = لمبائی × چوڑائی — زمین یا فرش کے لیے۔",
+        "sd": "گهيرو = ۲ × (ڊيگهه + ويڪر). ايراضي = ڊيگهه × ويڪر."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Visual Guide",
+        "ur": "تصویری رہنمائی",
+        "sd": "تصويري رهنمائي"
+      },
+      "visual": "Length = 20 m, Width = 10 m  →  Area = 200 sq m · Perimeter = 60 m",
+      "caption": {
+        "en": "Area is always measured in square units (sq m or sq ft).",
+        "ur": "رقبہ ہمیشہ مربع اکائی (مربع میٹر یا مربع فٹ) میں ہوتا ہے۔",
+        "sd": "ايراضي هميشه چورس اڪائي (چورس ميٽر يا فوٽ) ۾ هوندي آهي."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: A 30 m × 20 m Garden Plot",
+      "ur": "مثال: ۳۰ میٹر × ۲۰ میٹر پلاٹ",
+      "sd": "مثال: ۳۰ ميٽر × ۲۰ ميٽر پلاٽ"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Compute Area",
+          "ur": "رقبہ نکالیں",
+          "sd": "ايراضي ڪڍو"
+        },
+        "calculationOrNote": {
+          "en": "30 × 20 = 600",
+          "ur": "۳۰ × ۲۰ = ۶۰۰",
+          "sd": "600"
+        },
+        "result": {
+          "en": "600 sq m",
+          "ur": "۶۰۰ مربع میٹر",
+          "sd": "600 sq m"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Compute Perimeter",
+          "ur": "احاطہ نکالیں",
+          "sd": "گهيرو ڪڍو"
+        },
+        "calculationOrNote": {
+          "en": "2 × (30 + 20) = 100",
+          "ur": "۲ × (۳۰ + ۲۰) = ۱۰۰",
+          "sd": "100"
+        },
+        "result": {
+          "en": "100 m fencing",
+          "ur": "۱۰۰ میٹر باڑ",
+          "sd": "100 m"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "math.l3.area.06.item.1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Area of a room 12 ft long and 10 ft wide (sq ft)?",
+        "ur": "۱۲ فٹ لمبے اور ۱۰ فٹ چوڑے کمرے کا رقبہ (مربع فٹ)؟",
+        "sd": "۱۲ فوٽ ڊگهي ۽ ۱۰ فوٽ ويڪري ڪمري جي ايراضي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "22",
+            "ur": "22",
+            "sd": "22"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "44",
+            "ur": "44",
+            "sd": "44"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "120",
+            "ur": "120",
+            "sd": "120"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "220",
+            "ur": "220",
+            "sd": "220"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! Area = 12 × 10 = 120 sq ft.",
+        "ur": "شاباش! رقبہ = ۱۲ × ۱۰ = ۱۲۰ مربع فٹ۔",
+        "sd": "شاباس! ايراضي = ۱۲ × ۱۰ = ۱۲۰ چورس فوٽ."
+      },
+      "explanationWrong": {
+        "en": "Not quite. Area = 12 × 10 = 120 sq ft.",
+        "ur": "دوبارہ دیکھیں۔ رقبہ = ۱۲ × ۱۰ = ۱۲۰ مربع فٹ۔",
+        "sd": "وري ڏسو. ايراضي = ۱۲ × ۱۰ = ۱۲۰ چورس فوٽ."
+      }
+    },
+    {
+      "id": "math.l3.area.06.item.2",
+      "type": "numeric",
+      "prompt": {
+        "en": "Perimeter of a pen 15 m long and 10 m wide (m)?",
+        "ur": "۱۵ میٹر لمبے اور ۱۰ میٹر چوڑے باڑے کا احاطہ (میٹر)؟",
+        "sd": "۱۵ ميٽر ڊگهي ۽ ۱۰ ميٽر ويڪري واڙي جو گهيرو؟"
+      },
+      "answer": 50,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 2 × (15 + 10) = 50 m.",
+        "ur": "بہترین! ۲ × (۱۵ + ۱۰) = ۵۰ میٹر۔",
+        "sd": "تمام بهترين! ۲ × (۱۵ + ۱۰) = ۵۰ ميٽر."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 2 × (15 + 10) = 50 m.",
+        "ur": "طریقہ دیکھیں: ۲ × (۱۵ + ۱۰) = ۵۰ میٹر۔",
+        "sd": "طريقو ڏسو: ۲ × (۱۵ + ۱۰) = ۵۰ ميٽر."
+      }
+    },
+    {
+      "id": "math.l3.area.06.item.3",
+      "type": "ordering",
+      "prompt": {
+        "en": "Arrange these values from smallest to largest:",
+        "ur": "ان اعداد کو سب سے چھوٹے سے بڑے کی ترتیب میں رکھیں:",
+        "sd": "هنن انگن کي ننڍي کان وڏي ترتيب ۾ رکو:"
+      },
+      "items": [
+        {
+          "id": "n2",
+          "label": {
+            "en": "81",
+            "ur": "81",
+            "sd": "81"
+          }
+        },
+        {
+          "id": "n3",
+          "label": {
+            "en": "120",
+            "ur": "120",
+            "sd": "120"
+          }
+        },
+        {
+          "id": "n1",
+          "label": {
+            "en": "50",
+            "ur": "50",
+            "sd": "50"
+          }
+        }
+      ],
+      "correctOrder": [
+        "n1",
+        "n2",
+        "n3"
+      ],
+      "hints": [
+        {
+          "en": "Start by finding the smallest number.",
+          "ur": "سب سے پہلے سب سے چھوٹا عدد تلاش کریں۔",
+          "sd": "سڀ کان اڳ ننڍو انگ ڳوليو."
+        },
+        {
+          "en": "50 is smaller than 81, which is smaller than 120.",
+          "ur": "50 عدد 81 سے چھوٹا ہے اور 81 عدد 120 سے چھوٹا ہے۔",
+          "sd": "50 انگ 81 کان ننڍو آهي ۽ 81 انگ 120 کان ننڍو آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct ascending order: 50 < 81 < 120.",
+        "ur": "درست ترتیب: 50 < 81 < 120۔",
+        "sd": "صحيح ترتيب: 50 < 81 < 120."
+      },
+      "explanationWrong": {
+        "en": "Smallest to largest is 50, then 81, then 120.",
+        "ur": "چھوٹے سے بڑے کی درست ترتیب 50، 81، 120 ہے۔",
+        "sd": "ننڍي کان وڏي ترتيب 50، 81، 120 آهي."
+      }
+    },
+    {
+      "id": "math.l3.area.06.item.4",
+      "type": "matching",
+      "prompt": {
+        "en": "Match each question with its correct answer:",
+        "ur": "ہر سوال کو اس کے درست جواب سے ملائیں:",
+        "sd": "هر سوال کي ان جي صحيح جواب سان ملايو:"
+      },
+      "pairs": [
+        {
+          "id": "m1",
+          "left": {
+            "en": "Area of a square plot with side 9 m (sq m)?",
+            "ur": "۹ میٹر ضلع والے مربع پلاٹ کا رقبہ؟",
+            "sd": "۹ ميٽر پاسي واري چورس پلاٽ جي ايراضي؟"
+          },
+          "right": {
+            "en": "81",
+            "ur": "81",
+            "sd": "81"
+          }
+        },
+        {
+          "id": "m2",
+          "left": {
+            "en": "Perimeter of a square field with side 25 m (m)?",
+            "ur": "۲۵ میٹر ضلع والے مربع کھیت کا احاطہ (میٹر)؟",
+            "sd": "۲۵ ميٽر پاسي واري چورس ٻنيءَ جو گهيرو؟"
+          },
+          "right": {
+            "en": "100",
+            "ur": "100",
+            "sd": "100"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "en": "Solve the first expression, then match it.",
+          "ur": "پہلی عبارت حل کریں اور جواب سے ملائیں۔",
+          "sd": "پهريون سوال حل ڪري جواب سان ملايو."
+        },
+        {
+          "en": "9 × 9 = 81 sq m.",
+          "ur": "۹ × ۹ = ۸۱ مربع میٹر۔",
+          "sd": "۹ × ۹ = ۸۱ چورس ميٽر."
+        }
+      ],
+      "explanationRight": {
+        "en": "Great matching! Both pairs are accurate.",
+        "ur": "شاباش! دونوں جوڑے بالکل درست ہیں۔",
+        "sd": "شاباس! ٻئي جوڙا بلڪل صحيح آهن."
+      },
+      "explanationWrong": {
+        "en": "Review: 9 × 9 = 81 sq m. | 4 × 25 = 100 m.",
+        "ur": "جائزہ لیں: ۹ × ۹ = ۸۱ مربع میٹر۔ | ۴ × ۲۵ = ۱۰۰ میٹر۔",
+        "sd": "جائزو وٺو: ۹ × ۹ = ۸۱ چورس ميٽر. | ۴ × ۲۵ = ۱۰۰ ميٽر."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "math.l3.area.06.item.101",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Area of a room 12 ft long and 10 ft wide (sq ft)?",
+        "ur": "۱۲ فٹ لمبے اور ۱۰ فٹ چوڑے کمرے کا رقبہ (مربع فٹ)؟",
+        "sd": "۱۲ فوٽ ڊگهي ۽ ۱۰ فوٽ ويڪري ڪمري جي ايراضي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "22",
+            "ur": "22",
+            "sd": "22"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "44",
+            "ur": "44",
+            "sd": "44"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "120",
+            "ur": "120",
+            "sd": "120"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "220",
+            "ur": "220",
+            "sd": "220"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! Area = 12 × 10 = 120 sq ft.",
+        "ur": "شاباش! رقبہ = ۱۲ × ۱۰ = ۱۲۰ مربع فٹ۔",
+        "sd": "شاباس! ايراضي = ۱۲ × ۱۰ = ۱۲۰ چورس فوٽ."
+      },
+      "explanationWrong": {
+        "en": "Not quite. Area = 12 × 10 = 120 sq ft.",
+        "ur": "دوبارہ دیکھیں۔ رقبہ = ۱۲ × ۱۰ = ۱۲۰ مربع فٹ۔",
+        "sd": "وري ڏسو. ايراضي = ۱۲ × ۱۰ = ۱۲۰ چورس فوٽ."
+      }
+    },
+    {
+      "id": "math.l3.area.06.item.102",
+      "type": "numeric",
+      "prompt": {
+        "en": "Perimeter of a pen 15 m long and 10 m wide (m)?",
+        "ur": "۱۵ میٹر لمبے اور ۱۰ میٹر چوڑے باڑے کا احاطہ (میٹر)؟",
+        "sd": "۱۵ ميٽر ڊگهي ۽ ۱۰ ميٽر ويڪري واڙي جو گهيرو؟"
+      },
+      "answer": 50,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 2 × (15 + 10) = 50 m.",
+        "ur": "بہترین! ۲ × (۱۵ + ۱۰) = ۵۰ میٹر۔",
+        "sd": "تمام بهترين! ۲ × (۱۵ + ۱۰) = ۵۰ ميٽر."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 2 × (15 + 10) = 50 m.",
+        "ur": "طریقہ دیکھیں: ۲ × (۱۵ + ۱۰) = ۵۰ میٹر۔",
+        "sd": "طريقو ڏسو: ۲ × (۱۵ + ۱۰) = ۵۰ ميٽر."
+      }
+    },
+    {
+      "id": "math.l3.area.06.item.103",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Area of a square plot with side 9 m (sq m)?",
+        "ur": "۹ میٹر ضلع والے مربع پلاٹ کا رقبہ؟",
+        "sd": "۹ ميٽر پاسي واري چورس پلاٽ جي ايراضي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "18",
+            "ur": "18",
+            "sd": "18"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "36",
+            "ur": "36",
+            "sd": "36"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "81",
+            "ur": "81",
+            "sd": "81"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "90",
+            "ur": "90",
+            "sd": "90"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 9 × 9 = 81 sq m.",
+        "ur": "شاباش! ۹ × ۹ = ۸۱ مربع میٹر۔",
+        "sd": "شاباس! ۹ × ۹ = ۸۱ چورس ميٽر."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 9 × 9 = 81 sq m.",
+        "ur": "دوبارہ دیکھیں۔ ۹ × ۹ = ۸۱ مربع میٹر۔",
+        "sd": "وري ڏسو. ۹ × ۹ = ۸۱ چورس ميٽر."
+      }
+    },
+    {
+      "id": "math.l3.area.06.item.104",
+      "type": "numeric",
+      "prompt": {
+        "en": "Perimeter of a square field with side 25 m (m)?",
+        "ur": "۲۵ میٹر ضلع والے مربع کھیت کا احاطہ (میٹر)؟",
+        "sd": "۲۵ ميٽر پاسي واري چورس ٻنيءَ جو گهيرو؟"
+      },
+      "answer": 100,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 4 × 25 = 100 m.",
+        "ur": "بہترین! ۴ × ۲۵ = ۱۰۰ میٹر۔",
+        "sd": "تمام بهترين! ۴ × ۲۵ = ۱۰۰ ميٽر."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 4 × 25 = 100 m.",
+        "ur": "طریقہ دیکھیں: ۴ × ۲۵ = ۱۰۰ میٹر۔",
+        "sd": "طريقو ڏسو: ۴ × ۲۵ = ۱۰۰ ميٽر."
+      }
+    },
+    {
+      "id": "math.l3.area.06.item.105",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Area of a field 50 m × 40 m (sq m)?",
+        "ur": "۵۰ میٹر × ۴۰ میٹر کھیت کا رقبہ؟",
+        "sd": "۵۰ ميٽر × ۴۰ ميٽر ٻنيءَ جي ايراضي؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "180",
+            "ur": "180",
+            "sd": "180"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "900",
+            "ur": "900",
+            "sd": "900"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "2000",
+            "ur": "2000",
+            "sd": "2000"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "2500",
+            "ur": "2500",
+            "sd": "2500"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 50 × 40 = 2000 sq m.",
+        "ur": "شاباش! ۵۰ × ۴۰ = ۲۰۰۰ مربع میٹر۔",
+        "sd": "شاباس! ۵۰ × ۴۰ = ۲۰۰۰ چورس ميٽر."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 50 × 40 = 2000 sq m.",
+        "ur": "دوبارہ دیکھیں۔ ۵۰ × ۴۰ = ۲۰۰۰ مربع میٹر۔",
+        "sd": "وري ڏسو. ۵۰ × ۴۰ = ۲۰۰۰ چورس ميٽر."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review This Step Simply",
+      "ur": "آئیے اس تصور کو سادہ انداز میں دہرائیں",
+      "sd": "اچو ته هن تصور کي سادي طريقي سان دهرايون"
+    },
+    "explanation": {
+      "en": "Perimeter = 2 × (Length + Width) — used for fencing or walls. Area = Length × Width — used for flooring, plots, and land.",
+      "ur": "احاطہ = ۲ × (لمبائی + چوڑائی) — باڑ یا دیوار کے لیے۔ رقبہ = لمبائی × چوڑائی — زمین یا فرش کے لیے۔",
+      "sd": "گهيرو = ۲ × (ڊيگهه + ويڪر). ايراضي = ڊيگهه × ويڪر."
+    },
+    "example": {
+      "en": "Area = 12 × 10 = 120 sq ft.",
+      "ur": "رقبہ = ۱۲ × ۱۰ = ۱۲۰ مربع فٹ۔",
+      "sd": "ايراضي = ۱۲ × ۱۰ = ۱۲۰ چورس فوٽ."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": []
+}

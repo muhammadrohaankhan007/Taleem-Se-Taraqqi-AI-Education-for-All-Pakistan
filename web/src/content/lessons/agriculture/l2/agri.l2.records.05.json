@@ -1,0 +1,631 @@
+{
+  "id": "agri.l2.records.05",
+  "subject": "agriculture",
+  "level": "L2",
+  "order": 5,
+  "prerequisites": [
+    "agri.l1.seasons.01"
+  ],
+  "skills": [
+    "agri.farm_records"
+  ],
+  "title": {
+    "en": "Simple Record-Keeping for a Small Farm",
+    "ur": "چھوٹے فارم کا سادہ حساب کتاب اور ریکارڈ",
+    "sd": "ننڍي فارم جو سادو حساب ڪتاب ۽ رڪارڊ"
+  },
+  "objective": {
+    "en": "Write down dates, input expenses, irrigation turns, and harvest weights in a simple farm notebook.",
+    "ur": "سادہ کھاتے میں بوائی کی تاریخ، اخراجات، پانی کی باری اور پیداوار کا وزن درج کرنا۔",
+    "sd": "سادي کاتي ۾ پوکائيءَ جي تاريخ، خرچ، پاڻيءَ جي واري ۽ پيداوار جو وزن لکڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Simple Record-Keeping for a Small Farm",
+        "ur": "چھوٹے فارم کا سادہ حساب کتاب اور ریکارڈ",
+        "sd": "ننڍي فارم جو سادو حساب ڪتاب ۽ رڪارڊ"
+      },
+      "body": {
+        "en": "Memory fades over a six-month crop season. A simple notebook with four columns — Date, Item, Cash Out (your own numbers), and Cash In — shows whether a crop truly earned a surplus after subtracting seed, ploughing, water, labour, and transport.",
+        "ur": "چھ ماہ کے زرعی موسم میں زبانی یادداشت بھول جاتی ہے۔ چار خانوں والی سادہ کاپی — تاریخ، تفصیل، خرچ اور آمدنی (اپنے حقیقی اعداد) — واضح کر دیتی ہے کہ بیج، ہل، پانی، مزدوری اور کرایہ نکال کر واقعی کتنا بچا۔",
+        "sd": "ڇهن مهينن جي موسم ۾ زباني حساب وسري وڃي ٿو. چئن خانن واري سادي ڪاپي — تاريخ، تفصيل، خرچ ۽ آمدني — صاف ٻڌائي ٿي ته ٻج، هر، پاڻي ۽ مزدوري ڪڍي حقيقت ۾ ڪيترو بچيو."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Key Visual Summary",
+        "ur": "اہم تصویری خلاصہ",
+        "sd": "اهم تصويري خلاصو"
+      },
+      "visual": "| Date | Activity / Item | Expense (Your Rs.) | Income (Your Rs.) |",
+      "caption": {
+        "en": "Always record your own actual bills — never rely on guesswork.",
+        "ur": "ہمیشہ اپنی اصل رسیدیں اور اخراجات درج کریں — اندازوں پر بھروسہ نہ کریں۔",
+        "sd": "هميشه پنهنجون اصل رسيدون ۽ خرچ لکو — اندازن تي ڀروسو نه ڪريو."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: One-Page Seasonal Summary (Illustrative)",
+      "ur": "مثال: ایک صفحے کا موسمی خلاصہ (علامتی اعداد)",
+      "sd": "مثال: هڪ صفحي جو موسمي خلاصو (علامتي انگ)"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Add all recorded costs (illustrative)",
+          "ur": "تمام درج اخراجات جمع کریں (علامتی)",
+          "sd": "سڀ لکيل خرچ جوڙيو (علامتي)"
+        },
+        "calculationOrNote": {
+          "en": "Seed 4,000 + Ploughing 6,000 + Harvest/Transport 5,000 = 15,000",
+          "ur": "بیج ۴۰۰۰ + ہل ۶۰۰۰ + کٹائی و کرایہ ۵۰۰۰ = ۱۵۰۰۰",
+          "sd": "ٻج 4000 + هر 6000 + لابارو 5000 = 15000"
+        },
+        "result": {
+          "en": "Total Cost = 15,000",
+          "ur": "کل خرچ = ۱۵۰۰۰",
+          "sd": "ڪل خرچ = 15000"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Subtract Total Cost from Sales (illustrative 22,000)",
+          "ur": "فروخت (علامتی ۲۲۰۰۰) سے کل خرچ گھٹائیں",
+          "sd": "وڪري (علامتي 22000) مان ڪل خرچ ڪٽيو"
+        },
+        "calculationOrNote": {
+          "en": "22,000 - 15,000 = 7,000",
+          "ur": "۲۲۰۰۰ - ۱۵۰۰۰ = ۷۰۰۰",
+          "sd": "22000 - 15000 = 7000"
+        },
+        "result": {
+          "en": "Net Surplus = 7,000",
+          "ur": "خالص بچت = ۷۰۰۰",
+          "sd": "خالص بچت = 7000"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "agri.l2.records.05.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why is writing down every farm expense better than keeping it in memory?",
+        "ur": "ہر زرعی خرچ کاپی میں لکھنا زبانی یاد رکھنے سے کیوں بہتر ہے؟",
+        "sd": "هر زرعي خرچ ڪاپيءَ ۾ لکڻ زباني ياد رکڻ کان ڇو بهتر آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Small bills add up over months and written records show true profit or loss",
+            "ur": "چھوٹے خرچ مہینوں میں جمع ہو جاتے ہیں اور تحریری کھاتہ اصل نفع یا نقصان دکھاتا ہے",
+            "sd": "ننڍا خرچ مهينن ۾ گڏ ٿين ٿا ۽ لکيل کاتو اصل نفعو يا نقصان ڏيکاري ٿو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Notebooks grow crops automatically",
+            "ur": "کاپی خود فصل اگاتی ہے",
+            "sd": "ڪاپي پاڻ فصل پوکي ٿي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Paper costs nothing",
+            "ur": "کاغذ مفت ہے",
+            "sd": "ڪاغذ مفت آهي"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Think of 6 months of small fuel, labour, and transport costs.",
+          "ur": "۶ ماہ کے چھوٹے اخراجات یاد رکھنا مشکل ہوتا ہے۔",
+          "sd": "ڇهن مهينن جا ننڍا خرچ ياد رکڻ ڏکيو آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Written records prevent forgetting hidden costs like transport and labour.",
+        "ur": "تحریری کھاتہ کرایہ اور مزدوری جیسے اخراجات بھولنے نہیں دیتا۔",
+        "sd": "لکيل کاتو لڪل خرچ وسرڻ نٿو ڏئي."
+      },
+      "explanationWrong": {
+        "en": "Written records prevent forgetting hidden costs like transport and labour.",
+        "ur": "تحریری کھاتہ کرایہ اور مزدوری جیسے اخراجات بھولنے نہیں دیتا۔",
+        "sd": "لکيل کاتو لڪل خرچ وسرڻ نٿو ڏئي."
+      }
+    },
+    {
+      "id": "agri.l2.records.05.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which four columns are enough for a starter farm record book?",
+        "ur": "ابتدائی فارم کھاتے کے لیے کون سے چار خانے کافی ہیں؟",
+        "sd": "شروعاتي فارم کاتي لاءِ ڪهڙا چار خانا ڪافي آهن؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Only weather drawings",
+            "ur": "صرف موسم کی تصویریں",
+            "sd": "رڳو موسم جون تصويرون"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Date, Item/Activity, Expense, Income",
+            "ur": "تاریخ، تفصیل، خرچ اور آمدنی",
+            "sd": "تاريخ، تفصيل، خرچ ۽ آمدني"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Neighbours' names only",
+            "ur": "صرف پڑوسیوں کے نام",
+            "sd": "رڳو پاڙيسرين جا نالا"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "You need when, what, cash out, and cash in.",
+          "ur": "کب، کیا، کتنا گیا اور کتنا آیا۔",
+          "sd": "ڪڏهن، ڇا، ڪيترو خرچ ۽ ڪيتري آمدني."
+        }
+      ],
+      "explanationRight": {
+        "en": "Date, Item, Expense, and Income capture every key transaction.",
+        "ur": "یہ چار خانے مکمل حساب رکھتے ہیں۔",
+        "sd": "هي چار خانا مڪمل حساب رکن ٿا."
+      },
+      "explanationWrong": {
+        "en": "Date, Item, Expense, and Income capture every key transaction.",
+        "ur": "یہ چار خانے مکمل حساب رکھتے ہیں۔",
+        "sd": "هي چار خانا مڪمل حساب رکن ٿا."
+      }
+    },
+    {
+      "id": "agri.l2.records.05.p3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "When should you write an expense in your notebook?",
+        "ur": "خرچ کاپی میں کب درج کرنا چاہیے؟",
+        "sd": "خرچ ڪاپيءَ ۾ ڪڏهن لکڻ گهرجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "The same day you spend or receive money",
+            "ur": "اسی دن جب رقم خرچ ہو یا وصول ہو",
+            "sd": "انهيءَ ڏينهن جڏهن پئسا خرچ ٿين يا ملن"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Once a year from memory",
+            "ur": "سال بعد یادداشت سے",
+            "sd": "سال کان پوءِ يادگيريءَ مان"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Never write small costs",
+            "ur": "چھوٹے خرچ کبھی نہ لکھیں",
+            "sd": "ننڍا خرچ ڪڏهن نه لکو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Same-day entries are accurate.",
+          "ur": "اسی دن لکھنے سے غلطی نہیں ہوتی۔",
+          "sd": "انهيءَ ڏينهن لکڻ سان غلطي نٿي ٿئي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Recording transactions the same day keeps figures accurate.",
+        "ur": "اسی دن اندراج کرنے سے حساب درست رہتا ہے۔",
+        "sd": "انهيءَ ڏينهن لکڻ سان حساب صحيح رهي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Recording transactions the same day keeps figures accurate.",
+        "ur": "اسی دن اندراج کرنے سے حساب درست رہتا ہے۔",
+        "sd": "انهيءَ ڏينهن لکڻ سان حساب صحيح رهي ٿو."
+      }
+    },
+    {
+      "id": "agri.l2.records.05.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort into 'Farm Expense (Cash Out)' vs 'Farm Income (Cash In)':",
+        "ur": "'فارم خرچ' اور 'فارم آمدنی' الگ کریں:",
+        "sd": "'فارم خرچ' ۽ 'فارم آمدني' الڳ ڪريو:"
+      },
+      "buckets": [
+        {
+          "id": "exp",
+          "label": {
+            "en": "Expense (Out)",
+            "ur": "خرچ (باہر گیا)",
+            "sd": "خرچ (ٻاهر ويو)"
+          }
+        },
+        {
+          "id": "inc",
+          "label": {
+            "en": "Income (In)",
+            "ur": "آمدنی (اندر آیا)",
+            "sd": "آمدني (اندر آيو)"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Buying certified seed",
+            "ur": "مستند بیج خریدنا",
+            "sd": "مستند ٻج خريدڻ"
+          },
+          "bucketId": "exp"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Tractor ploughing fee",
+            "ur": "ٹریکٹر ہل کا کرایہ",
+            "sd": "ٽريڪٽر هر جو ڀاڙو"
+          },
+          "bucketId": "exp"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "Selling wheat grain",
+            "ur": "گندم فروخت کرنا",
+            "sd": "ڪڻڪ وڪڻڻ"
+          },
+          "bucketId": "inc"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "Selling fresh milk",
+            "ur": "تازہ دودھ بیچنا",
+            "sd": "تازو کير وڪڻڻ"
+          },
+          "bucketId": "inc"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Think carefully about the main rule from the explanation.",
+          "ur": "وضاحت میں بیان کردہ بنیادی اصول یاد کریں۔",
+          "sd": "وضاحت ۾ ڏنل بنيادي اصول ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Seed and tractor fees are expenses; selling grain and milk brings in income.",
+        "ur": "بیج اور ہل خرچ ہیں؛ گندم اور دودھ کی فروخت آمدنی۔",
+        "sd": "ٻج ۽ هر خرچ آهن؛ ڪڻڪ ۽ کير جو وڪرو آمدني."
+      },
+      "explanationWrong": {
+        "en": "Seed and tractor fees are expenses; selling grain and milk brings in income.",
+        "ur": "بیج اور ہل خرچ ہیں؛ گندم اور دودھ کی فروخت آمدنی۔",
+        "sd": "ٻج ۽ هر خرچ آهن؛ ڪڻڪ ۽ کير جو وڪرو آمدني."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "agri.l2.records.05.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which four columns are enough for a starter farm record book?",
+        "ur": "ابتدائی فارم کھاتے کے لیے کون سے چار خانے کافی ہیں؟",
+        "sd": "شروعاتي فارم کاتي لاءِ ڪهڙا چار خانا ڪافي آهن؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Only weather drawings",
+            "ur": "صرف موسم کی تصویریں",
+            "sd": "رڳو موسم جون تصويرون"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Date, Item/Activity, Expense, Income",
+            "ur": "تاریخ، تفصیل، خرچ اور آمدنی",
+            "sd": "تاريخ، تفصيل، خرچ ۽ آمدني"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Neighbours' names only",
+            "ur": "صرف پڑوسیوں کے نام",
+            "sd": "رڳو پاڙيسرين جا نالا"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "You need when, what, cash out, and cash in.",
+          "ur": "کب، کیا، کتنا گیا اور کتنا آیا۔",
+          "sd": "ڪڏهن، ڇا، ڪيترو خرچ ۽ ڪيتري آمدني."
+        }
+      ],
+      "explanationRight": {
+        "en": "Date, Item, Expense, and Income capture every key transaction.",
+        "ur": "یہ چار خانے مکمل حساب رکھتے ہیں۔",
+        "sd": "هي چار خانا مڪمل حساب رکن ٿا."
+      },
+      "explanationWrong": {
+        "en": "Date, Item, Expense, and Income capture every key transaction.",
+        "ur": "یہ چار خانے مکمل حساب رکھتے ہیں۔",
+        "sd": "هي چار خانا مڪمل حساب رکن ٿا."
+      }
+    },
+    {
+      "id": "agri.l2.records.05.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "When should you write an expense in your notebook?",
+        "ur": "خرچ کاپی میں کب درج کرنا چاہیے؟",
+        "sd": "خرچ ڪاپيءَ ۾ ڪڏهن لکڻ گهرجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "The same day you spend or receive money",
+            "ur": "اسی دن جب رقم خرچ ہو یا وصول ہو",
+            "sd": "انهيءَ ڏينهن جڏهن پئسا خرچ ٿين يا ملن"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Once a year from memory",
+            "ur": "سال بعد یادداشت سے",
+            "sd": "سال کان پوءِ يادگيريءَ مان"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Never write small costs",
+            "ur": "چھوٹے خرچ کبھی نہ لکھیں",
+            "sd": "ننڍا خرچ ڪڏهن نه لکو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Same-day entries are accurate.",
+          "ur": "اسی دن لکھنے سے غلطی نہیں ہوتی۔",
+          "sd": "انهيءَ ڏينهن لکڻ سان غلطي نٿي ٿئي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Recording transactions the same day keeps figures accurate.",
+        "ur": "اسی دن اندراج کرنے سے حساب درست رہتا ہے۔",
+        "sd": "انهيءَ ڏينهن لکڻ سان حساب صحيح رهي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Recording transactions the same day keeps figures accurate.",
+        "ur": "اسی دن اندراج کرنے سے حساب درست رہتا ہے۔",
+        "sd": "انهيءَ ڏينهن لکڻ سان حساب صحيح رهي ٿو."
+      }
+    },
+    {
+      "id": "agri.l2.records.05.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What non-cash details are also useful to note in a farm diary?",
+        "ur": "نقد رقم کے علاوہ فارم ڈائری میں کون سی معلومات لکھنا مفید ہے؟",
+        "sd": "پئسن کانسواءِ فارم ڊائريءَ ۾ ڪهڙي معلومات لکڻ مفيد آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Only TV dramas",
+            "ur": "صرف ٹی وی ڈرامے",
+            "sd": "رڳو ٽي وي ڊراما"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Sowing date, seed variety, irrigation dates, and total weight harvested",
+            "ur": "بوائی کی تاریخ، بیج کی قسم، آبپاشی کی تاریخیں اور کل پیداوار",
+            "sd": "پوکائيءَ جي تاريخ، ٻج جو قسم، پاڻيءَ جون تاريخون ۽ ڪل پيداوار"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Blank pages",
+            "ur": "خالی صفحات",
+            "sd": "خالي صفحا"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Next year you can compare which sowing date yielded better.",
+          "ur": "اگلے سال موازنہ کرنے میں مدد ملتی ہے۔",
+          "sd": "ايندڙ سال مقابلو ڪرڻ ۾ مدد ملي ٿي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Logging dates and harvest weights helps improve decisions next season.",
+        "ur": "تاریخیں اور وزن لکھنے سے اگلے موسم میں بہتر فیصلے ہوتے ہیں۔",
+        "sd": "تاريخون ۽ وزن لکڻ سان ايندڙ موسم ۾ بهتر فيصلا ٿين ٿا."
+      },
+      "explanationWrong": {
+        "en": "Logging dates and harvest weights helps improve decisions next season.",
+        "ur": "تاریخیں اور وزن لکھنے سے اگلے موسم میں بہتر فیصلے ہوتے ہیں۔",
+        "sd": "تاريخون ۽ وزن لکڻ سان ايندڙ موسم ۾ بهتر فيصلا ٿين ٿا."
+      }
+    },
+    {
+      "id": "agri.l2.records.05.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "If total sales are less than total expenses, what does the record show?",
+        "ur": "اگر کل فروخت کل اخراجات سے کم ہو تو کھاتہ کیا ظاہر کرتا ہے؟",
+        "sd": "جيڪڏهن ڪل وڪرو ڪل خرچ کان گهٽ هجي ته کاتو ڇا ڏيکاري ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "A loss — time to review costs or yield next season",
+            "ur": "نقصان — اگلے موسم میں اخراجات یا پیداوار کا جائزہ لینا ضروری ہے",
+            "sd": "نقصان — ايندڙ موسم ۾ خرچ يا پيداوار جو جائزو وٺڻ ضروري آهي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "A guaranteed profit",
+            "ur": "یقینی منافع",
+            "sd": "پڪو نفعو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Double income",
+            "ur": "دگنی آمدنی",
+            "sd": "ٻيڻي آمدني"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Income minus Expense is negative.",
+          "ur": "آمدنی میں سے خرچ گھٹانے پر منفی جواب آتا ہے۔",
+          "sd": "آمدنيءَ مان خرچ ڪٽڻ تي ڪاٽو جواب اچي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "When expenses exceed income, the farm made a loss.",
+        "ur": "اخراجات زیادہ ہوں تو نقصان ہوتا ہے۔",
+        "sd": "خرچ وڌيڪ هجن ته نقصان ٿئي ٿو."
+      },
+      "explanationWrong": {
+        "en": "When expenses exceed income, the farm made a loss.",
+        "ur": "اخراجات زیادہ ہوں تو نقصان ہوتا ہے۔",
+        "sd": "خرچ وڌيڪ هجن ته نقصان ٿئي ٿو."
+      }
+    },
+    {
+      "id": "agri.l2.records.05.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why should you keep mandi receipts and weigh-bridge slips?",
+        "ur": "منڈی کی پرچیاں اور کانٹے کی رسیدیں کیوں سنبھالنی چاہئیں؟",
+        "sd": "منڊيءَ جون پرچيون ۽ ڪانٽي جون رسيدون ڇو سنڀالڻ گهرجن؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "To burn them immediately",
+            "ur": "فوراً جلانے کے لیے",
+            "sd": "فوري ساڙڻ لاءِ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "To verify exact weight, deductions, and payment received",
+            "ur": "درست وزن، کٹوتی اور وصول شدہ رقم کی تصدیق کے لیے",
+            "sd": "صحيح وزن، ڪٽوتي ۽ مليل رقم جي تصديق لاءِ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "They have no use",
+            "ur": "ان کا کوئی فائدہ نہیں",
+            "sd": "انهن جو ڪو فائدو ناهي"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Receipts are proof of exact weight and commission.",
+          "ur": "رسیدیں درست وزن اور کمیشن کا ثبوت ہوتی ہیں۔",
+          "sd": "رسيدون صحيح وزن ۽ ڪميشن جو ثبوت آهن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Keeping slips protects farmers against calculation disputes.",
+        "ur": "پرچیاں سنبھالنے سے حساب میں غلطی سے بچاؤ ہوتا ہے۔",
+        "sd": "پرچيون سنڀالڻ سان حساب جي غلطيءَ کان بچاءُ ٿئي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Keeping slips protects farmers against calculation disputes.",
+        "ur": "پرچیاں سنبھالنے سے حساب میں غلطی سے بچاؤ ہوتا ہے۔",
+        "sd": "پرچيون سنڀالڻ سان حساب جي غلطيءَ کان بچاءُ ٿئي ٿو."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review the Core Idea",
+      "ur": "آئیے بنیادی بات دہرائیں",
+      "sd": "اچو ته بنيادي ڳالهه دهرايون"
+    },
+    "explanation": {
+      "en": "Memory fades over a six-month crop season. A simple notebook with four columns — Date, Item, Cash Out (your own numbers), and Cash In — shows whether a crop truly earned a surplus after subtracting seed, ploughing, water, labour, and transport.",
+      "ur": "چھ ماہ کے زرعی موسم میں زبانی یادداشت بھول جاتی ہے۔ چار خانوں والی سادہ کاپی — تاریخ، تفصیل، خرچ اور آمدنی (اپنے حقیقی اعداد) — واضح کر دیتی ہے کہ بیج، ہل، پانی، مزدوری اور کرایہ نکال کر واقعی کتنا بچا۔",
+      "sd": "ڇهن مهينن جي موسم ۾ زباني حساب وسري وڃي ٿو. چئن خانن واري سادي ڪاپي — تاريخ، تفصيل، خرچ ۽ آمدني — صاف ٻڌائي ٿي ته ٻج، هر، پاڻي ۽ مزدوري ڪڍي حقيقت ۾ ڪيترو بچيو."
+    },
+    "example": {
+      "en": "Always record your own actual bills — never rely on guesswork.",
+      "ur": "ہمیشہ اپنی اصل رسیدیں اور اخراجات درج کریں — اندازوں پر بھروسہ نہ کریں۔",
+      "sd": "هميشه پنهنجون اصل رسيدون ۽ خرچ لکو — اندازن تي ڀروسو نه ڪريو."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": true,
+  "review_status": "ai_draft",
+  "sources": [
+    "FAO Farm Business School — Simple Record-Keeping Guide"
+  ]
+}

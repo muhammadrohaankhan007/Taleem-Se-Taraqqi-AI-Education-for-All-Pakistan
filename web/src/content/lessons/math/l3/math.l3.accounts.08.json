@@ -1,0 +1,624 @@
+{
+  "id": "math.l3.accounts.08",
+  "subject": "math",
+  "level": "L3",
+  "order": 8,
+  "prerequisites": [
+    "math.l3.interest.07",
+    "math.l2.wordproblems.08"
+  ],
+  "skills": [
+    "math.accounts.household_farm_ledger"
+  ],
+  "title": {
+    "en": "Household & Farm Income-Expense Ledger",
+    "ur": "گھریلو اور زرعی آمدنی و اخراجات کا کھاتہ",
+    "sd": "گھريلو ۽ ٻنيءَ جي آمدني ۽ خرچ جو کاتو"
+  },
+  "objective": {
+    "en": "Record income and expenses in a simple ledger to find true monthly savings or net profit.",
+    "ur": "سادہ کھاتے میں آمدنی اور اخراجات لکھ کر اصل ماہانہ بچت یا خالص منافع نکالنا۔",
+    "sd": "سادي کاتي ۾ آمدني ۽ خرچ لکي پڪي بچت يا منافعو ڪڍڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Household & Farm Income-Expense Ledger",
+        "ur": "گھریلو اور زرعی آمدنی و اخراجات کا کھاتہ",
+        "sd": "گھريلو ۽ ٻنيءَ جي آمدني ۽ خرچ جو کاتو"
+      },
+      "body": {
+        "en": "Net Balance = Total Income − Total Expenses. Keeping a written notebook of every rupee spent prevents hidden losses.",
+        "ur": "خالص بچت = کل آمدنی منفی کل اخراجات۔ ہر خرچ لکھ کر رکھنے سے چھپے ہوئے نقصان سے بچاؤ ہوتا ہے۔",
+        "sd": "پڪي بچت = ڪل آمدني ڪٽ ڪل خرچ. هر خرچ لکڻ سان نقصان کان بچي سگهجي ٿو."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Visual Guide",
+        "ur": "تصویری رہنمائی",
+        "sd": "تصويري رهنمائي"
+      },
+      "visual": "Income PKR 45,000 − Expenses PKR 37,000 = Savings PKR 8,000",
+      "caption": {
+        "en": "If Expenses exceed Income, the balance is a loss (deficit).",
+        "ur": "اگر اخراجات آمدنی سے بڑھ جائیں تو خسارہ ہوتا ہے۔",
+        "sd": "جيڪڏهن خرچ آمدني کان وڌي وڃن ته نقصان ٿئي ٿو."
+      }
+    },
+    {
+      "type": "district_fact",
+      "heading": {
+        "en": "In Your District",
+        "ur": "آپ کے ضلع میں",
+        "sd": "اوهان جي ضلعي ۾"
+      },
+      "factCategory": "crops",
+      "intro": {
+        "en": "See how real numbers from your district connect to this math skill:",
+        "ur": "دیکھیں آپ کے ضلع کے حقیقی اعداد اس ریاضی کی مہارت سے کیسے جڑتے ہیں:",
+        "sd": "ڏسو ته اوهان جي ضلعي جا حقيقي انگ هن حسابي مهارت سان ڪيئن جڙن ٿا:"
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Monthly Shop Ledger",
+      "ur": "مثال: ماہانہ دکان کا کھاتہ",
+      "sd": "مثال: ماهوار دڪان جو کاتو"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Sum expenses",
+          "ur": "کل اخراجات جوڑیں",
+          "sd": "ڪل خرچ جوڙيو"
+        },
+        "calculationOrNote": {
+          "en": "Stock 25,000 + Rent 5,000 + Bills 3,000",
+          "ur": "سامان ۲۵,۰۰۰ + کرایہ ۵,۰۰۰ + بل ۳,۰۰۰",
+          "sd": "25k + 5k + 3k"
+        },
+        "result": {
+          "en": "PKR 33,000",
+          "ur": "۳۳,۰۰۰ روپے",
+          "sd": "PKR 33,000"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Subtract from sales 42,000",
+          "ur": "۴۲,۰۰۰ آمدنی سے منفی کریں",
+          "sd": "۴۲,۰۰۰ مان ڪٽيو"
+        },
+        "calculationOrNote": {
+          "en": "42,000 − 33,000",
+          "ur": "۴۲,۰۰۰ - ۳۳,۰۰۰",
+          "sd": "9,000"
+        },
+        "result": {
+          "en": "PKR 9,000 net profit",
+          "ur": "۹,۰۰۰ خالص منافع",
+          "sd": "PKR 9,000"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "math.l3.accounts.08.item.1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Income PKR 35,000; Expenses PKR 28,000. Monthly savings?",
+        "ur": "آمدنی ۳۵,۰۰۰ اور اخراجات ۲۸,۰۰۰۔ ماہانہ بچت؟",
+        "sd": "آمدني ۳۵,۰۰۰ ۽ خرچ ۲۸,۰۰۰. ماهوار بچت؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "5000",
+            "ur": "5000",
+            "sd": "5000"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "6000",
+            "ur": "6000",
+            "sd": "6000"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "7000",
+            "ur": "7000",
+            "sd": "7000"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "8000",
+            "ur": "8000",
+            "sd": "8000"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 35,000 − 28,000 = 7,000.",
+        "ur": "شاباش! ۳۵,۰۰۰ - ۲۸,۰۰۰ = ۷,۰۰۰ روپے۔",
+        "sd": "شاباس! ۳۵,۰۰۰ - ۲۸,۰۰۰ = ۷,۰۰۰ رپيا."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 35,000 − 28,000 = 7,000.",
+        "ur": "دوبارہ دیکھیں۔ ۳۵,۰۰۰ - ۲۸,۰۰۰ = ۷,۰۰۰ روپے۔",
+        "sd": "وري ڏسو. ۳۵,۰۰۰ - ۲۸,۰۰۰ = ۷,۰۰۰ رپيا."
+      }
+    },
+    {
+      "id": "math.l3.accounts.08.item.2",
+      "type": "numeric",
+      "prompt": {
+        "en": "Gross crop sales PKR 200,000; total costs PKR 145,000. Net profit?",
+        "ur": "فصل کی فروخت ۲۰۰,۰۰۰ اور کل لاگت ۱۴۵,۰۰۰۔ خالص منافع؟",
+        "sd": "فصل وڪرو ۲۰۰,۰۰۰ ۽ خرچ ۱۴۵,۰۰۰. پڪو منافعو؟"
+      },
+      "answer": 55000,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 200,000 − 145,000 = 55,000.",
+        "ur": "بہترین! ۲۰۰,۰۰۰ - ۱۴۵,۰۰۰ = ۵۵,۰۰۰ روپے۔",
+        "sd": "تمام بهترين! ۲۰۰,۰۰۰ - ۱۴۵,۰۰۰ = ۵۵,۰۰۰ رپيا."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 200,000 − 145,000 = 55,000.",
+        "ur": "طریقہ دیکھیں: ۲۰۰,۰۰۰ - ۱۴۵,۰۰۰ = ۵۵,۰۰۰ روپے۔",
+        "sd": "طريقو ڏسو: ۲۰۰,۰۰۰ - ۱۴۵,۰۰۰ = ۵۵,۰۰۰ رپيا."
+      }
+    },
+    {
+      "id": "math.l3.accounts.08.item.3",
+      "type": "ordering",
+      "prompt": {
+        "en": "Arrange these values from smallest to largest:",
+        "ur": "ان اعداد کو سب سے چھوٹے سے بڑے کی ترتیب میں رکھیں:",
+        "sd": "هنن انگن کي ننڍي کان وڏي ترتيب ۾ رکو:"
+      },
+      "items": [
+        {
+          "id": "n2",
+          "label": {
+            "en": "15000",
+            "ur": "15000",
+            "sd": "15000"
+          }
+        },
+        {
+          "id": "n3",
+          "label": {
+            "en": "55000",
+            "ur": "55000",
+            "sd": "55000"
+          }
+        },
+        {
+          "id": "n1",
+          "label": {
+            "en": "7000",
+            "ur": "7000",
+            "sd": "7000"
+          }
+        }
+      ],
+      "correctOrder": [
+        "n1",
+        "n2",
+        "n3"
+      ],
+      "hints": [
+        {
+          "en": "Start by finding the smallest number.",
+          "ur": "سب سے پہلے سب سے چھوٹا عدد تلاش کریں۔",
+          "sd": "سڀ کان اڳ ننڍو انگ ڳوليو."
+        },
+        {
+          "en": "7000 is smaller than 15000, which is smaller than 55000.",
+          "ur": "7000 عدد 15000 سے چھوٹا ہے اور 15000 عدد 55000 سے چھوٹا ہے۔",
+          "sd": "7000 انگ 15000 کان ننڍو آهي ۽ 15000 انگ 55000 کان ننڍو آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct ascending order: 7000 < 15000 < 55000.",
+        "ur": "درست ترتیب: 7000 < 15000 < 55000۔",
+        "sd": "صحيح ترتيب: 7000 < 15000 < 55000."
+      },
+      "explanationWrong": {
+        "en": "Smallest to largest is 7000, then 15000, then 55000.",
+        "ur": "چھوٹے سے بڑے کی درست ترتیب 7000، 15000، 55000 ہے۔",
+        "sd": "ننڍي کان وڏي ترتيب 7000، 15000، 55000 آهي."
+      }
+    },
+    {
+      "id": "math.l3.accounts.08.item.4",
+      "type": "matching",
+      "prompt": {
+        "en": "Match each question with its correct answer:",
+        "ur": "ہر سوال کو اس کے درست جواب سے ملائیں:",
+        "sd": "هر سوال کي ان جي صحيح جواب سان ملايو:"
+      },
+      "pairs": [
+        {
+          "id": "m1",
+          "left": {
+            "en": "You save PKR 2,500 every month for 6 months. Total saved?",
+            "ur": "ہر ماہ ۲,۵۰۰ روپے بچت، ۶ ماہ میں کل بچت؟",
+            "sd": "هر مهيني ۲,۵۰۰ بچت، ۶ مهينن ۾ ڪل بچت؟"
+          },
+          "right": {
+            "en": "15000",
+            "ur": "15000",
+            "sd": "15000"
+          }
+        },
+        {
+          "id": "m2",
+          "left": {
+            "en": "Expenses: Food 12,000 + Bills 4,000 + School 2,000. Total expenses?",
+            "ur": "اخراجات: راشن ۱۲,۰۰۰ + بل ۴,۰۰۰ + اسکول ۲,۰۰۰۔ کل؟",
+            "sd": "خرچ: راشن ۱۲,۰۰۰ + بل ۴,۰۰۰ + اسڪول ۲,۰۰۰. ڪل؟"
+          },
+          "right": {
+            "en": "18000",
+            "ur": "18000",
+            "sd": "18000"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "en": "Solve the first expression, then match it.",
+          "ur": "پہلی عبارت حل کریں اور جواب سے ملائیں۔",
+          "sd": "پهريون سوال حل ڪري جواب سان ملايو."
+        },
+        {
+          "en": "2,500 × 6 = 15,000.",
+          "ur": "۲۵۰۰ × ۶ = ۱۵,۰۰۰ روپے۔",
+          "sd": "۲۵۰۰ × ۶ = ۱۵,۰۰۰ رپيا."
+        }
+      ],
+      "explanationRight": {
+        "en": "Great matching! Both pairs are accurate.",
+        "ur": "شاباش! دونوں جوڑے بالکل درست ہیں۔",
+        "sd": "شاباس! ٻئي جوڙا بلڪل صحيح آهن."
+      },
+      "explanationWrong": {
+        "en": "Review: 2,500 × 6 = 15,000. | 12,000 + 4,000 + 2,000 = 18,000.",
+        "ur": "جائزہ لیں: ۲۵۰۰ × ۶ = ۱۵,۰۰۰ روپے۔ | ۱۲ + ۴ + ۲ = ۱۸,۰۰۰ روپے۔",
+        "sd": "جائزو وٺو: ۲۵۰۰ × ۶ = ۱۵,۰۰۰ رپيا. | ۱۲ + ۴ + ۲ = ۱۸,۰۰۰ رپيا."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "math.l3.accounts.08.item.101",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Income PKR 35,000; Expenses PKR 28,000. Monthly savings?",
+        "ur": "آمدنی ۳۵,۰۰۰ اور اخراجات ۲۸,۰۰۰۔ ماہانہ بچت؟",
+        "sd": "آمدني ۳۵,۰۰۰ ۽ خرچ ۲۸,۰۰۰. ماهوار بچت؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "5000",
+            "ur": "5000",
+            "sd": "5000"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "6000",
+            "ur": "6000",
+            "sd": "6000"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "7000",
+            "ur": "7000",
+            "sd": "7000"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "8000",
+            "ur": "8000",
+            "sd": "8000"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 35,000 − 28,000 = 7,000.",
+        "ur": "شاباش! ۳۵,۰۰۰ - ۲۸,۰۰۰ = ۷,۰۰۰ روپے۔",
+        "sd": "شاباس! ۳۵,۰۰۰ - ۲۸,۰۰۰ = ۷,۰۰۰ رپيا."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 35,000 − 28,000 = 7,000.",
+        "ur": "دوبارہ دیکھیں۔ ۳۵,۰۰۰ - ۲۸,۰۰۰ = ۷,۰۰۰ روپے۔",
+        "sd": "وري ڏسو. ۳۵,۰۰۰ - ۲۸,۰۰۰ = ۷,۰۰۰ رپيا."
+      }
+    },
+    {
+      "id": "math.l3.accounts.08.item.102",
+      "type": "numeric",
+      "prompt": {
+        "en": "Gross crop sales PKR 200,000; total costs PKR 145,000. Net profit?",
+        "ur": "فصل کی فروخت ۲۰۰,۰۰۰ اور کل لاگت ۱۴۵,۰۰۰۔ خالص منافع؟",
+        "sd": "فصل وڪرو ۲۰۰,۰۰۰ ۽ خرچ ۱۴۵,۰۰۰. پڪو منافعو؟"
+      },
+      "answer": 55000,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 200,000 − 145,000 = 55,000.",
+        "ur": "بہترین! ۲۰۰,۰۰۰ - ۱۴۵,۰۰۰ = ۵۵,۰۰۰ روپے۔",
+        "sd": "تمام بهترين! ۲۰۰,۰۰۰ - ۱۴۵,۰۰۰ = ۵۵,۰۰۰ رپيا."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 200,000 − 145,000 = 55,000.",
+        "ur": "طریقہ دیکھیں: ۲۰۰,۰۰۰ - ۱۴۵,۰۰۰ = ۵۵,۰۰۰ روپے۔",
+        "sd": "طريقو ڏسو: ۲۰۰,۰۰۰ - ۱۴۵,۰۰۰ = ۵۵,۰۰۰ رپيا."
+      }
+    },
+    {
+      "id": "math.l3.accounts.08.item.103",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "You save PKR 2,500 every month for 6 months. Total saved?",
+        "ur": "ہر ماہ ۲,۵۰۰ روپے بچت، ۶ ماہ میں کل بچت؟",
+        "sd": "هر مهيني ۲,۵۰۰ بچت، ۶ مهينن ۾ ڪل بچت؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "12000",
+            "ur": "12000",
+            "sd": "12000"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "15000",
+            "ur": "15000",
+            "sd": "15000"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "18000",
+            "ur": "18000",
+            "sd": "18000"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "10000",
+            "ur": "10000",
+            "sd": "10000"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 2,500 × 6 = 15,000.",
+        "ur": "شاباش! ۲۵۰۰ × ۶ = ۱۵,۰۰۰ روپے۔",
+        "sd": "شاباس! ۲۵۰۰ × ۶ = ۱۵,۰۰۰ رپيا."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 2,500 × 6 = 15,000.",
+        "ur": "دوبارہ دیکھیں۔ ۲۵۰۰ × ۶ = ۱۵,۰۰۰ روپے۔",
+        "sd": "وري ڏسو. ۲۵۰۰ × ۶ = ۱۵,۰۰۰ رپيا."
+      }
+    },
+    {
+      "id": "math.l3.accounts.08.item.104",
+      "type": "numeric",
+      "prompt": {
+        "en": "Expenses: Food 12,000 + Bills 4,000 + School 2,000. Total expenses?",
+        "ur": "اخراجات: راشن ۱۲,۰۰۰ + بل ۴,۰۰۰ + اسکول ۲,۰۰۰۔ کل؟",
+        "sd": "خرچ: راشن ۱۲,۰۰۰ + بل ۴,۰۰۰ + اسڪول ۲,۰۰۰. ڪل؟"
+      },
+      "answer": 18000,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 12,000 + 4,000 + 2,000 = 18,000.",
+        "ur": "بہترین! ۱۲ + ۴ + ۲ = ۱۸,۰۰۰ روپے۔",
+        "sd": "تمام بهترين! ۱۲ + ۴ + ۲ = ۱۸,۰۰۰ رپيا."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 12,000 + 4,000 + 2,000 = 18,000.",
+        "ur": "طریقہ دیکھیں: ۱۲ + ۴ + ۲ = ۱۸,۰۰۰ روپے۔",
+        "sd": "طريقو ڏسو: ۱۲ + ۴ + ۲ = ۱۸,۰۰۰ رپيا."
+      }
+    },
+    {
+      "id": "math.l3.accounts.08.item.105",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Dairy income PKR 18,000; fodder cost PKR 11,500. Net dairy profit?",
+        "ur": "دودھ کی آمدنی ۱۸,۰۰۰؛ چارے کا خرچ ۱۱,۵۰۰۔ خالص منافع؟",
+        "sd": "کير جي آمدني ۱۸,۰۰۰؛ گاهه جو خرچ ۱۱,۵۰۰. منافعو؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "5500",
+            "ur": "5500",
+            "sd": "5500"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "6500",
+            "ur": "6500",
+            "sd": "6500"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "7500",
+            "ur": "7500",
+            "sd": "7500"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "8500",
+            "ur": "8500",
+            "sd": "8500"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 18,000 − 11,500 = 6,500.",
+        "ur": "شاباش! ۱۸,۰۰۰ - ۱۱,۵۰۰ = ۶,۵۰۰ روپے۔",
+        "sd": "شاباس! ۱۸,۰۰۰ - ۱۱,۵۰۰ = ۶,۵۰۰ رپيا."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 18,000 − 11,500 = 6,500.",
+        "ur": "دوبارہ دیکھیں۔ ۱۸,۰۰۰ - ۱۱,۵۰۰ = ۶,۵۰۰ روپے۔",
+        "sd": "وري ڏسو. ۱۸,۰۰۰ - ۱۱,۵۰۰ = ۶,۵۰۰ رپيا."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review This Step Simply",
+      "ur": "آئیے اس تصور کو سادہ انداز میں دہرائیں",
+      "sd": "اچو ته هن تصور کي سادي طريقي سان دهرايون"
+    },
+    "explanation": {
+      "en": "Net Balance = Total Income − Total Expenses. Keeping a written notebook of every rupee spent prevents hidden losses.",
+      "ur": "خالص بچت = کل آمدنی منفی کل اخراجات۔ ہر خرچ لکھ کر رکھنے سے چھپے ہوئے نقصان سے بچاؤ ہوتا ہے۔",
+      "sd": "پڪي بچت = ڪل آمدني ڪٽ ڪل خرچ. هر خرچ لکڻ سان نقصان کان بچي سگهجي ٿو."
+    },
+    "example": {
+      "en": "35,000 − 28,000 = 7,000.",
+      "ur": "۳۵,۰۰۰ - ۲۸,۰۰۰ = ۷,۰۰۰ روپے۔",
+      "sd": "۳۵,۰۰۰ - ۲۸,۰۰۰ = ۷,۰۰۰ رپيا."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "crops"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "mnfsr-cap-2024-25"
+  ]
+}

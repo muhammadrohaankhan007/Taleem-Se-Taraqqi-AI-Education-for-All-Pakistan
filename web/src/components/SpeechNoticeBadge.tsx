@@ -1,34 +1,35 @@
 import React, { useCallback, useSyncExternalStore } from 'react';
-import { VolumeX, Volume1 } from 'lucide-react';
+import { VolumeX } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { tts } from '../services/tts';
 
 /**
- * Banner shown only when the device has no native voice for the active language.
- * It is fully localised and tracks the browser's (asynchronously loaded) voice list.
+ * Shown ONLY when no usable voice exists at all for the active language.
+ * Uses generous padding and flex-wrap so Gulzar/Naskh RTL text never clips at edges.
  */
 export const SpeechNoticeBadge: React.FC = () => {
   const { lang, t } = useLanguage();
 
-  const getSnapshot = useCallback(() => tts.getVoiceStatus(lang), [lang]);
-  const status = useSyncExternalStore(tts.subscribe.bind(tts), getSnapshot, () => 'native' as const);
+  const getSnapshot = useCallback(
+    () => `${tts.getSnapshotVersion()}:${tts.getVoiceStatus(lang)}`,
+    [lang],
+  );
+  const snap = useSyncExternalStore(tts.subscribe.bind(tts), getSnapshot, () => '0:native');
+  const status = snap.split(':')[1];
 
-  if (status === 'native') return null;
-
-  const isNone = status === 'none';
-  const Icon = isNone ? VolumeX : Volume1;
+  if (status !== 'none') return null;
 
   return (
-    <div className="max-w-7xl mx-auto w-full px-4 pt-3">
+    <div className="container-page pt-3">
       <div
         role="status"
-        className="bg-amber-50 border border-amber-300 text-amber-900 px-3 py-1.5 rounded-xl text-xs font-medium flex items-center justify-between gap-2 shadow-xs"
+        className="bg-warning-bg border border-warning-border text-warning-ink px-4 py-2.5 rounded-card type-caption font-medium flex flex-wrap items-center justify-between gap-2 leading-relaxed"
       >
-        <div className="flex items-center gap-1.5 min-w-0">
-          <Icon className="w-4 h-4 text-amber-700 shrink-0" />
-          <span>{isNone ? t('voiceUnavailable') : t('voiceApproximate')}</span>
+        <div className="flex items-start gap-2 min-w-0 flex-1">
+          <VolumeX strokeWidth={1.75} className="w-4 h-4 text-warning-ink shrink-0 mt-1" />
+          <span className="break-words min-w-0">{t('voiceUnavailable')}</span>
         </div>
-        <span className="bg-amber-200 text-amber-950 px-1.5 py-0.5 rounded text-[10px] font-bold shrink-0">
+        <span className="bg-surface-raised border border-warning-border text-warning-ink px-2.5 py-0.5 rounded-control type-caption font-semibold shrink-0">
           {t('voiceNoticeLabel')}
         </span>
       </div>

@@ -1,0 +1,649 @@
+{
+  "id": "health.l1.safewater.02",
+  "subject": "health",
+  "level": "L1",
+  "order": 2,
+  "prerequisites": [
+    "health.l1.handwashing.01"
+  ],
+  "skills": [
+    "health.safe_water"
+  ],
+  "title": {
+    "en": "Safe Drinking Water Awareness (Boiling & Clean Storage)",
+    "ur": "محفوظ پینے کے پانی کی آگاہی (ابالنا اور صاف ذخیرہ)",
+    "sd": "محفوظ پيئڻ جي پاڻيءَ جي آگاهي (اٻارڻ ۽ صاف ذخيرو)"
+  },
+  "objective": {
+    "en": "Keep household drinking water safe by boiling when water safety is uncertain, using clean covered containers, and consulting local health workers — with NO chemical quantities.",
+    "ur": "جب پانی کے محفوظ ہونے پر شک ہو تو ابال کر، صاف ڈھکے برتن میں محفوظ رکھنا اور مقامی ہیلتھ ورکر سے رہنمائی لینا — بغیر کسی کیمیکل مقدار کے۔",
+    "sd": "جڏهن پاڻيءَ جي صفائيءَ تي شڪ هجي ته اٻاري صاف ڍڪيل ٿانو ۾ رکڻ ۽ مقامي هيلٿ ورڪر کان مشورو وٺڻ — بنا ڪنهن ڪيميڪل مقدار جي."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Safe Drinking Water Awareness (Boiling & Clean Storage)",
+        "ur": "محفوظ پینے کے پانی کی آگاہی (ابالنا اور صاف ذخیرہ)",
+        "sd": "محفوظ پيئڻ جي پاڻيءَ جي آگاهي (اٻارڻ ۽ صاف ذخيرو)"
+      },
+      "body": {
+        "en": "Clear-looking water from canals, shallow wells, or flood-affected pumps can still carry invisible germs. Bringing drinking water to a rolling boil, letting it cool naturally, and storing it in a clean, narrow-necked or covered container with a tap or long-handled ladle helps keep water safe. Never dip unwashed cups or hands into the water pot. For community water testing or treatment guidance, contact your local Health Department or Lady Health Worker (LHW) — never guess chemical amounts.",
+        "ur": "نہر، کم گہرے کنویں یا سیلاب سے متاثرہ نلکے کا صاف دکھنے والا پانی بھی جراثیم والا ہو سکتا ہے۔ پینے کے پانی کو اچھی طرح ابال کر ٹھنڈا کرنا اور صاف ڈھکے ہوئے برتن میں رکھنا محفوظ طریقہ ہے۔ برتن میں ہاتھ یا گندا گلاس نہ ڈبوئیں۔ پانی کی جانچ کے لیے محکمہ صحت یا لیڈی ہیلتھ ورکر سے رہنمائی لیں — کیمیکل کی مقدار ہرگز اندازے سے نہ ڈالیں۔",
+        "sd": "ظاهري صاف نظر ايندڙ پاڻيءَ ۾ به جراثيم هوندا آهن. پاڻيءَ کي چڱيءَ طرح اٻاري ٿڌو ڪري صاف ڍڪيل ٿانو ۾ رکڻ محفوظ آهي. ٿانو ۾ گندو گلاس يا هٿ نه وجھو. پاڻيءَ جي جاچ لاءِ صحت کاتي يا ليڊي هيلٿ ورڪر کان مشورو وٺو."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Key Visual Summary",
+        "ur": "اہم تصویری خلاصہ",
+        "sd": "اهم تصويري خلاصو"
+      },
+      "visual": "🔥 Rolling Boil → ❄️ Cool Naturally → 🏺 Clean Covered Container → 🚰 Pour / Long Ladle (No Hands Inside)",
+      "caption": {
+        "en": "Never guess bleach or chemical quantities — rely on boiling, clean covered storage, and local health authority guidance.",
+        "ur": "بلیچ یا کسی کیمیکل کی مقدار کا اندازہ ہرگز نہ لگائیں — ابالنا، صاف ڈھکا برتن اور محکمہ صحت کی رہنمائی محفوظ ہیں۔",
+        "sd": "ڪنهن به ڪيميڪل جي مقدار جو اندازو نه لڳايو — اٻارڻ ۽ صاف ڍڪيل ٿانو محفوظ آهن."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Safe Water After Heavy Monsoon Rain",
+      "ur": "مثال: تیز بارش کے بعد محفوظ پینے کا پانی",
+      "sd": "مثال: تيز مينهن کان پوءِ محفوظ پيئڻ جو پاڻي"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Settle muddy water through clean cloth first if turbid",
+          "ur": "اگر پانی گدلا ہو تو پہلے صاف کپڑے سے چھان لیں",
+          "sd": "جيڪڏهن پاڻي گدلو هجي ته پهرين صاف ڪپڙي مان ڇاڻيو"
+        },
+        "calculationOrNote": {
+          "en": "Cloth removes visible mud but NOT invisible germs.",
+          "ur": "کپڑا صرف مٹی روکتا ہے، جراثیم نہیں۔",
+          "sd": "ڪپڙو رڳو مٽي روڪي ٿو، جراثيم نه."
+        },
+        "result": {
+          "en": "Clearer water ready to boil",
+          "ur": "ابالنے کے لیے تیار",
+          "sd": "اٻارڻ لاءِ تيار"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Bring to a rolling boil, then cool in a clean covered pot",
+          "ur": "پانی کو ابال کر صاف ڈھکے برتن میں ٹھنڈا کریں",
+          "sd": "پاڻي اٻاري صاف ڍڪيل ٿانو ۾ ٿڌو ڪريو"
+        },
+        "calculationOrNote": {
+          "en": "Heat inactivates harmful bacteria and viruses.",
+          "ur": "ابالنے سے نقصان دہ جراثیم ختم ہو جاتے ہیں۔",
+          "sd": "اٻارڻ سان نقصانڪار جراثيم ختم ٿين ٿا."
+        },
+        "result": {
+          "en": "Safer drinking water",
+          "ur": "محفوظ پینے کا پانی",
+          "sd": "محفوظ پيئڻ جو پاڻي"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "health.l1.safewater.02.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why can crystal-clear canal or hand-pump water still make someone sick?",
+        "ur": "صاف نظر آنے والا نہر یا نلکے کا پانی بھی بیماری کیوں پھیلا سکتا ہے؟",
+        "sd": "صاف نظر ايندڙ نلڪي يا واهه جو پاڻي به بيماري ڇو پکيڙي سگهي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Germs are microscopic and invisible to the naked eye",
+            "ur": "جراثیم بہت باریک ہوتے ہیں اور آنکھ سے نظر نہیں آتے",
+            "sd": "جراثيم تمام باريڪ هوندا آهن ۽ اک سان نظر نٿا اچن"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Clear water has no minerals",
+            "ur": "صاف پانی میں نمکیات نہیں",
+            "sd": "صاف پاڻيءَ ۾ لوڻ ناهي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Water is always hot",
+            "ur": "پانی ہمیشہ گرم ہوتا ہے",
+            "sd": "پاڻي هميشه گرم هوندو آهي"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "You cannot see bacteria by eye.",
+          "ur": "جراثیم آنکھ سے دکھائی نہیں دیتے۔",
+          "sd": "جراثيم اک سان نظر نٿا اچن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Invisible germs can contaminate clear-looking water.",
+        "ur": "بظاہر صاف پانی میں بھی جراثیم ہو سکتے ہیں۔",
+        "sd": "ظاهري صاف پاڻيءَ ۾ به جراثيم هوندا آهن."
+      },
+      "explanationWrong": {
+        "en": "Invisible germs can contaminate clear-looking water.",
+        "ur": "بظاہر صاف پانی میں بھی جراثیم ہو سکتے ہیں۔",
+        "sd": "ظاهري صاف پاڻيءَ ۾ به جراثيم هوندا آهن."
+      }
+    },
+    {
+      "id": "health.l1.safewater.02.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What is a reliable household way to make uncertain drinking water safer without chemicals?",
+        "ur": "بغیر کیمیکل کے مشکوک پانی کو محفوظ بنانے کا قابلِ اعتماد گھریلو طریقہ کیا ہے؟",
+        "sd": "بنا ڪيميڪل جي شڪي پاڻيءَ کي محفوظ بڻائڻ جو قابلِ اعتماد گهريلو طريقو ڇا آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Leave it open in the courtyard",
+            "ur": "صحن میں کھلا چھوڑ دیں",
+            "sd": "اڱڻ ۾ کليل ڇڏيو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Bring water to a rolling boil, cool, and store covered",
+            "ur": "پانی کو اچھی طرح ابال کر ٹھنڈا کریں اور ڈھانپ کر رکھیں",
+            "sd": "پاڻي چڱيءَ طرح اٻاري ٿڌو ڪري ڍڪي رکو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Stir it with a wooden stick",
+            "ur": "لکڑی سے ہلائیں",
+            "sd": "ڪاٺيءَ سان هلايو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Boiling inactivates germs reliably.",
+          "ur": "ابالنا جراثیم ختم کرنے کا محفوظ طریقہ ہے۔",
+          "sd": "اٻارڻ جراثيم ختم ڪرڻ جو محفوظ طريقو آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Boiling and clean covered storage is safe and requires no chemical guesswork.",
+        "ur": "ابالنا اور صاف ڈھکا برتن محفوظ طریقہ ہے۔",
+        "sd": "اٻارڻ ۽ صاف ڍڪيل ٿانو محفوظ آهي."
+      },
+      "explanationWrong": {
+        "en": "Boiling and clean covered storage is safe and requires no chemical guesswork.",
+        "ur": "ابالنا اور صاف ڈھکا برتن محفوظ طریقہ ہے۔",
+        "sd": "اٻارڻ ۽ صاف ڍڪيل ٿانو محفوظ آهي."
+      }
+    },
+    {
+      "id": "health.l1.safewater.02.p3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "How should you take drinking water out of a large household water pot?",
+        "ur": "پانی کے بڑے گھڑے یا کولر سے پانی کیسے نکالنا چاہیے؟",
+        "sd": "پاڻيءَ جي وڏي دلي مان پاڻي ڪيئن ڪڍجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Use a tap or a clean long-handled ladle without touching the water",
+            "ur": "ٹونٹی یا لمبے دستے والے صاف چمچ سے تاکہ ہاتھ پانی کو نہ لگیں",
+            "sd": "نلڪي يا ڊگهي دستي واري صاف چمچي سان ته هٿ پاڻيءَ کي نه لڳن"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Dip an unwashed cup with fingers inside",
+            "ur": "انگلیاں ڈبو کر گلاس بھریں",
+            "sd": "آڱريون ٻوڙي گلاس ڀريو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Leave the lid off all day",
+            "ur": "ڈھکن سارا دن کھلا رکھیں",
+            "sd": "ڍڪ سڄو ڏينهن کليل رکو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Dirty fingers re-contaminate boiled water.",
+          "ur": "گندے ہاتھوں سے ابلا پانی دوبارہ آلودہ ہو جاتا ہے۔",
+          "sd": "گندي هٿن سان اٻريل پاڻي وري گندو ٿي وڃي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Taps or long-handled ladles prevent re-contamination.",
+        "ur": "ٹونٹی یا لمبا چمچ پانی کو دوبارہ آلودہ ہونے سے بچاتا ہے۔",
+        "sd": "نلڪو يا ڊگهو چمچو پاڻي صاف رکي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Taps or long-handled ladles prevent re-contamination.",
+        "ur": "ٹونٹی یا لمبا چمچ پانی کو دوبارہ آلودہ ہونے سے بچاتا ہے۔",
+        "sd": "نلڪو يا ڊگهو چمچو پاڻي صاف رکي ٿو."
+      }
+    },
+    {
+      "id": "health.l1.safewater.02.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort into 'Safe Water Habit' vs 'Unsafe Water Habit':",
+        "ur": "'محفوظ پانی کی عادت' اور 'غیر محفوظ عادت' الگ کریں:",
+        "sd": "'محفوظ پاڻيءَ جي عادت' ۽ 'غير محفوظ عادت' الڳ ڪريو:"
+      },
+      "buckets": [
+        {
+          "id": "safe",
+          "label": {
+            "en": "Safe Habit",
+            "ur": "محفوظ عادت",
+            "sd": "محفوظ عادت"
+          }
+        },
+        {
+          "id": "unsafe",
+          "label": {
+            "en": "Unsafe Habit",
+            "ur": "غیر محفوظ عادت",
+            "sd": "غير محفوظ عادت"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Boil uncertain water & cool covered",
+            "ur": "مشکوک پانی ابال کر ڈھانپ کر ٹھنڈا کرنا",
+            "sd": "شڪي پاڻي اٻاري ڍڪي ٿڌو ڪرڻ"
+          },
+          "bucketId": "safe"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Use a tap or long-handled ladle",
+            "ur": "ٹونٹی یا لمبا چمچ استعمال کرنا",
+            "sd": "نلڪو يا ڊگهو چمچو استعمال ڪرڻ"
+          },
+          "bucketId": "safe"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "Dipping unwashed hands into pot",
+            "ur": "گندے ہاتھ گھڑے میں ڈالنا",
+            "sd": "گندا هٿ دلي ۾ وجهڻ"
+          },
+          "bucketId": "unsafe"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "Guessing bleach amounts yourself",
+            "ur": "خود سے بلیچ کی مقدار کا اندازہ",
+            "sd": "پاڻمرادو بليچ جي مقدار جو اندازو"
+          },
+          "bucketId": "unsafe"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Think carefully about the main rule from the explanation.",
+          "ur": "وضاحت میں بیان کردہ بنیادی اصول یاد کریں۔",
+          "sd": "وضاحت ۾ ڏنل بنيادي اصول ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Boiling and clean covered storage protect health; dipping hands and guessing chemicals are unsafe.",
+        "ur": "ابالنا اور صاف ڈھکا برتن محفوظ ہیں؛ گندے ہاتھ اور اندازے سے کیمیکل خطرناک۔",
+        "sd": "اٻارڻ ۽ صاف ڍڪيل ٿانو محفوظ آهن؛ اندازي سان ڪيميڪل خطرناڪ."
+      },
+      "explanationWrong": {
+        "en": "Boiling and clean covered storage protect health; dipping hands and guessing chemicals are unsafe.",
+        "ur": "ابالنا اور صاف ڈھکا برتن محفوظ ہیں؛ گندے ہاتھ اور اندازے سے کیمیکل خطرناک۔",
+        "sd": "اٻارڻ ۽ صاف ڍڪيل ٿانو محفوظ آهن؛ اندازي سان ڪيميڪل خطرناڪ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "health.l1.safewater.02.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What is a reliable household way to make uncertain drinking water safer without chemicals?",
+        "ur": "بغیر کیمیکل کے مشکوک پانی کو محفوظ بنانے کا قابلِ اعتماد گھریلو طریقہ کیا ہے؟",
+        "sd": "بنا ڪيميڪل جي شڪي پاڻيءَ کي محفوظ بڻائڻ جو قابلِ اعتماد گهريلو طريقو ڇا آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Leave it open in the courtyard",
+            "ur": "صحن میں کھلا چھوڑ دیں",
+            "sd": "اڱڻ ۾ کليل ڇڏيو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Bring water to a rolling boil, cool, and store covered",
+            "ur": "پانی کو اچھی طرح ابال کر ٹھنڈا کریں اور ڈھانپ کر رکھیں",
+            "sd": "پاڻي چڱيءَ طرح اٻاري ٿڌو ڪري ڍڪي رکو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Stir it with a wooden stick",
+            "ur": "لکڑی سے ہلائیں",
+            "sd": "ڪاٺيءَ سان هلايو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Boiling inactivates germs reliably.",
+          "ur": "ابالنا جراثیم ختم کرنے کا محفوظ طریقہ ہے۔",
+          "sd": "اٻارڻ جراثيم ختم ڪرڻ جو محفوظ طريقو آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Boiling and clean covered storage is safe and requires no chemical guesswork.",
+        "ur": "ابالنا اور صاف ڈھکا برتن محفوظ طریقہ ہے۔",
+        "sd": "اٻارڻ ۽ صاف ڍڪيل ٿانو محفوظ آهي."
+      },
+      "explanationWrong": {
+        "en": "Boiling and clean covered storage is safe and requires no chemical guesswork.",
+        "ur": "ابالنا اور صاف ڈھکا برتن محفوظ طریقہ ہے۔",
+        "sd": "اٻارڻ ۽ صاف ڍڪيل ٿانو محفوظ آهي."
+      }
+    },
+    {
+      "id": "health.l1.safewater.02.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "How should you take drinking water out of a large household water pot?",
+        "ur": "پانی کے بڑے گھڑے یا کولر سے پانی کیسے نکالنا چاہیے؟",
+        "sd": "پاڻيءَ جي وڏي دلي مان پاڻي ڪيئن ڪڍجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Use a tap or a clean long-handled ladle without touching the water",
+            "ur": "ٹونٹی یا لمبے دستے والے صاف چمچ سے تاکہ ہاتھ پانی کو نہ لگیں",
+            "sd": "نلڪي يا ڊگهي دستي واري صاف چمچي سان ته هٿ پاڻيءَ کي نه لڳن"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Dip an unwashed cup with fingers inside",
+            "ur": "انگلیاں ڈبو کر گلاس بھریں",
+            "sd": "آڱريون ٻوڙي گلاس ڀريو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Leave the lid off all day",
+            "ur": "ڈھکن سارا دن کھلا رکھیں",
+            "sd": "ڍڪ سڄو ڏينهن کليل رکو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Dirty fingers re-contaminate boiled water.",
+          "ur": "گندے ہاتھوں سے ابلا پانی دوبارہ آلودہ ہو جاتا ہے۔",
+          "sd": "گندي هٿن سان اٻريل پاڻي وري گندو ٿي وڃي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Taps or long-handled ladles prevent re-contamination.",
+        "ur": "ٹونٹی یا لمبا چمچ پانی کو دوبارہ آلودہ ہونے سے بچاتا ہے۔",
+        "sd": "نلڪو يا ڊگهو چمچو پاڻي صاف رکي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Taps or long-handled ladles prevent re-contamination.",
+        "ur": "ٹونٹی یا لمبا چمچ پانی کو دوبارہ آلودہ ہونے سے بچاتا ہے۔",
+        "sd": "نلڪو يا ڊگهو چمچو پاڻي صاف رکي ٿو."
+      }
+    },
+    {
+      "id": "health.l1.safewater.02.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Does straining water through a cloth alone make contaminated water safe to drink?",
+        "ur": "کیا صرف کپڑے سے چھان لینے سے آلودہ پانی پینے کے قابل ہو جاتا ہے؟",
+        "sd": "ڇا رڳو ڪپڙي مان ڇاڻڻ سان گندو پاڻي پيئڻ لائق ٿي وڃي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Yes, cloth removes every germ",
+            "ur": "ہاں، کپڑا تمام جراثیم روک لیتا ہے",
+            "sd": "ها، ڪپڙو سڀ جراثيم روڪي ٿو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "No — cloth removes mud, but boiling is still needed for germs",
+            "ur": "نہیں — کپڑا صرف مٹی روکتا ہے، جراثیم کے لیے ابالنا ضروری ہے",
+            "sd": "نه — ڪپڙو رڳو مٽي روڪي ٿو، جراثيم لاءِ اٻارڻ ضروري آهي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Cloth boils the water",
+            "ur": "کپڑا پانی ابال دیتا ہے",
+            "sd": "ڪپڙو پاڻي اٻاري ٿو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Germs are far smaller than cloth threads.",
+          "ur": "جراثیم کپڑے کے مساموں سے بہت چھوٹے ہوتے ہیں۔",
+          "sd": "جراثيم ڪپڙي جي سوراخن کان تمام ننڍا آهن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Straining clears sediment; boiling handles microscopic germs.",
+        "ur": "کپڑے سے چھاننے کے بعد ابالنا لازمی ہے۔",
+        "sd": "ڇاڻڻ کان پوءِ اٻارڻ لازمي آهي."
+      },
+      "explanationWrong": {
+        "en": "Straining clears sediment; boiling handles microscopic germs.",
+        "ur": "کپڑے سے چھاننے کے بعد ابالنا لازمی ہے۔",
+        "sd": "ڇاڻڻ کان پوءِ اٻارڻ لازمي آهي."
+      }
+    },
+    {
+      "id": "health.l1.safewater.02.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "If your neighbourhood water smells strange after flooding, whom should you contact?",
+        "ur": "سیلاب کے بعد علاقے کے پانی سے بو آئے تو کس سے رابطہ کریں؟",
+        "sd": "ٻوڏ کان پوءِ پاڻيءَ مان بوءِ اچي ته ڪنهن سان رابطو ڪجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Local Health Department / Lady Health Worker / Public Health Engineering",
+            "ur": "مقامی محکمہ صحت، لیڈی ہیلتھ ورکر یا پبلک ہیلتھ ڈیپارٹمنٹ",
+            "sd": "مقامي صحت کاتو، ليڊي هيلٿ ورڪر يا پبلڪ هيلٿ کاتو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Guess chemical drops yourself",
+            "ur": "خود سے کیمیکل کے قطرے ڈالیں",
+            "sd": "پاڻمرادو ڪيميڪل جا قطرا وجھو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Ignore the smell",
+            "ur": "نظر انداز کر دیں",
+            "sd": "نظر انداز ڪريو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Never guess chemical treatment amounts.",
+          "ur": "کیمیکل کی مقدار خود سے کبھی تجویز نہ کریں۔",
+          "sd": "ڪيميڪل جي مقدار جو اندازو نه لڳايو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Rely on boiled/verified safe water and report contamination to local health staff.",
+        "ur": "ابلا پانی استعمال کریں اور محکمہ صحت کو اطلاع دیں۔",
+        "sd": "اٻريل پاڻي استعمال ڪريو ۽ صحت کاتي کي اطلاع ڏيو."
+      },
+      "explanationWrong": {
+        "en": "Rely on boiled/verified safe water and report contamination to local health staff.",
+        "ur": "ابلا پانی استعمال کریں اور محکمہ صحت کو اطلاع دیں۔",
+        "sd": "اٻريل پاڻي استعمال ڪريو ۽ صحت کاتي کي اطلاع ڏيو."
+      }
+    },
+    {
+      "id": "health.l1.safewater.02.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "How should a drinking-water storage container be cared for?",
+        "ur": "پینے کے پانی کے برتن کی دیکھ بھال کیسے کرنی چاہیے؟",
+        "sd": "پيئڻ جي پاڻيءَ جي ٿانو جي صفائي ڪيئن ڪجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Never wash the inside",
+            "ur": "اندر سے کبھی نہ دھوئیں",
+            "sd": "اندران ڪڏهن نه ڌوئو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Wash regularly with soap and clean water, and keep tightly covered",
+            "ur": "باقاعدگی سے صابن اور صاف پانی سے دھوئیں اور ڈھانپ کر رکھیں",
+            "sd": "باقاعدي صابڻ ۽ صاف پاڻيءَ سان ڌوئي ڍڪي رکو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Store right next to animal waste",
+            "ur": "گوبر کے بالکل قریب رکھیں",
+            "sd": "ڇيڻي جي بلڪل ويجهو رکو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Clean containers keep safe water safe.",
+          "ur": "صاف برتن پانی کو محفوظ رکھتا ہے۔",
+          "sd": "صاف ٿانو پاڻي محفوظ رکي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Regularly washed, covered containers keep water safe from dust and insects.",
+        "ur": "باقاعدہ دھلائی اور ڈھکن پانی کو محفوظ رکھتے ہیں۔",
+        "sd": "باقاعدي ڌوئڻ ۽ ڍڪڻ پاڻي محفوظ رکي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Regularly washed, covered containers keep water safe from dust and insects.",
+        "ur": "باقاعدہ دھلائی اور ڈھکن پانی کو محفوظ رکھتے ہیں۔",
+        "sd": "باقاعدي ڌوئڻ ۽ ڍڪڻ پاڻي محفوظ رکي ٿو."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review the Core Idea",
+      "ur": "آئیے بنیادی بات دہرائیں",
+      "sd": "اچو ته بنيادي ڳالهه دهرايون"
+    },
+    "explanation": {
+      "en": "Clear-looking water from canals, shallow wells, or flood-affected pumps can still carry invisible germs. Bringing drinking water to a rolling boil, letting it cool naturally, and storing it in a clean, narrow-necked or covered container with a tap or long-handled ladle helps keep water safe. Never dip unwashed cups or hands into the water pot. For community water testing or treatment guidance, contact your local Health Department or Lady Health Worker (LHW) — never guess chemical amounts.",
+      "ur": "نہر، کم گہرے کنویں یا سیلاب سے متاثرہ نلکے کا صاف دکھنے والا پانی بھی جراثیم والا ہو سکتا ہے۔ پینے کے پانی کو اچھی طرح ابال کر ٹھنڈا کرنا اور صاف ڈھکے ہوئے برتن میں رکھنا محفوظ طریقہ ہے۔ برتن میں ہاتھ یا گندا گلاس نہ ڈبوئیں۔ پانی کی جانچ کے لیے محکمہ صحت یا لیڈی ہیلتھ ورکر سے رہنمائی لیں — کیمیکل کی مقدار ہرگز اندازے سے نہ ڈالیں۔",
+      "sd": "ظاهري صاف نظر ايندڙ پاڻيءَ ۾ به جراثيم هوندا آهن. پاڻيءَ کي چڱيءَ طرح اٻاري ٿڌو ڪري صاف ڍڪيل ٿانو ۾ رکڻ محفوظ آهي. ٿانو ۾ گندو گلاس يا هٿ نه وجھو. پاڻيءَ جي جاچ لاءِ صحت کاتي يا ليڊي هيلٿ ورڪر کان مشورو وٺو."
+    },
+    "example": {
+      "en": "Never guess bleach or chemical quantities — rely on boiling, clean covered storage, and local health authority guidance.",
+      "ur": "بلیچ یا کسی کیمیکل کی مقدار کا اندازہ ہرگز نہ لگائیں — ابالنا، صاف ڈھکا برتن اور محکمہ صحت کی رہنمائی محفوظ ہیں۔",
+      "sd": "ڪنهن به ڪيميڪل جي مقدار جو اندازو نه لڳايو — اٻارڻ ۽ صاف ڍڪيل ٿانو محفوظ آهن."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "WHO Household Water Treatment & Safe Storage Guidelines",
+    "UNICEF Pakistan WASH"
+  ],
+  "helpBox": {
+    "title": {
+      "en": "When to Get Professional Help",
+      "ur": "پیشہ ورانہ طبی مدد کب لیں",
+      "sd": "پيشيور طبي مدد ڪڏهن وٺجي"
+    },
+    "body": {
+      "en": "This lesson is for educational awareness only — never medical diagnosis or medicine dosing. Go immediately to your nearest Basic Health Unit (BHU), Rural Health Center (RHC), or qualified doctor if anyone has high fever, trouble breathing, chest pain, severe dehydration, fainting, bleeding, or symptoms that worsen.",
+      "ur": "یہ سبق صرف تعلیمی آگاہی کے لیے ہے — طبی تشخیص یا دوا کی خوراک ہرگز نہیں۔ اگر کسی کو تیز بخار، سانس میں دشواری، سینے میں درد، شدید پانی کی کمی، بے ہوشی یا خون بہنے کی علامات ہوں تو فوراً قریبی بنیادی مرکز صحت (BHU)، دیہی ہیلتھ سنٹر (RHC) یا مستند ڈاکٹر سے رجوع کریں۔",
+      "sd": "هي سبق رڳو تعليمي آگاهي لاءِ آهي — طبي تشخيص يا دوا جي مقدار هرگز ناهي. جيڪڏهن تيز بخار، ساهه جي تڪليف، سيني جو سور، پاڻي جي سخت گهٽتائي، بيهوشي يا رت وهڻ هجي ته فوري طور ويجھي بنيادي صحت مرڪز (BHU)، آر ايڇ سي (RHC) يا مستند ڊاڪٽر وٽ وڃو."
+    },
+    "referral": {
+      "en": "Emergency: Rescue 1122 · Routine Care: Nearest BHU / RHC / Lady Health Worker (LHW)",
+      "ur": "ایمرجنسی: ریسکیو 1122 · معمول کا معائنہ: قریبی BHU / RHC / لیڈی ہیلتھ ورکر (LHW)",
+      "sd": "ايمرجنسي: ريسڪيو 1122 · معمول جو معائنو: ويجھو BHU / RHC / ليڊي هيلٿ ورڪر (LHW)"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "review_status": "ai_draft",
+  "project": {
+    "name": {
+      "en": "Taleem Se Taraqqi",
+      "ur": "تعلیم سے ترقی",
+      "sd": "تعليم سي ترقي"
+    },
+    "team": "Taleem Se Taraqqi Student Engineering Team",
+    "institution": "Academic Prototype Project (Pakistan)",
+    "supervisor": "Faculty Project Supervisor",
+    "contact": "Available through the project facilitator or GitHub repository"
+  },
+  "sdgAlignment": [
+    { "code": "SDG 2", "key": "sdg2" },
+    { "code": "SDG 3", "key": "sdg3" },
+    { "code": "SDG 4", "key": "sdg4" },
+    { "code": "SDG 5", "key": "sdg5" },
+    { "code": "SDG 8", "key": "sdg8" }
+  ],
+  "officialDataSources": [
+    {
+      "id": "pbs-census-2023",
+      "name": "PBS 7th Population & Housing Census 2023",
+      "url": "https://www.pbs.gov.pk/census/"
+    },
+    {
+      "id": "pbs-ag-census-2024-25",
+      "name": "PBS Agricultural Census 2024–25 (Table 7.1)",
+      "url": "https://www.pbs.gov.pk/content/agriculture-census"
+    },
+    {
+      "id": "mnfsr-cap-2024-25",
+      "name": "MNFSR Crops Area & Production 2024–25",
+      "url": "https://mnfsr.gov.pk/"
+    }
+  ],
+  "pilotPlan": {
+    "status": "planned",
+    "en": "Planned community pilot in Karachi and rural Sindh (not yet started).",
+    "ur": "منصوبہ بند کمیونٹی پائلٹ: کراچی اور دیہی سندھ (ابھی شروع نہیں ہوا)۔",
+    "sd": "منصوبه بند ڪميونٽي پائلٽ: ڪراچي ۽ ڳوٺاڻي سنڌ (اڃا شروع ناهي ٿيو)."
+  }
+}

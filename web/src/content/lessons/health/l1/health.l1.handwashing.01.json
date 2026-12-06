@@ -1,0 +1,647 @@
+{
+  "id": "health.l1.handwashing.01",
+  "subject": "health",
+  "level": "L1",
+  "order": 1,
+  "prerequisites": [],
+  "skills": [
+    "health.handwashing"
+  ],
+  "title": {
+    "en": "Handwashing with Soap: Stopping Germs Early",
+    "ur": "صابن سے ہاتھ دھونا: جراثیم سے بچاؤ کا آسان طریقہ",
+    "sd": "صابڻ سان هٿ ڌوئڻ: جراثيم کان بچاءُ جو سولو طريقو"
+  },
+  "objective": {
+    "en": "Follow WHO/UNICEF handwashing steps (soap + clean running water for 20 seconds) at critical daily times.",
+    "ur": "ڈبلیو ایچ او اور یونیسیف کے مطابق اہم اوقات میں صابن اور صاف بہتے پانی سے ۲۰ سیکنڈ ہاتھ دھونا۔",
+    "sd": "ڊبليو ايڇ او ۽ يونيسيف موجب اهم وقتن تي صابڻ ۽ صاف وهندڙ پاڻيءَ سان ۲۰ سيڪنڊ هٿ ڌوئڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Handwashing with Soap: Stopping Germs Early",
+        "ur": "صابن سے ہاتھ دھونا: جراثیم سے بچاؤ کا آسان طریقہ",
+        "sd": "صابڻ سان هٿ ڌوئڻ: جراثيم کان بچاءُ جو سولو طريقو"
+      },
+      "body": {
+        "en": "Invisible germs travel on hands from toilets, animals, and soil into food and mouths, causing diarrhoea and respiratory infections. Washing hands with soap and clean running water for at least 20 seconds — scrubbing palms, backs, between fingers, and under nails — is one of the strongest ways to protect children and elders.",
+        "ur": "آنکھ سے نظر نہ آنے والے جراثیم بیت الخلا، جانوروں اور مٹی سے ہاتھوں کے ذریعے خوراک میں جا کر اسہال اور انفیکشن پھیلاتے ہیں۔ کم از کم ۲۰ سیکنڈ تک صابن اور صاف بہتے پانی سے ہتھیلیاں، انگلیوں کے درمیان اور ناخن دھونا پورے خاندان کو محفوظ رکھتا ہے۔",
+        "sd": "اڻ ڏٺل جراثيم هٿن ذريعي کاڌي ۾ وڃي پيٽ جون بيماريون پکيڙين ٿا. گهٽ ۾ گهٽ ۲۰ سيڪنڊ صابڻ ۽ صاف وهندڙ پاڻيءَ سان هٿ ڌوئڻ سڄي خاندان کي محفوظ رکي ٿو."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Key Visual Summary",
+        "ur": "اہم تصویری خلاصہ",
+        "sd": "اهم تصويري خلاصو"
+      },
+      "visual": "🧼 Wet → Lather Soap (20 sec: palms, backs, fingers, nails) → 💧 Rinse → Clean Towel / Air Dry",
+      "caption": {
+        "en": "Key moments: after toilet, after cleaning a child, after touching animals, and before cooking or eating.",
+        "ur": "لازمی اوقات: بیت الخلا کے بعد، بچے کی صفائی کے بعد، جانور چھونے کے بعد، اور کھانا پکانے و کھانے سے پہلے۔",
+        "sd": "لازمي وقت: واش روم کان پوءِ، ٻار جي صفائيءَ کان پوءِ، جانور ڇهڻ کان پوءِ ۽ کاڌي کان اڳ."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Setting Up a Simple Handwashing Corner",
+      "ur": "مثال: گھر میں ہاتھ دھونے کا سادہ انتظام",
+      "sd": "مثال: گهر ۾ هٿ ڌوئڻ جو سادو انتظام"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Keep soap right beside the water tap or lota",
+          "ur": "نلکے یا لوٹے کے پاس صابن رکھیں",
+          "sd": "نلڪي يا لوٽي وٽ صابڻ رکو"
+        },
+        "calculationOrNote": {
+          "en": "Soap must be easy for children to reach.",
+          "ur": "صابن بچوں کی پہنچ میں ہونا چاہیے۔",
+          "sd": "صابڻ ٻارن جي پهچ ۾ هجي."
+        },
+        "result": {
+          "en": "Encourages daily habit",
+          "ur": "روزانہ کی عادت بنتی ہے",
+          "sd": "روزاني عادت بڻجي ٿي"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Count slowly to 20 while lathering",
+          "ur": "جھاگ بناتے ہوئے آہستہ ۲۰ تک گنیں",
+          "sd": "گجي ٺاهيندي آهستي ۲۰ تائين ڳڻيو"
+        },
+        "calculationOrNote": {
+          "en": "Include thumbs and fingertips.",
+          "ur": "انگوٹھے اور انگلیوں کے پورے ضرور رگڑیں۔",
+          "sd": "آڱوٺا ۽ آڱرين جا ڇيڙا ضرور مهٽيو."
+        },
+        "result": {
+          "en": "Germs washed away",
+          "ur": "جراثیم صاف",
+          "sd": "جراثيم صاف"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "health.l1.handwashing.01.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "For how long should you scrub your hands with soap according to WHO?",
+        "ur": "ڈبلیو ایچ او کے مطابق صابن سے ہاتھ کتنی دیر تک رگڑنے چاہئیں؟",
+        "sd": "ڊبليو ايڇ او موجب صابڻ سان هٿ ڪيتري دير مهٽڻ گهرجن؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "At least 20 seconds",
+            "ur": "کم از کم ۲۰ سیکنڈ",
+            "sd": "گهٽ ۾ گهٽ ۲۰ سيڪنڊ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "1 second splash",
+            "ur": "صرف ۱ سیکنڈ",
+            "sd": "رڳو ۱ سيڪنڊ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Without any soap",
+            "ur": "بغیر صابن کے",
+            "sd": "بنا صابڻ"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Enough time to wash palms, backs, fingers, and nails.",
+          "ur": "ہتھیلیاں، انگلیاں اور ناخن دھونے کا پورا وقت۔",
+          "sd": "تريون، آڱريون ۽ ننهن ڌوئڻ جو پورو وقت."
+        }
+      ],
+      "explanationRight": {
+        "en": "Scrubbing with soap for at least 20 seconds removes germs effectively.",
+        "ur": "کم از کم ۲۰ سیکنڈ صابن سے دھونا جراثیم صاف کرتا ہے۔",
+        "sd": "گهٽ ۾ گهٽ ۲۰ سيڪنڊ صابڻ سان ڌوئڻ جراثيم صاف ڪري ٿو."
+      },
+      "explanationWrong": {
+        "en": "Scrubbing with soap for at least 20 seconds removes germs effectively.",
+        "ur": "کم از کم ۲۰ سیکنڈ صابن سے دھونا جراثیم صاف کرتا ہے۔",
+        "sd": "گهٽ ۾ گهٽ ۲۰ سيڪنڊ صابڻ سان ڌوئڻ جراثيم صاف ڪري ٿو."
+      }
+    },
+    {
+      "id": "health.l1.handwashing.01.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why is plain water alone NOT as effective as soap and water?",
+        "ur": "صرف سادہ پانی صابن اور پانی جتنا مؤثر کیوں نہیں؟",
+        "sd": "رڳو سادو پاڻي صابڻ ۽ پاڻيءَ جيترو اثرائتو ڇو ناهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Water is too cold",
+            "ur": "پانی ٹھنڈا ہوتا ہے",
+            "sd": "پاڻي ٿڌو هوندو آهي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Soap breaks down grease and lifts germs off the skin",
+            "ur": "صابن چکنائی توڑ کر جراثیم کو جلد سے الگ کر دیتا ہے",
+            "sd": "صابڻ چڪنائي ٽوڙي جراثيم کي چمڙيءَ تان لاهي ٿو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Soap changes skin colour",
+            "ur": "صابن رنگ بدلتا ہے",
+            "sd": "صابڻ رنگ بدلائي ٿو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Germs stick to natural skin oils.",
+          "ur": "جراثیم جلد کی چکنائی سے چپکے رہتے ہیں۔",
+          "sd": "جراثيم چمڙيءَ جي چڪنائيءَ سان چنبڙيل هوندا آهن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Soap lifts oil and germs so running water rinses them away.",
+        "ur": "صابن چکنائی اور جراثیم کو صاف کرتا ہے۔",
+        "sd": "صابڻ چڪنائي ۽ جراثيم صاف ڪري ٿو."
+      },
+      "explanationWrong": {
+        "en": "Soap lifts oil and germs so running water rinses them away.",
+        "ur": "صابن چکنائی اور جراثیم کو صاف کرتا ہے۔",
+        "sd": "صابڻ چڪنائي ۽ جراثيم صاف ڪري ٿو."
+      }
+    },
+    {
+      "id": "health.l1.handwashing.01.p3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which moment is MOST critical for washing hands with soap?",
+        "ur": "صابن سے ہاتھ دھونے کا کون سا وقت سب سے اہم ہے؟",
+        "sd": "صابڻ سان هٿ ڌوئڻ جو ڪهڙو وقت سڀ کان اهم آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "After using the toilet and before preparing or eating food",
+            "ur": "بیت الخلا کے بعد اور کھانا پکانے یا کھانے سے پہلے",
+            "sd": "واش روم کان پوءِ ۽ کاڌو پچائڻ يا کائڻ کان اڳ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Only on Eid",
+            "ur": "صرف عید پر",
+            "sd": "رڳو عيد تي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Only when hands look muddy",
+            "ur": "صرف کیچڑ لگنے پر",
+            "sd": "رڳو مٽي لڳڻ تي"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Germs are invisible even when hands look clean.",
+          "ur": "صاف نظر آنے والے ہاتھوں پر بھی جراثیم ہو سکتے ہیں۔",
+          "sd": "صاف نظر ايندڙ هٿن تي به جراثيم هوندا آهن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Always wash after toilet use and before handling food.",
+        "ur": "بیت الخلا کے بعد اور کھانے سے پہلے ہاتھ ضرور دھوئیں۔",
+        "sd": "واش روم کان پوءِ ۽ کاڌي کان اڳ هٿ ضرور ڌوئو."
+      },
+      "explanationWrong": {
+        "en": "Always wash after toilet use and before handling food.",
+        "ur": "بیت الخلا کے بعد اور کھانے سے پہلے ہاتھ ضرور دھوئیں۔",
+        "sd": "واش روم کان پوءِ ۽ کاڌي کان اڳ هٿ ضرور ڌوئو."
+      }
+    },
+    {
+      "id": "health.l1.handwashing.01.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort into 'Wash Hands With Soap' vs 'Not Enough':",
+        "ur": "'صابن سے ہاتھ دھونا' اور 'ناکافی طریقہ' الگ کریں:",
+        "sd": "'صابڻ سان هٿ ڌوئڻ' ۽ 'ناڪافي طريقو' الڳ ڪريو:"
+      },
+      "buckets": [
+        {
+          "id": "good",
+          "label": {
+            "en": "Effective Handwashing",
+            "ur": "مؤثر طریقہ",
+            "sd": "اثرائتو طريقو"
+          }
+        },
+        {
+          "id": "weak",
+          "label": {
+            "en": "Not Enough",
+            "ur": "ناکافی",
+            "sd": "ناڪافي"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Soap + running water for 20 sec",
+            "ur": "صابن اور بہتے پانی سے ۲۰ سیکنڈ",
+            "sd": "صابڻ ۽ وهندڙ پاڻي ۲۰ سيڪنڊ"
+          },
+          "bucketId": "good"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Wash after toilet & before cooking",
+            "ur": "بیت الخلا کے بعد اور کھانے سے پہلے",
+            "sd": "واش روم کان پوءِ ۽ کاڌي کان اڳ"
+          },
+          "bucketId": "good"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "Quick 2-second rinse without soap",
+            "ur": "بغیر صابن ۲ سیکنڈ دھونا",
+            "sd": "بنا صابڻ ۲ سيڪنڊ ڌوئڻ"
+          },
+          "bucketId": "weak"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "Wiping hands on cloth only",
+            "ur": "صرف کپڑے سے پونچھنا",
+            "sd": "رڳو ڪپڙي سان اگهڻ"
+          },
+          "bucketId": "weak"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Think carefully about the main rule from the explanation.",
+          "ur": "وضاحت میں بیان کردہ بنیادی اصول یاد کریں۔",
+          "sd": "وضاحت ۾ ڏنل بنيادي اصول ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Soap and 20 seconds of running water protect health; quick rinses leave germs behind.",
+        "ur": "صابن اور ۲۰ سیکنڈ دھونا محفوظ ہے؛ جلدی دھونے سے جراثیم رہ جاتے ہیں۔",
+        "sd": "صابڻ ۽ ۲۰ سيڪنڊ ڌوئڻ محفوظ آهي."
+      },
+      "explanationWrong": {
+        "en": "Soap and 20 seconds of running water protect health; quick rinses leave germs behind.",
+        "ur": "صابن اور ۲۰ سیکنڈ دھونا محفوظ ہے؛ جلدی دھونے سے جراثیم رہ جاتے ہیں۔",
+        "sd": "صابڻ ۽ ۲۰ سيڪنڊ ڌوئڻ محفوظ آهي."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "health.l1.handwashing.01.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why is plain water alone NOT as effective as soap and water?",
+        "ur": "صرف سادہ پانی صابن اور پانی جتنا مؤثر کیوں نہیں؟",
+        "sd": "رڳو سادو پاڻي صابڻ ۽ پاڻيءَ جيترو اثرائتو ڇو ناهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Water is too cold",
+            "ur": "پانی ٹھنڈا ہوتا ہے",
+            "sd": "پاڻي ٿڌو هوندو آهي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Soap breaks down grease and lifts germs off the skin",
+            "ur": "صابن چکنائی توڑ کر جراثیم کو جلد سے الگ کر دیتا ہے",
+            "sd": "صابڻ چڪنائي ٽوڙي جراثيم کي چمڙيءَ تان لاهي ٿو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Soap changes skin colour",
+            "ur": "صابن رنگ بدلتا ہے",
+            "sd": "صابڻ رنگ بدلائي ٿو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Germs stick to natural skin oils.",
+          "ur": "جراثیم جلد کی چکنائی سے چپکے رہتے ہیں۔",
+          "sd": "جراثيم چمڙيءَ جي چڪنائيءَ سان چنبڙيل هوندا آهن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Soap lifts oil and germs so running water rinses them away.",
+        "ur": "صابن چکنائی اور جراثیم کو صاف کرتا ہے۔",
+        "sd": "صابڻ چڪنائي ۽ جراثيم صاف ڪري ٿو."
+      },
+      "explanationWrong": {
+        "en": "Soap lifts oil and germs so running water rinses them away.",
+        "ur": "صابن چکنائی اور جراثیم کو صاف کرتا ہے۔",
+        "sd": "صابڻ چڪنائي ۽ جراثيم صاف ڪري ٿو."
+      }
+    },
+    {
+      "id": "health.l1.handwashing.01.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which moment is MOST critical for washing hands with soap?",
+        "ur": "صابن سے ہاتھ دھونے کا کون سا وقت سب سے اہم ہے؟",
+        "sd": "صابڻ سان هٿ ڌوئڻ جو ڪهڙو وقت سڀ کان اهم آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "After using the toilet and before preparing or eating food",
+            "ur": "بیت الخلا کے بعد اور کھانا پکانے یا کھانے سے پہلے",
+            "sd": "واش روم کان پوءِ ۽ کاڌو پچائڻ يا کائڻ کان اڳ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Only on Eid",
+            "ur": "صرف عید پر",
+            "sd": "رڳو عيد تي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Only when hands look muddy",
+            "ur": "صرف کیچڑ لگنے پر",
+            "sd": "رڳو مٽي لڳڻ تي"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Germs are invisible even when hands look clean.",
+          "ur": "صاف نظر آنے والے ہاتھوں پر بھی جراثیم ہو سکتے ہیں۔",
+          "sd": "صاف نظر ايندڙ هٿن تي به جراثيم هوندا آهن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Always wash after toilet use and before handling food.",
+        "ur": "بیت الخلا کے بعد اور کھانے سے پہلے ہاتھ ضرور دھوئیں۔",
+        "sd": "واش روم کان پوءِ ۽ کاڌي کان اڳ هٿ ضرور ڌوئو."
+      },
+      "explanationWrong": {
+        "en": "Always wash after toilet use and before handling food.",
+        "ur": "بیت الخلا کے بعد اور کھانے سے پہلے ہاتھ ضرور دھوئیں۔",
+        "sd": "واش روم کان پوءِ ۽ کاڌي کان اڳ هٿ ضرور ڌوئو."
+      }
+    },
+    {
+      "id": "health.l1.handwashing.01.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What should you do after caring for cattle, goats, or poultry?",
+        "ur": "مویشیوں یا مرغیوں کی دیکھ بھال کے بعد کیا کرنا چاہیے؟",
+        "sd": "مال مويشين يا ڪڪڙين جي سار سنڀال کان پوءِ ڇا ڪجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Wipe hands on your shirt",
+            "ur": "قمیض سے ہاتھ پونچھ لیں",
+            "sd": "قمیص سان هٿ اگهو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Wash hands thoroughly with soap and water before entering the kitchen",
+            "ur": "باورچی خانے جانے سے پہلے صابن سے اچھی طرح ہاتھ دھوئیں",
+            "sd": "رڌڻي ۾ وڃڻ کان اڳ صابڻ سان چڱيءَ طرح هٿ ڌوئو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Eat immediately",
+            "ur": "فوراً کھانا کھا لیں",
+            "sd": "فوري کاڌو کائو"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Animal dung carries diarrhoea-causing germs.",
+          "ur": "گوبر اور مٹی میں جراثیم ہوتے ہیں۔",
+          "sd": "ڇيڻي ۽ مٽيءَ ۾ جراثيم هوندا آهن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Washing after animal contact prevents family stomach illness.",
+        "ur": "جانوروں کے بعد ہاتھ دھونا پیٹ کی بیماریوں سے بچاتا ہے۔",
+        "sd": "جانورن کان پوءِ هٿ ڌوئڻ بيمارين کان بچائي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Washing after animal contact prevents family stomach illness.",
+        "ur": "جانوروں کے بعد ہاتھ دھونا پیٹ کی بیماریوں سے بچاتا ہے۔",
+        "sd": "جانورن کان پوءِ هٿ ڌوئڻ بيمارين کان بچائي ٿو."
+      }
+    },
+    {
+      "id": "health.l1.handwashing.01.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "If a child has repeated watery diarrhoea and becomes weak, what should the family do?",
+        "ur": "اگر بچے کو بار بار پتلے دست آئیں اور کمزوری ہو تو خاندان کیا کرے؟",
+        "sd": "جيڪڏهن ٻار کي بار بار دست اچن ۽ ڪمزوري ٿئي ته خاندان ڇا ڪري؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Take the child promptly to the nearest BHU, RHC, or doctor",
+            "ur": "بچے کو فوراً قریبی BHU، RHC یا ڈاکٹر کے پاس لے جائیں",
+            "sd": "ٻار کي فوري ويجھي BHU، RHC يا ڊاڪٽر وٽ کڻي وڃو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Stop giving all fluids",
+            "ur": "پانی بالکل بند کر دیں",
+            "sd": "پاڻي بلڪل بند ڪريو"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Guess adult tablets",
+            "ur": "بڑوں کی گولی اندازے سے دیں",
+            "sd": "وڏن جي گوري اندازي سان ڏيو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Dehydration in children can become serious quickly.",
+          "ur": "بچوں میں پانی کی کمی خطرناک ہو سکتی ہے۔",
+          "sd": "ٻارن ۾ پاڻيءَ جي گهٽتائي خطرناڪ ٿي سگهي ٿي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Seek prompt care from a health worker or clinic; never guess medicines.",
+        "ur": "فوراً کلینک یا ڈاکٹر سے رجوع کریں۔",
+        "sd": "فوري ڪلينڪ يا ڊاڪٽر وٽ وڃو."
+      },
+      "explanationWrong": {
+        "en": "Seek prompt care from a health worker or clinic; never guess medicines.",
+        "ur": "فوراً کلینک یا ڈاکٹر سے رجوع کریں۔",
+        "sd": "فوري ڪلينڪ يا ڊاڪٽر وٽ وڃو."
+      }
+    },
+    {
+      "id": "health.l1.handwashing.01.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which parts of the hands are most often missed during quick washing?",
+        "ur": "جلدی ہاتھ دھوتے وقت کون سے حصے اکثر رہ جاتے ہیں؟",
+        "sd": "جلدي هٿ ڌوئڻ وقت ڪهڙا حصا اڪثر رهجي وڃن ٿا؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Only the elbows",
+            "ur": "صرف کہنیاں",
+            "sd": "رڳو ٺونٺيون"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Between fingers, thumbs, and under fingernails",
+            "ur": "انگلیوں کے درمیان، انگوٹھے اور ناخن کے نیچے",
+            "sd": "آڱرين جي وچ ۾، آڱوٺا ۽ ننهن هيٺ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Nothing is ever missed",
+            "ur": "کچھ نہیں رہتا",
+            "sd": "ڪجهه نٿو رهي"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Pay attention to thumbs and nails.",
+          "ur": "انگوٹھوں اور ناخنوں کو ضرور رگڑیں۔",
+          "sd": "آڱوٺن ۽ ننهن کي ضرور مهٽيو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Scrubbing thumbs, fingertips, and between fingers ensures full cleaning.",
+        "ur": "انگوٹھے، ناخن اور انگلیوں کے درمیان صاف کرنا ضروری ہے۔",
+        "sd": "آڱوٺا ۽ ننهن صاف ڪرڻ ضروري آهي."
+      },
+      "explanationWrong": {
+        "en": "Scrubbing thumbs, fingertips, and between fingers ensures full cleaning.",
+        "ur": "انگوٹھے، ناخن اور انگلیوں کے درمیان صاف کرنا ضروری ہے۔",
+        "sd": "آڱوٺا ۽ ننهن صاف ڪرڻ ضروري آهي."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review the Core Idea",
+      "ur": "آئیے بنیادی بات دہرائیں",
+      "sd": "اچو ته بنيادي ڳالهه دهرايون"
+    },
+    "explanation": {
+      "en": "Invisible germs travel on hands from toilets, animals, and soil into food and mouths, causing diarrhoea and respiratory infections. Washing hands with soap and clean running water for at least 20 seconds — scrubbing palms, backs, between fingers, and under nails — is one of the strongest ways to protect children and elders.",
+      "ur": "آنکھ سے نظر نہ آنے والے جراثیم بیت الخلا، جانوروں اور مٹی سے ہاتھوں کے ذریعے خوراک میں جا کر اسہال اور انفیکشن پھیلاتے ہیں۔ کم از کم ۲۰ سیکنڈ تک صابن اور صاف بہتے پانی سے ہتھیلیاں، انگلیوں کے درمیان اور ناخن دھونا پورے خاندان کو محفوظ رکھتا ہے۔",
+      "sd": "اڻ ڏٺل جراثيم هٿن ذريعي کاڌي ۾ وڃي پيٽ جون بيماريون پکيڙين ٿا. گهٽ ۾ گهٽ ۲۰ سيڪنڊ صابڻ ۽ صاف وهندڙ پاڻيءَ سان هٿ ڌوئڻ سڄي خاندان کي محفوظ رکي ٿو."
+    },
+    "example": {
+      "en": "Key moments: after toilet, after cleaning a child, after touching animals, and before cooking or eating.",
+      "ur": "لازمی اوقات: بیت الخلا کے بعد، بچے کی صفائی کے بعد، جانور چھونے کے بعد، اور کھانا پکانے و کھانے سے پہلے۔",
+      "sd": "لازمي وقت: واش روم کان پوءِ، ٻار جي صفائيءَ کان پوءِ، جانور ڇهڻ کان پوءِ ۽ کاڌي کان اڳ."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "WHO Hand Hygiene Guidelines",
+    "UNICEF Pakistan WASH Programme"
+  ],
+  "helpBox": {
+    "title": {
+      "en": "When to Get Professional Help",
+      "ur": "پیشہ ورانہ طبی مدد کب لیں",
+      "sd": "پيشيور طبي مدد ڪڏهن وٺجي"
+    },
+    "body": {
+      "en": "This lesson is for educational awareness only — never medical diagnosis or medicine dosing. Go immediately to your nearest Basic Health Unit (BHU), Rural Health Center (RHC), or qualified doctor if anyone has high fever, trouble breathing, chest pain, severe dehydration, fainting, bleeding, or symptoms that worsen.",
+      "ur": "یہ سبق صرف تعلیمی آگاہی کے لیے ہے — طبی تشخیص یا دوا کی خوراک ہرگز نہیں۔ اگر کسی کو تیز بخار، سانس میں دشواری، سینے میں درد، شدید پانی کی کمی، بے ہوشی یا خون بہنے کی علامات ہوں تو فوراً قریبی بنیادی مرکز صحت (BHU)، دیہی ہیلتھ سنٹر (RHC) یا مستند ڈاکٹر سے رجوع کریں۔",
+      "sd": "هي سبق رڳو تعليمي آگاهي لاءِ آهي — طبي تشخيص يا دوا جي مقدار هرگز ناهي. جيڪڏهن تيز بخار، ساهه جي تڪليف، سيني جو سور، پاڻي جي سخت گهٽتائي، بيهوشي يا رت وهڻ هجي ته فوري طور ويجھي بنيادي صحت مرڪز (BHU)، آر ايڇ سي (RHC) يا مستند ڊاڪٽر وٽ وڃو."
+    },
+    "referral": {
+      "en": "Emergency: Rescue 1122 · Routine Care: Nearest BHU / RHC / Lady Health Worker (LHW)",
+      "ur": "ایمرجنسی: ریسکیو 1122 · معمول کا معائنہ: قریبی BHU / RHC / لیڈی ہیلتھ ورکر (LHW)",
+      "sd": "ايمرجنسي: ريسڪيو 1122 · معمول جو معائنو: ويجھو BHU / RHC / ليڊي هيلٿ ورڪر (LHW)"
+    }
+  }
+}

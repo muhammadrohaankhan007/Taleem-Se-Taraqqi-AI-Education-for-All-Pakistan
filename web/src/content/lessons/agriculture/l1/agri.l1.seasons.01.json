@@ -1,0 +1,644 @@
+{
+  "id": "agri.l1.seasons.01",
+  "subject": "agriculture",
+  "level": "L1",
+  "order": 1,
+  "prerequisites": [],
+  "skills": [
+    "agri.kharif_rabi"
+  ],
+  "title": {
+    "en": "Kharif & Rabi Crop Seasons in Pakistan",
+    "ur": "پاکستان کے زرعی موسم: خریف اور ربیع",
+    "sd": "پاڪستان جون زرعي موسمون: خريف ۽ ربيع"
+  },
+  "objective": {
+    "en": "Distinguish Kharif (summer/monsoon) and Rabi (winter) cropping seasons using official MNFSR crop data.",
+    "ur": "ایم این ایف ایس آر کے مستند اعداد کی مدد سے خریف (گرمی/مون سون) اور ربیع (سردی) کی فصلوں میں فرق کرنا۔",
+    "sd": "ايم اين ايف ايس آر جي مستند انگن جي مدد سان خريف ۽ ربيع جي فصلن ۾ فرق ڪرڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Kharif & Rabi Crop Seasons in Pakistan",
+        "ur": "پاکستان کے زرعی موسم: خریف اور ربیع",
+        "sd": "پاڪستان جون زرعي موسمون: خريف ۽ ربيع"
+      },
+      "body": {
+        "en": "Pakistan has two main cropping seasons. Kharif crops (such as rice, cotton, sugarcane, and maize) are sown in April–June and harvested in October–December. Rabi crops (such as wheat and gram) are sown in October–December and harvested in April–May.",
+        "ur": "پاکستان میں دو بڑے زرعی موسم ہیں۔ خریف کی فصلیں (چاول، کپاس، گنا، مکئی) اپریل تا جون میں بوئی اور اکتوبر تا دسمبر میں کاٹی جاتی ہیں۔ ربیع کی فصلیں (گندم، چنا) اکتوبر تا دسمبر میں بوئی اور اپریل تا مئی میں کاٹی جاتی ہیں۔",
+        "sd": "پاڪستان ۾ ٻه وڏيون زرعي موسمون آهن. خريف جا فصل (چانور، ڪپهه، ڪمند، مڪئي) اپريل–جون ۾ پوکيا ۽ آڪٽوبر–ڊسمبر ۾ لڻيا وڃن ٿا. ربيع جا فصل (ڪڻڪ، چڻا) آڪٽوبر–ڊسمبر ۾ پوکيا ۽ اپريل–مئي ۾ لڻيا وڃن ٿا."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Key Visual Summary",
+        "ur": "اہم تصویری خلاصہ",
+        "sd": "اهم تصويري خلاصو"
+      },
+      "visual": "☀️ Kharif (Apr–Dec): Rice · Cotton · Sugarcane · Maize  |  ❄️ Rabi (Oct–May): Wheat · Gram",
+      "caption": {
+        "en": "Knowing Kharif vs Rabi helps families plan seed, water, and harvest labour.",
+        "ur": "خریف اور ربیع کی پہچان بیج، پانی اور کٹائی کی منصوبہ بندی میں مدد دیتی ہے۔",
+        "sd": "خريف ۽ ربيع جي سڃاڻپ ٻج، پاڻي ۽ لاباري جي منصوبابنديءَ ۾ مدد ڪري ٿي."
+      }
+    },
+    {
+      "type": "district_fact",
+      "heading": {
+        "en": "In Your District",
+        "ur": "آپ کے ضلع میں",
+        "sd": "اوهان جي ضلعي ۾"
+      },
+      "factCategory": "crops",
+      "intro": {
+        "en": "Look at official 2024–25 crop acreage recorded for your district:",
+        "ur": "اپنے ضلع کے ۲۰۲۴-۲۵ کے مستند فصل رقبے دیکھیں:",
+        "sd": "پنهنجي ضلعي جا ۲۰۲۴-۲۵ جا مستند فصل انگ ڏسو:"
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Planning a Two-Season Field",
+      "ur": "مثال: ایک کھیت میں دو موسمی فصلیں",
+      "sd": "مثال: هڪ زمين تي ٻه موسمي فصل"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Summer / Kharif slot (May–Oct)",
+          "ur": "گرمی / خریف کا دورانیہ (مئی تا اکتوبر)",
+          "sd": "اونهاري / خريف جو دور (مئي–آڪٽوبر)"
+        },
+        "calculationOrNote": {
+          "en": "Plant a Kharif crop like rice or cotton depending on water availability.",
+          "ur": "پانی کی دستیابی کے مطابق چاول یا کپاس بوئیں۔",
+          "sd": "پاڻيءَ موجب چانور يا ڪپهه پوکيو."
+        },
+        "result": {
+          "en": "Kharif harvest in Oct–Nov",
+          "ur": "اکتوبر نومبر میں کٹائی",
+          "sd": "آڪٽوبر نومبر ۾ لابارو"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Winter / Rabi slot (Nov–Apr)",
+          "ur": "سردی / ربیع کا دورانیہ (نومبر تا اپریل)",
+          "sd": "سياري / ربيع جو دور (نومبر–اپريل)"
+        },
+        "calculationOrNote": {
+          "en": "Prepare the field and sow wheat or gram.",
+          "ur": "کھیت تیار کر کے گندم یا چنا بوئیں۔",
+          "sd": "زمين تيار ڪري ڪڻڪ يا چڻا پوکيو."
+        },
+        "result": {
+          "en": "Rabi harvest in Apr–May",
+          "ur": "اپریل مئی میں کٹائی",
+          "sd": "اپريل مئي ۾ لابارو"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "agri.l1.seasons.01.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Wheat is Pakistan's main crop of which season?",
+        "ur": "گندم پاکستان کے کس زرعی موسم کی سب سے بڑی فصل ہے؟",
+        "sd": "ڪڻڪ پاڪستان جي ڪهڙي زرعي موسم جو مکيه فصل آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Rabi (winter)",
+            "ur": "ربیع (سردی)",
+            "sd": "ربيع (سيارو)"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Kharif (monsoon)",
+            "ur": "خریف (گرمی)",
+            "sd": "خريف (اونهارو)"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Only one week in July",
+            "ur": "صرف جولائی کا ایک ہفتہ",
+            "sd": "رڳو جولاءِ جو هڪ هفتو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Wheat is sown in Nov and harvested in Apr.",
+          "ur": "گندم نومبر میں بوئی اور اپریل میں کاٹی جاتی ہے۔",
+          "sd": "ڪڻڪ نومبر ۾ پوکي ۽ اپريل ۾ لڻي وڃي ٿي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Wheat is the flagship Rabi (winter) crop across Pakistan.",
+        "ur": "گندم ربیع کی اہم ترین فصل ہے۔",
+        "sd": "ڪڻڪ ربيع جو مکيه فصل آهي."
+      },
+      "explanationWrong": {
+        "en": "Wheat is the flagship Rabi (winter) crop across Pakistan.",
+        "ur": "گندم ربیع کی اہم ترین فصل ہے۔",
+        "sd": "ڪڻڪ ربيع جو مکيه فصل آهي."
+      }
+    },
+    {
+      "id": "agri.l1.seasons.01.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which pair of crops belongs to the Kharif (summer) season?",
+        "ur": "کون سا جوڑا خریف (گرمی) کے موسم کی فصلوں کا ہے؟",
+        "sd": "ڪهڙو جوڙو خريف (اونهاري) جي فصلن جو آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Wheat and Gram",
+            "ur": "گندم اور چنا",
+            "sd": "ڪڻڪ ۽ چڻا"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Rice and Cotton",
+            "ur": "چاول اور کپاس",
+            "sd": "چانور ۽ ڪپهه"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Only winter peas",
+            "ur": "صرف سردی کے مٹر",
+            "sd": "رڳو سياري جا مٽر"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Think of crops growing during monsoon.",
+          "ur": "مون سون میں اگنے والی فصلیں یاد کریں۔",
+          "sd": "مون سون ۾ وڌندڙ فصل ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Rice and cotton are major Kharif crops.",
+        "ur": "چاول اور کپاس خریف کی بڑی فصلیں ہیں۔",
+        "sd": "چانور ۽ ڪپهه خريف جا وڏا فصل آهن."
+      },
+      "explanationWrong": {
+        "en": "Rice and cotton are major Kharif crops.",
+        "ur": "چاول اور کپاس خریف کی بڑی فصلیں ہیں۔",
+        "sd": "چانور ۽ ڪپهه خريف جا وڏا فصل آهن."
+      }
+    },
+    {
+      "id": "agri.l1.seasons.01.p3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "When are Rabi crops generally harvested in the plains of Pakistan?",
+        "ur": "پاکستان کے میدانی علاقوں میں ربیع کی فصلیں عموماً کب کاٹی جاتی ہیں؟",
+        "sd": "پاڪستان جي ميداني علائقن ۾ ربيع جا فصل عام طور ڪڏهن لڻيا وڃن ٿا؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "April to May",
+            "ur": "اپریل تا مئی",
+            "sd": "اپريل کان مئي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "August to September",
+            "ur": "اگست تا ستمبر",
+            "sd": "آگسٽ کان سيپٽمبر"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "December to January",
+            "ur": "دسمبر تا جنوری",
+            "sd": "ڊسمبر کان جنوري"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Right after spring warms up.",
+          "ur": "بہار کے آخر میں۔",
+          "sd": "بهار جي آخر ۾."
+        }
+      ],
+      "explanationRight": {
+        "en": "Rabi wheat and gram are harvested in April–May.",
+        "ur": "ربیع کی کٹائی اپریل مئی میں ہوتی ہے۔",
+        "sd": "ربيع جو لابارو اپريل مئي ۾ ٿئي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Rabi wheat and gram are harvested in April–May.",
+        "ur": "ربیع کی کٹائی اپریل مئی میں ہوتی ہے۔",
+        "sd": "ربيع جو لابارو اپريل مئي ۾ ٿئي ٿو."
+      }
+    },
+    {
+      "id": "agri.l1.seasons.01.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort each crop into Kharif (summer) vs Rabi (winter):",
+        "ur": "فصلوں کو خریف (گرمی) اور ربیع (سردی) میں الگ کریں:",
+        "sd": "فصلن کي خريف (اونهارو) ۽ ربيع (سيارو) ۾ ورهايو:"
+      },
+      "buckets": [
+        {
+          "id": "kharif",
+          "label": {
+            "en": "Kharif (Summer)",
+            "ur": "خریف (گرمی)",
+            "sd": "خريف (اونهارو)"
+          }
+        },
+        {
+          "id": "rabi",
+          "label": {
+            "en": "Rabi (Winter)",
+            "ur": "ربیع (سردی)",
+            "sd": "ربيع (سيارو)"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Rice",
+            "ur": "چاول",
+            "sd": "چانور"
+          },
+          "bucketId": "kharif"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Cotton",
+            "ur": "کپاس",
+            "sd": "ڪپهه"
+          },
+          "bucketId": "kharif"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "Wheat",
+            "ur": "گندم",
+            "sd": "ڪڻڪ"
+          },
+          "bucketId": "rabi"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "Gram",
+            "ur": "چنا",
+            "sd": "چڻا"
+          },
+          "bucketId": "rabi"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Think carefully about the main rule from the explanation.",
+          "ur": "وضاحت میں بیان کردہ بنیادی اصول یاد کریں۔",
+          "sd": "وضاحت ۾ ڏنل بنيادي اصول ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Rice and cotton are Kharif; wheat and gram are Rabi.",
+        "ur": "چاول اور کپاس خریف جبکہ گندم اور چنا ربیع ہیں۔",
+        "sd": "چانور ۽ ڪپهه خريف ۽ ڪڻڪ ۽ چڻا ربيع آهن."
+      },
+      "explanationWrong": {
+        "en": "Rice and cotton are Kharif; wheat and gram are Rabi.",
+        "ur": "چاول اور کپاس خریف جبکہ گندم اور چنا ربیع ہیں۔",
+        "sd": "چانور ۽ ڪپهه خريف ۽ ڪڻڪ ۽ چڻا ربيع آهن."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "agri.l1.seasons.01.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which pair of crops belongs to the Kharif (summer) season?",
+        "ur": "کون سا جوڑا خریف (گرمی) کے موسم کی فصلوں کا ہے؟",
+        "sd": "ڪهڙو جوڙو خريف (اونهاري) جي فصلن جو آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Wheat and Gram",
+            "ur": "گندم اور چنا",
+            "sd": "ڪڻڪ ۽ چڻا"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Rice and Cotton",
+            "ur": "چاول اور کپاس",
+            "sd": "چانور ۽ ڪپهه"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Only winter peas",
+            "ur": "صرف سردی کے مٹر",
+            "sd": "رڳو سياري جا مٽر"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Think of crops growing during monsoon.",
+          "ur": "مون سون میں اگنے والی فصلیں یاد کریں۔",
+          "sd": "مون سون ۾ وڌندڙ فصل ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Rice and cotton are major Kharif crops.",
+        "ur": "چاول اور کپاس خریف کی بڑی فصلیں ہیں۔",
+        "sd": "چانور ۽ ڪپهه خريف جا وڏا فصل آهن."
+      },
+      "explanationWrong": {
+        "en": "Rice and cotton are major Kharif crops.",
+        "ur": "چاول اور کپاس خریف کی بڑی فصلیں ہیں۔",
+        "sd": "چانور ۽ ڪپهه خريف جا وڏا فصل آهن."
+      }
+    },
+    {
+      "id": "agri.l1.seasons.01.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "When are Rabi crops generally harvested in the plains of Pakistan?",
+        "ur": "پاکستان کے میدانی علاقوں میں ربیع کی فصلیں عموماً کب کاٹی جاتی ہیں؟",
+        "sd": "پاڪستان جي ميداني علائقن ۾ ربيع جا فصل عام طور ڪڏهن لڻيا وڃن ٿا؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "April to May",
+            "ur": "اپریل تا مئی",
+            "sd": "اپريل کان مئي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "August to September",
+            "ur": "اگست تا ستمبر",
+            "sd": "آگسٽ کان سيپٽمبر"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "December to January",
+            "ur": "دسمبر تا جنوری",
+            "sd": "ڊسمبر کان جنوري"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Right after spring warms up.",
+          "ur": "بہار کے آخر میں۔",
+          "sd": "بهار جي آخر ۾."
+        }
+      ],
+      "explanationRight": {
+        "en": "Rabi wheat and gram are harvested in April–May.",
+        "ur": "ربیع کی کٹائی اپریل مئی میں ہوتی ہے۔",
+        "sd": "ربيع جو لابارو اپريل مئي ۾ ٿئي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Rabi wheat and gram are harvested in April–May.",
+        "ur": "ربیع کی کٹائی اپریل مئی میں ہوتی ہے۔",
+        "sd": "ربيع جو لابارو اپريل مئي ۾ ٿئي ٿو."
+      }
+    },
+    {
+      "id": "agri.l1.seasons.01.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Where should farmers check local sowing dates and seed advice for their tehsil?",
+        "ur": "کسان اپنی تحصیل میں بوائی کی درست تاریخ اور بیج کے مشورے کے لیے کہاں رجوع کریں؟",
+        "sd": "هاري پنهنجي تعلقي ۾ پوکائيءَ جي تاريخ ۽ ٻج جي مشوري لاءِ ڪنهن سان رابطو ڪن؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Unverified rumours",
+            "ur": "غیر مصدقہ افواہیں",
+            "sd": "غير تصديق ٿيل افواهه"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Local Agriculture Extension Officer / PARC advisory",
+            "ur": "مقامی محکمہ زراعت (ایگریکلچر ایکسٹینشن) یا پی اے آر سی",
+            "sd": "مقامي زراعت کاتو (ايگريڪلچر ايڪسٽينشن) يا پي اي آر سي"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Random guesses",
+            "ur": "اندازہ لگانا",
+            "sd": "اندازو لڳائڻ"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Trained extension officers know local soil and climate.",
+          "ur": "زرعی افسران مقامی زمین اور موسم سے واقف ہوتے ہیں۔",
+          "sd": "زرعي عملدار مقامي زمين ۽ موسم کان واقف هوندا آهن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Consult your local Agriculture Extension Office for tehsil-specific sowing windows.",
+        "ur": "اپنی تحصیل کے محکمہ زراعت سے مشورہ کریں۔",
+        "sd": "پنهنجي تعلقي جي زراعت کاتي سان مشورو ڪريو."
+      },
+      "explanationWrong": {
+        "en": "Consult your local Agriculture Extension Office for tehsil-specific sowing windows.",
+        "ur": "اپنی تحصیل کے محکمہ زراعت سے مشورہ کریں۔",
+        "sd": "پنهنجي تعلقي جي زراعت کاتي سان مشورو ڪريو."
+      }
+    },
+    {
+      "id": "agri.l1.seasons.01.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Gram (chana) is mostly grown in which cropping season?",
+        "ur": "چنا عموماً کس زرعی موسم میں کاشت کیا جاتا ہے؟",
+        "sd": "چڻا عام طور ڪهڙي موسم ۾ پوکيا وڃن ٿا؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Rabi",
+            "ur": "ربیع",
+            "sd": "ربيع"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Kharif only",
+            "ur": "صرف خریف",
+            "sd": "رڳو خريف"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Mid-monsoon flood",
+            "ur": "سیلاب کے دوران",
+            "sd": "ٻوڏ دوران"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "It is sown in autumn/winter like wheat.",
+          "ur": "یہ گندم کی طرح سردیوں میں بویا جاتا ہے۔",
+          "sd": "اهو ڪڻڪ جيان سياري ۾ پوکيو وڃي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Gram is a Rabi crop.",
+        "ur": "چنا ربیع کی فصل ہے۔",
+        "sd": "چڻا ربيع جو فصل آهي."
+      },
+      "explanationWrong": {
+        "en": "Gram is a Rabi crop.",
+        "ur": "چنا ربیع کی فصل ہے۔",
+        "sd": "چڻا ربيع جو فصل آهي."
+      }
+    },
+    {
+      "id": "agri.l1.seasons.01.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why is rotating crops between seasons helpful for soil?",
+        "ur": "موسموں کے درمیان فصلیں بدل کر لگانا زمین کے لیے کیوں فائدہ مند ہے؟",
+        "sd": "موسمن ۾ فصل مٽائي پوکڻ زمين لاءِ ڇو فائديمند آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "It removes all water from soil",
+            "ur": "مٹی سے سارا پانی ختم ہو جاتا ہے",
+            "sd": "مٽيءَ مان سڄو پاڻي ختم ٿئي ٿو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "It helps maintain soil nutrients and reduces pest buildup",
+            "ur": "اس سے مٹی کی زرخیزی برقرار رہتی ہے اور کیڑے کم ہوتے ہیں",
+            "sd": "ان سان زمين جي زرخيزي برقرار رهي ٿي ۽ جيت گهٽجن ٿا"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "It turns soil into stone",
+            "ur": "مٹی پتھر بن جاتی ہے",
+            "sd": "مٽي پٿر بڻجي ٿي"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Different crops use different nutrients.",
+          "ur": "مختلف فصلیں مختلف غذائی اجزاء استعمال کرتی ہیں۔",
+          "sd": "مختلف فصل مختلف غذائي جزا استعمال ڪن ٿا."
+        }
+      ],
+      "explanationRight": {
+        "en": "Crop rotation protects soil fertility and breaks pest cycles.",
+        "ur": "فصلوں کی ادل بدل مٹی کو صحت مند رکھتی ہے۔",
+        "sd": "فصل مٽائي پوکڻ زمين کي صحت مند رکي ٿو."
+      },
+      "explanationWrong": {
+        "en": "Crop rotation protects soil fertility and breaks pest cycles.",
+        "ur": "فصلوں کی ادل بدل مٹی کو صحت مند رکھتی ہے۔",
+        "sd": "فصل مٽائي پوکڻ زمين کي صحت مند رکي ٿو."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review the Core Idea",
+      "ur": "آئیے بنیادی بات دہرائیں",
+      "sd": "اچو ته بنيادي ڳالهه دهرايون"
+    },
+    "explanation": {
+      "en": "Pakistan has two main cropping seasons. Kharif crops (such as rice, cotton, sugarcane, and maize) are sown in April–June and harvested in October–December. Rabi crops (such as wheat and gram) are sown in October–December and harvested in April–May.",
+      "ur": "پاکستان میں دو بڑے زرعی موسم ہیں۔ خریف کی فصلیں (چاول، کپاس، گنا، مکئی) اپریل تا جون میں بوئی اور اکتوبر تا دسمبر میں کاٹی جاتی ہیں۔ ربیع کی فصلیں (گندم، چنا) اکتوبر تا دسمبر میں بوئی اور اپریل تا مئی میں کاٹی جاتی ہیں۔",
+      "sd": "پاڪستان ۾ ٻه وڏيون زرعي موسمون آهن. خريف جا فصل (چانور، ڪپهه، ڪمند، مڪئي) اپريل–جون ۾ پوکيا ۽ آڪٽوبر–ڊسمبر ۾ لڻيا وڃن ٿا. ربيع جا فصل (ڪڻڪ، چڻا) آڪٽوبر–ڊسمبر ۾ پوکيا ۽ اپريل–مئي ۾ لڻيا وڃن ٿا."
+    },
+    "example": {
+      "en": "Knowing Kharif vs Rabi helps families plan seed, water, and harvest labour.",
+      "ur": "خریف اور ربیع کی پہچان بیج، پانی اور کٹائی کی منصوبہ بندی میں مدد دیتی ہے۔",
+      "sd": "خريف ۽ ربيع جي سڃاڻپ ٻج، پاڻي ۽ لاباري جي منصوبابنديءَ ۾ مدد ڪري ٿي."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "crops"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "mnfsr-cap-2024-25",
+    "PARC Pakistan Cropping Calendar"
+  ]
+}

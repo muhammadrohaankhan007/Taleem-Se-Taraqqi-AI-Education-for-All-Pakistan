@@ -1,0 +1,679 @@
+{
+  "id": "lang.l0.sindhi.01",
+  "subject": "languages",
+  "level": "L0",
+  "order": 2,
+  "prerequisites": [],
+  "skills": [
+    "lang.sindhi.letters.alif_to_bhe"
+  ],
+  "title": {
+    "en": "Sindhi Letters & Unique Sounds (ا، ب، ٻ، ڀ، ت)",
+    "ur": "سندھی حروف اور منفرد آوازیں (ا، ب، ٻ، ڀ، ت)",
+    "sd": "سنڌي اکر ۽ خاص آواز (ا، ب، ٻ، ڀ، ت)"
+  },
+  "objective": {
+    "en": "Recognise five core Sindhi letters (ا، ب، ٻ، ڀ، ت), including Sindhi's unique implosive ٻ and aspirated ڀ sounds.",
+    "ur": "پانچ بنیادی سندھی حروف (ا، ب، ٻ، ڀ، ت) بشمول سندھی کی خاص آوازیں 'ٻ' اور 'ڀ' پہچاننا۔",
+    "sd": "پنجن بنيادي سنڌي اکرن (ا، ب، ٻ، ڀ، ت) سميت سنڌيءَ جا خاص اکر 'ٻ' ۽ 'ڀ' سڃاڻڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Sindhi's Rich Dot System (52 Letters)",
+        "ur": "سندھی کا نقطوں والا نظام (۵۲ حروف)",
+        "sd": "سنڌيءَ جو نقطن وارو نظام (۵۲ اکر)"
+      },
+      "body": {
+        "en": "Sindhi uses special dot patterns for sounds unique to Sindhi! Compare these three 'b'-family letters: ب (one dot below, like بصر onion), ٻ (two vertical dots below, soft implosive 'bb' as in ٻڪري goat), and ڀ (four dots below, heavy 'bh' as in ڀت wall or ڀاءُ brother). Notice how every extra dot gives a completely different word!",
+        "ur": "سندھی زبان میں خاص آوازوں کے لیے الگ نقطے ہوتے ہیں۔ ان تین حروف کا فرق دیکھیں: ب (نیچے ایک نقطہ، جیسے بصر پیاز)، ٻ (نیچے دو عمودی نقطے، جیسے ٻڪري بکری) اور ڀ (نیچے چار نقطے، بھاری 'بھ' کی آواز جیسے ڀاءُ بھائی)۔",
+        "sd": "سنڌي ٻوليءَ ۾ خاص آوازن لاءِ الڳ نقطا هوندا آهن. هنن ٽن اکرن جو فرق ڏسو: ب (هيٺ هڪ نقطو، جيئن بصر)، ٻ (هيٺ ٻه اڀا نقطا، جيئن ٻڪري) ۽ ڀ (هيٺ چار نقطا، جيئن ڀاءُ يا ڀت)."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Sindhi Letter & Example Guide",
+        "ur": "سندھی حروف اور مثالیں",
+        "sd": "سنڌي اکرن ۽ مثالن جو چارٽ"
+      },
+      "visual": "ا (انب mango)  |  ب • (بصر onion)  |  ٻ : (ٻڪري goat)  |  ڀ :: (ڀاءُ brother)  |  ت •• above (تارو star)",
+      "caption": {
+        "en": "Count the dots below carefully: 1 = ب, 2 vertical = ٻ, 4 = ڀ.",
+        "ur": "نیچے نقطے غور سے گنیں: ۱ = ب، ۲ عمودی = ٻ، ۴ = ڀ۔",
+        "sd": "هيٺ نقطا غور سان ڳڻيو: ۱ = ب، ۲ اڀا = ٻ، ۴ = ڀ."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Telling ٻ and ڀ Apart",
+      "ur": "حل شدہ مثال: 'ٻ' اور 'ڀ' کا فرق",
+      "sd": "حل ٿيل مثال: 'ٻ' ۽ 'ڀ' جو فرق"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Look at the Sindhi word ٻڪري (goat). How many dots are under the first letter?",
+          "ur": "سندھی لفظ 'ٻڪري' دیکھیں۔ پہلے حرف کے نیچے کتنے نقطے ہیں؟",
+          "sd": "سنڌي لفظ 'ٻڪري' ڏسو. پهرين اکر جي هيٺ ڪيترا نقطا آهن؟"
+        },
+        "calculationOrNote": {
+          "en": "There are two dots stacked vertically below the boat shape — that is ٻ.",
+          "ur": "نیچے دو نقطے اوپر نیچے ہیں، یعنی یہ سندھی حرف 'ٻ' ہے۔",
+          "sd": "هيٺ ٻه اڀا نقطا آهن، يعني هي سنڌي اکر 'ٻ' آهي."
+        },
+        "result": {
+          "en": "ٻڪري starts with ٻ",
+          "ur": "ٻڪري حرف 'ٻ' سے شروع ہوتا ہے",
+          "sd": "ٻڪري اکر 'ٻ' سان شروع ٿئي ٿو"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Now look at ڀاءُ (brother). How many dots are underneath?",
+          "ur": "اب 'ڀاءُ' (بھائی) دیکھیں۔ نیچے کتنے نقطے ہیں؟",
+          "sd": "هاڻي 'ڀاءُ' ڏسو. هيٺ ڪيترا نقطا آهن؟"
+        },
+        "calculationOrNote": {
+          "en": "Four dots below give the aspirated 'bh' sound: ڀ.",
+          "ur": "نیچے چار نقطے 'بھ' (ڀ) کی آواز دیتے ہیں۔",
+          "sd": "هيٺ چار نقطا 'ڀ' جو آواز ڏين ٿا."
+        },
+        "result": {
+          "en": "ڀاءُ starts with ڀ",
+          "ur": "ڀاءُ حرف 'ڀ' سے شروع ہوتا ہے",
+          "sd": "ڀاءُ اکر 'ڀ' سان شروع ٿئي ٿو"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "lang.l0.sindhi.01.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which Sindhi letter has FOUR dots below and begins ڀاءُ (brother)?",
+        "ur": "کس سندھی حرف کے نیچے چار نقطے ہوتے ہیں اور اس سے 'ڀاءُ' شروع ہوتا ہے؟",
+        "sd": "ڪهڙي سنڌي اکر جي هيٺ چار نقطا هوندا آهن ۽ ان سان 'ڀاءُ' شروع ٿئي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "ب",
+            "ur": "ب",
+            "sd": "ب"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "ٻ",
+            "ur": "ٻ",
+            "sd": "ٻ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "ڀ",
+            "ur": "ڀ",
+            "sd": "ڀ"
+          }
+        },
+        {
+          "id": "d",
+          "label": {
+            "en": "ت",
+            "ur": "ت",
+            "sd": "ت"
+          }
+        }
+      ],
+      "answer": "c",
+      "hints": [
+        {
+          "en": "Count the dots below: ب has 1, ٻ has 2, ڀ has 4.",
+          "ur": "نقطے گنیں: ب (۱)، ٻ (۲)، ڀ (۴)۔",
+          "sd": "نقطا ڳڻيو: ب (۱)، ٻ (۲)، ڀ (۴)."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! ڀ has four dots below and makes the 'bh' sound.",
+        "ur": "شاباش! ڀ کے نیچے چار نقطے ہوتے ہیں۔",
+        "sd": "شاباس! ڀ جي هيٺ چار نقطا هوندا آهن."
+      },
+      "explanationWrong": {
+        "en": "ڀ is the Sindhi letter with four dots below.",
+        "ur": "چار نقطوں والا سندھی حرف 'ڀ' ہے۔",
+        "sd": "چئن نقطن وارو سنڌي اکر 'ڀ' آهي."
+      },
+      "speech": {
+        "hi": "किस सिंधी अक्षर के नीचे चार नुक़्ते होते हैं और जिससे भाऊ शुरू होता है?"
+      }
+    },
+    {
+      "id": "lang.l0.sindhi.01.p2",
+      "type": "matching",
+      "prompt": {
+        "en": "Match each Sindhi letter with its everyday word:",
+        "ur": "ہر سندھی حرف کو اس کے روزمرہ لفظ سے ملائیں:",
+        "sd": "هر سنڌي اکر کي ان جي روزمره لفظ سان ملايو:"
+      },
+      "pairs": [
+        {
+          "id": "m1",
+          "left": {
+            "en": "ا",
+            "ur": "ا",
+            "sd": "ا"
+          },
+          "right": {
+            "en": "انب (mango)",
+            "ur": "انب (آم)",
+            "sd": "انب"
+          }
+        },
+        {
+          "id": "m2",
+          "left": {
+            "en": "ٻ",
+            "ur": "ٻ",
+            "sd": "ٻ"
+          },
+          "right": {
+            "en": "ٻڪري (goat)",
+            "ur": "ٻڪري (بکری)",
+            "sd": "ٻڪري"
+          }
+        },
+        {
+          "id": "m3",
+          "left": {
+            "en": "ت",
+            "ur": "ت",
+            "sd": "ت"
+          },
+          "right": {
+            "en": "تارو (star)",
+            "ur": "تارو (ستارہ)",
+            "sd": "تارو"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "en": "Check the first letter on the right of each Sindhi word.",
+          "ur": "ہر لفظ کا پہلا حرف دائیں جانب دیکھیں۔",
+          "sd": "هر لفظ جو پهريون اکر ساڄي پاسي ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! ا→انب، ٻ→ٻڪري، ت→تارو.",
+        "ur": "بہترین! تمام جوڑے درست ہیں۔",
+        "sd": "بهترين! سڀ جوڙا صحيح آهن."
+      },
+      "explanationWrong": {
+        "en": "Check the starting letters: انب (ا), ٻڪري (ٻ), تارو (ت).",
+        "ur": "ابتدائی حروف دیکھیں: انب (ا)، ٻڪري (ٻ)، تارو (ت)۔",
+        "sd": "شروعاتي اکر ڏسو: انب (ا)، ٻڪري (ٻ)، تارو (ت)."
+      },
+      "speech": {
+        "hi": "हर सिंधी अक्षर को उसके लफ़्ज़ से मिलाएँ: अंब, बकरी, तारो।"
+      }
+    },
+    {
+      "id": "lang.l0.sindhi.01.p3",
+      "type": "ordering",
+      "prompt": {
+        "en": "Arrange these four Sindhi letters in Sindhi alphabet order:",
+        "ur": "ان چار سندھی حروف کو درست ترتیب میں لگائیں:",
+        "sd": "هنن چئن سنڌي اکرن کي صحيح الفابيٽ ترتيب ۾ رکو:"
+      },
+      "items": [
+        {
+          "id": "s3",
+          "label": {
+            "en": "ٻ",
+            "ur": "ٻ",
+            "sd": "ٻ"
+          }
+        },
+        {
+          "id": "s1",
+          "label": {
+            "en": "ا",
+            "ur": "ا",
+            "sd": "ا"
+          }
+        },
+        {
+          "id": "s4",
+          "label": {
+            "en": "ڀ",
+            "ur": "ڀ",
+            "sd": "ڀ"
+          }
+        },
+        {
+          "id": "s2",
+          "label": {
+            "en": "ب",
+            "ur": "ب",
+            "sd": "ب"
+          }
+        }
+      ],
+      "correctOrder": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "hints": [
+        {
+          "en": "Start with ا, then 1 dot (ب), 2 dots (ٻ), 4 dots (ڀ).",
+          "ur": "الف کے بعد ۱ نقطہ (ب)، ۲ نقطے (ٻ) اور ۴ نقطے (ڀ)۔",
+          "sd": "الف کان پوءِ ۱ نقطو (ب)، ۲ نقطا (ٻ) ۽ ۴ نقطا (ڀ)."
+        }
+      ],
+      "explanationRight": {
+        "en": "Exact Sindhi order: ا، ب، ٻ، ڀ.",
+        "ur": "درست سندھی ترتیب: ا، ب، ٻ، ڀ۔",
+        "sd": "صحيح سنڌي ترتيب: ا، ب، ٻ، ڀ."
+      },
+      "explanationWrong": {
+        "en": "In the Sindhi alphabet: ا comes first, then ب, then ٻ, then ڀ.",
+        "ur": "درست ترتیب: ا، ب، ٻ، ڀ ہے۔",
+        "sd": "صحيح ترتيب: ا، ب، ٻ، ڀ آهي."
+      },
+      "speech": {
+        "hi": "इन चार सिंधी अक्षरों को सही तरतीब में लगाएँ।"
+      }
+    },
+    {
+      "id": "lang.l0.sindhi.01.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort into 'Unique to Sindhi (not in Urdu)' vs 'Shared in both Urdu and Sindhi':",
+        "ur": "'صرف سندھی کے خاص حروف' اور 'اردو و سندھی کے مشترک حروف' الگ کریں:",
+        "sd": "'رڳو سنڌيءَ جا خاص اکر' ۽ 'سنڌي ۽ اردو جا گڏيل اکر' الڳ ڪريو:"
+      },
+      "buckets": [
+        {
+          "id": "sindhi_only",
+          "label": {
+            "en": "Unique to Sindhi",
+            "ur": "خاص سندھی حروف",
+            "sd": "خاص سنڌي اکر"
+          }
+        },
+        {
+          "id": "shared",
+          "label": {
+            "en": "Shared (Urdu & Sindhi)",
+            "ur": "مشترک حروف",
+            "sd": "گڏيل اکر"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "ٻ",
+            "ur": "ٻ",
+            "sd": "ٻ"
+          },
+          "bucketId": "sindhi_only"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "ڀ",
+            "ur": "ڀ",
+            "sd": "ڀ"
+          },
+          "bucketId": "sindhi_only"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "ب",
+            "ur": "ب",
+            "sd": "ب"
+          },
+          "bucketId": "shared"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "ت",
+            "ur": "ت",
+            "sd": "ت"
+          },
+          "bucketId": "shared"
+        }
+      ],
+      "hints": [
+        {
+          "en": "ٻ and ڀ are special single letters in Sindhi.",
+          "ur": "ٻ اور ڀ سندھی کے خاص حروف ہیں۔",
+          "sd": "ٻ ۽ ڀ سنڌيءَ جا خاص اکر آهن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Spot on! ٻ and ڀ are unique Sindhi letters; ب and ت appear in both scripts.",
+        "ur": "شاباش! ٻ اور ڀ سندھی کے خاص حروف ہیں۔",
+        "sd": "شاباس! ٻ ۽ ڀ سنڌيءَ جا خاص اکر آهن."
+      },
+      "explanationWrong": {
+        "en": "Put ٻ and ڀ in 'Unique to Sindhi' and ب, ت in 'Shared'.",
+        "ur": "ٻ اور ڀ خاص سندھی حروف ہیں جبکہ ب اور ت مشترک ہیں۔",
+        "sd": "ٻ ۽ ڀ خاص سنڌي اکر آهن ۽ ب ۽ ت گڏيل آهن."
+      },
+      "speech": {
+        "hi": "खास सिंधी अक्षर और उर्दू सिंधी के साझा अक्षर अलग करें।"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "lang.l0.sindhi.01.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which letter begins ٻڪري (goat) in Sindhi?",
+        "ur": "سندھی لفظ 'ٻڪري' کس حرف سے شروع ہوتا ہے؟",
+        "sd": "سنڌي لفظ 'ٻڪري' ڪهڙي اکر سان شروع ٿئي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "ٻ",
+            "ur": "ٻ",
+            "sd": "ٻ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "ب",
+            "ur": "ب",
+            "sd": "ب"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "ت",
+            "ur": "ت",
+            "sd": "ت"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Look for two vertical dots below.",
+          "ur": "نیچے دو عمودی نقطے دیکھیں۔",
+          "sd": "هيٺ ٻه اڀا نقطا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! ٻڪري starts with ٻ.",
+        "ur": "درست! ٻڪري 'ٻ' سے شروع ہوتا ہے۔",
+        "sd": "صحيح! ٻڪري 'ٻ' سان شروع ٿئي ٿو."
+      },
+      "explanationWrong": {
+        "en": "ٻڪري starts with ٻ (two vertical dots below).",
+        "ur": "ٻڪري 'ٻ' سے شروع ہوتا ہے۔",
+        "sd": "ٻڪري 'ٻ' سان شروع ٿئي ٿو."
+      }
+    },
+    {
+      "id": "lang.l0.sindhi.01.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "How many dots sit underneath ڀ?",
+        "ur": "حرف 'ڀ' کے نیچے کتنے نقطے ہوتے ہیں؟",
+        "sd": "اکر 'ڀ' جي هيٺ ڪيترا نقطا هوندا آهن؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "2",
+            "ur": "۲",
+            "sd": "۲"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "4",
+            "ur": "۴",
+            "sd": "۴"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "1",
+            "ur": "۱",
+            "sd": "۱"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "ڀ has the most dots of this group.",
+          "ur": "اس گروپ میں سب سے زیادہ نقطے ڀ کے ہیں۔",
+          "sd": "هن گروپ ۾ سڀ کان وڌيڪ نقطا ڀ جا آهن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Yes! ڀ has 4 dots below.",
+        "ur": "درست! ڀ کے نیچے ۴ نقطے ہوتے ہیں۔",
+        "sd": "صحيح! ڀ جي هيٺ ۴ نقطا هوندا آهن."
+      },
+      "explanationWrong": {
+        "en": "ڀ has 4 dots below.",
+        "ur": "ڀ کے نیچے ۴ نقطے ہوتے ہیں۔",
+        "sd": "ڀ جي هيٺ ۴ نقطا هوندا آهن."
+      }
+    },
+    {
+      "id": "lang.l0.sindhi.01.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which Sindhi word starts with ب (one dot below)?",
+        "ur": "کون سا سندھی لفظ 'ب' سے شروع ہوتا ہے؟",
+        "sd": "ڪهڙو سنڌي لفظ 'ب' سان شروع ٿئي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "بصر (onion)",
+            "ur": "بصر (پیاز)",
+            "sd": "بصر"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "ڀاءُ (brother)",
+            "ur": "ڀاءُ (بھائی)",
+            "sd": "ڀاءُ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "انب (mango)",
+            "ur": "انب (آم)",
+            "sd": "انب"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Check the first letter on the right for a single dot below.",
+          "ur": "پہلے حرف کے نیچے ایک نقطہ دیکھیں۔",
+          "sd": "پهرين اکر جي هيٺ هڪ نقطو ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! بصر (onion) starts with ب.",
+        "ur": "شاباش! بصر 'ب' سے شروع ہوتا ہے۔",
+        "sd": "شاباس! بصر 'ب' سان شروع ٿئي ٿو."
+      },
+      "explanationWrong": {
+        "en": "بصر starts with ب; ڀاءُ starts with ڀ and انب starts with ا.",
+        "ur": "بصر 'ب' سے شروع ہوتا ہے۔",
+        "sd": "بصر 'ب' سان شروع ٿئي ٿو."
+      }
+    },
+    {
+      "id": "lang.l0.sindhi.01.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which letter begins تارو (star)?",
+        "ur": "لفظ 'تارو' کس حرف سے شروع ہوتا ہے؟",
+        "sd": "لفظ 'تارو' ڪهڙي اکر سان شروع ٿئي ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "ت",
+            "ur": "ت",
+            "sd": "ت"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "ٻ",
+            "ur": "ٻ",
+            "sd": "ٻ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "ا",
+            "ur": "ا",
+            "sd": "ا"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Look for two dots above.",
+          "ur": "اوپر دو نقطے دیکھیں۔",
+          "sd": "مٿي ٻه نقطا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Right! تارو starts with ت.",
+        "ur": "درست! تارو 'ت' سے شروع ہوتا ہے۔",
+        "sd": "صحيح! تارو 'ت' سان شروع ٿئي ٿو."
+      },
+      "explanationWrong": {
+        "en": "تارو begins with ت (two dots above).",
+        "ur": "تارو 'ت' سے شروع ہوتا ہے۔",
+        "sd": "تارو 'ت' سان شروع ٿئي ٿو."
+      }
+    },
+    {
+      "id": "lang.l0.sindhi.01.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What does انب mean?",
+        "ur": "سندھی لفظ 'انب' کا کیا مطلب ہے؟",
+        "sd": "لفظ 'انب' ڇا آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Mango",
+            "ur": "آم",
+            "sd": "انب (ميوو)"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Goat",
+            "ur": "بکری",
+            "sd": "ٻڪري"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Star",
+            "ur": "ستارہ",
+            "sd": "تارو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Sindh is famous for growing this summer fruit.",
+          "ur": "سندھ کا مشہور گرمیوں کا پھل۔",
+          "sd": "سنڌ جو مشهور اونهاري جو ميوو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! انب means mango.",
+        "ur": "شاباش! انب یعنی آم۔",
+        "sd": "شاباس! انب هڪ ميوو آهي."
+      },
+      "explanationWrong": {
+        "en": "انب is the Sindhi word for mango.",
+        "ur": "سندھی میں آم کو 'انب' کہتے ہیں۔",
+        "sd": "انب هڪ ميوو آهي."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Easy Dot Rule for ب، ٻ، ڀ",
+      "ur": "ب، ٻ اور ڀ کا آسان فرق",
+      "sd": "ب، ٻ ۽ ڀ جو سولو فرق"
+    },
+    "explanation": {
+      "en": "Count the dots below: 1 dot = ب (بصر onion), 2 vertical dots = ٻ (ٻڪري goat), 4 dots = ڀ (ڀاءُ brother).",
+      "ur": "نیچے نقطوں کی گنتی: ۱ = ب (بصر)، ۲ = ٻ (ٻڪري)، ۴ = ڀ (ڀاءُ)۔",
+      "sd": "هيٺ نقطن جي ڳڻپ: ۱ = ب (بصر)، ۲ = ٻ (ٻڪري)، ۴ = ڀ (ڀاءُ)."
+    },
+    "example": {
+      "en": "ٻڪري (2 dots) vs ڀاءُ (4 dots).",
+      "ur": "ٻڪري (۲ نقطے) بمقابلہ ڀاءُ (۴ نقطے)۔",
+      "sd": "ٻڪري (۲ نقطا) بمقابله ڀاءُ (۴ نقطا)."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "crops"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "Sindh Textbook Board (STBB) Primary Sindhi Alphabet Reference"
+  ],
+  "speech": {
+    "hi": "सिंधी अक्षर और खास आवाज़ें: अलिफ़, बे, ब्बे, भे, ते। अंब, बसर, बकरी, भाऊ, तारो।"
+  }
+}

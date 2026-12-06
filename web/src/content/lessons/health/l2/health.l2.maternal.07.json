@@ -1,0 +1,650 @@
+{
+  "id": "health.l2.maternal.07",
+  "subject": "health",
+  "level": "L2",
+  "order": 7,
+  "prerequisites": [
+    "health.l2.clinic.06"
+  ],
+  "skills": [
+    "health.maternal_child"
+  ],
+  "title": {
+    "en": "Mother & Child Health Awareness",
+    "ur": "ماں اور بچے کی صحت کی آگاہی",
+    "sd": "ماءُ ۽ ٻار جي صحت جي آگاهي"
+  },
+  "objective": {
+    "en": "Understand routine antenatal checkups, skilled birth attendance, early breastfeeding, and EPI routine vaccination awareness.",
+    "ur": "حمل کے دوران باقاعدہ معائنے، تربیت یافتہ دائی/ڈاکٹر کے پاس زچگی، ماں کے دودھ اور حفاظتی ٹیکوں (EPI) کی اہمیت سمجھنا۔",
+    "sd": "حمل دوران باقاعدي معائني، تربيت يافته عملي وٽ ڄم، ماءُ جي کير ۽ حفاظتي ٽڪن (EPI) جي اهميت سمجهڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Mother & Child Health Awareness",
+        "ur": "ماں اور بچے کی صحت کی آگاہی",
+        "sd": "ماءُ ۽ ٻار جي صحت جي آگاهي"
+      },
+      "body": {
+        "en": "Healthy mothers build healthy families. During pregnancy, regular antenatal checkups with a doctor, midwife, or Lady Health Worker (LHW) catch risks early, along with good nutrition and rest. Giving birth with a skilled birth attendant at a clinic/hospital reduces danger for mother and baby. After birth, UNICEF and WHO recommend starting breastfeeding early and completing Pakistan's free EPI childhood vaccination schedule at your nearest health center.",
+        "ur": "صحت مند ماں صحت مند خاندان کی بنیاد ہے۔ حمل کے دوران ڈاکٹر، مڈوائف یا لیڈی ہیلتھ ورکر سے باقاعدہ معائنہ، متوازن خوراک اور آرام ضروری ہے۔ تربیت یافتہ طبی عملے کی نگرانی میں زچگی ماں اور بچے دونوں کو محفوظ رکھتی ہے۔ پیدائش کے بعد ماں کا دودھ اور قریبی مرکز صحت سے مفت حفاظتی ٹیکوں (EPI) کا کورس مکمل کروانا بچے کو خطرناک بیماریوں سے بچاتا ہے۔",
+        "sd": "صحت مند ماءُ صحت مند خاندان جو بنياد آهي. حمل دوران ڊاڪٽر يا ليڊي هيلٿ ورڪر کان باقاعدي معائنو، سٺي خوراڪ ۽ آرام ضروري آهي. تربيت يافته عملي وٽ ڄم ماءُ ۽ ٻار کي محفوظ رکي ٿو. ڄمڻ کان پوءِ ماءُ جو کير ۽ مفت حفاظتي ٽڪا (EPI) ٻار کي بيمارين کان بچائين ٿا."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Key Visual Summary",
+        "ur": "اہم تصویری خلاصہ",
+        "sd": "اهم تصويري خلاصو"
+      },
+      "visual": "🩺 Regular Antenatal Visits → 🏥 Skilled Birth Attendant → 🤱 Early Breastfeeding → 💉 Free EPI Vaccines",
+      "caption": {
+        "en": "Warning signs during pregnancy (bleeding, severe headache, swelling, blurred vision, high fever) require immediate hospital care.",
+        "ur": "حمل کے دوران خون بہنا، شدید سر درد، سوجن، دھندلا نظر آنا یا تیز بخار خطرے کی علامات ہیں — فوراً اسپتال جائیں۔",
+        "sd": "حمل دوران رت وهڻ، سخت مٿي جو سور، سوڄ يا تيز بخار خطري جون نشانيون آهن — فوري اسپتال وڃو."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Using the Free EPI Vaccination Card",
+      "ur": "مثال: مفت حفاظتی ٹیکوں (EPI) کا کارڈ استعمال کرنا",
+      "sd": "مثال: مفت حفاظتي ٽڪن (EPI) جو ڪارڊ استعمال ڪرڻ"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Keep the child's EPI card in a safe plastic sleeve",
+          "ur": "بچے کا حفاظتی ٹیکوں کا کارڈ محفوظ لفافے میں رکھیں",
+          "sd": "ٻار جو حفاظتي ٽڪن جو ڪارڊ محفوظ رکو"
+        },
+        "calculationOrNote": {
+          "en": "Check the next visit date written by the vaccinator or LHW.",
+          "ur": "اگلی تاریخ پر قریبی مرکز صحت یا ویکسینیٹر کے پاس جائیں۔",
+          "sd": "ايندڙ تاريخ تي ويجھي صحت مرڪز وڃو."
+        },
+        "result": {
+          "en": "No missed vaccine doses",
+          "ur": "کوئی ٹیکہ رہ نہیں جاتا",
+          "sd": "ڪو ٽڪو رهجي نٿو وڃي"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Why are EPI vaccines important?",
+          "ur": "حفاظتی ٹیکے کیوں ضروری ہیں؟",
+          "sd": "حفاظتي ٽڪا ڇو ضروري آهن؟"
+        },
+        "calculationOrNote": {
+          "en": "They protect children free of cost against polio, measles, tetanus, and other serious diseases.",
+          "ur": "یہ پولیو، خسرہ، تشنج اور دیگر خطرناک بیماریوں سے مفت تحفظ دیتے ہیں۔",
+          "sd": "اهي پوليو، ارڙي ۽ ٻين خطرناڪ بيمارين کان مفت تحفظ ڏين ٿا."
+        },
+        "result": {
+          "en": "Stronger childhood protection",
+          "ur": "بچے کا مضبوط تحفظ",
+          "sd": "ٻار جو مضبوط تحفظ"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "health.l2.maternal.07.p1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Why are regular antenatal checkups during pregnancy important?",
+        "ur": "حمل کے دوران باقاعدہ طبی معائنہ کیوں ضروری ہے؟",
+        "sd": "حمل دوران باقاعدي طبي معائنو ڇو ضروري آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "They monitor blood pressure, nutrition, and baby's health to catch risks early",
+            "ur": "بلڈ پریشر، خوراک اور بچے کی صحت جانچ کر خطرات کا بروقت پتہ چلتا ہے",
+            "sd": "بلڊ پريشر، خوراڪ ۽ ٻار جي صحت چيڪ ڪري خطرن جي بروقت خبر پوي ٿي"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "They are only needed after birth",
+            "ur": "صرف پیدائش کے بعد ضروری ہیں",
+            "sd": "رڳو ڄمڻ کان پوءِ ضروري آهن"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Checkups are unnecessary",
+            "ur": "معائنہ غیر ضروری ہے",
+            "sd": "معائنو غير ضروري آهي"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Early checks prevent serious complications.",
+          "ur": "بروقت معائنہ پیچیدگیوں سے بچاتا ہے۔",
+          "sd": "بروقت معائنو پيچيدگين کان بچائي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Regular antenatal visits protect both mother and baby.",
+        "ur": "باقاعدہ معائنہ ماں اور بچے دونوں کی حفاظت کرتا ہے۔",
+        "sd": "باقاعدي معائنو ماءُ ۽ ٻار ٻنهي جي حفاظت ڪري ٿو."
+      },
+      "explanationWrong": {
+        "en": "Regular antenatal visits protect both mother and baby.",
+        "ur": "باقاعدہ معائنہ ماں اور بچے دونوں کی حفاظت کرتا ہے۔",
+        "sd": "باقاعدي معائنو ماءُ ۽ ٻار ٻنهي جي حفاظت ڪري ٿو."
+      }
+    },
+    {
+      "id": "health.l2.maternal.07.p2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Who should attend a delivery to make childbirth as safe as possible?",
+        "ur": "زچگی کو محفوظ بنانے کے لیے کس کی نگرانی ہونی چاہیے؟",
+        "sd": "ڄم کي محفوظ بڻائڻ لاءِ ڪنهن جي نگراني هئڻ گهرجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "An untrained person with unwashed tools",
+            "ur": "غیر تربیت یافتہ شخص",
+            "sd": "غير تربيت يافته ماڻهو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "A skilled birth attendant (doctor, qualified midwife, or LHV) at a clean facility",
+            "ur": "تربیت یافتہ طبی عملہ (ڈاکٹر، مڈوائف یا ایل ایچ وی)",
+            "sd": "تربيت يافته طبي عملو (ڊاڪٽر، مڊوائيف يا ايل ايڇ وي)"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "No one at all",
+            "ur": "کوئی نہیں",
+            "sd": "ڪو به نه"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Skilled attendants handle emergencies cleanly and safely.",
+          "ur": "تربیت یافتہ عملہ صفائی اور ہنگامی حالت سنبھال سکتا ہے۔",
+          "sd": "تربيت يافته عملو صفائي ۽ ايمرجنسي سنڀالي سگهي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Skilled birth attendance greatly reduces maternal and newborn risk.",
+        "ur": "تربیت یافتہ عملے کی نگرانی ماں اور بچے کی جان بچاتی ہے۔",
+        "sd": "تربيت يافته عملي جي نگراني جانيون بچائي ٿي."
+      },
+      "explanationWrong": {
+        "en": "Skilled birth attendance greatly reduces maternal and newborn risk.",
+        "ur": "تربیت یافتہ عملے کی نگرانی ماں اور بچے کی جان بچاتی ہے۔",
+        "sd": "تربيت يافته عملي جي نگراني جانيون بچائي ٿي."
+      }
+    },
+    {
+      "id": "health.l2.maternal.07.p3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which symptom during pregnancy requires going to a hospital IMMEDIATELY?",
+        "ur": "حمل کے دوران کون سی علامت پر فوراً اسپتال جانا لازمی ہے؟",
+        "sd": "حمل دوران ڪهڙي نشانيءَ تي فوري اسپتال وڃڻ لازمي آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Bleeding, severe headache with blurred vision, high fever, or sudden swelling",
+            "ur": "خون بہنا، شدید سر درد اور دھندلا پن، تیز بخار یا اچانک سوجن",
+            "sd": "رت وهڻ، سخت مٿي جو سور، تيز بخار يا اوچتي سوڄ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Taking a short afternoon rest",
+            "ur": "دوپہر کو تھوڑا آرام کرنا",
+            "sd": "منجهند جو آرام ڪرڻ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Drinking clean water",
+            "ur": "صاف پانی پینا",
+            "sd": "صاف پاڻي پيئڻ"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "These are pregnancy danger signs.",
+          "ur": "یہ حمل کے دوران خطرے کی علامات ہیں۔",
+          "sd": "اهي حمل دوران خطري جون نشانيون آهن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Never wait if pregnancy danger signs appear — go to a hospital right away.",
+        "ur": "ان علامات پر فوراً اسپتال جائیں۔",
+        "sd": "انهن نشانين تي فوري اسپتال وڃو."
+      },
+      "explanationWrong": {
+        "en": "Never wait if pregnancy danger signs appear — go to a hospital right away.",
+        "ur": "ان علامات پر فوراً اسپتال جائیں۔",
+        "sd": "انهن نشانين تي فوري اسپتال وڃو."
+      }
+    },
+    {
+      "id": "health.l2.maternal.07.p4",
+      "type": "drag_to_sort",
+      "prompt": {
+        "en": "Sort into 'Healthy Mother & Child Practice' vs 'Needs Immediate Hospital Care':",
+        "ur": "'صحت مند عادت' اور 'فوراً اسپتال جائیں' الگ کریں:",
+        "sd": "'صحت مند عادت' ۽ 'فوري اسپتال وڃو' الڳ ڪريو:"
+      },
+      "buckets": [
+        {
+          "id": "healthy",
+          "label": {
+            "en": "Healthy Practice",
+            "ur": "صحت مند عادت",
+            "sd": "صحت مند عادت"
+          }
+        },
+        {
+          "id": "urgent",
+          "label": {
+            "en": "Immediate Hospital Care",
+            "ur": "فوراً اسپتال جائیں",
+            "sd": "فوري اسپتال وڃو"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "label": {
+            "en": "Complete free EPI vaccinations",
+            "ur": "مفت حفاظتی ٹیکے مکمل کروانا",
+            "sd": "مفت حفاظتي ٽڪا پورا ڪرائڻ"
+          },
+          "bucketId": "healthy"
+        },
+        {
+          "id": "c2",
+          "label": {
+            "en": "Attend regular antenatal checkups",
+            "ur": "باقاعدہ قبل از پیدائش معائنہ",
+            "sd": "باقاعدي حمل جو معائنو"
+          },
+          "bucketId": "healthy"
+        },
+        {
+          "id": "c3",
+          "label": {
+            "en": "Bleeding during pregnancy",
+            "ur": "حمل کے دوران خون بہنا",
+            "sd": "حمل دوران رت وهڻ"
+          },
+          "bucketId": "urgent"
+        },
+        {
+          "id": "c4",
+          "label": {
+            "en": "Newborn struggling to breathe",
+            "ur": "نومولود کو سانس میں دشواری",
+            "sd": "نئين ڄاول ٻار کي ساهه جي تڪليف"
+          },
+          "bucketId": "urgent"
+        }
+      ],
+      "hints": [
+        {
+          "en": "Think carefully about the main rule from the explanation.",
+          "ur": "وضاحت میں بیان کردہ بنیادی اصول یاد کریں۔",
+          "sd": "وضاحت ۾ ڏنل بنيادي اصول ياد ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Routine checkups and EPI vaccines prevent illness; bleeding in pregnancy and newborn breathing trouble need immediate hospital care.",
+        "ur": "باقاعدہ معائنہ اور ٹیکے حفاظت کرتے ہیں؛ خون بہنا اور سانس کی دشواری پر فوراً اسپتال جائیں۔",
+        "sd": "معائنو ۽ ٽڪا حفاظت ڪن ٿا؛ رت وهڻ ۽ ساهه جي تڪليف تي فوري اسپتال وڃو."
+      },
+      "explanationWrong": {
+        "en": "Routine checkups and EPI vaccines prevent illness; bleeding in pregnancy and newborn breathing trouble need immediate hospital care.",
+        "ur": "باقاعدہ معائنہ اور ٹیکے حفاظت کرتے ہیں؛ خون بہنا اور سانس کی دشواری پر فوراً اسپتال جائیں۔",
+        "sd": "معائنو ۽ ٽڪا حفاظت ڪن ٿا؛ رت وهڻ ۽ ساهه جي تڪليف تي فوري اسپتال وڃو."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "health.l2.maternal.07.q1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Who should attend a delivery to make childbirth as safe as possible?",
+        "ur": "زچگی کو محفوظ بنانے کے لیے کس کی نگرانی ہونی چاہیے؟",
+        "sd": "ڄم کي محفوظ بڻائڻ لاءِ ڪنهن جي نگراني هئڻ گهرجي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "An untrained person with unwashed tools",
+            "ur": "غیر تربیت یافتہ شخص",
+            "sd": "غير تربيت يافته ماڻهو"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "A skilled birth attendant (doctor, qualified midwife, or LHV) at a clean facility",
+            "ur": "تربیت یافتہ طبی عملہ (ڈاکٹر، مڈوائف یا ایل ایچ وی)",
+            "sd": "تربيت يافته طبي عملو (ڊاڪٽر، مڊوائيف يا ايل ايڇ وي)"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "No one at all",
+            "ur": "کوئی نہیں",
+            "sd": "ڪو به نه"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "Skilled attendants handle emergencies cleanly and safely.",
+          "ur": "تربیت یافتہ عملہ صفائی اور ہنگامی حالت سنبھال سکتا ہے۔",
+          "sd": "تربيت يافته عملو صفائي ۽ ايمرجنسي سنڀالي سگهي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Skilled birth attendance greatly reduces maternal and newborn risk.",
+        "ur": "تربیت یافتہ عملے کی نگرانی ماں اور بچے کی جان بچاتی ہے۔",
+        "sd": "تربيت يافته عملي جي نگراني جانيون بچائي ٿي."
+      },
+      "explanationWrong": {
+        "en": "Skilled birth attendance greatly reduces maternal and newborn risk.",
+        "ur": "تربیت یافتہ عملے کی نگرانی ماں اور بچے کی جان بچاتی ہے۔",
+        "sd": "تربيت يافته عملي جي نگراني جانيون بچائي ٿي."
+      }
+    },
+    {
+      "id": "health.l2.maternal.07.q2",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Which symptom during pregnancy requires going to a hospital IMMEDIATELY?",
+        "ur": "حمل کے دوران کون سی علامت پر فوراً اسپتال جانا لازمی ہے؟",
+        "sd": "حمل دوران ڪهڙي نشانيءَ تي فوري اسپتال وڃڻ لازمي آهي؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Bleeding, severe headache with blurred vision, high fever, or sudden swelling",
+            "ur": "خون بہنا، شدید سر درد اور دھندلا پن، تیز بخار یا اچانک سوجن",
+            "sd": "رت وهڻ، سخت مٿي جو سور، تيز بخار يا اوچتي سوڄ"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Taking a short afternoon rest",
+            "ur": "دوپہر کو تھوڑا آرام کرنا",
+            "sd": "منجهند جو آرام ڪرڻ"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Drinking clean water",
+            "ur": "صاف پانی پینا",
+            "sd": "صاف پاڻي پيئڻ"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "These are pregnancy danger signs.",
+          "ur": "یہ حمل کے دوران خطرے کی علامات ہیں۔",
+          "sd": "اهي حمل دوران خطري جون نشانيون آهن."
+        }
+      ],
+      "explanationRight": {
+        "en": "Never wait if pregnancy danger signs appear — go to a hospital right away.",
+        "ur": "ان علامات پر فوراً اسپتال جائیں۔",
+        "sd": "انهن نشانين تي فوري اسپتال وڃو."
+      },
+      "explanationWrong": {
+        "en": "Never wait if pregnancy danger signs appear — go to a hospital right away.",
+        "ur": "ان علامات پر فوراً اسپتال جائیں۔",
+        "sd": "انهن نشانين تي فوري اسپتال وڃو."
+      }
+    },
+    {
+      "id": "health.l2.maternal.07.q3",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What does Pakistan's free EPI programme provide for children?",
+        "ur": "پاکستان کا مفت ای پی آئی (EPI) پروگرام بچوں کو کیا فراہم کرتا ہے؟",
+        "sd": "پاڪستان جو مفت اي پي آءِ (EPI) پروگرام ٻارن کي ڇا فراهم ڪري ٿو؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "School textbooks",
+            "ur": "اسکول کی کتابیں",
+            "sd": "اسڪول جا ڪتاب"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Free routine vaccinations against major preventable childhood diseases",
+            "ur": "بچپن کی خطرناک بیماریوں سے بچاؤ کے مفت حفاظتی ٹیکے",
+            "sd": "ٻارپڻ جي خطرناڪ بيمارين کان بچاءُ جا مفت حفاظتي ٽڪا"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Farm seeds",
+            "ur": "زرعی بیج",
+            "sd": "زرعي ٻج"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "EPI stands for Expanded Programme on Immunization.",
+          "ur": "EPI حفاظتی ٹیکوں کا سرکاری پروگرام ہے۔",
+          "sd": "EPI حفاظتي ٽڪن جو سرڪاري پروگرام آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "EPI provides free life-saving vaccines at public health centers.",
+        "ur": "EPI سرکاری مراکز میں مفت حفاظتی ٹیکے لگاتا ہے۔",
+        "sd": "EPI سرڪاري مرڪزن ۾ مفت ٽڪا لڳائي ٿو."
+      },
+      "explanationWrong": {
+        "en": "EPI provides free life-saving vaccines at public health centers.",
+        "ur": "EPI سرکاری مراکز میں مفت حفاظتی ٹیکے لگاتا ہے۔",
+        "sd": "EPI سرڪاري مرڪزن ۾ مفت ٽڪا لڳائي ٿو."
+      }
+    },
+    {
+      "id": "health.l2.maternal.07.q4",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "What does WHO/UNICEF recommend for feeding a newborn in the first 6 months?",
+        "ur": "ڈبلیو ایچ او اور یونیسیف پہلے ۶ ماہ میں نومولود کی خوراک کے لیے کیا تجویز کرتے ہیں؟",
+        "sd": "ڊبليو ايڇ او ۽ يونيسيف پهرين ۶ مهينن ۾ نئين ڄاول ٻار لاءِ ڇا تجويز ڪن ٿا؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Exclusive breastfeeding (unless a qualified doctor advises otherwise)",
+            "ur": "صرف ماں کا دودھ (سوائے اس کے کہ مستند ڈاکٹر کچھ اور تجویز کرے)",
+            "sd": "رڳو ماءُ جو کير (سواءِ ان جي ته مستند ڊاڪٽر ڪجهه ٻيو چوي)"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Sugary tea",
+            "ur": "میٹھی چائے",
+            "sd": "مٺي چانهه"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Spicy adult food",
+            "ur": "مصالحے دار کھانا",
+            "sd": "مصالحيدار کاڌو"
+          }
+        }
+      ],
+      "answer": "a",
+      "hints": [
+        {
+          "en": "Breastmilk provides clean hydration and antibodies.",
+          "ur": "ماں کا دودھ بچے کو مکمل غذائیت اور تحفظ دیتا ہے۔",
+          "sd": "ماءُ جو کير ٻار کي مڪمل غذائيت ۽ تحفظ ڏئي ٿو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Exclusive breastfeeding for 6 months protects infants from infection and malnutrition.",
+        "ur": "پہلے ۶ ماہ صرف ماں کا دودھ بچے کے لیے بہترین ہے۔",
+        "sd": "پهرين ۶ مهينن ۾ رڳو ماءُ جو کير بهترين آهي."
+      },
+      "explanationWrong": {
+        "en": "Exclusive breastfeeding for 6 months protects infants from infection and malnutrition.",
+        "ur": "پہلے ۶ ماہ صرف ماں کا دودھ بچے کے لیے بہترین ہے۔",
+        "sd": "پهرين ۶ مهينن ۾ رڳو ماءُ جو کير بهترين آهي."
+      }
+    },
+    {
+      "id": "health.l2.maternal.07.q5",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Who visits rural households in Pakistan to support mothers with health awareness and referrals?",
+        "ur": "پاکستان کے دیہی علاقوں میں کون ماؤں کی صحت کی آگاہی اور رہنمائی کے لیے گھروں کا دورہ کرتی ہیں؟",
+        "sd": "پاڪستان جي ڳوٺاڻن علائقن ۾ ڪير مائرن جي صحت جي آگاهي لاءِ گهرن جو دورو ڪن ٿيون؟"
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": {
+            "en": "Shopkeepers",
+            "ur": "دکاندار",
+            "sd": "دڪاندار"
+          }
+        },
+        {
+          "id": "b",
+          "label": {
+            "en": "Lady Health Workers (LHWs)",
+            "ur": "لیڈی ہیلتھ ورکرز (LHWs)",
+            "sd": "ليڊي هيلٿ ورڪرز (LHWs)"
+          }
+        },
+        {
+          "id": "c",
+          "label": {
+            "en": "Bus drivers",
+            "ur": "بس ڈرائیور",
+            "sd": "بس ڊرائيور"
+          }
+        }
+      ],
+      "answer": "b",
+      "hints": [
+        {
+          "en": "LHWs connect families with BHUs and vaccinators.",
+          "ur": "لیڈی ہیلتھ ورکرز خاندانوں کو بنیادی مراکز صحت سے جوڑتی ہیں۔",
+          "sd": "ليڊي هيلٿ ورڪرز خاندانن کي صحت مرڪزن سان ڳنڍين ٿيون."
+        }
+      ],
+      "explanationRight": {
+        "en": "Lady Health Workers provide vital home-based health education and clinic referrals.",
+        "ur": "لیڈی ہیلتھ ورکرز ماؤں اور بچوں کی صحت میں اہم کردار ادا کرتی ہیں۔",
+        "sd": "ليڊي هيلٿ ورڪرز اهم ڪردار ادا ڪن ٿيون."
+      },
+      "explanationWrong": {
+        "en": "Lady Health Workers provide vital home-based health education and clinic referrals.",
+        "ur": "لیڈی ہیلتھ ورکرز ماؤں اور بچوں کی صحت میں اہم کردار ادا کرتی ہیں۔",
+        "sd": "ليڊي هيلٿ ورڪرز اهم ڪردار ادا ڪن ٿيون."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review the Core Idea",
+      "ur": "آئیے بنیادی بات دہرائیں",
+      "sd": "اچو ته بنيادي ڳالهه دهرايون"
+    },
+    "explanation": {
+      "en": "Healthy mothers build healthy families. During pregnancy, regular antenatal checkups with a doctor, midwife, or Lady Health Worker (LHW) catch risks early, along with good nutrition and rest. Giving birth with a skilled birth attendant at a clinic/hospital reduces danger for mother and baby. After birth, UNICEF and WHO recommend starting breastfeeding early and completing Pakistan's free EPI childhood vaccination schedule at your nearest health center.",
+      "ur": "صحت مند ماں صحت مند خاندان کی بنیاد ہے۔ حمل کے دوران ڈاکٹر، مڈوائف یا لیڈی ہیلتھ ورکر سے باقاعدہ معائنہ، متوازن خوراک اور آرام ضروری ہے۔ تربیت یافتہ طبی عملے کی نگرانی میں زچگی ماں اور بچے دونوں کو محفوظ رکھتی ہے۔ پیدائش کے بعد ماں کا دودھ اور قریبی مرکز صحت سے مفت حفاظتی ٹیکوں (EPI) کا کورس مکمل کروانا بچے کو خطرناک بیماریوں سے بچاتا ہے۔",
+      "sd": "صحت مند ماءُ صحت مند خاندان جو بنياد آهي. حمل دوران ڊاڪٽر يا ليڊي هيلٿ ورڪر کان باقاعدي معائنو، سٺي خوراڪ ۽ آرام ضروري آهي. تربيت يافته عملي وٽ ڄم ماءُ ۽ ٻار کي محفوظ رکي ٿو. ڄمڻ کان پوءِ ماءُ جو کير ۽ مفت حفاظتي ٽڪا (EPI) ٻار کي بيمارين کان بچائين ٿا."
+    },
+    "example": {
+      "en": "Warning signs during pregnancy (bleeding, severe headache, swelling, blurred vision, high fever) require immediate hospital care.",
+      "ur": "حمل کے دوران خون بہنا، شدید سر درد، سوجن، دھندلا نظر آنا یا تیز بخار خطرے کی علامات ہیں — فوراً اسپتال جائیں۔",
+      "sd": "حمل دوران رت وهڻ، سخت مٿي جو سور، سوڄ يا تيز بخار خطري جون نشانيون آهن — فوري اسپتال وڃو."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": [
+    "UNICEF Pakistan Maternal & Child Health",
+    "WHO Antenatal & Newborn Care Guidelines",
+    "EPI Pakistan / MoNHSRC"
+  ],
+  "helpBox": {
+    "title": {
+      "en": "When to Get Professional Help",
+      "ur": "پیشہ ورانہ طبی مدد کب لیں",
+      "sd": "پيشيور طبي مدد ڪڏهن وٺجي"
+    },
+    "body": {
+      "en": "This lesson is for educational awareness only — never medical diagnosis or medicine dosing. Go immediately to your nearest Basic Health Unit (BHU), Rural Health Center (RHC), or qualified doctor if anyone has high fever, trouble breathing, chest pain, severe dehydration, fainting, bleeding, or symptoms that worsen.",
+      "ur": "یہ سبق صرف تعلیمی آگاہی کے لیے ہے — طبی تشخیص یا دوا کی خوراک ہرگز نہیں۔ اگر کسی کو تیز بخار، سانس میں دشواری، سینے میں درد، شدید پانی کی کمی، بے ہوشی یا خون بہنے کی علامات ہوں تو فوراً قریبی بنیادی مرکز صحت (BHU)، دیہی ہیلتھ سنٹر (RHC) یا مستند ڈاکٹر سے رجوع کریں۔",
+      "sd": "هي سبق رڳو تعليمي آگاهي لاءِ آهي — طبي تشخيص يا دوا جي مقدار هرگز ناهي. جيڪڏهن تيز بخار، ساهه جي تڪليف، سيني جو سور، پاڻي جي سخت گهٽتائي، بيهوشي يا رت وهڻ هجي ته فوري طور ويجھي بنيادي صحت مرڪز (BHU)، آر ايڇ سي (RHC) يا مستند ڊاڪٽر وٽ وڃو."
+    },
+    "referral": {
+      "en": "Emergency: Rescue 1122 · Routine Care: Nearest BHU / RHC / Lady Health Worker (LHW)",
+      "ur": "ایمرجنسی: ریسکیو 1122 · معمول کا معائنہ: قریبی BHU / RHC / لیڈی ہیلتھ ورکر (LHW)",
+      "sd": "ايمرجنسي: ريسڪيو 1122 · معمول جو معائنو: ويجھو BHU / RHC / ليڊي هيلٿ ورڪر (LHW)"
+    }
+  }
+}

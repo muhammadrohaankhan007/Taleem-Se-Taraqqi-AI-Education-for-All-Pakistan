@@ -1,0 +1,607 @@
+{
+  "id": "math.l2.division.03",
+  "subject": "math",
+  "level": "L2",
+  "order": 3,
+  "prerequisites": [
+    "math.l2.multiplication.02"
+  ],
+  "skills": [
+    "math.division.equal_sharing"
+  ],
+  "title": {
+    "en": "Equal Sharing & Basic Division",
+    "ur": "مساوی تقسیم اور بنیادی تقسیم",
+    "sd": "برابر ورهاست ۽ بنيادي ونڊ"
+  },
+  "objective": {
+    "en": "Divide a total into equal groups and verify using multiplication.",
+    "ur": "کل مقدار کو برابر حصوں میں تقسیم کرنا اور ضرب سے جانچنا۔",
+    "sd": "ڪل مقدار کي برابر حصن ۾ ونڊڻ ۽ ضرب سان چڪاسڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Equal Sharing & Basic Division",
+        "ur": "مساوی تقسیم اور بنیادی تقسیم",
+        "sd": "برابر ورهاست ۽ بنيادي ونڊ"
+      },
+      "body": {
+        "en": "Division splits a total equally: 24 sacks shared among 4 families gives 24 ÷ 4 = 6 sacks each.",
+        "ur": "تقسیم کل مقدار کو برابر بانٹتی ہے: ۲۴ بوریاں ۴ خاندانوں میں بانٹنے سے ہر ایک کو ۶ بوریاں ملتی ہیں۔",
+        "sd": "ونڊ ڪل مقدار کي برابر ورهائي ٿي: ۲۴ ٻوريون ۴ گهرن ۾ ورهائڻ تي هر هڪ کي ۶ ملنديون."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Visual Guide",
+        "ur": "تصویری رہنمائی",
+        "sd": "تصويري رهنمائي"
+      },
+      "visual": "24 ÷ 4 = 6   (Check: 6 × 4 = 24)",
+      "caption": {
+        "en": "Division is the inverse of multiplication.",
+        "ur": "تقسیم ضرب کا الٹ عمل ہے۔",
+        "sd": "ونڊ ضرب جو ابتڙ آهي."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: 36 ÷ 4",
+      "ur": "مثال: ۳۶ ÷ ۴",
+      "sd": "مثال: ۳۶ ÷ ۴"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Ask what × 4 = 36",
+          "ur": "سوچیں کس عدد کو ۴ سے ضرب دیں کہ ۳۶ آئے",
+          "sd": "سوچيو ۴ کي ڪهڙي انگ سان ضرب ڏجي ته ۳۶ اچي"
+        },
+        "calculationOrNote": {
+          "en": "9 × 4 = 36",
+          "ur": "۹ × ۴ = ۳۶",
+          "sd": "9 × 4 = 36"
+        },
+        "result": {
+          "en": "9",
+          "ur": "۹",
+          "sd": "9"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Write quotient",
+          "ur": "حاصل تقسیم لکھیں",
+          "sd": "جواب لکو"
+        },
+        "calculationOrNote": {
+          "en": "36 ÷ 4 = 9",
+          "ur": "۳۶ ÷ ۴ = ۹",
+          "sd": "36 ÷ 4 = 9"
+        },
+        "result": {
+          "en": "9",
+          "ur": "۹",
+          "sd": "9"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "math.l2.division.03.item.1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Compute: 32 ÷ 4 =",
+        "ur": "حساب کریں: ۳۲ ÷ ۴ =",
+        "sd": "حساب ڪريو: ۳۲ ÷ ۴ ="
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "6",
+            "ur": "6",
+            "sd": "6"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "7",
+            "ur": "7",
+            "sd": "7"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "8",
+            "ur": "8",
+            "sd": "8"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "9",
+            "ur": "9",
+            "sd": "9"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 32 ÷ 4 = 8 because 8 × 4 = 32.",
+        "ur": "شاباش! ۳۲ ÷ ۴ = ۸۔",
+        "sd": "شاباس! ۳۲ ÷ ۴ = ۸."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 32 ÷ 4 = 8 because 8 × 4 = 32.",
+        "ur": "دوبارہ دیکھیں۔ ۳۲ ÷ ۴ = ۸۔",
+        "sd": "وري ڏسو. ۳۲ ÷ ۴ = ۸."
+      }
+    },
+    {
+      "id": "math.l2.division.03.item.2",
+      "type": "numeric",
+      "prompt": {
+        "en": "Compute: 45 ÷ 5 =",
+        "ur": "حساب کریں: ۴۵ ÷ ۵ =",
+        "sd": "حساب ڪريو: ۴۵ ÷ ۵ ="
+      },
+      "answer": 9,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 45 ÷ 5 = 9.",
+        "ur": "بہترین! ۴۵ ÷ ۵ = ۹۔",
+        "sd": "تمام بهترين! ۴۵ ÷ ۵ = ۹."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 45 ÷ 5 = 9.",
+        "ur": "طریقہ دیکھیں: ۴۵ ÷ ۵ = ۹۔",
+        "sd": "طريقو ڏسو: ۴۵ ÷ ۵ = ۹."
+      }
+    },
+    {
+      "id": "math.l2.division.03.item.3",
+      "type": "ordering",
+      "prompt": {
+        "en": "Arrange these values from smallest to largest:",
+        "ur": "ان اعداد کو سب سے چھوٹے سے بڑے کی ترتیب میں رکھیں:",
+        "sd": "هنن انگن کي ننڍي کان وڏي ترتيب ۾ رکو:"
+      },
+      "items": [
+        {
+          "id": "n2",
+          "label": {
+            "en": "10",
+            "ur": "10",
+            "sd": "10"
+          }
+        },
+        {
+          "id": "n3",
+          "label": {
+            "en": "13",
+            "ur": "13",
+            "sd": "13"
+          }
+        },
+        {
+          "id": "n1",
+          "label": {
+            "en": "8",
+            "ur": "8",
+            "sd": "8"
+          }
+        }
+      ],
+      "correctOrder": [
+        "n1",
+        "n2",
+        "n3"
+      ],
+      "hints": [
+        {
+          "en": "Start by finding the smallest number.",
+          "ur": "سب سے پہلے سب سے چھوٹا عدد تلاش کریں۔",
+          "sd": "سڀ کان اڳ ننڍو انگ ڳوليو."
+        },
+        {
+          "en": "8 is smaller than 10, which is smaller than 13.",
+          "ur": "8 عدد 10 سے چھوٹا ہے اور 10 عدد 13 سے چھوٹا ہے۔",
+          "sd": "8 انگ 10 کان ننڍو آهي ۽ 10 انگ 13 کان ننڍو آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct ascending order: 8 < 10 < 13.",
+        "ur": "درست ترتیب: 8 < 10 < 13۔",
+        "sd": "صحيح ترتيب: 8 < 10 < 13."
+      },
+      "explanationWrong": {
+        "en": "Smallest to largest is 8, then 10, then 13.",
+        "ur": "چھوٹے سے بڑے کی درست ترتیب 8، 10، 13 ہے۔",
+        "sd": "ننڍي کان وڏي ترتيب 8، 10، 13 آهي."
+      }
+    },
+    {
+      "id": "math.l2.division.03.item.4",
+      "type": "matching",
+      "prompt": {
+        "en": "Match each question with its correct answer:",
+        "ur": "ہر سوال کو اس کے درست جواب سے ملائیں:",
+        "sd": "هر سوال کي ان جي صحيح جواب سان ملايو:"
+      },
+      "pairs": [
+        {
+          "id": "m1",
+          "left": {
+            "en": "Compute: 56 ÷ 7 =",
+            "ur": "حساب کریں: ۵۶ ÷ ۷ =",
+            "sd": "حساب ڪريو: ۵۶ ÷ ۷ ="
+          },
+          "right": {
+            "en": "8",
+            "ur": "8",
+            "sd": "8"
+          }
+        },
+        {
+          "id": "m2",
+          "left": {
+            "en": "Compute: 72 ÷ 8 =",
+            "ur": "حساب کریں: ۷۲ ÷ ۸ =",
+            "sd": "حساب ڪريو: ۷۲ ÷ ۸ ="
+          },
+          "right": {
+            "en": "9",
+            "ur": "9",
+            "sd": "9"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "en": "Solve the first expression, then match it.",
+          "ur": "پہلی عبارت حل کریں اور جواب سے ملائیں۔",
+          "sd": "پهريون سوال حل ڪري جواب سان ملايو."
+        },
+        {
+          "en": "56 ÷ 7 = 8.",
+          "ur": "۵۶ ÷ ۷ = ۸۔",
+          "sd": "۵۶ ÷ ۷ = ۸."
+        }
+      ],
+      "explanationRight": {
+        "en": "Great matching! Both pairs are accurate.",
+        "ur": "شاباش! دونوں جوڑے بالکل درست ہیں۔",
+        "sd": "شاباس! ٻئي جوڙا بلڪل صحيح آهن."
+      },
+      "explanationWrong": {
+        "en": "Review: 56 ÷ 7 = 8. | 72 ÷ 8 = 9.",
+        "ur": "جائزہ لیں: ۵۶ ÷ ۷ = ۸۔ | ۷۲ ÷ ۸ = ۹۔",
+        "sd": "جائزو وٺو: ۵۶ ÷ ۷ = ۸. | ۷۲ ÷ ۸ = ۹."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "math.l2.division.03.item.101",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Compute: 32 ÷ 4 =",
+        "ur": "حساب کریں: ۳۲ ÷ ۴ =",
+        "sd": "حساب ڪريو: ۳۲ ÷ ۴ ="
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "6",
+            "ur": "6",
+            "sd": "6"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "7",
+            "ur": "7",
+            "sd": "7"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "8",
+            "ur": "8",
+            "sd": "8"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "9",
+            "ur": "9",
+            "sd": "9"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 32 ÷ 4 = 8 because 8 × 4 = 32.",
+        "ur": "شاباش! ۳۲ ÷ ۴ = ۸۔",
+        "sd": "شاباس! ۳۲ ÷ ۴ = ۸."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 32 ÷ 4 = 8 because 8 × 4 = 32.",
+        "ur": "دوبارہ دیکھیں۔ ۳۲ ÷ ۴ = ۸۔",
+        "sd": "وري ڏسو. ۳۲ ÷ ۴ = ۸."
+      }
+    },
+    {
+      "id": "math.l2.division.03.item.102",
+      "type": "numeric",
+      "prompt": {
+        "en": "Compute: 45 ÷ 5 =",
+        "ur": "حساب کریں: ۴۵ ÷ ۵ =",
+        "sd": "حساب ڪريو: ۴۵ ÷ ۵ ="
+      },
+      "answer": 9,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 45 ÷ 5 = 9.",
+        "ur": "بہترین! ۴۵ ÷ ۵ = ۹۔",
+        "sd": "تمام بهترين! ۴۵ ÷ ۵ = ۹."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 45 ÷ 5 = 9.",
+        "ur": "طریقہ دیکھیں: ۴۵ ÷ ۵ = ۹۔",
+        "sd": "طريقو ڏسو: ۴۵ ÷ ۵ = ۹."
+      }
+    },
+    {
+      "id": "math.l2.division.03.item.103",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Compute: 56 ÷ 7 =",
+        "ur": "حساب کریں: ۵۶ ÷ ۷ =",
+        "sd": "حساب ڪريو: ۵۶ ÷ ۷ ="
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "6",
+            "ur": "6",
+            "sd": "6"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "7",
+            "ur": "7",
+            "sd": "7"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "8",
+            "ur": "8",
+            "sd": "8"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "9",
+            "ur": "9",
+            "sd": "9"
+          }
+        }
+      ],
+      "answer": "o2",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 56 ÷ 7 = 8.",
+        "ur": "شاباش! ۵۶ ÷ ۷ = ۸۔",
+        "sd": "شاباس! ۵۶ ÷ ۷ = ۸."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 56 ÷ 7 = 8.",
+        "ur": "دوبارہ دیکھیں۔ ۵۶ ÷ ۷ = ۸۔",
+        "sd": "وري ڏسو. ۵۶ ÷ ۷ = ۸."
+      }
+    },
+    {
+      "id": "math.l2.division.03.item.104",
+      "type": "numeric",
+      "prompt": {
+        "en": "Compute: 72 ÷ 8 =",
+        "ur": "حساب کریں: ۷۲ ÷ ۸ =",
+        "sd": "حساب ڪريو: ۷۲ ÷ ۸ ="
+      },
+      "answer": 9,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 72 ÷ 8 = 9.",
+        "ur": "بہترین! ۷۲ ÷ ۸ = ۹۔",
+        "sd": "تمام بهترين! ۷۲ ÷ ۸ = ۹."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 72 ÷ 8 = 9.",
+        "ur": "طریقہ دیکھیں: ۷۲ ÷ ۸ = ۹۔",
+        "sd": "طريقو ڏسو: ۷۲ ÷ ۸ = ۹."
+      }
+    },
+    {
+      "id": "math.l2.division.03.item.105",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Compute: 60 ÷ 10 =",
+        "ur": "حساب کریں: ۶۰ ÷ ۱۰ =",
+        "sd": "حساب ڪريو: ۶۰ ÷ ۱۰ ="
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "5",
+            "ur": "5",
+            "sd": "5"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "6",
+            "ur": "6",
+            "sd": "6"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "7",
+            "ur": "7",
+            "sd": "7"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "10",
+            "ur": "10",
+            "sd": "10"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 60 ÷ 10 = 6.",
+        "ur": "شاباش! ۶۰ ÷ ۱۰ = ۶۔",
+        "sd": "شاباس! ۶۰ ÷ ۱۰ = ۶."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 60 ÷ 10 = 6.",
+        "ur": "دوبارہ دیکھیں۔ ۶۰ ÷ ۱۰ = ۶۔",
+        "sd": "وري ڏسو. ۶۰ ÷ ۱۰ = ۶."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review This Step Simply",
+      "ur": "آئیے اس تصور کو سادہ انداز میں دہرائیں",
+      "sd": "اچو ته هن تصور کي سادي طريقي سان دهرايون"
+    },
+    "explanation": {
+      "en": "Division splits a total equally: 24 sacks shared among 4 families gives 24 ÷ 4 = 6 sacks each.",
+      "ur": "تقسیم کل مقدار کو برابر بانٹتی ہے: ۲۴ بوریاں ۴ خاندانوں میں بانٹنے سے ہر ایک کو ۶ بوریاں ملتی ہیں۔",
+      "sd": "ونڊ ڪل مقدار کي برابر ورهائي ٿي: ۲۴ ٻوريون ۴ گهرن ۾ ورهائڻ تي هر هڪ کي ۶ ملنديون."
+    },
+    "example": {
+      "en": "32 ÷ 4 = 8 because 8 × 4 = 32.",
+      "ur": "۳۲ ÷ ۴ = ۸۔",
+      "sd": "۳۲ ÷ ۴ = ۸."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": false,
+  "review_status": "ai_draft",
+  "sources": []
+}

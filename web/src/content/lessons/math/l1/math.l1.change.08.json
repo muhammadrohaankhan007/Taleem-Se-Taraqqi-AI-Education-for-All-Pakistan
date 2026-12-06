@@ -1,0 +1,608 @@
+{
+  "id": "math.l1.change.08",
+  "subject": "math",
+  "level": "L1",
+  "order": 8,
+  "prerequisites": [
+    "math.l1.subtraction.06",
+    "math.l1.money.07"
+  ],
+  "skills": [
+    "math.money.change_calculation"
+  ],
+  "title": {
+    "en": "Making Exact Change at the Shop",
+    "ur": "دکان پر درست بقایا رقم کا حساب",
+    "sd": "دڪان تي پوري بقايا رقم جو حساب"
+  },
+  "objective": {
+    "en": "Calculate exact change due when paying a shop bill with larger banknotes.",
+    "ur": "بل ادا کرتے وقت درست بقایا رقم نکالنا اور گننا۔",
+    "sd": "بل ڀريندي صحيح بقايا رقم ڪڍڻ ۽ ڳڻڻ."
+  },
+  "explain": [
+    {
+      "type": "text",
+      "heading": {
+        "en": "Making Exact Change at the Shop",
+        "ur": "دکان پر درست بقایا رقم کا حساب",
+        "sd": "دڪان تي پوري بقايا رقم جو حساب"
+      },
+      "body": {
+        "en": "Change Due = Cash Given − Total Bill. Always count your change before leaving the shop counter.",
+        "ur": "بقایا رقم = دی گئی رقم منفی کل بل۔ دکان چھوڑنے سے پہلے ہمیشہ بقایا رقم خود گنیں۔",
+        "sd": "بقايا رقم = ڏنل رقم ڪٽ ڪل بل. دڪان ڇڏڻ کان اڳ پئسا پاڻ ڳڻيو."
+      }
+    },
+    {
+      "type": "diagram",
+      "heading": {
+        "en": "Visual Guide",
+        "ur": "تصویری رہنمائی",
+        "sd": "تصويري رهنمائي"
+      },
+      "visual": "Paid PKR 500 − Bill PKR 340 = Change PKR 160",
+      "caption": {
+        "en": "Check: Bill + Change must equal Cash Given.",
+        "ur": "جانچ: بل + بقایا = دی گئی رقم۔",
+        "sd": "چڪاس: بل + بقايا = ڏنل رقم."
+      }
+    }
+  ],
+  "workedExample": {
+    "title": {
+      "en": "Worked Example: Paying PKR 1000 for a PKR 680 Bill",
+      "ur": "مثال: ۶۸۰ کے بل پر ۱۰۰۰ کا نوٹ",
+      "sd": "مثال: ۶۸۰ جي بل تي ۱۰۰۰ جو نوٽ"
+    },
+    "steps": [
+      {
+        "prompt": {
+          "en": "Subtract bill from note",
+          "ur": "۱۰۰۰ میں سے ۶۸۰ منفی کریں",
+          "sd": "۱۰۰۰ مان ۶۸۰ ڪٽيو"
+        },
+        "calculationOrNote": {
+          "en": "1000 - 680",
+          "ur": "۱۰۰۰ - ۶۸۰",
+          "sd": "1000 - 680"
+        },
+        "result": {
+          "en": "PKR 320",
+          "ur": "۳۲۰ روپے",
+          "sd": "PKR 320"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Verify by adding back",
+          "ur": "جمع سے تصدیق کریں",
+          "sd": "جوڙ سان پڪ ڪريو"
+        },
+        "calculationOrNote": {
+          "en": "680 + 320 = 1000",
+          "ur": "۶۸۰ + ۳۲۰ = ۱۰۰۰",
+          "sd": "680 + 320 = 1000"
+        },
+        "result": {
+          "en": "Verified!",
+          "ur": "درست!",
+          "sd": "صحيح!"
+        }
+      }
+    ]
+  },
+  "practice": [
+    {
+      "id": "math.l1.change.08.item.1",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Bill is PKR 350. You pay PKR 500. Change due?",
+        "ur": "بل ۳۵۰ روپے ہے، آپ نے ۵۰۰ دیے۔ بقایا رقم؟",
+        "sd": "بل ۳۵۰ رپيا آهي، اوهان ۵۰۰ ڏنا. بقايا؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "100",
+            "ur": "100",
+            "sd": "100"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "150",
+            "ur": "150",
+            "sd": "150"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "200",
+            "ur": "200",
+            "sd": "200"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "250",
+            "ur": "250",
+            "sd": "250"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 500 - 350 = 150.",
+        "ur": "شاباش! ۵۰۰ - ۳۵۰ = ۱۵۰ روپے۔",
+        "sd": "شاباس! ۵۰۰ - ۳۵۰ = ۱۵۰ رپيا."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 500 - 350 = 150.",
+        "ur": "دوبارہ دیکھیں۔ ۵۰۰ - ۳۵۰ = ۱۵۰ روپے۔",
+        "sd": "وري ڏسو. ۵۰۰ - ۳۵۰ = ۱۵۰ رپيا."
+      }
+    },
+    {
+      "id": "math.l1.change.08.item.2",
+      "type": "numeric",
+      "prompt": {
+        "en": "Bill is PKR 720. You pay PKR 1000. Change due?",
+        "ur": "بل ۷۲۰ روپے، آپ نے ۱۰۰۰ دیے۔ بقایا رقم؟",
+        "sd": "بل ۷۲۰ رپيا، اوهان ۱۰۰۰ ڏنا. بقايا؟"
+      },
+      "answer": 280,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 1000 - 720 = 280.",
+        "ur": "بہترین! ۱۰۰۰ - ۷۲۰ = ۲۸۰ روپے۔",
+        "sd": "تمام بهترين! ۱۰۰۰ - ۷۲۰ = ۲۸۰ رپيا."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 1000 - 720 = 280.",
+        "ur": "طریقہ دیکھیں: ۱۰۰۰ - ۷۲۰ = ۲۸۰ روپے۔",
+        "sd": "طريقو ڏسو: ۱۰۰۰ - ۷۲۰ = ۲۸۰ رپيا."
+      }
+    },
+    {
+      "id": "math.l1.change.08.item.3",
+      "type": "ordering",
+      "prompt": {
+        "en": "Arrange these values from smallest to largest:",
+        "ur": "ان اعداد کو سب سے چھوٹے سے بڑے کی ترتیب میں رکھیں:",
+        "sd": "هنن انگن کي ننڍي کان وڏي ترتيب ۾ رکو:"
+      },
+      "items": [
+        {
+          "id": "n2",
+          "label": {
+            "en": "150",
+            "ur": "150",
+            "sd": "150"
+          }
+        },
+        {
+          "id": "n3",
+          "label": {
+            "en": "280",
+            "ur": "280",
+            "sd": "280"
+          }
+        },
+        {
+          "id": "n1",
+          "label": {
+            "en": "35",
+            "ur": "35",
+            "sd": "35"
+          }
+        }
+      ],
+      "correctOrder": [
+        "n1",
+        "n2",
+        "n3"
+      ],
+      "hints": [
+        {
+          "en": "Start by finding the smallest number.",
+          "ur": "سب سے پہلے سب سے چھوٹا عدد تلاش کریں۔",
+          "sd": "سڀ کان اڳ ننڍو انگ ڳوليو."
+        },
+        {
+          "en": "35 is smaller than 150, which is smaller than 280.",
+          "ur": "35 عدد 150 سے چھوٹا ہے اور 150 عدد 280 سے چھوٹا ہے۔",
+          "sd": "35 انگ 150 کان ننڍو آهي ۽ 150 انگ 280 کان ننڍو آهي."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct ascending order: 35 < 150 < 280.",
+        "ur": "درست ترتیب: 35 < 150 < 280۔",
+        "sd": "صحيح ترتيب: 35 < 150 < 280."
+      },
+      "explanationWrong": {
+        "en": "Smallest to largest is 35, then 150, then 280.",
+        "ur": "چھوٹے سے بڑے کی درست ترتیب 35، 150، 280 ہے۔",
+        "sd": "ننڍي کان وڏي ترتيب 35، 150، 280 آهي."
+      }
+    },
+    {
+      "id": "math.l1.change.08.item.4",
+      "type": "matching",
+      "prompt": {
+        "en": "Match each question with its correct answer:",
+        "ur": "ہر سوال کو اس کے درست جواب سے ملائیں:",
+        "sd": "هر سوال کي ان جي صحيح جواب سان ملايو:"
+      },
+      "pairs": [
+        {
+          "id": "m1",
+          "left": {
+            "en": "Bill is PKR 65. You pay PKR 100. Change due?",
+            "ur": "بل ۶۵ روپے، آپ نے ۱۰۰ دیے۔ بقایا رقم؟",
+            "sd": "بل ۶۵ رپيا، اوهان ۱۰۰ ڏنا. بقايا؟"
+          },
+          "right": {
+            "en": "35",
+            "ur": "35",
+            "sd": "35"
+          }
+        },
+        {
+          "id": "m2",
+          "left": {
+            "en": "Bill is PKR 430. You pay PKR 500. Change due?",
+            "ur": "بل ۴۳۰ روپے، آپ نے ۵۰۰ دیے۔ بقایا رقم؟",
+            "sd": "بل ۴۳۰ رپيا، اوهان ۵۰۰ ڏنا. بقايا؟"
+          },
+          "right": {
+            "en": "70",
+            "ur": "70",
+            "sd": "70"
+          }
+        }
+      ],
+      "hints": [
+        {
+          "en": "Solve the first expression, then match it.",
+          "ur": "پہلی عبارت حل کریں اور جواب سے ملائیں۔",
+          "sd": "پهريون سوال حل ڪري جواب سان ملايو."
+        },
+        {
+          "en": "100 - 65 = 35.",
+          "ur": "۱۰۰ - ۶۵ = ۳۵ روپے۔",
+          "sd": "۱۰۰ - ۶۵ = ۳۵ رپيا."
+        }
+      ],
+      "explanationRight": {
+        "en": "Great matching! Both pairs are accurate.",
+        "ur": "شاباش! دونوں جوڑے بالکل درست ہیں۔",
+        "sd": "شاباس! ٻئي جوڙا بلڪل صحيح آهن."
+      },
+      "explanationWrong": {
+        "en": "Review: 100 - 65 = 35. | 500 - 430 = 70.",
+        "ur": "جائزہ لیں: ۱۰۰ - ۶۵ = ۳۵ روپے۔ | ۵۰۰ - ۴۳۰ = ۷۰ روپے۔",
+        "sd": "جائزو وٺو: ۱۰۰ - ۶۵ = ۳۵ رپيا. | ۵۰۰ - ۴۳۰ = ۷۰ رپيا."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "math.l1.change.08.item.101",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Bill is PKR 350. You pay PKR 500. Change due?",
+        "ur": "بل ۳۵۰ روپے ہے، آپ نے ۵۰۰ دیے۔ بقایا رقم؟",
+        "sd": "بل ۳۵۰ رپيا آهي، اوهان ۵۰۰ ڏنا. بقايا؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "100",
+            "ur": "100",
+            "sd": "100"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "150",
+            "ur": "150",
+            "sd": "150"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "200",
+            "ur": "200",
+            "sd": "200"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "250",
+            "ur": "250",
+            "sd": "250"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 500 - 350 = 150.",
+        "ur": "شاباش! ۵۰۰ - ۳۵۰ = ۱۵۰ روپے۔",
+        "sd": "شاباس! ۵۰۰ - ۳۵۰ = ۱۵۰ رپيا."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 500 - 350 = 150.",
+        "ur": "دوبارہ دیکھیں۔ ۵۰۰ - ۳۵۰ = ۱۵۰ روپے۔",
+        "sd": "وري ڏسو. ۵۰۰ - ۳۵۰ = ۱۵۰ رپيا."
+      }
+    },
+    {
+      "id": "math.l1.change.08.item.102",
+      "type": "numeric",
+      "prompt": {
+        "en": "Bill is PKR 720. You pay PKR 1000. Change due?",
+        "ur": "بل ۷۲۰ روپے، آپ نے ۱۰۰۰ دیے۔ بقایا رقم؟",
+        "sd": "بل ۷۲۰ رپيا، اوهان ۱۰۰۰ ڏنا. بقايا؟"
+      },
+      "answer": 280,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 1000 - 720 = 280.",
+        "ur": "بہترین! ۱۰۰۰ - ۷۲۰ = ۲۸۰ روپے۔",
+        "sd": "تمام بهترين! ۱۰۰۰ - ۷۲۰ = ۲۸۰ رپيا."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 1000 - 720 = 280.",
+        "ur": "طریقہ دیکھیں: ۱۰۰۰ - ۷۲۰ = ۲۸۰ روپے۔",
+        "sd": "طريقو ڏسو: ۱۰۰۰ - ۷۲۰ = ۲۸۰ رپيا."
+      }
+    },
+    {
+      "id": "math.l1.change.08.item.103",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Bill is PKR 65. You pay PKR 100. Change due?",
+        "ur": "بل ۶۵ روپے، آپ نے ۱۰۰ دیے۔ بقایا رقم؟",
+        "sd": "بل ۶۵ رپيا، اوهان ۱۰۰ ڏنا. بقايا؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "25",
+            "ur": "25",
+            "sd": "25"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "35",
+            "ur": "35",
+            "sd": "35"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "45",
+            "ur": "45",
+            "sd": "45"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "55",
+            "ur": "55",
+            "sd": "55"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 100 - 65 = 35.",
+        "ur": "شاباش! ۱۰۰ - ۶۵ = ۳۵ روپے۔",
+        "sd": "شاباس! ۱۰۰ - ۶۵ = ۳۵ رپيا."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 100 - 65 = 35.",
+        "ur": "دوبارہ دیکھیں۔ ۱۰۰ - ۶۵ = ۳۵ روپے۔",
+        "sd": "وري ڏسو. ۱۰۰ - ۶۵ = ۳۵ رپيا."
+      }
+    },
+    {
+      "id": "math.l1.change.08.item.104",
+      "type": "numeric",
+      "prompt": {
+        "en": "Bill is PKR 430. You pay PKR 500. Change due?",
+        "ur": "بل ۴۳۰ روپے، آپ نے ۵۰۰ دیے۔ بقایا رقم؟",
+        "sd": "بل ۴۳۰ رپيا، اوهان ۵۰۰ ڏنا. بقايا؟"
+      },
+      "answer": 70,
+      "tolerance": 0,
+      "hints": [
+        {
+          "en": "Write down the given numbers first.",
+          "ur": "پہلے دیے گئے اعداد الگ لکھیں۔",
+          "sd": "پهرين ڏنل انگ الڳ لکو."
+        },
+        {
+          "en": "Double-check your arithmetic before submitting.",
+          "ur": "جواب جمع کرنے سے پہلے حساب دوبارہ چیک کریں۔",
+          "sd": "جواب ڏيڻ کان اڳ حساب وري چيڪ ڪريو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Well done! 500 - 430 = 70.",
+        "ur": "بہترین! ۵۰۰ - ۴۳۰ = ۷۰ روپے۔",
+        "sd": "تمام بهترين! ۵۰۰ - ۴۳۰ = ۷۰ رپيا."
+      },
+      "explanationWrong": {
+        "en": "Check the steps: 500 - 430 = 70.",
+        "ur": "طریقہ دیکھیں: ۵۰۰ - ۴۳۰ = ۷۰ روپے۔",
+        "sd": "طريقو ڏسو: ۵۰۰ - ۴۳۰ = ۷۰ رپيا."
+      }
+    },
+    {
+      "id": "math.l1.change.08.item.105",
+      "type": "multiple_choice",
+      "prompt": {
+        "en": "Bill is PKR 1250. You pay PKR 2000. Change due?",
+        "ur": "بل ۱۲۵۰ روپے، آپ نے ۲۰۰۰ دیے۔ بقایا رقم؟",
+        "sd": "بل ۱۲۵۰ رپيا، اوهان ۲۰۰۰ ڏنا. بقايا؟"
+      },
+      "options": [
+        {
+          "id": "o0",
+          "label": {
+            "en": "650",
+            "ur": "650",
+            "sd": "650"
+          }
+        },
+        {
+          "id": "o1",
+          "label": {
+            "en": "750",
+            "ur": "750",
+            "sd": "750"
+          }
+        },
+        {
+          "id": "o2",
+          "label": {
+            "en": "850",
+            "ur": "850",
+            "sd": "850"
+          }
+        },
+        {
+          "id": "o3",
+          "label": {
+            "en": "550",
+            "ur": "550",
+            "sd": "550"
+          }
+        }
+      ],
+      "answer": "o1",
+      "hints": [
+        {
+          "en": "Read the numbers carefully and check the operation.",
+          "ur": "اعداد کو غور سے پڑھیں اور عمل کی تصدیق کریں۔",
+          "sd": "انگن کي ڌيان سان پڙهو ۽ عمل چيڪ ڪريو."
+        },
+        {
+          "en": "Follow the worked example step by step.",
+          "ur": "حل شدہ مثال کے مراحل کے مطابق حل کریں۔",
+          "sd": "حل ٿيل مثال جا مرحلا ڏسو."
+        }
+      ],
+      "explanationRight": {
+        "en": "Correct! 2000 - 1250 = 750.",
+        "ur": "شاباش! ۲۰۰۰ - ۱۲۵۰ = ۷۵۰ روپے۔",
+        "sd": "شاباس! ۲۰۰۰ - ۱۲۵۰ = ۷۵۰ رپيا."
+      },
+      "explanationWrong": {
+        "en": "Not quite. 2000 - 1250 = 750.",
+        "ur": "دوبارہ دیکھیں۔ ۲۰۰۰ - ۱۲۵۰ = ۷۵۰ روپے۔",
+        "sd": "وري ڏسو. ۲۰۰۰ - ۱۲۵۰ = ۷۵۰ رپيا."
+      }
+    }
+  ],
+  "remediation": {
+    "title": {
+      "en": "Let's Review This Step Simply",
+      "ur": "آئیے اس تصور کو سادہ انداز میں دہرائیں",
+      "sd": "اچو ته هن تصور کي سادي طريقي سان دهرايون"
+    },
+    "explanation": {
+      "en": "Change Due = Cash Given − Total Bill. Always count your change before leaving the shop counter.",
+      "ur": "بقایا رقم = دی گئی رقم منفی کل بل۔ دکان چھوڑنے سے پہلے ہمیشہ بقایا رقم خود گنیں۔",
+      "sd": "بقايا رقم = ڏنل رقم ڪٽ ڪل بل. دڪان ڇڏڻ کان اڳ پئسا پاڻ ڳڻيو."
+    },
+    "example": {
+      "en": "500 - 350 = 150.",
+      "ur": "۵۰۰ - ۳۵۰ = ۱۵۰ روپے۔",
+      "sd": "۵۰۰ - ۳۵۰ = ۱۵۰ رپيا."
+    }
+  },
+  "districtContext": {
+    "uses": [
+      "livelihoods"
+    ]
+  },
+  "illustrativeCurrencyNote": true,
+  "review_status": "ai_draft",
+  "sources": []
+}
