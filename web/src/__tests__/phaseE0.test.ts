@@ -4,6 +4,7 @@ import path from 'node:path';
 import {
   groupSupportedVoices,
   selectVoiceForMode,
+  normalizeTextForSpeech,
   type VoiceLike,
 } from '../services/tts';
 import {
@@ -16,82 +17,64 @@ import { getAllLessonSummaries, loadLessonById } from '../services/lessonLoader'
 const MOCK_VOICES_ALL: VoiceLike[] = [
   { name: 'French Voice', lang: 'fr-FR', voiceURI: 'fr-1' },
   { name: 'Chinese Voice', lang: 'zh-CN', voiceURI: 'zh-1' },
-  { name: 'US English', lang: 'en-US', voiceURI: 'en-us-1' },
-  { name: 'UK English', lang: 'en-GB', voiceURI: 'en-gb-1' },
-  { name: 'Indian English', lang: 'en-IN', voiceURI: 'en-in-1' },
-  { name: 'Pakistani English', lang: 'en-PK', voiceURI: 'en-pk-1' },
-  { name: 'Hindi India', lang: 'hi-IN', voiceURI: 'hi-in-1' },
+  { name: 'Microsoft David', lang: 'en-US', voiceURI: 'en-us-david' },
+  { name: 'Google US English', lang: 'en-US', voiceURI: 'en-us-google' },
+  { name: 'Google UK English', lang: 'en-GB', voiceURI: 'en-gb-1' },
+  { name: 'Indian English Natural', lang: 'en-IN', voiceURI: 'en-in-1' },
+  { name: 'Urdu India', lang: 'ur-IN', voiceURI: 'ur-in-1' },
   { name: 'Urdu Pakistan', lang: 'ur-PK', voiceURI: 'ur-pk-1' },
   { name: 'Sindhi Pakistan', lang: 'sd-PK', voiceURI: 'sd-pk-1' },
 ];
 
-describe('Phase E0 — Voice Discovery & Mode Selection', () => {
-  it('groups supported voices and hides unrelated locales', () => {
+describe('Phase E0 — Voice Discovery & Strict Language Selection (ur / sd / en)', () => {
+  it('groups ur/sd/en voices, prioritizes ur-PK and smooth English voices, and hides unrelated locales', () => {
     const grouped = groupSupportedVoices(MOCK_VOICES_ALL);
-    expect(grouped.ur.map((v) => v.voiceURI)).toEqual(['ur-pk-1']);
+    expect(grouped.ur.map((v) => v.voiceURI)).toEqual(['ur-pk-1', 'ur-in-1']);
     expect(grouped.sd.map((v) => v.voiceURI)).toEqual(['sd-pk-1']);
-    expect(grouped.hi.map((v) => v.voiceURI)).toEqual(['hi-in-1']);
-    // en-IN and en-PK sorted ahead of en-GB and en-US
-    expect(grouped.en.map((v) => v.voiceURI)).toEqual([
-      'en-in-1',
-      'en-pk-1',
-      'en-gb-1',
-      'en-us-1',
-    ]);
+    // Natural/Google English voices ranked ahead of harsh Microsoft David
+    expect(grouped.en[0].voiceURI).toBe('en-us-google');
+    expect(grouped.en[grouped.en.length - 1].voiceURI).toBe('en-us-david');
   });
 
   it('returns status "none" when browser exposes zero voices', () => {
     expect(selectVoiceForMode('ur', 'native', []).status).toBe('none');
     expect(selectVoiceForMode('sd', 'native', []).status).toBe('none');
     expect(selectVoiceForMode('en', 'native', []).status).toBe('none');
-    expect(selectVoiceForMode('ur', 'hindi', []).status).toBe('none');
   });
 
-  it('handles device with only hi-IN voice honestly', () => {
-    const onlyHi: VoiceLike[] = [{ name: 'Google हिन्दी', lang: 'hi-IN', voiceURI: 'hi-1' }];
-    const urRes = selectVoiceForMode('ur', 'native', onlyHi);
-    expect(urRes.status).toBe('fallback');
-    expect(urRes.effectiveMode).toBe('hindi');
-    expect(urRes.voice?.lang).toBe('hi-IN');
-
-    const sdRes = selectVoiceForMode('sd', 'hindi', onlyHi);
-    expect(sdRes.status).toBe('fallback');
-    expect(sdRes.effectiveMode).toBe('hindi');
-    expect(sdRes.voice?.lang).toBe('hi-IN');
-
-    const enRes = selectVoiceForMode('en', 'native', onlyHi);
-    expect(enRes.status).toBe('none');
-  });
-
-  it('prefers native ur-PK in native mode and switches to hi-IN in hindi mode', () => {
-    const urAndHi: VoiceLike[] = [
-      { name: 'Urdu PK', lang: 'ur-PK', voiceURI: 'ur-1' },
-      { name: 'Hindi IN', lang: 'hi-IN', voiceURI: 'hi-1' },
+  it('does not masquerade hi-IN or ar-SA voices as native Urdu or Sindhi', () => {
+    const nonNative: VoiceLike[] = [
+      { name: 'Google हिन्दी', lang: 'hi-IN', voiceURI: 'hi-1' },
+      { name: 'Arabic Saudi', lang: 'ar-SA', voiceURI: 'ar-1' },
     ];
-    const nativeRes = selectVoiceForMode('ur', 'native', urAndHi);
-    expect(nativeRes.status).toBe('native');
-    expect(nativeRes.voice?.lang).toBe('ur-PK');
-
-    const hindiRes = selectVoiceForMode('ur', 'hindi', urAndHi);
-    expect(hindiRes.status).toBe('fallback');
-    expect(hindiRes.effectiveMode).toBe('hindi');
-    expect(hindiRes.voice?.lang).toBe('hi-IN');
+    expect(selectVoiceForMode('ur', 'native', nonNative).status).toBe('none');
+    expect(selectVoiceForMode('sd', 'native', nonNative).status).toBe('none');
+    expect(selectVoiceForMode('en', 'native', nonNative).status).toBe('none');
   });
 
-  it('prefers en-IN in indian_en mode when multiple English voices exist', () => {
-    const enVoices: VoiceLike[] = [
-      { name: 'US', lang: 'en-US', voiceURI: 'us' },
-      { name: 'India', lang: 'en-IN', voiceURI: 'in' },
-      { name: 'UK', lang: 'en-GB', voiceURI: 'gb' },
-    ];
-    const res = selectVoiceForMode('en', 'indian_en', enVoices);
-    expect(res.status).toBe('native');
-    expect(res.effectiveMode).toBe('indian_en');
-    expect(res.voice?.lang).toBe('en-IN');
+  it('selects native ur-PK, sd-PK, and smooth English voices cleanly', () => {
+    const urRes = selectVoiceForMode('ur', 'native', MOCK_VOICES_ALL);
+    expect(urRes.status).toBe('native');
+    expect(urRes.voice?.lang).toBe('ur-PK');
+
+    const sdRes = selectVoiceForMode('sd', 'native', MOCK_VOICES_ALL);
+    expect(sdRes.status).toBe('native');
+    expect(sdRes.voice?.lang).toBe('sd-PK');
+
+    const enRes = selectVoiceForMode('en', 'native', MOCK_VOICES_ALL);
+    expect(enRes.status).toBe('native');
+    expect(enRes.voice?.voiceURI).toBe('en-us-google');
+  });
+
+  it('normalizes arrows, markdown, and Urdu/Sindhi punctuation for smooth speech cadence', () => {
+    const out = normalizeTextForSpeech('**Step 1** → پڑھیں۔اگلا قدم');
+    expect(out).not.toContain('**');
+    expect(out).not.toContain('→');
+    expect(out).toContain('پڑھیں۔ اگلا');
   });
 });
 
-describe('Phase E0 — Urdu & Sindhi to Devanagari Transliteration', () => {
+describe('Phase E0 — Urdu & Sindhi Transliteration Reference Tables', () => {
   it('transliterates Urdu text including aspirated digraphs to Devanagari', () => {
     const out = translitToDevanagari('سلام بھائی کھانا', 'ur');
     expect(out).toMatch(/[\u0900-\u097F]/);
@@ -106,8 +89,8 @@ describe('Phase E0 — Urdu & Sindhi to Devanagari Transliteration', () => {
   });
 });
 
-describe('Phase E0 — Language Lessons speech.hi & Site Cleanliness', () => {
-  it('all 8 language-track lessons validate with Zod and include Devanagari speech.hi as ai_draft', async () => {
+describe('Phase E0 — Language Lessons & Site Cleanliness', () => {
+  it('all 8 language-track lessons validate with Zod as ai_draft', async () => {
     const langSummaries = getAllLessonSummaries().filter((l) => l.subject === 'languages');
     expect(langSummaries.length).toBe(8);
 
@@ -117,9 +100,6 @@ describe('Phase E0 — Language Lessons speech.hi & Site Cleanliness', () => {
       const parsed = LessonSchema.safeParse(lesson);
       expect(parsed.success, `Lesson ${summary.id} should pass LessonSchema`).toBe(true);
       expect(lesson?.review_status).toBe('ai_draft');
-      expect(lesson?.speech?.hi, `Lesson ${summary.id} should have speech.hi`).toMatch(
-        /[\u0900-\u097F]/,
-      );
     }
   });
 

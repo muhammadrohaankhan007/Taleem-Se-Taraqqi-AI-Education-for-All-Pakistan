@@ -1,7 +1,8 @@
 import React, { useCallback, useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useLanguage } from '../context/LanguageContext';
-import { tts, type ReadingMode, type SpeechHint } from '../services/tts';
+import { tts, type SpeechHint } from '../services/tts';
+import type { Language } from '../types';
 import { Volume2, VolumeX, ChevronDown, Check } from 'lucide-react';
 
 interface ListenButtonProps {
@@ -11,6 +12,15 @@ interface ListenButtonProps {
   compact?: boolean;
 }
 
+const AUDIO_LANGUAGES: {
+  code: Language;
+  labelKey: 'langNativeUr' | 'langNativeSd' | 'langNativeEn';
+}[] = [
+  { code: 'ur', labelKey: 'langNativeUr' },
+  { code: 'sd', labelKey: 'langNativeSd' },
+  { code: 'en', labelKey: 'langNativeEn' },
+];
+
 export const ListenButton: React.FC<ListenButtonProps> = ({
   text,
   speechHint,
@@ -18,15 +28,12 @@ export const ListenButton: React.FC<ListenButtonProps> = ({
   compact = false,
 }) => {
   const { t } = useTranslation(['lessons', 'common']);
-  const { lang, muted } = useLanguage();
+  const { lang, setLang, muted } = useLanguage();
   const [menuOpen, setMenuOpen] = useState(false);
-  const [usedApprox, setUsedApprox] = useState(false);
   const containerRef = useRef<HTMLDivElement | null>(null);
 
   const getVersion = useCallback(() => tts.getSnapshotVersion(), []);
   useSyncExternalStore(tts.subscribe.bind(tts), getVersion, () => 0);
-
-  const prefs = tts.getPreferences();
 
   useEffect(() => {
     if (!menuOpen) return;
@@ -48,11 +55,12 @@ export const ListenButton: React.FC<ListenButtonProps> = ({
     };
   }, [menuOpen]);
 
-  const modeLabel = (mode: ReadingMode): string => {
-    if (mode === 'hindi') return t('common:voiceModeHindiShort');
-    if (mode === 'indian_en') return t('common:voiceModeIndianEnShort');
-    return t('common:voiceModeNativeShort');
-  };
+  const activeLangLabel =
+    lang === 'ur'
+      ? t('common:langNativeUr')
+      : lang === 'sd'
+      ? t('common:langNativeSd')
+      : t('common:langNativeEn');
 
   const handleSpeak = () => {
     setMenuOpen(false);
@@ -60,14 +68,13 @@ export const ListenButton: React.FC<ListenButtonProps> = ({
       tts.cancel();
       return;
     }
-    const res = tts.speakWithResult(text, lang, { speechHint });
-    setUsedApprox(res.usedApproximateFallback);
+    void tts.speakAsync(text, lang, { speechHint });
   };
 
-  const handleSelectMode = (mode: ReadingMode) => {
-    tts.setPreferences({ mode, voiceURI: undefined });
+  const handleSelectLanguage = (nextLang: Language) => {
     setMenuOpen(false);
-    setUsedApprox(mode === 'hindi' && (lang === 'ur' || lang === 'sd'));
+    tts.cancel();
+    setLang(nextLang);
   };
 
   return (
@@ -88,10 +95,10 @@ export const ListenButton: React.FC<ListenButtonProps> = ({
           )}
           <span>{t('lessons:listenAudio')}</span>
           <span
-            data-testid={`${testId}-mode`}
+            data-testid={`${testId}-lang`}
             className="px-2 py-0.5 rounded bg-surface-raised border border-brand-200 type-caption font-semibold text-brand-800"
           >
-            {modeLabel(prefs.mode)}
+            {activeLangLabel}
           </span>
         </button>
 
@@ -100,7 +107,7 @@ export const ListenButton: React.FC<ListenButtonProps> = ({
           data-testid={`${testId}-menu-toggle`}
           aria-expanded={menuOpen}
           aria-haspopup="menu"
-          aria-label={t('common:voiceModeLabel')}
+          aria-label={t('common:changeLanguage')}
           onClick={() => setMenuOpen((o) => !o)}
           className="px-2.5 border-s border-brand-200 hover:bg-brand-200/60 text-brand-800 min-h-[44px] rounded-e-control flex items-center justify-center cursor-pointer"
         >
@@ -111,38 +118,23 @@ export const ListenButton: React.FC<ListenButtonProps> = ({
         </button>
       </div>
 
-      {usedApprox && !muted && (
-        <span
-          data-testid={`${testId}-approx-badge`}
-          className="type-caption font-medium text-warning-ink bg-warning-bg border border-warning-border px-2 py-0.5 rounded"
-        >
-          {t('common:voiceApproxBadge')}
-        </span>
-      )}
-
       {menuOpen && (
         <div
           role="menu"
           data-testid={`${testId}-menu`}
-          className="absolute end-0 top-full mt-1.5 z-50 w-72 max-w-[calc(100vw-2rem)] rounded-card bg-surface-raised border border-border-strong shadow-overlay p-1.5 space-y-1"
+          className="absolute end-0 top-full mt-1.5 z-50 w-48 rounded-card bg-surface-raised border border-border-strong shadow-overlay p-1.5 space-y-1"
         >
-          {(
-            [
-              { id: 'native', labelKey: 'voiceModeNative' },
-              { id: 'hindi', labelKey: 'voiceModeHindi' },
-              { id: 'indian_en', labelKey: 'voiceModeIndianEn' },
-            ] as const
-          ).map((opt) => {
-            const active = prefs.mode === opt.id;
+          {AUDIO_LANGUAGES.map((opt) => {
+            const active = lang === opt.code;
             return (
               <button
-                key={opt.id}
+                key={opt.code}
                 type="button"
                 role="menuitemradio"
                 aria-checked={active}
-                data-testid={`${testId}-mode-${opt.id}`}
-                onClick={() => handleSelectMode(opt.id)}
-                className={`w-full text-start px-3 py-2.5 rounded-control type-caption font-semibold min-h-[44px] flex items-center justify-between gap-2 cursor-pointer transition-colors duration-150 ${
+                data-testid={`${testId}-lang-${opt.code}`}
+                onClick={() => handleSelectLanguage(opt.code)}
+                className={`w-full text-start px-3 py-2.5 rounded-control type-small font-semibold min-h-[44px] flex items-center justify-between gap-2 cursor-pointer transition-colors duration-150 ${
                   active
                     ? 'bg-brand-700 text-ink-inverse'
                     : 'text-ink hover:bg-surface-subtle'

@@ -165,8 +165,8 @@ describe('Error-Safe TTS Controller & VITE_TTS_ENDPOINT Hook', () => {
       { name: 'Microsoft Ravi', lang: 'en-IN', voiceURI: 'ravi' },
     ];
     const grouped = groupSupportedVoices(enVoices);
-    expect(grouped.en[0].voiceURI).toBe('ravi');
-    expect(grouped.en[1].voiceURI).toBe('google-us');
+    expect(grouped.en[0].voiceURI).toBe('google-us');
+    expect(grouped.en[1].voiceURI).toBe('ravi');
     expect(grouped.en[2].voiceURI).toBe('david');
   });
 

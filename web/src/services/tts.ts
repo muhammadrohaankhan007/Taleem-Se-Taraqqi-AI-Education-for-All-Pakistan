@@ -49,8 +49,8 @@ type Listener = () => void;
 
 const PREF_STORAGE_PREFIX = 'tst_voice_prefs_v1_';
 const GLOBAL_MUTE_KEY = 'tst_voice_guide_muted_v1';
-const DEFAULT_PREFS: VoicePreferences = { mode: 'native', rate: 0.94 };
-const ALLOWED_EN_PREFIXES = ['en-in', 'en-pk', 'en-gb', 'en-us'];
+const DEFAULT_PREFS: VoicePreferences = { mode: 'native', rate: 0.92 };
+const ALLOWED_EN_PREFIXES = ['en-us', 'en-gb', 'en-in', 'en-pk'];
 
 const NATURAL_VOICE_HINTS = [
   'natural',
@@ -76,11 +76,25 @@ function voiceQualityPenalty(name: string): number {
 }
 
 /**
+ * Normalizes text before speech synthesis so punctuation, arrows, and Urdu/Sindhi
+ * phrasing flow naturally without abrupt stops or robotic reads.
+ */
+export function normalizeTextForSpeech(text: string): string {
+  return text
+    .replace(/[→←↔]/g, ', ')
+    .replace(/[*_`#]/g, '')
+    .replace(/\s*[·•|]\s*/g, ', ')
+    .replace(/([۔؟؛،!?.,])(?=\S)/g, '$1 ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/**
  * Splits long text into natural sentence/clause chunks so browser speechSynthesis
  * speaks more smoothly without choppy clipping.
  */
 export function splitIntoNaturalClauses(text: string, maxChars = 140): string[] {
-  const cleaned = text.replace(/\s+/g, ' ').trim();
+  const cleaned = normalizeTextForSpeech(text);
   if (!cleaned) return [];
   if (cleaned.length <= maxChars) return [cleaned];
 
@@ -140,88 +154,79 @@ export function groupSupportedVoices<T extends VoiceLike>(voices: T[]): {
     }
   }
 
-  // Sort English voices: prefer en-IN / en-PK first, and within each locale prefer smoother natural voices over harsh defaults
-  en.sort((a, b) => {
+  const sortUrdu = (a: T, b: T) => {
     const rank = (tag: string) => {
       const n = normLang(tag);
-      if (n.startsWith('en-in')) return 0;
-      if (n.startsWith('en-pk')) return 1;
-      if (n.startsWith('en-gb')) return 2;
+      if (n === 'ur-pk') return 0;
+      if (n === 'ur-in') return 1;
+      return 2;
+    };
+    const diff = rank(a.lang) - rank(b.lang);
+    return diff !== 0 ? diff : voiceQualityPenalty(a.name) - voiceQualityPenalty(b.name);
+  };
+
+  const sortSindhi = (a: T, b: T) => {
+    const rank = (tag: string) => {
+      const n = normLang(tag);
+      if (n === 'sd-pk') return 0;
+      if (n === 'sd-in') return 1;
+      return 2;
+    };
+    const diff = rank(a.lang) - rank(b.lang);
+    return diff !== 0 ? diff : voiceQualityPenalty(a.name) - voiceQualityPenalty(b.name);
+  };
+
+  // Prefer smoother/natural voices first for English, then en-US / en-GB / en-IN / en-PK
+  en.sort((a, b) => {
+    const qDiff = voiceQualityPenalty(a.name) - voiceQualityPenalty(b.name);
+    if (qDiff !== 0) return qDiff;
+    const rank = (tag: string) => {
+      const n = normLang(tag);
+      if (n.startsWith('en-us')) return 0;
+      if (n.startsWith('en-gb')) return 1;
+      if (n.startsWith('en-in')) return 2;
       return 3;
     };
-    const localeDiff = rank(a.lang) - rank(b.lang);
-    if (localeDiff !== 0) return localeDiff;
-    return voiceQualityPenalty(a.name) - voiceQualityPenalty(b.name);
+    return rank(a.lang) - rank(b.lang);
   });
+
+  ur.sort(sortUrdu);
+  sd.sort(sortSindhi);
 
   return { ur, sd, hi, en };
 }
 
 export function selectVoiceForMode<T extends VoiceLike>(
   lang: Language,
-  mode: ReadingMode,
+  _mode: ReadingMode,
   voices: T[],
   preferredVoiceURI?: string,
 ): { voice?: T; status: VoiceStatus; effectiveMode: ReadingMode } {
   const grouped = groupSupportedVoices(voices);
-  const allSupported = [...grouped.ur, ...grouped.sd, ...grouped.hi, ...grouped.en];
+  const allSupported = [...grouped.ur, ...grouped.sd, ...grouped.en];
 
   if (preferredVoiceURI) {
     const explicit = allSupported.find((v) => v.voiceURI === preferredVoiceURI);
     if (explicit) {
       const n = normLang(explicit.lang);
       const isNative = n.startsWith(lang);
-      const effectiveMode: ReadingMode = n.startsWith('hi')
-        ? 'hindi'
-        : n.startsWith('en-in') || n.startsWith('en-pk')
-        ? 'indian_en'
-        : 'native';
-      return { voice: explicit, status: isNative ? 'native' : 'fallback', effectiveMode };
+      return { voice: explicit, status: isNative ? 'native' : 'fallback', effectiveMode: 'native' };
     }
   }
 
-  if (mode === 'hindi' && (lang === 'ur' || lang === 'sd')) {
-    if (grouped.hi[0]) {
-      return { voice: grouped.hi[0], status: 'fallback', effectiveMode: 'hindi' };
-    }
-    // Fall back to native if Hindi voice is absent
-    const nat = lang === 'ur' ? grouped.ur[0] : grouped.sd[0];
-    if (nat) return { voice: nat, status: 'native', effectiveMode: 'native' };
-    return { status: 'none', effectiveMode: 'hindi' };
-  }
-
-  if (mode === 'indian_en' && lang === 'en') {
-    const preferred =
-      grouped.en.find((v) => normLang(v.lang).startsWith('en-in')) ??
-      grouped.en.find((v) => normLang(v.lang).startsWith('en-pk')) ??
-      grouped.en.find((v) => normLang(v.lang).startsWith('en-gb')) ??
-      grouped.en[0];
-    if (preferred) {
-      return { voice: preferred, status: 'native', effectiveMode: 'indian_en' };
-    }
-    return { status: 'none', effectiveMode: 'indian_en' };
-  }
-
-  // Default 'native' mode
   if (lang === 'en') {
-    const enVoice =
-      grouped.en.find((v) => normLang(v.lang).startsWith('en-in')) ??
-      grouped.en[0] ??
-      voices.find((v) => normLang(v.lang).startsWith('en'));
+    const enVoice = grouped.en[0] ?? voices.find((v) => normLang(v.lang).startsWith('en'));
     if (enVoice) return { voice: enVoice, status: 'native', effectiveMode: 'native' };
     return { status: 'none', effectiveMode: 'native' };
   }
 
   if (lang === 'ur') {
     if (grouped.ur[0]) return { voice: grouped.ur[0], status: 'native', effectiveMode: 'native' };
-    if (grouped.hi[0]) return { voice: grouped.hi[0], status: 'fallback', effectiveMode: 'hindi' };
     return { status: 'none', effectiveMode: 'native' };
   }
 
-  // Sindhi
+  // Sindhi — strictly native sd-PK / sd-IN / sd only (never masquerade Arabic or Hindi as native Sindhi)
   if (grouped.sd[0]) return { voice: grouped.sd[0], status: 'native', effectiveMode: 'native' };
-  if (grouped.ur[0]) return { voice: grouped.ur[0], status: 'fallback', effectiveMode: 'native' };
-  if (grouped.hi[0]) return { voice: grouped.hi[0], status: 'fallback', effectiveMode: 'hindi' };
   return { status: 'none', effectiveMode: 'native' };
 }
 

@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
 import { MAX_FAMILY_PROFILES } from '../services/accountStorage';
-import { tts, type ReadingMode } from '../services/tts';
+import { tts } from '../services/tts';
 import { Download, Trash2, LogOut, UserPlus, Check, Volume2 } from 'lucide-react';
 
 export const SettingsScreen: React.FC = () => {
@@ -27,10 +27,7 @@ export const SettingsScreen: React.FC = () => {
   const voicePrefs = tts.getPreferences();
   const groupedVoices = tts.getGroupedVoices();
   const totalDeviceVoices =
-    groupedVoices.ur.length +
-    groupedVoices.sd.length +
-    groupedVoices.hi.length +
-    groupedVoices.en.length;
+    groupedVoices.ur.length + groupedVoices.sd.length + groupedVoices.en.length;
 
   const handleExport = () => {
     const json = exportMyData();
@@ -214,7 +211,7 @@ export const SettingsScreen: React.FC = () => {
         </div>
       </section>
 
-      {/* Listening & Voice Preferences */}
+      {/* Listening & Voice Preferences (Urdu, Sindhi, English only) */}
       <section
         data-testid="settings-listening-section"
         className="bg-white border border-stone-200 rounded-2xl p-6 space-y-4"
@@ -222,40 +219,6 @@ export const SettingsScreen: React.FC = () => {
         <h2 className="text-xs font-bold uppercase tracking-wider text-stone-500">
           {t('common:listeningSection')}
         </h2>
-
-        <div className="space-y-2">
-          <span className="text-xs font-bold text-stone-800 block">
-            {t('common:listeningModeLabel')}
-          </span>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
-            {(
-              [
-                { id: 'native', key: 'voiceModeNativeShort' },
-                { id: 'hindi', key: 'voiceModeHindiShort' },
-                { id: 'indian_en', key: 'voiceModeIndianEnShort' },
-              ] as const
-            ).map((opt) => {
-              const active = voicePrefs.mode === opt.id;
-              return (
-                <button
-                  key={opt.id}
-                  type="button"
-                  data-testid={`settings-voice-mode-${opt.id}`}
-                  aria-pressed={active}
-                  onClick={() => tts.setPreferences({ mode: opt.id as ReadingMode, voiceURI: undefined })}
-                  className={`py-2.5 px-3 rounded-xl border text-xs font-bold min-h-[44px] ${
-                    active
-                      ? 'bg-teal-900 text-white border-teal-900'
-                      : 'bg-white text-stone-700 border-stone-300 hover:border-teal-700'
-                  }`}
-                >
-                  {t(`common:${opt.key}`)}
-                </button>
-              );
-            })}
-          </div>
-          <p className="text-xs text-stone-600">{t('common:listeningApproxNote')}</p>
-        </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div className="space-y-1.5">
@@ -285,15 +248,6 @@ export const SettingsScreen: React.FC = () => {
                 {groupedVoices.sd.length > 0 && (
                   <optgroup label={t('common:langNativeSd')}>
                     {groupedVoices.sd.map((v) => (
-                      <option key={v.voiceURI} value={v.voiceURI}>
-                        {v.name} ({v.lang})
-                      </option>
-                    ))}
-                  </optgroup>
-                )}
-                {groupedVoices.hi.length > 0 && (
-                  <optgroup label={t('common:voiceModeHindiShort')}>
-                    {groupedVoices.hi.map((v) => (
                       <option key={v.voiceURI} value={v.voiceURI}>
                         {v.name} ({v.lang})
                       </option>

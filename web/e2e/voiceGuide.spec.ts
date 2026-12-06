@@ -121,10 +121,13 @@ test.describe('Trilingual Explanatory Voice Guide (en / ur / sd)', () => {
     expect(callsAfterMute).toBe(callsBeforeMute);
     await page.getByTestId('global-mute-btn').click();
 
-    // Verify Listen dropdown opens, selects Indian English mode, and closes cleanly
+    // Verify Listen dropdown offers only Urdu / Sindhi / English, switches cleanly, and closes
     await page.getByTestId('lesson-listen-btn-menu-toggle').click();
     await expect(page.getByTestId('lesson-listen-btn-menu')).toBeVisible();
-    await page.getByTestId('lesson-listen-btn-mode-indian_en').click();
+    await expect(page.getByTestId('lesson-listen-btn-lang-ur')).toBeVisible();
+    await expect(page.getByTestId('lesson-listen-btn-lang-sd')).toBeVisible();
+    await expect(page.getByTestId('lesson-listen-btn-lang-en')).toBeVisible();
+    await page.getByTestId('lesson-listen-btn-lang-en').click();
     await expect(page.getByTestId('lesson-listen-btn-menu')).toBeHidden();
 
     await page.getByTestId('lesson-step-tab-guided').click();

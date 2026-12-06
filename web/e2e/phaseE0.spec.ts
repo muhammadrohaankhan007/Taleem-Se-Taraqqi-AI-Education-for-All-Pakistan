@@ -19,8 +19,8 @@ async function completeDemoOnboarding(page: import('@playwright/test').Page) {
   await expect(page.getByTestId('home-heading')).toBeVisible();
 }
 
-test.describe('Phase E0 — Voice Dialect Selector & Accessibility', () => {
-  test('Hindi-accent reading mode passes hi-IN voice and Devanagari text to speechSynthesis.speak()', async ({
+test.describe('Phase E0 — Urdu / Sindhi / English Listen Control & Accessibility', () => {
+  test('Listen control offers only Urdu, Sindhi, and English, speaks in chosen language, and respects Settings speed/test', async ({
     page,
   }) => {
     await page.addInitScript(() => {
@@ -29,16 +29,23 @@ test.describe('Phase E0 — Voice Dialect Selector & Accessibility', () => {
 
       const mockVoices = [
         {
-          name: 'Google हिन्दी',
-          lang: 'hi-IN',
-          voiceURI: 'mock-hi-in',
+          name: 'Google Urdu Pakistan',
+          lang: 'ur-PK',
+          voiceURI: 'mock-ur-pk',
           default: false,
           localService: true,
         },
         {
-          name: 'Google English India',
-          lang: 'en-IN',
-          voiceURI: 'mock-en-in',
+          name: 'Google Sindhi Pakistan',
+          lang: 'sd-PK',
+          voiceURI: 'mock-sd-pk',
+          default: false,
+          localService: true,
+        },
+        {
+          name: 'Google US English Natural',
+          lang: 'en-US',
+          voiceURI: 'mock-en-us',
           default: true,
           localService: true,
         },
@@ -66,7 +73,7 @@ test.describe('Phase E0 — Voice Dialect Selector & Accessibility', () => {
         configurable: true,
         value: {
           getVoices: () => mockVoices,
-          cancel: () => { },
+          cancel: () => {},
           speak: (u: SpeechSynthesisUtterance) => {
             calls.push({
               text: u.text,
@@ -75,33 +82,29 @@ test.describe('Phase E0 — Voice Dialect Selector & Accessibility', () => {
               voiceName: u.voice?.name ?? '',
             });
           },
-          addEventListener: () => { },
-          removeEventListener: () => { },
+          addEventListener: () => {},
+          removeEventListener: () => {},
         },
       });
     });
 
-    // Enter via Demo Mode onboarding
     await completeDemoOnboarding(page);
-
-    // Switch to Urdu language
-    await page.getByTestId('lang-btn-ur').click();
 
     // Open Urdu L0 lesson
     await page.goto('/lesson/lang.l0.urdu.01');
     await expect(page.getByTestId('lesson-title')).toBeVisible();
 
-    // Switch reading mode to Hindi-accent via ListenButton menu
+    // Open Listen dropdown: must contain ONLY Urdu, Sindhi, English
     await page.getByTestId('lesson-listen-btn-menu-toggle').click();
-    await page.getByTestId('lesson-listen-btn-mode-hindi').click();
+    await expect(page.getByTestId('lesson-listen-btn-lang-ur')).toBeVisible();
+    await expect(page.getByTestId('lesson-listen-btn-lang-sd')).toBeVisible();
+    await expect(page.getByTestId('lesson-listen-btn-lang-en')).toBeVisible();
 
-    // Tap Listen
+    // Select Urdu and tap Listen
+    await page.getByTestId('lesson-listen-btn-lang-ur').click();
+    await expect(page.getByTestId('lesson-listen-btn-menu')).toBeHidden();
     await page.getByTestId('lesson-listen-btn').click();
 
-    // Assert approximate pronunciation badge is shown
-    await expect(page.getByTestId('lesson-listen-btn-approx-badge')).toBeVisible();
-
-    // Assert speechSynthesis.speak received hi-IN voice and Devanagari text
     const calls = await page.evaluate(
       () =>
         (
@@ -111,12 +114,10 @@ test.describe('Phase E0 — Voice Dialect Selector & Accessibility', () => {
         ).__spokenCalls,
     );
     expect(calls.length).toBeGreaterThanOrEqual(1);
-    const last = calls[calls.length - 1];
-    expect(last.lang).toBe('hi-IN');
-    expect(last.voiceName).toBe('Google हिन्दी');
-    expect(last.text).toMatch(/[\u0900-\u097F]/);
+    expect(calls[calls.length - 1].lang).toBe('ur-PK');
+    expect(calls[calls.length - 1].voiceName).toBe('Google Urdu Pakistan');
 
-    // Also verify Settings > Listening section renders and Test Voice speaks (after page.goto resets __spokenCalls)
+    // Verify Settings > Listening renders speed slider & Test Voice speaks cleanly
     await page.goto('/settings');
     await expect(page.getByTestId('settings-voice-speed')).toBeVisible();
     await page.getByTestId('settings-test-voice-btn').click();
@@ -129,13 +130,12 @@ test.describe('Phase E0 — Voice Dialect Selector & Accessibility', () => {
         ).__spokenCalls,
     );
     expect(afterTestCalls.length).toBeGreaterThanOrEqual(1);
-    expect(afterTestCalls[0].lang).toBe('hi-IN');
+    expect(afterTestCalls[0].lang).toBe('ur-PK');
   });
 
   test('axe-core accessibility check passes with 0 critical/serious violations on 8 core screens', async ({
     page,
   }) => {
-    // Public screens first
     const publicRoutes = ['/', '/auth'];
     const summaryRows: Array<{
       route: string;
@@ -170,7 +170,6 @@ test.describe('Phase E0 — Voice Dialect Selector & Accessibility', () => {
       await runAxe(r);
     }
 
-    // Sign in via Demo Mode + complete onboarding for authenticated routes
     await completeDemoOnboarding(page);
 
     const authedRoutes = [
@@ -188,7 +187,8 @@ test.describe('Phase E0 — Voice Dialect Selector & Accessibility', () => {
     console.log('\n=== AXE-CORE SUMMARY (8 CORE SCREENS) ===');
     for (const row of summaryRows) {
       console.log(
-        `${row.route.padEnd(26)} | critical=${row.critical} serious=${row.serious} moderate=${row.moderate} minor=${row.minor}${row.details.length ? ' | ' + row.details.join('; ') : ''
+        `${row.route.padEnd(26)} | critical=${row.critical} serious=${row.serious} moderate=${row.moderate} minor=${row.minor}${
+          row.details.length ? ' | ' + row.details.join('; ') : ''
         }`,
       );
     }
@@ -205,4 +205,3 @@ test.describe('Phase E0 — Voice Dialect Selector & Accessibility', () => {
     }
   });
 });
-
