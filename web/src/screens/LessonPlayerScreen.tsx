@@ -13,6 +13,7 @@ import type { DistrictProfile, ProvinceProfile } from '../schemas/districtSchema
 import { evaluateMastery, scheduleReviewItem } from '../services/spacedReview';
 import { ExerciseRenderer } from '../components/ExerciseRenderer';
 import { ListenButton } from '../components/ListenButton';
+import { VoiceGuideBar } from '../components/VoiceGuideBar';
 import {
   ArrowLeft,
   ArrowRight,
@@ -388,6 +389,11 @@ export const LessonPlayerScreen: React.FC = () => {
       {/* STEP 2: EXPLAIN */}
       {step === 'explain' && (
         <section className="space-y-4">
+          <VoiceGuideBar
+            guidanceKey="lesson.step_explain"
+            testId="lesson-explain-voice-guide"
+            compact
+          />
           {lesson.explain.map((block, idx) => (
             <div key={idx} className="bg-white border border-stone-200 rounded-2xl p-6 space-y-3">
               <h2 className="text-base sm:text-lg font-bold text-stone-950">
@@ -421,6 +427,11 @@ export const LessonPlayerScreen: React.FC = () => {
       {/* STEP 3: WORKED EXAMPLE */}
       {step === 'worked' && (
         <section className="bg-white border border-stone-200 rounded-2xl p-6 space-y-4">
+          <VoiceGuideBar
+            guidanceKey="lesson.step_explain"
+            testId="lesson-worked-voice-guide"
+            compact
+          />
           <h2 className="text-lg font-bold text-stone-950">
             {resolveLocalized(lesson.workedExample.title, lang, missingLabel)}
           </h2>

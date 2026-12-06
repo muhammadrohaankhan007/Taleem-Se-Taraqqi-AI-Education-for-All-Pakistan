@@ -16,10 +16,10 @@ const LANG_OPTIONS: {
   key: 'langNativeUr' | 'langNativeSd' | 'langNativeEn';
   fontClass: string;
 }[] = [
-  { code: 'en', key: 'langNativeEn', fontClass: 'font-sans' },
-  { code: 'ur', key: 'langNativeUr', fontClass: 'font-urdu-naskh' },
-  { code: 'sd', key: 'langNativeSd', fontClass: 'font-sindhi' },
-];
+    { code: 'en', key: 'langNativeEn', fontClass: 'font-sans' },
+    { code: 'ur', key: 'langNativeUr', fontClass: 'font-urdu-naskh' },
+    { code: 'sd', key: 'langNativeSd', fontClass: 'font-sindhi' },
+  ];
 
 export const AppHeader: React.FC<Props> = ({ onOpenLimits }) => {
   const { t } = useTranslation('common');
@@ -69,12 +69,14 @@ export const AppHeader: React.FC<Props> = ({ onOpenLimits }) => {
                 lang={opt.code}
                 data-testid={`lang-btn-${opt.code}`}
                 aria-pressed={active}
-                onClick={() => setLang(opt.code)}
-                className={`min-h-[44px] px-3 py-1 rounded-control type-small font-semibold transition-colors duration-150 cursor-pointer ${opt.fontClass} ${
-                  active
-                    ? 'bg-brand-700 text-ink-inverse'
-                    : 'text-ink-muted hover:bg-surface-raised hover:text-ink'
-                }`}
+                onClick={() => {
+                  tts.cancel();
+                  setLang(opt.code);
+                }}
+                className={`min-h-[44px] px-3 py-1 rounded-control type-small font-semibold transition-colors duration-150 cursor-pointer ${opt.fontClass} ${active
+                  ? 'bg-brand-700 text-ink-inverse'
+                  : 'text-ink-muted hover:bg-surface-raised hover:text-ink'
+                  }`}
               >
                 {t(opt.key)}
               </button>
@@ -97,11 +99,10 @@ export const AppHeader: React.FC<Props> = ({ onOpenLimits }) => {
                   <Link
                     key={item.to}
                     to={item.to}
-                    className={`px-3 py-2 rounded-control type-small font-semibold transition-colors duration-150 min-h-[44px] flex items-center ${
-                      isActive
-                        ? 'bg-brand-100 text-brand-800 border border-brand-200'
-                        : 'text-ink-muted hover:bg-surface-subtle hover:text-ink'
-                    }`}
+                    className={`px-3 py-2 rounded-control type-small font-semibold transition-colors duration-150 min-h-[44px] flex items-center ${isActive
+                      ? 'bg-brand-100 text-brand-800 border border-brand-200'
+                      : 'text-ink-muted hover:bg-surface-subtle hover:text-ink'
+                      }`}
                   >
                     {item.label}
                   </Link>

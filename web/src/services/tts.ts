@@ -28,6 +28,8 @@ export interface SpeakResult {
   voiceLang: string;
   voiceName?: string;
   usedApproximateFallback: boolean;
+  provider?: 'remote' | 'browser' | 'text_only';
+  error?: string;
 }
 
 export interface VoiceLike {
@@ -167,9 +169,20 @@ class TtsService {
   private profileKey = 'default';
   private prefs: VoicePreferences = { ...DEFAULT_PREFS };
   private snapshotVersion = 0;
+  private remoteEndpoint: string | null = null;
+  private activeAudio: HTMLAudioElement | null = null;
+  private activeAbort: AbortController | null = null;
+  private activeObjectUrl: string | null = null;
 
   constructor() {
     this.loadPrefsFromStorage();
+    try {
+      const envEndpoint = (import.meta as { env?: Record<string, string | undefined> }).env
+        ?.VITE_TTS_ENDPOINT;
+      this.remoteEndpoint = envEndpoint?.trim() || null;
+    } catch {
+      this.remoteEndpoint = null;
+    }
     try {
       if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
         this.synth = window.speechSynthesis;
@@ -182,6 +195,15 @@ class TtsService {
     } catch {
       this.synth = null;
     }
+  }
+
+  public setRemoteEndpoint(url: string | null) {
+    this.remoteEndpoint = url?.trim() || null;
+    this.notify();
+  }
+
+  public getRemoteEndpoint(): string | null {
+    return this.remoteEndpoint;
   }
 
   private notify() {
@@ -275,6 +297,7 @@ class TtsService {
   }
 
   public getVoiceStatus(lang: Language): VoiceStatus {
+    if (this.remoteEndpoint) return 'native';
     const voices = this.getVoices();
     if (!this.synth || voices.length === 0) return 'none';
     const picked = selectVoiceForMode(lang, this.prefs.mode, voices, this.prefs.voiceURI);
@@ -347,8 +370,9 @@ class TtsService {
         voiceLang,
         voiceName: picked.voice?.name,
         usedApproximateFallback,
+        provider: 'browser',
       };
-    } catch {
+    } catch (err: unknown) {
       options?.onEnd?.();
       return {
         status: 'none',
@@ -356,8 +380,115 @@ class TtsService {
         spokenText,
         voiceLang,
         usedApproximateFallback,
+        provider: 'text_only',
+        error: err instanceof Error ? err.message : 'Speech synthesis unavailable',
       };
     }
+  }
+
+  /**
+   * Error-safe async speech pipeline:
+   * 1. If VITE_TTS_ENDPOINT (e.g. local Piper / Meta MMS VITS server) is configured,
+   *    requests synthesized audio with a 3.5s timeout.
+   * 2. On any network, HTTP, timeout, or audio playback failure, gracefully falls back
+   *    to browser speechSynthesis (and then text-only) without ever throwing.
+   */
+  public async speakAsync(
+    text: string,
+    lang: Language,
+    options?: SpeakOptions,
+  ): Promise<SpeakResult> {
+    this.cancel();
+    if (!text.trim()) {
+      options?.onEnd?.();
+      return {
+        status: 'none',
+        usedMode: this.prefs.mode,
+        spokenText: text,
+        voiceLang: lang,
+        usedApproximateFallback: false,
+        provider: 'text_only',
+      };
+    }
+
+    let remoteError: string | undefined;
+
+    if (this.remoteEndpoint && typeof fetch === 'function') {
+      const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+      this.activeAbort = controller;
+      const timer = controller ? setTimeout(() => controller.abort(), 3500) : null;
+
+      try {
+        const response = await fetch(this.remoteEndpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            text,
+            lang,
+            rate: this.prefs.rate,
+          }),
+          signal: controller?.signal,
+        });
+
+        if (!response.ok) {
+          throw new Error(`TTS endpoint HTTP ${response.status}`);
+        }
+
+        const blob = await response.blob();
+        if (typeof Audio === 'undefined' || typeof URL === 'undefined' || !URL.createObjectURL) {
+          throw new Error('Browser Audio playback unavailable');
+        }
+
+        const url = URL.createObjectURL(blob);
+        this.activeObjectUrl = url;
+        const audio = new Audio(url);
+        audio.playbackRate = this.prefs.rate;
+        this.activeAudio = audio;
+
+        const cleanup = () => {
+          if (this.activeObjectUrl === url) {
+            try {
+              URL.revokeObjectURL(url);
+            } catch {
+              // ignore
+            }
+            this.activeObjectUrl = null;
+          }
+          if (this.activeAudio === audio) {
+            this.activeAudio = null;
+          }
+          options?.onEnd?.();
+        };
+
+        audio.onended = cleanup;
+        audio.onerror = cleanup;
+        await audio.play();
+
+        return {
+          status: 'native',
+          usedMode: 'native',
+          spokenText: text,
+          voiceLang: lang === 'en' ? 'en-PK' : lang === 'ur' ? 'ur-PK' : 'sd-PK',
+          voiceName: 'Local Open-Source TTS',
+          usedApproximateFallback: false,
+          provider: 'remote',
+        };
+      } catch (err: unknown) {
+        remoteError = err instanceof Error ? err.message : 'Remote TTS unavailable';
+      } finally {
+        if (timer) clearTimeout(timer);
+        if (this.activeAbort === controller) {
+          this.activeAbort = null;
+        }
+      }
+    }
+
+    const browserResult = this.speakWithResult(text, lang, options);
+    return {
+      ...browserResult,
+      provider: browserResult.status === 'none' ? 'text_only' : 'browser',
+      error: browserResult.error ?? remoteError,
+    };
   }
 
   public speak(
@@ -370,12 +501,42 @@ class TtsService {
     return this.speakWithResult(text, lang, opts).status;
   }
 
-  public stop() {
+  public cancel() {
+    try {
+      this.activeAbort?.abort();
+    } catch {
+      // ignore
+    }
+    this.activeAbort = null;
+
+    try {
+      if (this.activeAudio) {
+        this.activeAudio.pause();
+        this.activeAudio.currentTime = 0;
+      }
+    } catch {
+      // ignore
+    }
+    this.activeAudio = null;
+
+    if (this.activeObjectUrl) {
+      try {
+        URL.revokeObjectURL(this.activeObjectUrl);
+      } catch {
+        // ignore
+      }
+      this.activeObjectUrl = null;
+    }
+
     try {
       this.synth?.cancel();
     } catch {
       // ignore
     }
+  }
+
+  public stop() {
+    this.cancel();
   }
 }
 

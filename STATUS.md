@@ -1,6 +1,6 @@
 # Taleem Se Taraqqi — Status Tracker (Phase 2)
 
-*Last Updated: 2026-11-30 · Branch: `feat/react-web-prototype` · Workspace: `D:\dev\taleem-se-taraqqi`*
+*Last Updated: 2026-12-06 · Branch: `feat/react-web-prototype` · Workspace: `D:\dev\taleem-se-taraqqi`*
 
 > **Boundary Guarantee:** Parked folders (`mobile/`, `backend/`, `admin-web/`, `docker-compose.yml`) are 100% untouched.
 >
@@ -38,6 +38,9 @@
 - [x] **Phase E0: Voice Dialect Selector + UI Polish** *(COMPLETE)*
   - **Voice / Dialect Selector (`tts.ts`, `translit.ts`, `ListenButton.tsx`, `SettingsScreen.tsx`):** Device voice discovery (`ur-*`, `sd-*`, `hi-IN`, `en-IN`/`en-PK`/`en-GB`/`en-US`), 3 per-profile persisted reading modes (`Native`, `Hindi-accent (approximate)`, `Indian English`), speed slider (`0.6–1.2`), `"Test voice"` button, curated `ai_draft` Devanagari `speech.hi` across all 8 language-track lessons + documented `translit.ts` fallback with `"Approximate pronunciation"` badge.
   - **UI Polish & Accessibility:** Removed all raw `{{PLACEHOLDER}}` tokens from `site.json`, consolidated honesty labels into one calm status bar under `AppHeader`, added Lesson Focus Mode (`max-w-[720px]` + accessible progress bar), right-aligned District Hub numeric columns, calmed provincial fallback banner, captured 72 before/after screenshots (`reports/screenshots/ui-before/` & `ui-after/`), and passed `@axe-core/playwright` with **0 critical and 0 serious violations** across all 8 core screens.
+- [x] **Trilingual Explanatory Voice Guide & Open-Source TTS Hook** *(COMPLETE)*
+  - Added structured `{ what, how, when }` trilingual (`en`, `ur`, `sd`, `review_status: "ai_draft"`) guidance scripts in `web/src/data/voiceGuidance.ts` covering Auth, Onboarding Area, Lesson Explain/Worked Example, and Exercise Start/Hint/Feedback flows.
+  - Upgraded `web/src/services/tts.ts` with optional open-source local TTS HTTP endpoint hook (`VITE_TTS_ENDPOINT`, e.g., Piper or Meta MMS VITS) with 3.5s timeout and error-safe fallback to browser `speechSynthesis` and text-only read-along captions (`useVoiceGuide.ts` + `VoiceGuideBar.tsx`), zero silent Arabic-as-Sindhi masquerading, and automatic speech cancellation on route/language switches.
 - [ ] **Phase E: Dashboards (learner/parent/facilitator), Ustad grounded tutor** *(Deferred — not started before demo)*
 - [x] **Phase F: Deploy-Ready Prototype (Vercel) + Demo Pack** *(COMPLETE)*
   - Added [web/vercel.json](web/vercel.json) SPA rewrite for deep-route reloads (`/lesson/...`, `/business`, `/district`, `/review`).

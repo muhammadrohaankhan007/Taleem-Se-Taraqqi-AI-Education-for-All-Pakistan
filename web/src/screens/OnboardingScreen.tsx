@@ -16,6 +16,7 @@ import {
   Select,
   Stepper,
 } from '../components/ui';
+import { VoiceGuideBar } from '../components/VoiceGuideBar';
 import { ArrowLeft, ArrowRight, Check, HelpCircle, MapPin } from 'lucide-react';
 
 // Clean typographic profile badges (zero emojis)
@@ -261,11 +262,10 @@ export const OnboardingScreen: React.FC = () => {
                     data-testid={`onboarding-lang-${item.code}`}
                     aria-pressed={active}
                     onClick={() => handleLanguageSelect(item.code)}
-                    className={`w-full min-h-[56px] px-4 py-3 rounded-control border flex items-center justify-between transition-colors duration-150 cursor-pointer ${item.font} ${
-                      active
-                        ? 'border-brand-700 bg-brand-100 text-ink font-semibold'
-                        : 'border-border bg-surface-raised hover:border-border-strong text-ink'
-                    }`}
+                    className={`w-full min-h-[56px] px-4 py-3 rounded-control border flex items-center justify-between transition-colors duration-150 cursor-pointer ${item.font} ${active
+                      ? 'border-brand-700 bg-brand-100 text-ink font-semibold'
+                      : 'border-border bg-surface-raised hover:border-border-strong text-ink'
+                      }`}
                   >
                     <span>{t(`common:${item.key}`)}</span>
                     {active && <Check strokeWidth={2.25} className="w-5 h-5 text-brand-700" />}
@@ -357,11 +357,10 @@ export const OnboardingScreen: React.FC = () => {
                       data-testid={`role-${r.id}`}
                       aria-pressed={role === r.id}
                       onClick={() => setRole(r.id)}
-                      className={`px-3 py-3 rounded-control border type-small font-semibold min-h-[48px] transition-colors duration-150 cursor-pointer ${
-                        role === r.id
-                          ? 'border-brand-700 bg-brand-100 text-brand-800'
-                          : 'border-border bg-surface-raised text-ink hover:border-border-strong'
-                      }`}
+                      className={`px-3 py-3 rounded-control border type-small font-semibold min-h-[48px] transition-colors duration-150 cursor-pointer ${role === r.id
+                        ? 'border-brand-700 bg-brand-100 text-brand-800'
+                        : 'border-border bg-surface-raised text-ink hover:border-border-strong'
+                        }`}
                     >
                       {t(`onboarding:${r.key}`)}
                     </button>
@@ -380,11 +379,10 @@ export const OnboardingScreen: React.FC = () => {
                       type="button"
                       aria-pressed={avatar === av}
                       onClick={() => setAvatar(av)}
-                      className={`w-12 h-12 rounded-control border type-small font-semibold flex items-center justify-center cursor-pointer ${
-                        avatar === av
-                          ? 'border-brand-700 bg-brand-100 text-brand-800'
-                          : 'border-border bg-surface-raised text-ink-muted hover:border-border-strong'
-                      }`}
+                      className={`w-12 h-12 rounded-control border type-small font-semibold flex items-center justify-center cursor-pointer ${avatar === av
+                        ? 'border-brand-700 bg-brand-100 text-brand-800'
+                        : 'border-border bg-surface-raised text-ink-muted hover:border-border-strong'
+                        }`}
                     >
                       {av}
                     </button>
@@ -435,6 +433,8 @@ export const OnboardingScreen: React.FC = () => {
               </h1>
               <p className="type-small text-ink-muted">{t('onboarding:areaSubtitle')}</p>
             </div>
+
+            <VoiceGuideBar guidanceKey="onboarding.area_guide" testId="onboarding-area-voice-guide" />
 
             <div className="space-y-4">
               <Select
@@ -494,10 +494,9 @@ export const OnboardingScreen: React.FC = () => {
                           aria-selected={active}
                           data-testid={`district-option-${d.id}`}
                           onClick={() => handleSelectDistrict(d.id, idx)}
-                          className={`w-full px-4 py-3 text-start type-small flex items-center justify-between gap-2 min-h-[48px] select-none cursor-pointer touch-manipulation transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-brand-600 ${
-                            active
-                              ? 'bg-brand-100 text-ink font-semibold'
-                              : highlighted
+                          className={`w-full px-4 py-3 text-start type-small flex items-center justify-between gap-2 min-h-[48px] select-none cursor-pointer touch-manipulation transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-brand-600 ${active
+                            ? 'bg-brand-100 text-ink font-semibold'
+                            : highlighted
                               ? 'bg-surface-subtle text-ink'
                               : 'bg-surface-raised hover:bg-surface-subtle text-ink'
                             }`}

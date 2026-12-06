@@ -2,6 +2,9 @@ import React, { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useLanguage } from '../context/LanguageContext';
 import { resolveLocalized, type ExerciseItem } from '../schemas/lessonSchema';
+import { VoiceGuideBar } from './VoiceGuideBar';
+import { useVoiceGuide } from '../hooks/useVoiceGuide';
+import type { GuidanceKey } from '../data/voiceGuidance';
 import {
   CheckCircle2,
   XCircle,
@@ -26,11 +29,18 @@ export const ExerciseRenderer: React.FC<ExerciseRendererProps> = ({
 }) => {
   const { t } = useTranslation(['lessons', 'common']);
   const { lang } = useLanguage();
+  const { speakGuidance, autoGuide, muted } = useVoiceGuide();
   const missingLabel = t('common:notYetTranslated');
 
   const [revealedHints, setRevealedHints] = useState(0);
   const [submitted, setSubmitted] = useState(false);
   const [isCorrect, setIsCorrect] = useState(false);
+
+  const activeGuidanceKey: GuidanceKey = submitted
+    ? 'exercise.feedback_guide'
+    : revealedHints > 0
+    ? 'exercise.hint_guide'
+    : 'exercise.start_guide';
 
   // State per exercise type
   const [selectedOption, setSelectedOption] = useState<string>('');
@@ -85,6 +95,14 @@ export const ExerciseRenderer: React.FC<ExerciseRendererProps> = ({
     setIsCorrect(right);
     setSubmitted(true);
     onResult?.(right);
+    if (autoGuide && !muted) {
+      const explanation = resolveLocalized(
+        right ? item.explanationRight : item.explanationWrong,
+        lang,
+        missingLabel,
+      );
+      void speakGuidance('exercise.feedback_guide', explanation);
+    }
   };
 
   const handleReset = () => {
@@ -118,6 +136,11 @@ export const ExerciseRenderer: React.FC<ExerciseRendererProps> = ({
       className="bg-white border border-stone-200 rounded-2xl p-5 space-y-4"
     >
       <p className="text-sm sm:text-base font-bold text-stone-900 leading-relaxed">{promptText}</p>
+      <VoiceGuideBar
+        guidanceKey={activeGuidanceKey}
+        compact
+        testId={`${testIdPrefix}-${item.id}-guide`}
+      />
 
       {/* MULTIPLE CHOICE */}
       {item.type === 'multiple_choice' && (
@@ -333,7 +356,14 @@ export const ExerciseRenderer: React.FC<ExerciseRendererProps> = ({
             type="button"
             data-testid={`${testIdPrefix}-hint-btn`}
             disabled={revealedHints >= item.hints.length}
-            onClick={() => setRevealedHints((n) => Math.min(item.hints.length, n + 1))}
+            onClick={() => {
+              const nextCount = Math.min(item.hints.length, revealedHints + 1);
+              setRevealedHints(nextCount);
+              if (autoGuide && !muted) {
+                const hintText = resolveLocalized(item.hints[nextCount - 1], lang, missingLabel);
+                void speakGuidance('exercise.hint_guide', hintText);
+              }
+            }}
             className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 disabled:opacity-60 text-amber-950 text-xs font-bold min-h-[40px]"
           >
             <Lightbulb className="w-4 h-4 text-amber-700" />

@@ -3,11 +3,14 @@ import { Link, useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { useAuth } from '../context/AuthContext';
 import { Button, Card, Input, Notice } from '../components/ui';
+import { VoiceGuideBar } from '../components/VoiceGuideBar';
+import { useVoiceGuide } from '../hooks/useVoiceGuide';
 import { ShieldCheck, ArrowLeft, LogIn } from 'lucide-react';
 
 export const AuthScreen: React.FC = () => {
   const { t } = useTranslation(['auth', 'common', 'errors']);
   const { firebaseReady, signInGoogle, signInDemo } = useAuth();
+  const { speakGuidance, autoGuide, muted } = useVoiceGuide();
   const navigate = useNavigate();
 
   const [demoName, setDemoName] = useState('');
@@ -58,6 +61,8 @@ export const AuthScreen: React.FC = () => {
           <p className="type-small text-ink-muted">{t('auth:pageSubtitle')}</p>
         </div>
 
+        <VoiceGuideBar guidanceKey="auth.screen_enter" testId="auth-voice-guide" />
+
         {firebaseReady ? (
           <div className="space-y-4">
             <Button
@@ -85,6 +90,11 @@ export const AuthScreen: React.FC = () => {
                 type="text"
                 label={t('auth:demoNameLabel')}
                 value={demoName}
+                onFocus={() => {
+                  if (autoGuide && !muted) {
+                    void speakGuidance('auth.login_guide');
+                  }
+                }}
                 onChange={(e) => setDemoName(e.target.value)}
                 placeholder={t('auth:demoNamePlaceholder')}
                 errorText={error ?? undefined}

@@ -1,6 +1,6 @@
 # HUMAN TODO — Deployment, Firebase & Review Checklist
 
-*Last Updated: 2026-11-29 (Phase F — Vercel Deploy Ready)*
+*Last Updated: 2026-12-06 (Trilingual Explanatory Voice Guide + Open-Source TTS Hook)*
 
 ---
 
@@ -47,6 +47,13 @@ After Vercel finishes deploying, open the live URL on your phone and verify:
 
 ---
 
-## 4. Fill Real Project Metadata & Human Content Review (Before Any Field Pilot)
-- Replace `{{PLACEHOLDER}}` entries in `web/src/content/site.json` with real team, institution, supervisor, and contact details.
-- Have native Urdu/Sindhi speakers and subject/health experts review all `ai_draft` files listed in `CONTENT_REVIEW.md` before removing the `"AI draft – pending native review"` badge.
+## 4. Optional Local / Self-Hosted Open-Source TTS (`VITE_TTS_ENDPOINT`)
+Browser `speechSynthesis` rarely ships native Sindhi (`sd-PK`) or Urdu (`ur-PK`) voices on desktop. The web app supports an optional open-source HTTP TTS server (such as **Piper** or **Meta MMS VITS** `facebook/mms-tts-urd` / `facebook/mms-tts-snd`):
+1. Run a local synthesis server exposing `POST /tts` accepting JSON `{ "text": "...", "lang": "en" | "ur" | "sd", "rate": 0.9 }` and returning `audio/wav` or `audio/mpeg`.
+2. Set `VITE_TTS_ENDPOINT=http://127.0.0.1:5002/tts` in `web/.env` (or Vercel Environment Variables if self-hosted over HTTPS with CORS enabled).
+3. If `VITE_TTS_ENDPOINT` is unset or unreachable, the app automatically falls back to browser `speechSynthesis` and visible read-along captions with zero errors.
+
+---
+
+## 5. Human Content Review (Before Any Field Pilot)
+- Have native Urdu/Sindhi speakers and subject/health experts review all `ai_draft` files listed in `CONTENT_REVIEW.md` (including `web/src/data/voiceGuidance.ts` and `web/src/content/lessons/**`) before removing the `"AI draft – pending native review"` notice.
