@@ -379,8 +379,9 @@ export const LessonPlayerScreen: React.FC = () => {
           </h2>
           <p className="text-base text-stone-800 leading-relaxed">{objectiveText}</p>
           {lesson.sources.length > 0 && (
-            <p className="text-xs text-stone-500 pt-2 border-t border-stone-100">
-              <strong>{t('lessons:sourcesLabel')}:</strong> {lesson.sources.join(' · ')}
+            <p className="text-xs text-stone-500 pt-2 border-t border-stone-100 leading-relaxed">
+              <strong className="me-1">{t('lessons:sourcesLabel')}:</strong>
+              <bdi dir="ltr">{lesson.sources.join(' · ')}</bdi>
             </p>
           )}
         </section>

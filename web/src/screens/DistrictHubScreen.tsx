@@ -158,10 +158,12 @@ export const DistrictHubScreen: React.FC = () => {
                     </div>
                   ))}
                 </div>
-                <p className="text-xs text-stone-500">
-                  <strong>{t('landing:previewSourceLabel')}:</strong>{' '}
-                  {sourceTitle(demoFacts[0].source_id)} ({demoFacts[0].source_ref}) ·{' '}
-                  {demoFacts[0].year} · {demoFacts[0].retrieved_on}
+                <p className="text-xs text-stone-500 leading-relaxed">
+                  <strong className="me-1">{t('landing:previewSourceLabel')}:</strong>
+                  <bdi dir="ltr">
+                    {sourceTitle(demoFacts[0].source_id)} ({demoFacts[0].source_ref}) ·{' '}
+                    {demoFacts[0].year} · {demoFacts[0].retrieved_on}
+                  </bdi>
                 </p>
               </>
             ) : (
@@ -236,10 +238,12 @@ export const DistrictHubScreen: React.FC = () => {
                     })}
                   </tbody>
                 </table>
-                <p className="text-xs text-stone-500 mt-3">
-                  <strong>{t('landing:previewSourceLabel')}:</strong>{' '}
-                  {sourceTitle(cropAreaFacts[0].source_id)} ({cropAreaFacts[0].source_ref}) ·{' '}
-                  {cropAreaFacts[0].year} · {cropAreaFacts[0].retrieved_on}
+                <p className="text-xs text-stone-500 mt-3 leading-relaxed">
+                  <strong className="me-1">{t('landing:previewSourceLabel')}:</strong>
+                  <bdi dir="ltr">
+                    {sourceTitle(cropAreaFacts[0].source_id)} ({cropAreaFacts[0].source_ref}) ·{' '}
+                    {cropAreaFacts[0].year} · {cropAreaFacts[0].retrieved_on}
+                  </bdi>
                 </p>
               </div>
             ) : (
@@ -275,10 +279,12 @@ export const DistrictHubScreen: React.FC = () => {
                     </div>
                   ))}
                 </div>
-                <p className="text-xs text-stone-500">
-                  <strong>{t('landing:previewSourceLabel')}:</strong>{' '}
-                  {sourceTitle(livestockFacts[0].source_id)} ({livestockFacts[0].source_ref}) ·{' '}
-                  {livestockFacts[0].year} · {livestockFacts[0].retrieved_on}
+                <p className="text-xs text-stone-500 leading-relaxed">
+                  <strong className="me-1">{t('landing:previewSourceLabel')}:</strong>
+                  <bdi dir="ltr">
+                    {sourceTitle(livestockFacts[0].source_id)} ({livestockFacts[0].source_ref}) ·{' '}
+                    {livestockFacts[0].year} · {livestockFacts[0].retrieved_on}
+                  </bdi>
                 </p>
               </>
             ) : (

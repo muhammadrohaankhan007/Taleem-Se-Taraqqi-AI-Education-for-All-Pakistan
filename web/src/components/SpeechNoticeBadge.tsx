@@ -4,7 +4,8 @@ import { useLanguage } from '../context/LanguageContext';
 import { tts } from '../services/tts';
 
 /**
- * Shown ONLY when no usable voice exists at all for the active language & reading mode.
+ * Shown ONLY when no usable voice exists at all for the active language.
+ * Uses generous padding and flex-wrap so Gulzar/Naskh RTL text never clips at edges.
  */
 export const SpeechNoticeBadge: React.FC = () => {
   const { lang, t } = useLanguage();
@@ -19,16 +20,16 @@ export const SpeechNoticeBadge: React.FC = () => {
   if (status !== 'none') return null;
 
   return (
-    <div className="max-w-5xl mx-auto w-full px-4 pt-2">
+    <div className="container-page pt-3">
       <div
         role="status"
-        className="bg-amber-50 border border-amber-200 text-amber-900 px-3 py-1.5 rounded-lg text-xs font-medium flex items-center justify-between gap-2"
+        className="bg-warning-bg border border-warning-border text-warning-ink px-4 py-2.5 rounded-card type-caption font-medium flex flex-wrap items-center justify-between gap-2 leading-relaxed"
       >
-        <div className="flex items-center gap-1.5 min-w-0">
-          <VolumeX className="w-4 h-4 text-amber-700 shrink-0" />
-          <span>{t('voiceUnavailable')}</span>
+        <div className="flex items-start gap-2 min-w-0 flex-1">
+          <VolumeX strokeWidth={1.75} className="w-4 h-4 text-warning-ink shrink-0 mt-1" />
+          <span className="break-words min-w-0">{t('voiceUnavailable')}</span>
         </div>
-        <span className="bg-amber-200/80 text-amber-950 px-1.5 py-0.5 rounded text-[11px] font-bold shrink-0">
+        <span className="bg-surface-raised border border-warning-border text-warning-ink px-2.5 py-0.5 rounded-control type-caption font-semibold shrink-0">
           {t('voiceNoticeLabel')}
         </span>
       </div>

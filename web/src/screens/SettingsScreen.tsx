@@ -220,6 +220,59 @@ export const SettingsScreen: React.FC = () => {
           {t('common:listeningSection')}
         </h2>
 
+        {/* Honest per-language voice availability + VITE_TTS_ENDPOINT status */}
+        <div
+          data-testid="settings-voice-availability"
+          className="rounded-xl border border-border bg-surface-subtle p-4 space-y-2.5"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="type-caption font-semibold text-ink">
+              {t('common:voiceStatusHeading')}
+            </span>
+            <span
+              data-testid="settings-remote-tts-status"
+              className={`px-2.5 py-0.5 rounded-control border type-caption font-semibold ${
+                tts.getRemoteEndpoint()
+                  ? 'bg-brand-100 border-brand-200 text-brand-800'
+                  : 'bg-surface-raised border-border text-ink-muted'
+              }`}
+            >
+              {tts.getRemoteEndpoint()
+                ? t('common:voiceStatusRemoteActive')
+                : t('common:voiceStatusRemoteInactive')}
+            </span>
+          </div>
+
+          <ul className="divide-y divide-border type-caption">
+            {(
+              [
+                { code: 'en', labelKey: 'langNativeEn', voices: groupedVoices.en },
+                { code: 'ur', labelKey: 'langNativeUr', voices: groupedVoices.ur },
+                { code: 'sd', labelKey: 'langNativeSd', voices: groupedVoices.sd },
+              ] as const
+            ).map((row) => {
+              const remoteActive = Boolean(tts.getRemoteEndpoint());
+              const firstVoice = row.voices[0];
+              return (
+                <li
+                  key={row.code}
+                  data-testid={`voice-availability-${row.code}`}
+                  className="py-2 flex flex-wrap items-center justify-between gap-2"
+                >
+                  <span className="font-semibold text-ink">{t(`common:${row.labelKey}`)}</span>
+                  <span className="text-ink-muted">
+                    {remoteActive
+                      ? t('common:voiceStatusRemoteActive')
+                      : firstVoice
+                      ? t('common:voiceStatusBrowserFound', { name: firstVoice.name })
+                      : t('common:voiceStatusMissing')}
+                  </span>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div className="space-y-1.5">
             <label htmlFor="voice-picker-select" className="text-xs font-bold text-stone-800 block">

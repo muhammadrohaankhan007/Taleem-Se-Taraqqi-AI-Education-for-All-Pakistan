@@ -173,14 +173,14 @@ export const AppHeader: React.FC<Props> = ({ onOpenLimits }) => {
       {!isLanding && (
         <div
           data-testid="ai-draft-banner"
-          className="bg-surface-subtle border-t border-border py-1.5"
+          className="bg-surface-subtle border-t border-border py-2"
         >
-          <div className="container-page flex flex-wrap items-center justify-between gap-2 type-caption text-ink-muted">
-            <span>{t('statusBarDraft')}</span>
+          <div className="container-page flex flex-wrap items-center justify-between gap-x-4 gap-y-1 type-caption text-ink-muted leading-relaxed">
+            <span className="min-w-0 break-words">{t('statusBarDraft')}</span>
             <button
               type="button"
               onClick={onOpenLimits}
-              className="text-brand-600 font-semibold underline hover:text-brand-800 cursor-pointer"
+              className="text-brand-600 font-semibold underline hover:text-brand-800 cursor-pointer shrink-0"
             >
               {t('statusBarDetails')}
             </button>

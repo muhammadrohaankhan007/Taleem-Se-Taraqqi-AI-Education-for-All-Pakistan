@@ -62,6 +62,9 @@ export const ListenButton: React.FC<ListenButtonProps> = ({
       ? t('common:langNativeSd')
       : t('common:langNativeEn');
 
+  const voiceStatus = tts.getVoiceStatus(lang);
+  const remoteActive = Boolean(tts.getRemoteEndpoint());
+
   const handleSpeak = () => {
     setMenuOpen(false);
     if (muted) {
@@ -117,6 +120,19 @@ export const ListenButton: React.FC<ListenButtonProps> = ({
           />
         </button>
       </div>
+
+      {!muted && (remoteActive || voiceStatus === 'none') && (
+        <span
+          data-testid={`${testId}-status`}
+          className={`type-caption font-medium px-2 py-0.5 rounded-control border ${
+            remoteActive
+              ? 'bg-brand-100 border-brand-200 text-brand-800'
+              : 'bg-warning-bg border-warning-border text-warning-ink'
+          }`}
+        >
+          {remoteActive ? t('common:voiceGuideRemoteProvider') : t('common:voiceNoticeLabel')}
+        </span>
+      )}
 
       {menuOpen && (
         <div

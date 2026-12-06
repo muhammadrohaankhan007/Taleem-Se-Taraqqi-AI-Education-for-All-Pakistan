@@ -194,9 +194,11 @@ export const LandingScreen: React.FC<Props> = ({ onOpenLimits }) => {
             rowKey={(r) => r.id}
             sourceCaption={
               <>
-                <strong>{t('landing:previewSourceLabel')}:</strong> {sourceMeta?.title} (
-                {selectedDistrict.census2023.source_ref}) · {selectedDistrict.census2023.year} ·{' '}
-                {selectedDistrict.census2023.retrieved_on}
+                <strong className="me-1">{t('landing:previewSourceLabel')}:</strong>
+                <bdi dir="ltr">
+                  {sourceMeta?.title} ({selectedDistrict.census2023.source_ref}) ·{' '}
+                  {selectedDistrict.census2023.year} · {selectedDistrict.census2023.retrieved_on}
+                </bdi>
               </>
             }
           />
