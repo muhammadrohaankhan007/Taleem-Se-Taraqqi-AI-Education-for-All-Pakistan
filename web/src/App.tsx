@@ -46,8 +46,8 @@ const HealthHubScreen = lazy(() =>
 );
 const DesignSystemScreen = import.meta.env.DEV
   ? lazy(() =>
-      import('./screens/DesignSystemScreen').then((m) => ({ default: m.DesignSystemScreen })),
-    )
+    import('./screens/DesignSystemScreen').then((m) => ({ default: m.DesignSystemScreen })),
+  )
   : null;
 
 const RouteLoadingFallback: React.FC = () => {
