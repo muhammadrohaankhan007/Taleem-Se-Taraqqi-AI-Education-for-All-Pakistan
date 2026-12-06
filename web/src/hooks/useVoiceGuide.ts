@@ -91,9 +91,9 @@ export function useVoiceGuide(): UseVoiceGuideResult {
 
   const speakGuidance = useCallback(
     async (key: GuidanceKey, extraContext?: string) => {
-      const text = composeGuidanceText(key, lang, extraContext);
+      const captionText = composeGuidanceText(key, lang, extraContext);
       setActiveKey(key);
-      setTranscript(text);
+      setTranscript(captionText);
       setLastError(null);
 
       if (muted) {
@@ -104,9 +104,21 @@ export function useVoiceGuide(): UseVoiceGuideResult {
         return;
       }
 
+      // Spoken voice guidance speaks reliably in English, or via VITE_TTS_ENDPOINT / verified native ur/sd voice.
+      // Never force broken robotic browser speech when a device lacks a working ur/sd voice.
+      const hasRemoteTts = Boolean(tts.getRemoteEndpoint());
+      if (lang !== 'en' && !hasRemoteTts && !tts.hasVoiceFor(lang)) {
+        tts.cancel();
+        setIsSpeaking(false);
+        setStatus('none');
+        setProvider('text_only');
+        setUsedApproximateFallback(false);
+        return;
+      }
+
       setIsSpeaking(true);
       try {
-        const res = await tts.speakAsync(text, lang, {
+        const res = await tts.speakAsync(captionText, lang, {
           onEnd: () => setIsSpeaking(false),
         });
         setStatus(res.status);
@@ -119,6 +131,7 @@ export function useVoiceGuide(): UseVoiceGuideResult {
           setIsSpeaking(false);
         }
       } catch (err: unknown) {
+        tts.cancel();
         setIsSpeaking(false);
         setStatus('none');
         setProvider('text_only');

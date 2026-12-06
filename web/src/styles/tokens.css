@@ -48,9 +48,10 @@
   /* 2. TYPOGRAPHY TOKENS */
   --font-heading: 'Source Serif 4', Georgia, serif;
   --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-arabic: 'Noto Naskh Arabic', serif;
-  --font-nastaliq: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
   --font-gulzar: 'Gulzar', 'Noto Naskh Arabic', serif;
+  --font-arabic: 'Gulzar', 'Noto Naskh Arabic', serif;
+  --font-naskh: 'Noto Naskh Arabic', serif;
+  --font-nastaliq: 'Noto Nastaliq Urdu', 'Gulzar', 'Noto Naskh Arabic', serif;
 
   /* Type scale (mobile defaults; desktop overrides at >= 768px) */
   --text-caption: 0.8125rem;  /* 13px */

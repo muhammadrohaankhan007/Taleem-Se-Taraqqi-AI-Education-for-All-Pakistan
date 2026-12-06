@@ -1,4 +1,6 @@
 import { describe, it, expect, vi, afterEach } from 'vitest';
+import fs from 'node:fs';
+import path from 'node:path';
 import {
   ALL_GUIDANCE_KEYS,
   VOICE_GUIDANCE_SCRIPTS,
@@ -197,5 +199,41 @@ describe('Error-Safe TTS Controller & VITE_TTS_ENDPOINT Hook', () => {
     const asyncRes = await tts.speakAsync('Should also not speak', 'en');
     expect(asyncRes.status).toBe('none');
     expect(speakSpy).not.toHaveBeenCalled();
+  });
+
+  it('does not force broken browser speech for Urdu/Sindhi when no native voice or VITE_TTS_ENDPOINT exists', async () => {
+    const speakSpy = vi.fn();
+    const cancelSpy = vi.fn();
+    Object.defineProperty(window, 'speechSynthesis', {
+      configurable: true,
+      value: {
+        getVoices: () => [
+          { name: 'Google US English Natural', lang: 'en-US', voiceURI: 'en-us', default: true, localService: true },
+        ],
+        cancel: cancelSpy,
+        speak: speakSpy,
+        addEventListener: () => {},
+        removeEventListener: () => {},
+      },
+    });
+
+    const urRes = await tts.speakAsync('اردو سبق', 'ur');
+    expect(urRes.status).toBe('none');
+    expect(urRes.provider).toBe('text_only');
+    expect(cancelSpy).toHaveBeenCalled();
+    expect(speakSpy).not.toHaveBeenCalled();
+
+    const sdRes = await tts.speakAsync('سنڌي سبق', 'sd');
+    expect(sdRes.status).toBe('none');
+    expect(sdRes.provider).toBe('text_only');
+    expect(speakSpy).not.toHaveBeenCalled();
+  });
+
+  it('wires Gulzar font stylesheet in index.html and as primary Urdu/Sindhi font in tokens.css', () => {
+    const html = fs.readFileSync(path.resolve(__dirname, '../../index.html'), 'utf-8');
+    expect(html).toContain('family=Gulzar');
+    const tokens = fs.readFileSync(path.resolve(__dirname, '../styles/tokens.css'), 'utf-8');
+    expect(tokens).toContain("--font-gulzar: 'Gulzar'");
+    expect(tokens).toContain("--font-arabic: 'Gulzar'");
   });
 });

@@ -71,31 +71,47 @@
     letter-spacing: -0.01em;
   }
 
-  /* Urdu & Sindhi UI + body: Noto Naskh Arabic (+2px body, +1 line-height step) */
-  .font-urdu-naskh,
-  .font-sindhi {
-    font-family: var(--font-arabic);
+  /* Urdu & Sindhi UI + body: Gulzar primary with Noto Naskh Arabic fallback for all Sindhi glyphs */
+  .font-sindhi,
+  .font-gulzar {
+    font-family: var(--font-gulzar);
+    font-size: calc(var(--text-body) + 2px);
+    line-height: 2.25;
+    letter-spacing: 0;
+  }
+
+  .font-urdu-naskh {
+    font-family: var(--font-naskh);
     font-size: calc(var(--text-body) + 2px);
     line-height: var(--leading-arabic);
   }
 
   .font-urdu-naskh h1,
   .font-urdu-naskh h2,
-  .font-urdu-naskh h3,
-  .font-sindhi h1,
-  .font-sindhi h2,
-  .font-sindhi h3 {
-    font-family: var(--font-arabic);
+  .font-urdu-naskh h3 {
+    font-family: var(--font-naskh);
     font-weight: 700;
     letter-spacing: 0;
     line-height: 1.6;
   }
 
+  .font-sindhi h1,
+  .font-sindhi h2,
+  .font-sindhi h3,
+  .font-gulzar h1,
+  .font-gulzar h2,
+  .font-gulzar h3 {
+    font-family: var(--font-gulzar);
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 2.05;
+  }
+
   /* Optional Nastaliq: used ONLY for Urdu display headings, never body/buttons */
   .font-urdu {
-    font-family: var(--font-arabic);
+    font-family: var(--font-gulzar);
     font-size: calc(var(--text-body) + 2px);
-    line-height: 2.1;
+    line-height: 2.2;
     letter-spacing: 0;
   }
 
@@ -108,26 +124,9 @@
 
   .font-urdu h2,
   .font-urdu h3 {
-    font-family: var(--font-arabic);
-    font-weight: 700;
-    line-height: 1.7;
-  }
-
-  /* Gulzar editorial option for Urdu & Sindhi with generous line-height & Naskh fallback for Sindhi glyphs */
-  .font-gulzar {
-    font-family: var(--font-gulzar);
-    font-size: calc(var(--text-body) + 2px);
-    line-height: 2.25;
-    letter-spacing: 0;
-  }
-
-  .font-gulzar h1,
-  .font-gulzar h2,
-  .font-gulzar h3 {
     font-family: var(--font-gulzar);
     font-weight: 400;
-    line-height: 2.05;
-    letter-spacing: 0;
+    line-height: 1.95;
   }
 
   /* Accessible keyboard focus indicator across all interactive controls */

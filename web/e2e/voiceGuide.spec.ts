@@ -63,13 +63,15 @@ test.describe('Trilingual Explanatory Voice Guide (en / ur / sd)', () => {
     expect(enCalls.length).toBeGreaterThanOrEqual(1);
     expect(enCalls[0].text).toContain('Family Learning Account');
 
-    // Switch to Urdu -> cancels stale audio and updates caption
+    // Switch to Urdu -> cancels stale audio, applies Gulzar primary font, and updates caption
     await page.getByTestId('lang-btn-ur').click();
+    await expect(page.locator('body')).toHaveClass(/font-gulzar/);
     await expect(page.getByTestId('auth-voice-guide-caption')).toContainText('فیملی لرننگ اکاؤنٹ');
     await page.getByTestId('auth-voice-guide-play').click();
 
-    // Switch to Sindhi -> cancels stale audio and updates caption
+    // Switch to Sindhi -> cancels stale audio, applies Gulzar primary font, and updates caption
     await page.getByTestId('lang-btn-sd').click();
+    await expect(page.locator('body')).toHaveClass(/font-gulzar/);
     await expect(page.getByTestId('auth-voice-guide-caption')).toContainText('فيملي لرننگ اڪائونٽ');
 
     const cancels = await page.evaluate(

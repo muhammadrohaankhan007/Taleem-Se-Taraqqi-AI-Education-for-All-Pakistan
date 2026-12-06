@@ -17,10 +17,10 @@ const isLanguage = (v: unknown): v is Language => v === 'en' || v === 'ur' || v 
 function getStoredFontStyle(): FontStyle {
   try {
     const raw = localStorage.getItem(FONT_STYLE_KEY);
-    if (raw === 'nastaliq' || raw === 'gulzar') return raw;
-    return 'naskh';
+    if (raw === 'nastaliq' || raw === 'naskh' || raw === 'gulzar') return raw;
+    return 'gulzar';
   } catch {
-    return 'naskh';
+    return 'gulzar';
   }
 }
 
@@ -72,13 +72,11 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
   const fontFamily =
     lang === 'en'
       ? 'font-sans'
-      : fontStyle === 'gulzar'
-      ? 'font-gulzar'
-      : lang === 'sd'
-      ? 'font-sindhi'
-      : fontStyle === 'nastaliq'
+      : fontStyle === 'naskh'
+      ? 'font-urdu-naskh'
+      : fontStyle === 'nastaliq' && lang === 'ur'
       ? 'font-urdu'
-      : 'font-urdu-naskh';
+      : 'font-gulzar';
 
   useEffect(() => {
     if (i18n.language !== lang) {
